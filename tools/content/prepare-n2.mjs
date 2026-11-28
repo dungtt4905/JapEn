@@ -15,9 +15,18 @@ const report = [];
 const rows = readFileSync('content-src/sources/n2_vocab.csv', 'utf8')
   .replace(/^﻿/, '').split(/\r?\n/).slice(1).filter((l) => l.trim());
 
+// Sửa tay các dòng nguồn bị cụt chữ hoặc không phải từ.
+const fixes = new Map(readFileSync('content-src/sources/n2_fixes.csv', 'utf8').split(/\r?\n/)
+  .filter((l) => l.trim() && !l.startsWith('#'))
+  .map((l) => l.split('|')).map(([from, to, why]) => [from, { to, why }]));
+
 const seen = new Set();
 const pending = [];
-for (const line of rows) {
+for (const source of rows) {
+  const fix = fixes.get(source.trim());
+  if (fix && !fix.to) { report.push(`BỎ (${fix.why}): ${source}`); continue; }
+  if (fix) report.push(`SỬA (${fix.why}): ${source} -> ${fix.to}`);
+  const line = fix ? fix.to : source;
   const parts = line.split(',').map((s) => s.trim());
   const [word, reading] = parts;
   if (parts.length !== 2 || !word || !reading) { report.push(`BỎ (sai cột): ${line}`); continue; }

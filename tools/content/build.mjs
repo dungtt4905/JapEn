@@ -91,9 +91,12 @@ for (const source of grammarSources('content-src/ja')) {
 const toeicPrompts = new Set();
 for (const topic of grammarSources('content-src/en')) {
   const id = `g:topic:${topic.key}`;
-  unique(id);
-  if (!topic.name || !topic.structure) errors.push(`${id}: thiếu tên hoặc cấu trúc`);
-  topics.push({ id, name: topic.name, structure: topic.structure });
+  // File sau có thể bổ sung câu cho chủ điểm đã khai báo, chỉ cần ghi lại key.
+  if (!topics.some((t) => t.id === id)) {
+    unique(id);
+    if (!topic.name || !topic.structure) errors.push(`${id}: thiếu tên hoặc cấu trúc`);
+    topics.push({ id, name: topic.name, structure: topic.structure });
+  }
   for (const { key, ...rest } of topic.questions) {
     const q = { id: `g:${key}`, topicId: id, ...rest, answerIndex: 0 };
     unique(q.id);

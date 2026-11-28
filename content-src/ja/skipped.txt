@@ -1,0 +1,4 @@
+# id|lý do không soạn (từ quá cơ bản, trùng nghĩa hoàn toàn, hoặc dòng nguồn sai)
+j:作る:つくる|quá cơ bản (từ N5)
+j:おじゃまします:おじゃまします|câu chào cố định, quá cơ bản
+j:ごめんください:ごめんください|câu chào cố định, quá cơ bản

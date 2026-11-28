@@ -1,38 +1,38 @@
 Dòng nguồn: 1846
-Sau làm sạch: 1837
-Khớp JMdict: 1812
+Sau làm sạch: 1826
+Khớp JMdict: 1826
 
 BỎ (cặp kana lệch): アイデア,アイ
 BỎ (cặp kana lệch): アイ,アイデア
+BỎ (không xác định được từ): あひら,あひら
+SỬA (đưa về dạng từ điển): 一段と,いちだんと -> 一段,いちだん
+BỎ (mảnh vỡ của câu chào (quá cơ bản)): いっていらっし,いっていらっし
+BỎ (mảnh vỡ của dòng trên): ゃい,ゃい
+BỎ (câu chào cụt chữ (quá cơ bản)): いってらっしゃ,いってらっしゃ
+BỎ (câu chào cụt chữ (quá cơ bản)): いってまいりま,いってまいりま
+SỬA (cụt chữ): オートメーショ,オートメーショ -> オートメーション,オートメーション
+BỎ (câu chào (quá cơ bản)): おげんきで,おげんきで
+SỬA (cụt chữ): お手伝いさ,おてつだいさん -> お手伝いさん,おてつだいさん
+BỎ (câu chào cụt chữ (quá cơ bản)): おまたせしまし,おまたせしまし
+BỎ (câu chào (quá cơ bản)): おまちください,おまちください
+SỬA (cụt chữ): 思い掛けな,おもいがけない -> 思い掛けない,おもいがけない
+BỎ (câu chào cụt chữ): かしこまりまし,かしこまりまし
 BỎ (trùng): た,た
+BỎ (câu hỏi mẫu, không phải từ): ごぞんじですか,ごぞんじですか
+SỬA (thường viết kana): 塵芥,ごみ -> ごみ,ごみ
 BỎ (cặp kana lệch): しいんと,（する）
 BỎ (cặp kana lệch): じゅうたん,（カーペット）
+SỬA (cụt chữ): 消極的,しょうきょくて -> 消極的,しょうきょくてき
+SỬA (thường viết kana): 滑れる,ずれる -> ずれる,ずれる
+SỬA (cụt chữ): 田ぼ,たんぼ -> 田んぼ,たんぼ
 BỎ (cặp kana lệch): だいいち,（副）
+SỬA (thường viết kana): 傾らか,なだらか -> なだらか,なだらか
 BỎ (cặp kana lệch): ×,ばつ
+SỬA (cụt chữ): 引っ繰り返,ひっくりかえす -> 引っ繰り返す,ひっくりかえす
+SỬA (cụt chữ): 引っ繰り返,ひっくりかえる -> 引っ繰り返る,ひっくりかえる
+BỎ (quá cơ bản): ぺん,ぺん
+SỬA (cụt chữ): 待ち合わせ,まちあわせる -> 待ち合わせる,まちあわせる
 BỎ (cặp kana lệch): ミリ,（メートル）
+SỬA (đưa về dạng từ điển): やたらに,やたらに -> やたら,やたら
+SỬA (cụt chữ): レクリェーショ,レクリェーショ -> レクリエーション,レクリエーション
 BỎ (trùng): ン,ン
-CẦN XEM (không khớp JMdict): あひら,あひら
-CẦN XEM (không khớp JMdict): 一段と,いちだんと
-CẦN XEM (không khớp JMdict): いっていらっし,いっていらっし
-CẦN XEM (không khớp JMdict): ゃい,ゃい
-CẦN XEM (không khớp JMdict): いってらっしゃ,いってらっしゃ
-CẦN XEM (không khớp JMdict): いってまいりま,いってまいりま
-CẦN XEM (không khớp JMdict): オートメーショ,オートメーショ
-CẦN XEM (không khớp JMdict): おげんきで,おげんきで
-CẦN XEM (không khớp JMdict): お手伝いさ,おてつだいさん
-CẦN XEM (không khớp JMdict): おまたせしまし,おまたせしまし
-CẦN XEM (không khớp JMdict): おまちください,おまちください
-CẦN XEM (không khớp JMdict): 思い掛けな,おもいがけない
-CẦN XEM (không khớp JMdict): かしこまりまし,かしこまりまし
-CẦN XEM (không khớp JMdict): ごぞんじですか,ごぞんじですか
-CẦN XEM (không khớp JMdict): 塵芥,ごみ
-CẦN XEM (không khớp JMdict): 消極的,しょうきょくて
-CẦN XEM (không khớp JMdict): 滑れる,ずれる
-CẦN XEM (không khớp JMdict): 田ぼ,たんぼ
-CẦN XEM (không khớp JMdict): 傾らか,なだらか
-CẦN XEM (không khớp JMdict): 引っ繰り返,ひっくりかえす
-CẦN XEM (không khớp JMdict): 引っ繰り返,ひっくりかえる
-CẦN XEM (không khớp JMdict): ぺん,ぺん
-CẦN XEM (không khớp JMdict): 待ち合わせ,まちあわせる
-CẦN XEM (không khớp JMdict): やたらに,やたらに
-CẦN XEM (không khớp JMdict): レクリェーショ,レクリェーショ

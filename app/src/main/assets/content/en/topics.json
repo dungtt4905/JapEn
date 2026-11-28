@@ -6,5 +6,11 @@
 {"id":"g:topic:conjunction","name":"Liên từ và giới từ","structure":"Liên từ + mệnh đề (although, because, while); giới từ + danh từ/V-ing (despite, because of, during)."},
 {"id":"g:topic:relative","name":"Đại từ và mệnh đề quan hệ","structure":"who (người, chủ ngữ), whom (người, tân ngữ), which (vật), whose (sở hữu), where (nơi chốn)."},
 {"id":"g:topic:passive","name":"Câu bị động","structure":"be + V3. Chủ ngữ chịu tác động và sau động từ không có tân ngữ trực tiếp → thường là bị động."},
-{"id":"g:topic:pronoun","name":"Đại từ","structure":"Chủ ngữ (they), tân ngữ (them), tính từ sở hữu (their), đại từ sở hữu (theirs), phản thân (themselves)."}
+{"id":"g:topic:pronoun","name":"Đại từ","structure":"Chủ ngữ (they), tân ngữ (them), tính từ sở hữu (their), đại từ sở hữu (theirs), phản thân (themselves)."},
+{"id":"g:topic:gerund-infinitive","name":"Danh động từ và động từ nguyên mẫu","structure":"enjoy, avoid, consider, suggest + V-ing; decide, plan, agree, expect, fail + to V; giới từ + V-ing."},
+{"id":"g:topic:comparison","name":"So sánh","structure":"as + Adj + as; Adj-er / more + Adj + than; the + Adj-est / most + Adj; the more ..., the more ...."},
+{"id":"g:topic:participle","name":"Phân từ","structure":"V-ing mang nghĩa chủ động; V3 mang nghĩa bị động. Rút gọn mệnh đề quan hệ và mệnh đề trạng ngữ."},
+{"id":"g:topic:subjunctive","name":"Thức giả định sau yêu cầu, đề nghị","structure":"recommend / request / require / insist / suggest + that + S + V nguyên mẫu; It is essential / important that + S + V nguyên mẫu."},
+{"id":"g:topic:quantifier","name":"Lượng từ","structure":"many / few / several + danh từ số nhiều; much / little / a great deal of + không đếm được; each / every / another + số ít."},
+{"id":"g:topic:conditional","name":"Câu điều kiện","structure":"Loại 1: If + hiện tại, will + V. Loại 2: If + quá khứ, would + V. Loại 3: If + had V3, would have V3. Đảo ngữ: Should / Were / Had + S."}
 ]}

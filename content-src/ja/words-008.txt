@@ -1,0 +1,49 @@
+農産物|のうさんぶつ|n|NÔNG SẢN VẬT|nông sản|agricultural produce|地元{じもと}の【農産物{のうさんぶつ}】を直接{ちょくせつ}販売{はんばい}する。|Bán trực tiếp nông sản địa phương.|【農産物{のうさんぶつ}】の輸入{ゆにゅう}が増{ふ}えている。|Nhập khẩu nông sản đang tăng.
+シーツ|シーツ|n||ga trải giường|bed sheet|週{しゅう}に一回{いっかい}【シーツ】を取{と}り替{か}える。|Mỗi tuần thay ga giường một lần.|白{しろ}い【シーツ】を洗{あら}って干{ほ}した。|Tôi giặt và phơi tấm ga trắng.
+膨大|ぼうだい|adj-na|BÀNH ĐẠI|khổng lồ, đồ sộ|huge, enormous|【膨大{ぼうだい}】な量{りょう}の資料{しりょう}を調{しら}べた。|Tôi đã tra một khối tài liệu khổng lồ.|建設{けんせつ}には【膨大{ぼうだい}】な費用{ひよう}がかかる。|Việc xây dựng tốn chi phí rất lớn.
+効力|こうりょく|n|HIỆU LỰC|hiệu lực, tác dụng|effect, validity|この契約{けいやく}は来月{らいげつ}から【効力{こうりょく}】を持{も}つ。|Hợp đồng này có hiệu lực từ tháng sau.|薬{くすり}の【効力{こうりょく}】が切{き}れた。|Thuốc đã hết tác dụng.
+深夜|しんや|n|THÂM DẠ|đêm khuya|late at night|彼{かれ}は【深夜{しんや}】まで働{はたら}いた。|Anh ấy làm việc đến tận đêm khuya.|【深夜{しんや}】の料金{りょうきん}は高{たか}くなる。|Giá cước ban đêm đắt hơn.
+留まる|とどまる|v|LƯU|ở lại; dừng ở mức|to remain, to be limited to|彼{かれ}は故郷{こきょう}に【留{とど}まる】ことにした。|Anh ấy quyết định ở lại quê.|値上{ねあ}げは一部{いちぶ}の商品{しょうひん}に【留{とど}まった】。|Việc tăng giá chỉ dừng ở một số mặt hàng.
+接続|せつぞく|n|TIẾP TỤC|sự kết nối; nối chuyến|connection|インターネットの【接続{せつぞく}】が切{き}れた。|Kết nối mạng bị ngắt.|この電車{でんしゃ}は次{つぎ}の駅{えき}でバスに【接続{せつぞく}】する。|Chuyến tàu này nối với xe buýt ở ga sau.
+気体|きたい|n|KHÍ THỂ|thể khí|gas, vapour|水蒸気{すいじょうき}は水{みず}が【気体{きたい}】になったものだ。|Hơi nước là nước ở thể khí.|この【気体{きたい}】は空気{くうき}より軽{かる}い。|Khí này nhẹ hơn không khí.
+学会|がっかい|n|HỌC HỘI|hội khoa học, hội thảo học thuật|academic society, conference|来月{らいげつ}の【学会{がっかい}】で発表{はっぴょう}する。|Tôi sẽ báo cáo tại hội thảo khoa học tháng sau.|彼{かれ}は医学{いがく}の【学会{がっかい}】に所属{しょぞく}している。|Ông ấy là thành viên một hội y học.
+空想|くうそう|n|KHÔNG TƯỞNG|sự tưởng tượng viển vông, mơ mộng|daydream, fantasy|少年{しょうねん}は宇宙旅行{うちゅうりょこう}を【空想{くうそう}】した。|Cậu bé mơ tưởng chuyện du hành vũ trụ.|それは【空想{くうそう}】の世界{せかい}の話{はなし}だ。|Đó là chuyện của thế giới tưởng tượng.
+文献|ぶんけん|n|VĂN HIẾN|tài liệu, thư tịch|literature, document|論文{ろんぶん}を書{か}くために【文献{ぶんけん}】を集{あつ}める。|Thu thập tài liệu để viết luận văn.|参考{さんこう}【文献{ぶんけん}】は最後{さいご}に載{の}せる。|Tài liệu tham khảo ghi ở cuối.
+座敷|ざしき|n|TỌA PHU|phòng trải chiếu tatami để tiếp khách|tatami room|客{きゃく}を【座敷{ざしき}】に通{とお}した。|Tôi mời khách vào phòng tatami.|店{みせ}の奥{おく}に【座敷{ざしき}】がある。|Phía trong quán có phòng ngồi chiếu.
+対立|たいりつ|n|ĐỐI LẬP|sự đối lập, xung đột|confrontation, opposition|二{ふた}つの意見{いけん}が【対立{たいりつ}】している。|Hai ý kiến đang đối lập nhau.|親子{おやこ}の【対立{たいりつ}】が深{ふか}まった。|Mâu thuẫn giữa cha mẹ và con sâu sắc thêm.
+縮める|ちぢめる|v|SÚC|thu ngắn, rút lại|to shorten, to reduce|スカートの丈{たけ}を【縮{ちぢ}める】。|Cắt ngắn gấu váy.|首位{しゅい}との差{さ}を二点{にてん}に【縮{ちぢ}めた】。|Đã rút khoảng cách với đội đầu còn hai điểm.
+怠る|おこたる|v|ĐÃI|lơ là, sao nhãng|to neglect|注意{ちゅうい}を【怠{おこた}る】と事故{じこ}になる。|Lơ là chú ý sẽ gây tai nạn.|彼{かれ}は一日{いちにち}も練習{れんしゅう}を【怠{おこた}らなかった】。|Anh ấy không ngày nào bỏ bê luyện tập.
+塞ぐ|ふさぐ|v|TẮC|bịt, lấp, chắn|to block, to stop up|大{おお}きな音{おと}に耳{みみ}を【塞{ふさ}いだ】。|Tiếng quá to nên tôi bịt tai.|倒{たお}れた木{き}が道{みち}を【塞{ふさ}いでいる】。|Cây đổ đang chắn đường.
+統計|とうけい|n|THỐNG KẾ|thống kê|statistics|人口{じんこう}の【統計{とうけい}】を調{しら}べる。|Tra cứu số liệu thống kê dân số.|【統計{とうけい}】によると利用者{りようしゃ}は増{ふ}えている。|Theo thống kê, số người dùng đang tăng.
+ダム|ダム|n||đập thủy điện, đập nước|dam|川{かわ}の上流{じょうりゅう}に【ダム】が造{つく}られた。|Người ta đã xây đập ở thượng nguồn.|雨{あめ}が少{すく}なくて【ダム】の水{みず}が減{へ}った。|Ít mưa nên nước trong đập cạn đi.
+家屋|かおく|n|GIA ỐC|nhà ở, công trình nhà cửa|house, building|地震{じしん}で多{おお}くの【家屋{かおく}】が倒{たお}れた。|Động đất làm đổ nhiều nhà cửa.|この地区{ちく}には古{ふる}い木造{もくぞう}【家屋{かおく}】が残{のこ}る。|Khu này còn nhiều nhà gỗ cổ.
+図表|ずひょう|n|ĐỒ BIỂU|biểu đồ và bảng|chart, diagram|結果{けっか}を【図表{ずひょう}】にまとめる。|Tổng hợp kết quả thành bảng biểu.|【図表{ずひょう}】を見{み}れば違{ちが}いがすぐ分{わ}かる。|Nhìn biểu đồ là thấy ngay sự khác biệt.
+騒がしい|さわがしい|adj-i|TAO|ồn ào, huyên náo; rối ren|noisy, turbulent|隣{となり}の教室{きょうしつ}が【騒{さわ}がしい】。|Lớp bên cạnh ồn ào.|最近{さいきん}、世{よ}の中{なか}が【騒{さわ}がしく】なった。|Dạo này xã hội trở nên rối ren.
+学級|がっきゅう|n|HỌC CẤP|lớp học (đơn vị lớp)|school class|兄{あに}は【学級{がっきゅう}】委員{いいん}に選{えら}ばれた。|Anh tôi được bầu làm cán bộ lớp.|インフルエンザで【学級{がっきゅう}】閉鎖{へいさ}になった。|Lớp phải nghỉ học vì cúm.
+売行き|うれゆき|n|MẠI HÀNH|tình hình bán ra, sức tiêu thụ|sales, demand|新商品{しんしょうひん}の【売行{うれゆ}き】は好調{こうちょう}だ。|Sản phẩm mới bán rất chạy.|雨{あめ}の日{ひ}は傘{かさ}の【売行{うれゆ}き】が伸{の}びる。|Ngày mưa ô bán chạy hơn.
+時間割|じかんわり|n|THỜI GIAN CÁT|thời khóa biểu|timetable|新学期{しんがっき}の【時間割{じかんわり}】が配{くば}られた。|Thời khóa biểu học kỳ mới đã được phát.|【時間割{じかんわり}】を見{み}て教科書{きょうかしょ}を用意{ようい}する。|Xem thời khóa biểu rồi chuẩn bị sách.
+回答|かいとう|n|HỒI ĐÁP|sự trả lời (khảo sát, yêu cầu)|reply, answer|アンケートの【回答{かいとう}】にご協力{きょうりょく}ください。|Xin hãy giúp trả lời phiếu khảo sát.|会社{かいしゃ}からまだ【回答{かいとう}】がない。|Công ty vẫn chưa trả lời.
+出入口|でいりぐち|n|XUẤT NHẬP KHẨU|cửa ra vào|entrance and exit|【出入口{でいりぐち}】の前{まえ}に自転車{じてんしゃ}を止{と}めないでください。|Xin đừng đỗ xe đạp trước cửa ra vào.|この建物{たてもの}には【出入口{でいりぐち}】が二{ふた}つある。|Tòa nhà này có hai cửa ra vào.
+分解|ぶんかい|n|PHÂN GIẢI|sự tháo rời; sự phân hủy, phân giải|disassembly, decomposition|時計{とけい}を【分解{ぶんかい}】して修理{しゅうり}する。|Tháo đồng hồ ra để sửa.|微生物{びせいぶつ}が落{お}ち葉{ば}を【分解{ぶんかい}】する。|Vi sinh vật phân hủy lá rụng.
+腰掛ける|こしかける|v|YÊU QUẢI|ngồi xuống (ghế)|to sit down|老人{ろうじん}はベンチに【腰掛{こしか}けた】。|Cụ già ngồi xuống ghế dài.|窓際{まどぎわ}の椅子{いす}に【腰掛{こしか}けて】本{ほん}を読{よ}む。|Ngồi ghế bên cửa sổ đọc sách.
+水蒸気|すいじょうき|n|THỦY CHƯNG KHÍ|hơi nước|water vapour|湯{ゆ}を沸{わ}かすと【水蒸気{すいじょうき}】が出{で}る。|Đun nước thì hơi nước bốc lên.|空気中{くうきちゅう}の【水蒸気{すいじょうき}】が冷{ひ}えて雲{くも}になる。|Hơi nước trong không khí lạnh đi thành mây.
+乾電池|かんでんち|n|CAN ĐIỆN TRÌ|pin khô|dry cell battery|懐中電灯{かいちゅうでんとう}の【乾電池{かんでんち}】を交換{こうかん}する。|Thay pin cho đèn pin.|非常用{ひじょうよう}に【乾電池{かんでんち}】を買{か}っておく。|Mua sẵn pin phòng khi khẩn cấp.
+発電|はつでん|n|PHÁT ĐIỆN|sự phát điện|power generation|この村{むら}では風力{ふうりょく}で【発電{はつでん}】している。|Làng này phát điện bằng sức gió.|太陽光{たいようこう}【発電{はつでん}】が広{ひろ}がっている。|Điện mặt trời đang lan rộng.
+国籍|こくせき|n|QUỐC TỊCH|quốc tịch|nationality|申込書{もうしこみしょ}に【国籍{こくせき}】を記入{きにゅう}する。|Ghi quốc tịch vào đơn đăng ký.|この大会{たいかい}には【国籍{こくせき}】を問{と}わず参加{さんか}できる。|Giải này mọi quốc tịch đều được tham gia.
+引っ込む|ひっこむ|v|DẪN NHẬP|thụt vào, lõm vào; lui vào trong|to draw back, to sink in|こぶが【引{ひ}っ込{こ}んだ】。|Cục u đã xẹp xuống.|彼{かれ}は退職{たいしょく}して田舎{いなか}に【引{ひ}っ込{こ}んだ】。|Ông ấy nghỉ hưu rồi lui về quê.
+交ぜる|まぜる|v|GIAO|trộn lẫn, pha lẫn vào|to mix in|白{しろ}い米{こめ}に麦{むぎ}を【交{ま}ぜる】。|Trộn lúa mạch vào gạo trắng.|大人{おとな}も【交{ま}ぜて】試合{しあい}をした。|Chúng tôi thi đấu có cả người lớn tham gia.
+出合い|であい|n|XUẤT HỢP|cuộc gặp gỡ|encounter, meeting|この本{ほん}との【出合{であ}い】が人生{じんせい}を変{か}えた。|Cuộc gặp gỡ với cuốn sách này đã thay đổi đời tôi.|旅{たび}には思{おも}わぬ【出合{であ}い】がある。|Trong chuyến đi có những cuộc gặp không ngờ.
+しゃぶる|しゃぶる|v||mút, ngậm mút|to suck, to lick|赤{あか}ん坊{ぼう}が指{ゆび}を【しゃぶって】いる。|Em bé đang mút ngón tay.|犬{いぬ}が骨{ほね}を【しゃぶる】。|Con chó gặm mút khúc xương.
+申し訳ない|もうしわけない|adj-i|THÂN DỊCH|xin lỗi, áy náy|inexcusable, very sorry|お待{ま}たせして【申{もう}し訳{わけ}ない】。|Thật xin lỗi vì đã để bạn chờ.|【申{もう}し訳{わけ}ない】気持{きも}ちでいっぱいだ。|Tôi vô cùng áy náy.
+東洋|とうよう|n|ĐÔNG DƯƠNG|phương Đông|the East, the Orient|彼{かれ}は【東洋{とうよう}】の文化{ぶんか}に興味{きょうみ}がある。|Anh ấy quan tâm đến văn hóa phương Đông.|【東洋{とうよう}】医学{いがく}を学{まな}ぶ。|Học y học phương Đông.
+しゃがむ|しゃがむ|v||ngồi xổm|to squat, to crouch|子供{こども}は道端{みちばた}に【しゃがんで】花{はな}を見{み}た。|Đứa trẻ ngồi xổm bên đường ngắm hoa.|靴{くつ}ひもを結{むす}ぶために【しゃがむ】。|Ngồi xổm xuống để buộc dây giày.
+折角|せっかく|adv|CHIẾT GIÁC|cất công, hiếm khi có dịp|with trouble, specially|【折角{せっかく}】作{つく}った料理{りょうり}が冷{さ}めてしまった。|Món ăn cất công nấu đã nguội mất.|【折角{せっかく}】ですが、今日{きょう}は遠慮{えんりょ}します。|Cảm ơn thịnh tình, nhưng hôm nay tôi xin phép không tham gia.
+正方形|せいほうけい|n|CHÍNH PHƯƠNG HÌNH|hình vuông|square|折{お}り紙{がみ}は【正方形{せいほうけい}】だ。|Giấy gấp origami hình vuông.|【正方形{せいほうけい}】の面積{めんせき}を求{もと}めなさい。|Hãy tính diện tích hình vuông.
+評論|ひょうろん|n|BÌNH LUẬN|bài phê bình, bình luận|criticism, review|彼{かれ}は映画{えいが}の【評論{ひょうろん}】を書{か}いている。|Anh ấy viết phê bình phim.|新聞{しんぶん}の【評論{ひょうろん}】を読{よ}む。|Đọc bài bình luận trên báo.
+ダイヤモンド|ダイヤモンド|n||kim cương|diamond|指輪{ゆびわ}に【ダイヤモンド】が光{ひか}っている。|Viên kim cương trên nhẫn lấp lánh.|【ダイヤモンド】は非常{ひじょう}に硬{かた}い。|Kim cương cực kỳ cứng.
+吹雪|ふぶき|n|XUY TUYẾT|bão tuyết|snow storm|【吹雪{ふぶき}】で前{まえ}が見{み}えない。|Bão tuyết khiến không nhìn thấy phía trước.|山{やま}は一晩中{ひとばんじゅう}【吹雪{ふぶき}】だった。|Trên núi bão tuyết suốt đêm.
+北極|ほっきょく|n|BẮC CỰC|Bắc Cực|North Pole, Arctic|【北極{ほっきょく}】の氷{こおり}が溶{と}けている。|Băng ở Bắc Cực đang tan.|探検隊{たんけんたい}は【北極{ほっきょく}】を目指{めざ}した。|Đoàn thám hiểm hướng tới Bắc Cực.
+載る|のる|v|TÁI|được đặt lên; được đăng (trên báo, sách)|to be placed on, to appear in print|彼{かれ}の名前{なまえ}が新聞{しんぶん}に【載{の}った】。|Tên anh ấy được đăng trên báo.|この単語{たんご}は辞書{じしょ}に【載{の}って】いない。|Từ này không có trong từ điển.
+近付ける|ちかづける|v|CẬN PHÓ|đưa lại gần; cho tiếp cận|to bring near|紙{かみ}を火{ひ}に【近付{ちかづ}け】ないでください。|Đừng đưa giấy lại gần lửa.|目{め}を画面{がめん}に【近付{ちかづ}ける】と疲{つか}れる。|Dí mắt sát màn hình sẽ mỏi.
+焦げる|こげる|v|TIÊU|bị cháy, cháy xém|to burn, to scorch|魚{さかな}が真{ま}っ黒{くろ}に【焦{こ}げた】。|Cá bị cháy đen.|何{なに}か【焦{こ}げる】においがする。|Có mùi gì đó khét.
+地下水|ちかすい|n|ĐỊA HẠ THỦY|nước ngầm|groundwater|この町{まち}は【地下水{ちかすい}】を飲{の}んでいる。|Thị trấn này uống nước ngầm.|【地下水{ちかすい}】のくみ過{す}ぎで地盤{じばん}が下{さ}がった。|Khai thác nước ngầm quá mức làm lún đất.

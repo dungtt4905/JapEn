@@ -1,0 +1,47 @@
+溶く|とく|v|DUNG|hòa tan, khuấy cho tan|to dissolve, to mix|小麦粉{こむぎこ}を水{みず}で【溶{と}く】。|Hòa bột mì với nước.|卵{たまご}をよく【溶{と}いて】から焼{や}く。|Đánh trứng thật tan rồi mới rán.
+以後|いご|n|DĨ HẬU|từ nay về sau; sau đó|from now on, thereafter|【以後{いご}】気{き}をつけます。|Từ nay tôi sẽ chú ý.|九時{くじ}【以後{いご}】は入場{にゅうじょう}できません。|Sau chín giờ không được vào.
+いちいち|いちいち|adv||từng cái một, nhất nhất|one by one, every single|【いちいち】説明{せつめい}しなくても分{わ}かる。|Không cần giải thích từng li từng tí cũng hiểu.|彼{かれ}は人{ひと}のすることに【いちいち】口{くち}を出{だ}す。|Anh ta việc gì của người khác cũng xen vào.
+校庭|こうてい|n|HIỆU ĐÌNH|sân trường|schoolyard|子供{こども}たちが【校庭{こうてい}】で遊{あそ}んでいる。|Bọn trẻ đang chơi ở sân trường.|【校庭{こうてい}】の桜{さくら}が咲{さ}いた。|Hoa anh đào trong sân trường đã nở.
+相違|そうい|n|TƯƠNG VI|sự khác nhau, sai lệch|difference, discrepancy|両者{りょうしゃ}の意見{いけん}には【相違{そうい}】がある。|Ý kiến hai bên có khác biệt.|以上{いじょう}の内容{ないよう}に【相違{そうい}】ありません。|Nội dung trên đúng sự thật, không sai lệch.
+錆びる|さびる|v|TƯƠNG|bị gỉ|to rust|雨{あめ}で自転車{じてんしゃ}が【錆{さ}びた】。|Mưa làm xe đạp bị gỉ.|鉄{てつ}は【錆{さ}びる】と弱{よわ}くなる。|Sắt bị gỉ thì yếu đi.
+話中|はなしちゅう|n|THOẠI TRUNG|(điện thoại) đang bận; đang nói dở|line busy, in the middle of talking|何度{なんど}かけても【話中{はなしちゅう}】だ。|Gọi mấy lần vẫn máy bận.|お【話中{はなしちゅう}】失礼{しつれい}します。|Xin lỗi vì cắt ngang khi anh chị đang nói chuyện.
+目指す|めざす|v|MỤC CHỈ|nhắm tới, đặt mục tiêu|to aim at|彼女{かのじょ}は医者{いしゃ}を【目指{めざ}して】いる。|Cô ấy đặt mục tiêu làm bác sĩ.|優勝{ゆうしょう}を【目指{めざ}す】チームが集{あつ}まった。|Các đội nhắm tới chức vô địch đã tề tựu.
+寺院|じいん|n|TỰ VIỆN|chùa chiền, đền thờ tôn giáo|temple, religious building|古{ふる}い【寺院{じいん}】を見学{けんがく}した。|Tôi tham quan ngôi chùa cổ.|この国{くに}には美{うつく}しい【寺院{じいん}】が多{おお}い。|Nước này nhiều đền chùa đẹp.
+お代わり|おかわり|n|ĐẠI|phần ăn thêm, lấy thêm|another helping, refill|ご飯{はん}の【お代{か}わり】をください。|Cho tôi thêm một bát cơm.|コーヒーの【お代{か}わり】は無料{むりょう}です。|Cà phê rót thêm miễn phí.
+心身|しんしん|n|TÂM THÂN|tinh thần và thể xác|mind and body|運動{うんどう}は【心身{しんしん}】の健康{けんこう}によい。|Vận động tốt cho sức khỏe thể chất và tinh thần.|【心身{しんしん}】ともに疲{つか}れ果{は}てた。|Tôi kiệt sức cả thân lẫn tâm.
+餅|もち|n|BÍNH|bánh dày mochi|mochi, rice cake|正月{しょうがつ}に【餅{もち}】を食{た}べる。|Tết ăn bánh mochi.|【餅{もち}】は喉{のど}に詰{つ}まらせないように食{た}べる。|Ăn mochi phải cẩn thận kẻo nghẹn.
+重力|じゅうりょく|n|TRỌNG LỰC|trọng lực|gravity|月{つき}の【重力{じゅうりょく}】は地球{ちきゅう}より小{ちい}さい。|Trọng lực trên Mặt Trăng nhỏ hơn Trái Đất.|物{もの}は【重力{じゅうりょく}】で下{した}に落{お}ちる。|Vật rơi xuống do trọng lực.
+着ける|つける|v|TRƯỚC|đeo, mặc, gắn vào|to put on, to attach|工場{こうじょう}では手袋{てぶくろ}を【着{つ}ける】。|Ở xưởng phải đeo găng tay.|シートベルトを【着{つ}けて】ください。|Xin thắt dây an toàn.
+擦る|こする|v|SÁT|cọ, chà, dụi|to rub, to scrub|眠{ねむ}くて目{め}を【擦{こす}る】。|Buồn ngủ nên dụi mắt.|汚{よご}れをブラシで【擦{こす}って】落{お}とす。|Dùng bàn chải cọ sạch vết bẩn.
+真空|しんくう|n|CHÂN KHÔNG|chân không|vacuum|音{おと}は【真空{しんくう}】の中{なか}では伝{つた}わらない。|Âm thanh không truyền được trong chân không.|食品{しょくひん}を【真空{しんくう}】パックにする。|Đóng gói chân không thực phẩm.
+勘違い|かんちがい|n|KHÁM VI|sự hiểu lầm, nhầm tưởng|misunderstanding|日付{ひづけ}を【勘違{かんちが}い】していた。|Tôi đã nhớ nhầm ngày.|それは君{きみ}の【勘違{かんちが}い】だ。|Đó là cậu hiểu lầm rồi.
+不運|ふうん|n|BẤT VẬN|sự không may, vận rủi|misfortune, bad luck|彼{かれ}は【不運{ふうん}】にも試合{しあい}の前{まえ}にけがをした。|Không may, anh ấy bị thương trước trận đấu.|【不運{ふうん}】が続{つづ}いて落{お}ち込{こ}んだ。|Xui xẻo liên tiếp làm tôi chán nản.
+複写|ふくしゃ|n|PHỨC TẢ|sự sao chụp, sao chép|copying, duplication|書類{しょるい}を【複写{ふくしゃ}】して保管{ほかん}する。|Sao chụp giấy tờ để lưu.|この本{ほん}の無断{むだん}【複写{ふくしゃ}】は禁{きん}じられている。|Cấm sao chép sách này khi chưa được phép.
+車掌|しゃしょう|n|XA CHƯỞNG|nhân viên soát vé, trưởng tàu|conductor|【車掌{しゃしょう}】が切符{きっぷ}を調{しら}べに来{き}た。|Nhân viên trên tàu đến kiểm tra vé.|忘{わす}れ物{もの}を【車掌{しゃしょう}】に届{とど}けた。|Tôi giao đồ bỏ quên cho trưởng tàu.
+規準|きじゅん|n|QUY CHUẨN|quy chuẩn, chuẩn mực hành động|standard, criterion|評価{ひょうか}の【規準{きじゅん}】を明{あき}らかにする。|Làm rõ chuẩn mực đánh giá.|行動{こうどう}の【規準{きじゅん}】を定{さだ}める。|Đặt ra quy chuẩn hành động.
+輸血|ゆけつ|n|THÂU HUYẾT|truyền máu|blood transfusion|手術中{しゅじゅつちゅう}に【輸血{ゆけつ}】を受{う}けた。|Tôi được truyền máu trong lúc mổ.|患者{かんじゃ}には【輸血{ゆけつ}】が必要{ひつよう}だ。|Bệnh nhân cần truyền máu.
+為す|なす|v|VI|làm, thực hiện|to do, to carry out|彼{かれ}は大{おお}きな事業{じぎょう}を【為{な}し】遂{と}げた。|Ông ấy đã hoàn thành sự nghiệp lớn.|突然{とつぜん}のことで【為{な}す】すべがなかった。|Chuyện xảy ra đột ngột, chẳng biết làm gì.
+利害|りがい|n|LỢI HẠI|lợi ích và thiệt hại|interests, advantages and disadvantages|両国{りょうこく}の【利害{りがい}】が一致{いっち}した。|Lợi ích hai nước trùng khớp.|【利害{りがい}】関係{かんけい}のない人{ひと}に相談{そうだん}する。|Hỏi ý kiến người không có liên quan lợi ích.
+湿度|しつど|n|THẤP ĐỘ|độ ẩm|humidity|日本{にほん}の夏{なつ}は【湿度{しつど}】が高{たか}い。|Mùa hè Nhật Bản độ ẩm cao.|部屋{へや}の【湿度{しつど}】を調節{ちょうせつ}する。|Điều chỉnh độ ẩm trong phòng.
+欧米|おうべい|n|ÂU MỄ|Âu Mỹ|Europe and America|この習慣{しゅうかん}は【欧米{おうべい}】から伝{つた}わった。|Tập quán này du nhập từ Âu Mỹ.|【欧米{おうべい}】の市場{しじょう}に輸出{ゆしゅつ}する。|Xuất khẩu sang thị trường Âu Mỹ.
+清掃|せいそう|n|THANH TẢO|việc quét dọn, vệ sinh|cleaning|駅前{えきまえ}を皆{みな}で【清掃{せいそう}】した。|Mọi người cùng quét dọn trước ga.|【清掃{せいそう}】中{ちゅう}は立{た}ち入{い}らないでください。|Đang dọn vệ sinh, xin đừng vào.
+民謡|みんよう|n|DÂN DAO|dân ca|folk song|祖父{そふ}は【民謡{みんよう}】を歌{うた}うのが上手{じょうず}だ。|Ông tôi hát dân ca hay.|地方{ちほう}の【民謡{みんよう}】を保存{ほぞん}する。|Bảo tồn dân ca địa phương.
+実物|じつぶつ|n|THỰC VẬT|vật thật, hàng thật|real thing, original|写真{しゃしん}より【実物{じつぶつ}】のほうがきれいだ。|Vật thật đẹp hơn trong ảnh.|【実物{じつぶつ}】を見{み}てから買{か}いたい。|Tôi muốn xem hàng thật rồi mới mua.
+濡らす|ぬらす|v|NHU|làm ướt|to wet|タオルを水{みず}で【濡{ぬ}らす】。|Thấm ướt khăn bằng nước.|雨{あめ}で大事{だいじ}な書類{しょるい}を【濡{ぬ}らして】しまった。|Tôi để mưa làm ướt giấy tờ quan trọng.
+浴衣|ゆかた|n|DỤC Y|áo yukata (kimono mùa hè)|yukata|花火大会{はなびたいかい}に【浴衣{ゆかた}】で出{で}かけた。|Tôi mặc yukata đi xem pháo hoa.|旅館{りょかん}の【浴衣{ゆかた}】に着替{きが}える。|Thay sang yukata của nhà trọ.
+浮かべる|うかべる|v|PHÙ|thả nổi; hiện lên (nét mặt)|to float, to show on one's face|池{いけ}に小{ちい}さな舟{ふね}を【浮{う}かべる】。|Thả chiếc thuyền nhỏ trên ao.|彼女{かのじょ}は笑{え}みを【浮{う}かべた】。|Cô ấy nở nụ cười.
+成分|せいぶん|n|THÀNH PHẦN|thành phần|ingredient, component|薬{くすり}の【成分{せいぶん}】を確認{かくにん}する。|Kiểm tra thành phần của thuốc.|この水{みず}は体{からだ}によい【成分{せいぶん}】を含{ふく}む。|Nước này chứa thành phần có lợi cho cơ thể.
+銅|どう|n|ĐỒNG|đồng (kim loại); huy chương đồng|copper, bronze|この鍋{なべ}は【銅{どう}】でできている。|Cái nồi này làm bằng đồng.|彼{かれ}は大会{たいかい}で【銅{どう}】メダルを取{と}った。|Anh ấy giành huy chương đồng ở giải.
+蚊|か|n|VĂN|con muỗi|mosquito|寝{ね}ている間{あいだ}に【蚊{か}】に刺{さ}された。|Tôi bị muỗi đốt lúc ngủ.|夏{なつ}は【蚊{か}】が多{おお}い。|Mùa hè nhiều muỗi.
+公式|こうしき|n|CÔNG THỨC|chính thức; công thức|official, formula|これは会社{かいしゃ}の【公式{こうしき}】な発表{はっぴょう}だ。|Đây là thông báo chính thức của công ty.|数学{すうがく}の【公式{こうしき}】を覚{おぼ}える。|Học thuộc công thức toán.
+持参|じさん|n|TRÌ THAM|sự mang theo|bringing, carrying|当日{とうじつ}は印鑑{いんかん}を【持参{じさん}】してください。|Hôm đó xin mang theo con dấu.|昼食{ちゅうしょく}は各自{かくじ}【持参{じさん}】です。|Bữa trưa mỗi người tự mang.
+観念|かんねん|n|QUAN NIỆM|quan niệm, ý thức; sự cam chịu|idea, concept, sense|彼{かれ}は時間{じかん}の【観念{かんねん}】がない。|Anh ta không có ý thức về giờ giấc.|犯人{はんにん}はもう逃{に}げられないと【観念{かんねん}】した。|Thủ phạm biết không trốn được nữa nên đành chịu.
+学術|がくじゅつ|n|HỌC THUẬT|học thuật|science, scholarship|これは【学術{がくじゅつ}】的{てき}に価値{かち}のある資料{しりょう}だ。|Đây là tư liệu có giá trị học thuật.|【学術{がくじゅつ}】会議{かいぎ}が開{ひら}かれた。|Hội nghị học thuật đã được tổ chức.
+速達|そくたつ|n|TỐC ĐẠT|thư chuyển phát nhanh|express delivery|急{いそ}ぎの書類{しょるい}を【速達{そくたつ}】で送{おく}る。|Gửi giấy tờ gấp bằng chuyển phát nhanh.|【速達{そくたつ}】の料金{りょうきん}を払{はら}った。|Tôi đã trả cước chuyển phát nhanh.
+憎む|にくむ|v|TĂNG|ghét, căm hận|to hate|彼{かれ}は不正{ふせい}を強{つよ}く【憎{にく}む】。|Anh ấy rất căm ghét gian dối.|罪{つみ}を【憎{にく}んで】人{ひと}を憎{にく}まず。|Ghét tội chứ không ghét người.
+レクリエーション|レクリエーション|n||hoạt động giải trí, sinh hoạt vui chơi|recreation|社員{しゃいん}の【レクリエーション】を企画{きかく}する。|Lên kế hoạch hoạt động vui chơi cho nhân viên.|午後{ごご}は【レクリエーション】の時間{じかん}だ。|Buổi chiều là giờ sinh hoạt vui chơi.
+性質|せいしつ|n|TÍNH CHẤT|tính chất, bản tính|nature, property|この金属{きんぞく}は熱{ねつ}を伝{つた}えやすい【性質{せいしつ}】がある。|Kim loại này có tính chất dẫn nhiệt tốt.|彼{かれ}は穏{おだ}やかな【性質{せいしつ}】の人{ひと}だ。|Anh ấy là người bản tính ôn hòa.
+出来上がり|できあがり|n|XUẤT LAI THƯỢNG|sự hoàn thành; thành phẩm|completion, finish|料理{りょうり}の【出来上{できあ}がり】まであと十分{じゅっぷん}だ。|Còn mười phút nữa món ăn xong.|服{ふく}の【出来上{できあ}がり】に満足{まんぞく}した。|Tôi hài lòng với bộ đồ may xong.
+汲む|くむ|v|CẤP|múc (nước); thấu hiểu (tâm ý)|to draw water, to consider feelings|井戸{いど}から水{みず}を【汲{く}む】。|Múc nước từ giếng.|相手{あいて}の気持{きも}ちを【汲{く}んで】返事{へんじ}をする。|Trả lời sau khi đã thấu hiểu lòng đối phương.
+はきはき|はきはき|adv||nhanh nhẹn, rành mạch|briskly, smartly|面接{めんせつ}では【はきはき】と答{こた}えよう。|Khi phỏng vấn hãy trả lời rành mạch.|彼女{かのじょ}は【はきはき】した話{はな}し方{かた}をする。|Cô ấy nói năng lanh lợi.
+打ち消す|うちけす|v|ĐẢ TIÊU|phủ nhận; át đi|to deny, to drown out|彼{かれ}はうわさをきっぱり【打{う}ち消{け}した】。|Anh ấy dứt khoát phủ nhận tin đồn.|波{なみ}の音{おと}が声{こえ}を【打{う}ち消{け}した】。|Tiếng sóng át mất tiếng nói.

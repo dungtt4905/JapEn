@@ -1,0 +1,50 @@
+言い出す|いいだす|v|NGÔN XUẤT|bắt đầu nói, mở lời, đề xuất|to start saying, to propose|彼{かれ}が急{きゅう}に旅行{りょこう}に行{い}こうと【言{い}い出{だ}した】。|Anh ấy đột nhiên đề xuất đi du lịch.|一度{いちど}【言{い}い出{だ}したら】後{あと}へは引{ひ}かない人{ひと}だ。|Đó là người đã mở miệng thì không chịu rút lại.
+渇く|かわく|v|KHÁT|khát (nước)|to be thirsty|走{はし}ったので喉{のど}が【渇{かわ}いた】。|Chạy xong nên tôi khát nước.|辛{から}いものを食{た}べると喉{のど}が【渇{かわ}く】。|Ăn đồ cay thì khát nước.
+無限|むげん|n|VÔ HẠN|vô hạn|infinity, boundlessness|宇宙{うちゅう}は【無限{むげん}】に広{ひろ}がっているように見{み}える。|Vũ trụ trông như trải rộng vô hạn.|子供{こども}には【無限{むげん}】の可能性{かのうせい}がある。|Trẻ em có tiềm năng vô hạn.
+マイナス|マイナス|n||dấu trừ, số âm; điểm bất lợi|minus, negative|今朝{けさ}の気温{きおん}は【マイナス】三度{さんど}だった。|Nhiệt độ sáng nay là âm ba độ.|遅刻{ちこく}は評価{ひょうか}の【マイナス】になる。|Đi muộn sẽ bị trừ điểm đánh giá.
+作製|さくせい|n|TÁC CHẾ|sự chế tạo, làm ra (vật)|manufacture, production|研究室{けんきゅうしつ}で模型{もけい}を【作製{さくせい}】した。|Đã chế tạo mô hình trong phòng nghiên cứu.|印鑑{いんかん}の【作製{さくせい}】には三日{みっか}かかる。|Làm con dấu mất ba ngày.
+長方形|ちょうほうけい|n|TRƯỜNG PHƯƠNG HÌNH|hình chữ nhật|rectangle|紙{かみ}を【長方形{ちょうほうけい}】に切{き}る。|Cắt giấy thành hình chữ nhật.|この部屋{へや}は細長{ほそなが}い【長方形{ちょうほうけい}】だ。|Căn phòng này là hình chữ nhật hẹp dài.
+寸法|すんぽう|n|THỐN PHÁP|kích thước, số đo|measurement, size|注文{ちゅうもん}する前{まえ}に棚{たな}の【寸法{すんぽう}】を測{はか}る。|Đo kích thước giá trước khi đặt hàng.|服{ふく}の【寸法{すんぽう}】を直{なお}してもらった。|Tôi nhờ sửa lại kích cỡ quần áo.
+祭日|さいじつ|n|TẾ NHẬT|ngày lễ|national holiday, festival day|日曜日{にちようび}と【祭日{さいじつ}】は休{やす}みです。|Chủ nhật và ngày lễ nghỉ.|【祭日{さいじつ}】には町{まち}がにぎやかになる。|Ngày lễ phố xá trở nên nhộn nhịp.
+公害|こうがい|n|CÔNG HẠI|ô nhiễm gây hại cộng đồng|pollution, public nuisance|工場{こうじょう}の【公害{こうがい}】が社会{しゃかい}問題{もんだい}になった。|Ô nhiễm từ nhà máy trở thành vấn đề xã hội.|【公害{こうがい}】を防{ふせ}ぐための法律{ほうりつ}が作{つく}られた。|Luật phòng chống ô nhiễm đã được ban hành.
+肌着|はだぎ|n|CƠ TRƯỚC|đồ lót mặc sát người|underwear|寒{さむ}いので暖{あたた}かい【肌着{はだぎ}】を着{き}る。|Trời lạnh nên mặc đồ lót giữ ấm.|綿{めん}の【肌着{はだぎ}】は汗{あせ}をよく吸{す}う。|Đồ lót cotton thấm mồ hôi tốt.
+換気|かんき|n|HOÁN KHÍ|sự thông gió|ventilation|料理中{りょうりちゅう}は【換気{かんき}】をしてください。|Hãy mở thông gió khi nấu ăn.|この部屋{へや}は【換気{かんき}】が悪{わる}い。|Phòng này thông gió kém.
+拡充|かくじゅう|n|KHUẾCH SUNG|sự mở rộng và tăng cường|expansion|図書館{としょかん}の施設{しせつ}を【拡充{かくじゅう}】する。|Mở rộng, nâng cấp cơ sở vật chất của thư viện.|政府{せいふ}は福祉{ふくし}の【拡充{かくじゅう}】を約束{やくそく}した。|Chính phủ hứa tăng cường phúc lợi.
+着替え|きがえ|n|TRƯỚC THẾ|việc thay quần áo; quần áo để thay|change of clothes|旅行{りょこう}には【着替{きが}え】を二枚{にまい}持{も}っていく。|Đi du lịch mang theo hai bộ đồ để thay.|子供{こども}の【着替{きが}え】を手伝{てつだ}う。|Giúp con thay quần áo.
+掛け算|かけざん|n|QUẢI TOÁN|phép nhân|multiplication|弟{おとうと}は学校{がっこう}で【掛{か}け算{ざん}】を習{なら}っている。|Em trai tôi đang học phép nhân ở trường.|この問題{もんだい}は【掛{か}け算{ざん}】で解{と}ける。|Bài này giải bằng phép nhân được.
+和服|わふく|n|HÒA PHỤC|trang phục truyền thống Nhật|Japanese clothes|正月{しょうがつ}に【和服{わふく}】を着{き}た。|Tôi mặc đồ Nhật truyền thống vào ngày Tết.|【和服{わふく}】姿{すがた}の女性{じょせい}が歩{ある}いている。|Một người phụ nữ mặc đồ truyền thống đang đi bộ.
+縫う|ぬう|v|PHÙNG|may, khâu; len lỏi|to sew, to weave through|取{と}れたボタンを【縫{ぬ}う】。|Khâu lại chiếc cúc bị đứt.|自転車{じてんしゃ}が人{ひと}の間{あいだ}を【縫{ぬ}って】走{はし}る。|Xe đạp len lỏi giữa dòng người.
+撫でる|なでる|v|PHỦ|xoa, vuốt ve|to stroke, to caress|祖母{そぼ}は孫{まご}の頭{あたま}を優{やさ}しく【撫{な}でた】。|Bà nhẹ nhàng xoa đầu cháu.|犬{いぬ}は【撫{な}でられる】のが好{す}きだ。|Con chó thích được vuốt ve.
+開放|かいほう|n|KHAI PHÓNG|sự mở cửa, mở cho sử dụng tự do|opening up|夏休{なつやす}みは学校{がっこう}のプールを市民{しみん}に【開放{かいほう}】する。|Nghỉ hè, bể bơi của trường mở cho người dân.|暑{あつ}いので窓{まど}を【開放{かいほう}】した。|Trời nóng nên tôi mở toang cửa sổ.
+破れる|やぶれる|v|PHÁ|bị rách, bị thủng; bị phá vỡ|to get torn, to be broken|ズボンの膝{ひざ}が【破{やぶ}れた】。|Đầu gối quần bị rách.|長年{ながねん}の夢{ゆめ}が【破{やぶ}れる】のはつらい。|Ước mơ nhiều năm tan vỡ thật đau lòng.
+繋げる|つなげる|v|HỆ|nối, kết nối|to connect, to tie together|二本{にほん}のコードを【繋{つな}げる】。|Nối hai sợi dây điện.|今回{こんかい}の経験{けいけん}を次{つぎ}の仕事{しごと}に【繋{つな}げたい】。|Tôi muốn vận dụng kinh nghiệm lần này vào công việc sau.
+憎い|にくい|adj-i|TĂNG|đáng ghét, căm ghét|hateful, detestable|戦争{せんそう}が【憎{にく}い】。|Tôi căm ghét chiến tranh.|負{ま}けた相手{あいて}が【憎{にく}く】てたまらない。|Tôi ghét cay ghét đắng đối thủ đã thắng mình.
+構造|こうぞう|n|CẤU TẠO|cấu tạo, kết cấu|structure|この建物{たてもの}は地震{じしん}に強{つよ}い【構造{こうぞう}】だ。|Tòa nhà này có kết cấu chịu động đất tốt.|社会{しゃかい}の【構造{こうぞう}】が大{おお}きく変{か}わった。|Cấu trúc xã hội đã thay đổi lớn.
+いつのまにか|いつのまにか|adv||không biết từ lúc nào|before one knows|【いつのまにか】雨{あめ}がやんでいた。|Mưa đã tạnh từ lúc nào không hay.|子供{こども}は【いつのまにか】寝{ね}てしまった。|Đứa bé ngủ mất lúc nào không biết.
+慰める|なぐさめる|v|ÚY|an ủi, động viên|to comfort, to console|失敗{しっぱい}した友人{ゆうじん}を【慰{なぐさ}めた】。|Tôi an ủi người bạn vừa thất bại.|音楽{おんがく}が私{わたし}の心{こころ}を【慰{なぐさ}めて】くれる。|Âm nhạc xoa dịu lòng tôi.
+ふざける|ふざける|v||đùa giỡn, nghịch ngợm|to joke around, to fool around|授業中{じゅぎょうちゅう}に【ふざける】のはやめなさい。|Đừng đùa nghịch trong giờ học.|【ふざけて】友達{ともだち}の帽子{ぼうし}を隠{かく}した。|Tôi nghịch giấu mũ của bạn.
+手続き|てつづき|n|THỦ TỤC|thủ tục|procedure, formalities|入学{にゅうがく}の【手続{てつづ}き】を済{す}ませた。|Tôi đã làm xong thủ tục nhập học.|ビザの【手続{てつづ}き】には時間{じかん}がかかる。|Thủ tục xin thị thực mất thời gian.
+番地|ばんち|n|PHIÊN ĐỊA|số nhà, số lô đất|house number, street number|住所{じゅうしょ}は【番地{ばんち}】まで正確{せいかく}に書{か}いてください。|Hãy ghi địa chỉ chính xác đến số nhà.|【番地{ばんち}】が分{わ}からず道{みち}に迷{まよ}った。|Không biết số nhà nên tôi bị lạc.
+下線|かせん|n|HẠ TUYẾN|đường gạch chân|underline|大事{だいじ}な言葉{ことば}に【下線{かせん}】を引{ひ}く。|Gạch chân những từ quan trọng.|【下線{かせん}】の部分{ぶぶん}を日本語{にほんご}に訳{やく}しなさい。|Hãy dịch phần gạch chân sang tiếng Nhật.
+ヘリコプター|ヘリコプター|n||máy bay trực thăng|helicopter|【ヘリコプター】が空{そら}を飛{と}んでいる。|Trực thăng đang bay trên trời.|けが人{にん}は【ヘリコプター】で運{はこ}ばれた。|Người bị thương được chở bằng trực thăng.
+具える|そなえる|v|CỤ|có sẵn, trang bị đầy đủ (phẩm chất)|to be equipped with, to possess|彼{かれ}は指導者{しどうしゃ}の資質{ししつ}を【具{そな}えて】いる。|Anh ấy có đủ tố chất của người lãnh đạo.|この部屋{へや}は最新{さいしん}の設備{せつび}を【具{そな}える】。|Phòng này được trang bị thiết bị mới nhất.
+蹴る|ける|v|XÚC|đá; từ chối thẳng|to kick, to reject|ボールを強{つよ}く【蹴{け}る】。|Đá bóng thật mạnh.|彼{かれ}は会社{かいしゃ}の提案{ていあん}を【蹴{け}った】。|Anh ấy đã bác đề nghị của công ty.
+断定|だんてい|n|ĐOÁN ĐỊNH|sự khẳng định, kết luận dứt khoát|conclusion, assertion|まだ原因{げんいん}は【断定{だんてい}】できない。|Chưa thể khẳng định nguyên nhân.|彼{かれ}は【断定{だんてい}】するような言{い}い方{かた}をする。|Anh ấy hay nói kiểu quả quyết.
+引っ繰り返す|ひっくりかえす|v|DẪN TAO PHẢN|lật ngược, lật úp; đảo ngược|to turn over, to overturn|魚{さかな}を【引{ひ}っ繰{く}り返{かえ}して】裏{うら}も焼{や}く。|Lật cá lại để nướng nốt mặt kia.|その発見{はっけん}は常識{じょうしき}を【引{ひ}っ繰{く}り返{かえ}した】。|Phát hiện ấy đã đảo lộn hiểu biết thông thường.
+社会科学|しゃかいかがく|n|XÃ HỘI KHOA HỌC|khoa học xã hội|social science|大学{だいがく}で【社会科学{しゃかいかがく}】を専攻{せんこう}した。|Tôi học chuyên ngành khoa học xã hội ở đại học.|経済学{けいざいがく}は【社会科学{しゃかいかがく}】の一分野{いちぶんや}だ。|Kinh tế học là một ngành của khoa học xã hội.
+再来週|さらいしゅう|n|TÁI LAI CHU|tuần sau nữa|the week after next|【再来週{さらいしゅう}】の月曜日{げつようび}に試験{しけん}がある。|Thứ hai tuần sau nữa có bài thi.|旅行{りょこう}は【再来週{さらいしゅう}】に延期{えんき}された。|Chuyến đi bị hoãn sang tuần sau nữa.
+広げる|ひろげる|v|QUẢNG|mở rộng, trải ra|to spread, to expand|地図{ちず}を机{つくえ}の上{うえ}に【広{ひろ}げる】。|Trải bản đồ lên bàn.|会社{かいしゃ}は海外{かいがい}にも事業{じぎょう}を【広{ひろ}げた】。|Công ty đã mở rộng kinh doanh ra nước ngoài.
+点数|てんすう|n|ĐIỂM SỐ|điểm số|score, marks|テストの【点数{てんすう}】が上{あ}がった。|Điểm kiểm tra đã tăng.|【点数{てんすう}】だけで人{ひと}を判断{はんだん}してはいけない。|Không nên chỉ đánh giá con người qua điểm số.
+田植え|たうえ|n|ĐIỀN THỰC|việc cấy lúa|rice planting|五月{ごがつ}は【田植{たう}え】の季節{きせつ}だ。|Tháng năm là mùa cấy.|家族{かぞく}総出{そうで}で【田植{たう}え】をした。|Cả nhà cùng ra đồng cấy lúa.
+日の出|ひので|n|NHẬT XUẤT|mặt trời mọc, bình minh|sunrise|山頂{さんちょう}で【日{ひ}の出{で}】を見{み}た。|Tôi ngắm bình minh trên đỉnh núi.|【日{ひ}の出{で}】の時刻{じこく}は季節{きせつ}で変{か}わる。|Giờ mặt trời mọc thay đổi theo mùa.
+被せる|かぶせる|v|BỊ|trùm, phủ lên; đổ (tội) cho|to cover, to put on, to blame|料理{りょうり}にふたを【被{かぶ}せる】。|Đậy nắp lên món ăn.|彼{かれ}は責任{せきにん}を部下{ぶか}に【被{かぶ}せた】。|Anh ta đổ trách nhiệm cho cấp dưới.
+出勤|しゅっきん|n|XUẤT CẦN|sự đi làm|going to work|毎朝{まいあさ}八時{はちじ}に【出勤{しゅっきん}】する。|Sáng nào tôi cũng đi làm lúc tám giờ.|今日{きょう}は休日{きゅうじつ}【出勤{しゅっきん}】だ。|Hôm nay tôi đi làm ngày nghỉ.
+育児|いくじ|n|DỤC NHI|việc nuôi dạy con nhỏ|childcare|彼{かれ}は【育児{いくじ}】のために休{やす}みを取{と}った。|Anh ấy xin nghỉ để chăm con.|仕事{しごと}と【育児{いくじ}】の両立{りょうりつ}は大変{たいへん}だ。|Vừa làm việc vừa nuôi con rất vất vả.
+呼び掛ける|よびかける|v|HÔ QUẢI|gọi, cất tiếng gọi; kêu gọi|to call out, to appeal|後{うし}ろから名前{なまえ}を【呼{よ}び掛{か}けられた】。|Tôi bị gọi tên từ phía sau.|市{し}は節水{せっすい}を【呼{よ}び掛{か}けて】いる。|Thành phố đang kêu gọi tiết kiệm nước.
+対策|たいさく|n|ĐỐI SÁCH|biện pháp đối phó|countermeasure|地震{じしん}の【対策{たいさく}】を立{た}てる。|Lập biện pháp đối phó động đất.|早急{さっきゅう}な【対策{たいさく}】が必要{ひつよう}だ。|Cần biện pháp khẩn cấp.
+流行る|はやる|v|LƯU HÀNH|thịnh hành, thành mốt; (dịch) lan rộng|to be popular, to be prevalent|今{いま}この歌{うた}が若者{わかもの}の間{あいだ}で【流行{はや}って】いる。|Bài hát này đang thịnh hành trong giới trẻ.|冬{ふゆ}は風邪{かぜ}が【流行{はや}る】。|Mùa đông cảm cúm lan rộng.
+ブローチ|ブローチ|n||trâm cài áo|brooch|胸{むね}に花{はな}の【ブローチ】を付{つ}ける。|Cài trâm hình hoa lên ngực áo.|母{はは}の日{ひ}に【ブローチ】を贈{おく}った。|Tôi tặng trâm cài nhân Ngày của Mẹ.
+ぶつかる|ぶつかる|v||va, đâm vào; vấp phải; xung đột|to bump into, to clash|暗{くら}くて柱{はしら}に【ぶつかった】。|Tối quá nên tôi đâm vào cột.|新{あたら}しい計画{けいかく}は大{おお}きな壁{かべ}に【ぶつかった】。|Kế hoạch mới vấp phải rào cản lớn.
+親指|おやゆび|n|THÂN CHỈ|ngón tay cái, ngón chân cái|thumb, big toe|【親指{おやゆび}】を立{た}てて合図{あいず}した。|Tôi giơ ngón cái làm hiệu.|靴{くつ}がきつくて【親指{おやゆび}】が痛{いた}い。|Giày chật làm đau ngón chân cái.
+各地|かくち|n|CÁC ĐỊA|các nơi, khắp các vùng|various places|全国{ぜんこく}【各地{かくち}】で祭{まつ}りが行{おこな}われる。|Lễ hội được tổ chức khắp cả nước.|世界{せかい}【各地{かくち}】から観光客{かんこうきゃく}が訪{おとず}れる。|Du khách đến từ khắp nơi trên thế giới.
+長所|ちょうしょ|n|TRƯỜNG SỞ|ưu điểm, điểm mạnh|strong point, merit|面接{めんせつ}で自分{じぶん}の【長所{ちょうしょ}】を述{の}べた。|Tôi trình bày điểm mạnh của mình khi phỏng vấn.|この方法{ほうほう}の【長所{ちょうしょ}】は費用{ひよう}が安{やす}いことだ。|Ưu điểm của cách này là chi phí rẻ.

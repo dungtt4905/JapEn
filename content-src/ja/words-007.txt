@@ -1,0 +1,51 @@
+アイデア|アイデア|n||ý tưởng|idea|会議{かいぎ}でいい【アイデア】が出{で}た。|Trong cuộc họp đã nảy ra ý tưởng hay.|彼女{かのじょ}は【アイデア】が豊富{ほうふ}だ。|Cô ấy rất nhiều ý tưởng.
+始終|しじゅう|adv|THỦY CHUNG|luôn luôn, suốt|constantly, all the time|彼{かれ}は【始終{しじゅう}】文句{もんく}を言{い}っている。|Anh ta cứ phàn nàn suốt.|母{はは}は【始終{しじゅう}】忙{いそが}しそうにしている。|Mẹ lúc nào trông cũng bận rộn.
+洗剤|せんざい|n|TẨY TỄ|chất tẩy rửa, bột giặt|detergent|食器{しょっき}用{よう}の【洗剤{せんざい}】が切{き}れた。|Hết nước rửa bát rồi.|【洗剤{せんざい}】を入{い}れすぎないようにする。|Chú ý đừng cho quá nhiều bột giặt.
+特殊|とくしゅ|adj-na|ĐẶC THÙ|đặc thù, đặc biệt|special, peculiar|これは【特殊{とくしゅ}】な材料{ざいりょう}で作{つく}られている。|Cái này làm từ vật liệu đặc biệt.|彼{かれ}の場合{ばあい}は少{すこ}し【特殊{とくしゅ}】だ。|Trường hợp của anh ấy hơi đặc thù.
+拡張|かくちょう|n|KHUẾCH TRƯƠNG|sự mở rộng (quy mô, diện tích)|expansion, extension|空港{くうこう}の【拡張{かくちょう}】工事{こうじ}が始{はじ}まった。|Công trình mở rộng sân bay đã khởi công.|道路{どうろ}を【拡張{かくちょう}】して渋滞{じゅうたい}を減{へ}らす。|Mở rộng đường để giảm kẹt xe.
+蒸発|じょうはつ|n|CHƯNG PHÁT|sự bốc hơi; mất tích không dấu vết|evaporation, disappearance|水{みず}は熱{ねっ}すると【蒸発{じょうはつ}】する。|Nước đun nóng thì bay hơi.|ある日{ひ}突然{とつぜん}、彼{かれ}は【蒸発{じょうはつ}】した。|Một ngày nọ anh ta đột nhiên biệt tăm.
+先頭|せんとう|n|TIÊN ĐẦU|vị trí dẫn đầu|head, lead|彼{かれ}が行列{ぎょうれつ}の【先頭{せんとう}】に立{た}った。|Anh ấy đứng đầu hàng.|【先頭{せんとう}】の車両{しゃりょう}は混{こ}んでいる。|Toa đầu đông khách.
+滝|たき|n|LUNG|thác nước|waterfall|山{やま}の奥{おく}に大{おお}きな【滝{たき}】がある。|Sâu trong núi có thác nước lớn.|汗{あせ}が【滝{たき}】のように流{なが}れた。|Mồ hôi chảy như thác.
+改める|あらためる|v|CẢI|sửa đổi, cải thiện, làm lại|to change, to revise, to reform|悪{わる}い習慣{しゅうかん}を【改{あらた}める】。|Sửa bỏ thói quen xấu.|日{ひ}を【改{あらた}めて】お伺{うかが}いします。|Tôi xin đến thăm vào hôm khác.
+過剰|かじょう|adj-na|QUÁ THẶNG|dư thừa, quá mức|excessive, surplus|【過剰{かじょう}】な包装{ほうそう}はごみを増{ふ}やす。|Bao gói quá mức làm tăng rác.|彼{かれ}は周{まわ}りの目{め}を【過剰{かじょう}】に気{き}にする。|Anh ấy quá để tâm đến ánh nhìn xung quanh.
+捕える|とらえる|v|BỘ|bắt giữ; nắm bắt|to catch, to grasp|警察{けいさつ}は犯人{はんにん}を【捕{とら}えた】。|Cảnh sát đã bắt được thủ phạm.|文章{ぶんしょう}の要点{ようてん}を正{ただ}しく【捕{とら}える】。|Nắm đúng ý chính của bài văn.
+大木|たいぼく|n|ĐẠI MỘC|cây đại thụ|large tree|神社{じんじゃ}の境内{けいだい}に【大木{たいぼく}】がある。|Trong khuôn viên đền có cây cổ thụ lớn.|台風{たいふう}で【大木{たいぼく}】が倒{たお}れた。|Bão làm đổ cây lớn.
+役者|やくしゃ|n|DỊCH GIẢ|diễn viên (kịch); người khéo léo, lão luyện|actor|彼{かれ}は歌舞伎{かぶき}の【役者{やくしゃ}】だ。|Ông ấy là diễn viên kabuki.|彼{かれ}は若{わか}いころ【役者{やくしゃ}】を目指{めざ}していた。|Thời trẻ anh ấy muốn làm diễn viên.
+為替|かわせ|n|VI THẾ|hối đoái, tỷ giá; ngân phiếu|exchange, money order|【為替{かわせ}】相場{そうば}が大{おお}きく変動{へんどう}した。|Tỷ giá hối đoái biến động mạnh.|郵便{ゆうびん}【為替{かわせ}】で代金{だいきん}を送{おく}った。|Tôi gửi tiền hàng bằng ngân phiếu bưu điện.
+原始|げんし|n|NGUYÊN THỦY|nguyên thủy, sơ khai|primitive, origin|人類{じんるい}は【原始{げんし}】の時代{じだい}から火{ひ}を使{つか}ってきた。|Loài người đã dùng lửa từ thời nguyên thủy.|その島{しま}には【原始{げんし}】林{りん}が残{のこ}っている。|Hòn đảo đó còn rừng nguyên sinh.
+虹|にじ|n|HỒNG|cầu vồng|rainbow|雨上{あめあ}がりの空{そら}に【虹{にじ}】が出{で}た。|Cầu vồng hiện trên bầu trời sau mưa.|【虹{にじ}】は七色{なないろ}だと言{い}われる。|Người ta nói cầu vồng có bảy màu.
+討つ|うつ|v|THẢO|chinh phạt, tiêu diệt (kẻ địch)|to attack and destroy|武士{ぶし}は父{ちち}の敵{かたき}を【討{う}った】。|Người võ sĩ đã trả thù cho cha.|将軍{しょうぐん}は反乱軍{はんらんぐん}を【討{う}つ】よう命{めい}じた。|Tướng quân ra lệnh dẹp quân phản loạn.
+ストップ|ストップ|n||sự dừng lại|stop|大雪{おおゆき}で電車{でんしゃ}が【ストップ】した。|Tuyết lớn làm tàu ngừng chạy.|工事{こうじ}に【ストップ】がかかった。|Công trình bị lệnh tạm dừng.
+編物|あみもの|n|BIÊN VẬT|đan móc, đồ đan|knitting|祖母{そぼ}の趣味{しゅみ}は【編物{あみもの}】だ。|Sở thích của bà là đan len.|冬{ふゆ}の夜{よる}は【編物{あみもの}】をして過{す}ごす。|Tối mùa đông tôi ngồi đan.
+公表|こうひょう|n|CÔNG BIỂU|sự công bố chính thức|official announcement|調査{ちょうさ}の結果{けっか}が【公表{こうひょう}】された。|Kết quả điều tra đã được công bố.|会社{かいしゃ}は事故{じこ}の情報{じょうほう}を【公表{こうひょう}】しなかった。|Công ty đã không công bố thông tin tai nạn.
+さわやか|さわやか|adj-na||sảng khoái, trong lành, dễ chịu|refreshing, fresh|朝{あさ}の空気{くうき}は【さわやか】だ。|Không khí buổi sáng trong lành.|彼{かれ}は【さわやか】な笑顔{えがお}を見{み}せた。|Anh ấy nở nụ cười tươi sáng.
+実例|じつれい|n|THỰC LỆ|ví dụ thực tế|example, precedent|【実例{じつれい}】を挙{あ}げて説明{せつめい}する。|Giải thích bằng cách nêu ví dụ thực tế.|この本{ほん}には【実例{じつれい}】が多{おお}く載{の}っている。|Sách này đăng nhiều ví dụ thực tế.
+粒|つぶ|n|LẠP|hạt, giọt|grain, drop|米{こめ}の【粒{つぶ}】を残{のこ}さず食{た}べる。|Ăn không bỏ sót hạt cơm nào.|大{おお}きな【粒{つぶ}】の雨{あめ}が降{ふ}ってきた。|Mưa nặng hạt bắt đầu rơi.
+車庫|しゃこ|n|XA KHỐ|nhà để xe|garage, depot|車{くるま}を【車庫{しゃこ}】に入{い}れる。|Cho xe vào nhà để xe.|このバスは【車庫{しゃこ}】行{ゆ}きです。|Chuyến xe buýt này về bãi.
+風呂敷|ふろしき|n|PHONG LÃ PHU|khăn vải gói đồ|wrapping cloth|弁当{べんとう}を【風呂敷{ふろしき}】に包{つつ}む。|Gói hộp cơm bằng khăn vải.|【風呂敷{ふろしき}】は何度{なんど}も使{つか}えて便利{べんり}だ。|Khăn gói đồ dùng được nhiều lần nên tiện.
+方言|ほうげん|n|PHƯƠNG NGÔN|tiếng địa phương, phương ngữ|dialect|祖父{そふ}は【方言{ほうげん}】で話{はな}す。|Ông tôi nói tiếng địa phương.|【方言{ほうげん}】には温{あたた}かみがある。|Phương ngữ mang nét ấm áp.
+平凡|へいぼん|adj-na|BÌNH PHÀM|bình thường, tầm thường|ordinary, commonplace|私{わたし}は【平凡{へいぼん}】な生活{せいかつ}に満足{まんぞく}している。|Tôi hài lòng với cuộc sống bình dị.|その作品{さくひん}は【平凡{へいぼん}】な出来{でき}だった。|Tác phẩm đó làm ở mức tầm thường.
+おやつ|おやつ|n||bữa ăn vặt, quà chiều|snack|三時{さんじ}の【おやつ】にケーキを食{た}べた。|Tôi ăn bánh vào bữa quà lúc ba giờ.|子供{こども}の【おやつ】を用意{ようい}する。|Chuẩn bị đồ ăn vặt cho con.
+長女|ちょうじょ|n|TRƯỞNG NỮ|con gái đầu lòng|eldest daughter|【長女{ちょうじょ}】は今年{ことし}大学生{だいがくせい}になった。|Con gái cả năm nay vào đại học.|彼女{かのじょ}は三人{さんにん}姉妹{しまい}の【長女{ちょうじょ}】だ。|Cô ấy là chị cả trong ba chị em.
+鉄砲|てっぽう|n|THIẾT PHÁO|súng|gun, firearm|この町{まち}では昔{むかし}【鉄砲{てっぽう}】が作{つく}られていた。|Thị trấn này xưa kia từng chế tạo súng.|猟師{りょうし}は【鉄砲{てっぽう}】を持{も}って山{やま}に入{はい}った。|Người thợ săn cầm súng vào núi.
+方角|ほうがく|n|PHƯƠNG GIÁC|phương hướng|direction|駅{えき}はどちらの【方角{ほうがく}】ですか。|Ga nằm về hướng nào vậy?|星{ほし}を見{み}て【方角{ほうがく}】を知{し}る。|Xem sao để biết phương hướng.
+めでたい|めでたい|adj-i||đáng mừng, tốt lành|happy, auspicious|今日{きょう}は本当{ほんとう}に【めでたい】日{ひ}だ。|Hôm nay thật là ngày đáng mừng.|合格{ごうかく}とは【めでたい】ことだ。|Thi đỗ quả là chuyện đáng mừng.
+締切|しめきり|n|ĐẾ THIẾT|hạn chót|deadline|レポートの【締切{しめきり}】は金曜日{きんようび}だ。|Hạn nộp báo cáo là thứ sáu.|【締切{しめきり}】に間{ま}に合{あ}うように急{いそ}ぐ。|Gấp rút cho kịp hạn.
+インタビュー|インタビュー|n||phỏng vấn (báo chí)|interview|有名{ゆうめい}な監督{かんとく}に【インタビュー】した。|Tôi đã phỏng vấn một đạo diễn nổi tiếng.|選手{せんしゅ}は【インタビュー】に笑顔{えがお}で答{こた}えた。|Vận động viên tươi cười trả lời phỏng vấn.
+棄てる|すてる|v|KHÍ|vứt bỏ, từ bỏ|to discard, to abandon|古{ふる}い考{かんが}えを【棄{す}てる】。|Từ bỏ lối nghĩ cũ.|彼{かれ}は選挙{せんきょ}の権利{けんり}を【棄{す}てた】。|Anh ấy đã bỏ quyền bầu cử.
+熱する|ねっする|v|NHIỆT|đun nóng; trở nên cuồng nhiệt|to heat, to get excited|フライパンを【熱{ねっ}する】。|Làm nóng chảo.|彼{かれ}は【熱{ねっ}する】のも早{はや}いが冷{さ}めるのも早{はや}い。|Anh ta mau hăng mà cũng mau nguội.
+水産|すいさん|n|THỦY SẢN|thủy sản|fisheries, marine products|この町{まち}は【水産{すいさん}】業{ぎょう}が盛{さか}んだ。|Thị trấn này phát triển nghề thủy sản.|大学{だいがく}で【水産{すいさん}】学{がく}を学{まな}ぶ。|Học ngành thủy sản ở đại học.
+解放|かいほう|n|GIẢI PHÓNG|sự giải phóng, trả tự do|release, liberation|人質{ひとじち}は無事{ぶじ}に【解放{かいほう}】された。|Con tin đã được thả an toàn.|試験{しけん}が終{お}わって緊張{きんちょう}から【解放{かいほう}】された。|Thi xong, tôi được trút bỏ căng thẳng.
+金魚|きんぎょ|n|KIM NGƯ|cá vàng|goldfish|水槽{すいそう}で【金魚{きんぎょ}】を飼{か}っている。|Tôi nuôi cá vàng trong bể.|祭{まつ}りで【金魚{きんぎょ}】すくいをした。|Tôi chơi vớt cá vàng ở lễ hội.
+香水|こうすい|n|HƯƠNG THỦY|nước hoa|perfume|彼女{かのじょ}は【香水{こうすい}】を付{つ}けている。|Cô ấy xức nước hoa.|この【香水{こうすい}】は香{かお}りが強{つよ}すぎる。|Loại nước hoa này mùi quá nồng.
+欲張り|よくばり|adj-na|DỤC TRƯƠNG|tham lam|greedy|彼{かれ}は【欲張{よくば}り】な性格{せいかく}だ。|Anh ta tính tham lam.|【欲張{よくば}り】な計画{けいかく}を立{た}てて失敗{しっぱい}した。|Lập kế hoạch quá tham nên thất bại.
+映す|うつす|v|ÁNH|chiếu (lên màn hình), soi, phản ánh|to project, to reflect|写真{しゃしん}をスクリーンに【映{うつ}す】。|Chiếu ảnh lên màn hình.|鏡{かがみ}に全身{ぜんしん}を【映{うつ}して】みた。|Tôi thử soi toàn thân trong gương.
+うろうろ|うろうろ|adv||loanh quanh, lảng vảng|aimlessly, restlessly|怪{あや}しい男{おとこ}が家{いえ}の前{まえ}を【うろうろ】している。|Một người đàn ông khả nghi cứ lảng vảng trước nhà.|道{みち}が分{わ}からず【うろうろ】した。|Không biết đường nên tôi đi loanh quanh.
+容器|ようき|n|DUNG KHÍ|đồ đựng, hộp chứa|container|残{のこ}った料理{りょうり}を【容器{ようき}】に入{い}れる。|Cho thức ăn thừa vào hộp.|この【容器{ようき}】は電子{でんし}レンジで使{つか}える。|Hộp này dùng được trong lò vi sóng.
+生る|なる|v|SINH|(cây) kết quả, ra trái|to bear fruit|庭{にわ}の柿{かき}の木{き}に実{み}が【生{な}った】。|Cây hồng trong vườn đã ra quả.|この木{き}は毎年{まいとし}たくさんの実{み}が【生{な}る】。|Cây này năm nào cũng sai quả.
+分数|ぶんすう|n|PHÂN SỐ|phân số|fraction|算数{さんすう}で【分数{ぶんすう}】を習{なら}う。|Học phân số trong môn toán.|【分数{ぶんすう}】の足{た}し算{ざん}は難{むずか}しい。|Cộng phân số khó.
+冷やす|ひやす|v|LÃNH|làm lạnh, ướp lạnh; làm nguội (đầu óc)|to cool, to chill|ビールを冷蔵庫{れいぞうこ}で【冷{ひ}やす】。|Ướp lạnh bia trong tủ lạnh.|少{すこ}し頭{あたま}を【冷{ひ}やした】ほうがいい。|Anh nên bình tĩnh lại một chút.
+仕上がる|しあがる|v|SĨ THƯỢNG|được hoàn thành|to be finished|注文{ちゅうもん}した服{ふく}が【仕上{しあ}がった】。|Bộ quần áo đặt may đã xong.|作品{さくひん}は予定{よてい}より早{はや}く【仕上{しあ}がる】だろう。|Tác phẩm có lẽ sẽ xong sớm hơn dự kiến.
+スチュワーデス|スチュワーデス|n||nữ tiếp viên hàng không (cách gọi cũ)|stewardess|昔{むかし}は【スチュワーデス】にあこがれる人{ひと}が多{おお}かった。|Ngày trước nhiều người mơ làm nữ tiếp viên hàng không.|母{はは}は若{わか}いころ【スチュワーデス】だった。|Thời trẻ mẹ tôi là tiếp viên hàng không.
+歌謡|かよう|n|CA DAO|bài hát, ca khúc đại chúng|song, ballad|祖母{そぼ}は昔{むかし}の【歌謡{かよう}】曲{きょく}が好{す}きだ。|Bà thích nhạc đại chúng ngày xưa.|地域{ちいき}の古{ふる}い【歌謡{かよう}】を研究{けんきゅう}する。|Nghiên cứu các bài ca cổ của địa phương.
+引き止める|ひきとめる|v|DẪN CHỈ|giữ lại, ngăn không cho đi|to detain, to hold back|帰{かえ}ろうとする客{きゃく}を【引{ひ}き止{と}めた】。|Tôi giữ người khách đang định về.|会社{かいしゃ}は辞{や}める社員{しゃいん}を【引{ひ}き止{と}めなかった】。|Công ty đã không giữ nhân viên xin nghỉ.
