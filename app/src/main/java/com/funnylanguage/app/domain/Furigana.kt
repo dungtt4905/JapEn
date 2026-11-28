@@ -1,0 +1,92 @@
+package com.funnylanguage.app.domain
+
+/** Một đoạn chữ; [reading] khác null khi đoạn đó có furigana. */
+data class RubySegment(val base: String, val reading: String? = null)
+
+/** Furigana ghi dạng 漢字{かんじ}: cách đọc áp cho cụm kanji liền ngay trước dấu {. */
+object Furigana {
+    private const val KANJI_CLASS = "[\\u3400-\\u9fff々]"
+    private val kanji = Regex(KANJI_CLASS)
+    private val kanjiRun = Regex("$KANJI_CLASS+")
+    private val annotated = Regex("($KANJI_CLASS+)\\{([^{}]*)\\}")
+
+    fun hasKanji(text: String): Boolean = kanji.containsMatchIn(text)
+
+    fun parse(text: String): List<RubySegment> {
+        val segments = mutableListOf<RubySegment>()
+        var last = 0
+        for (match in annotated.findAll(text)) {
+            if (match.range.first > last) segments += RubySegment(text.substring(last, match.range.first))
+            segments += RubySegment(match.groupValues[1], match.groupValues[2])
+            last = match.range.last + 1
+        }
+        if (last < text.length) segments += RubySegment(text.substring(last))
+        return segments
+    }
+
+    /** Văn bản thuần: bỏ phần đọc và mọi dấu { }. */
+    fun plain(text: String): String = parse(text).joinToString("") { it.base }.replace("{", "").replace("}", "")
+
+    /** Ghép furigana cho từ đầu mục, tách phần kana đi kèm: (引っ掛かる, ひっかかる) → 引{ひ}っ掛{か}かる. */
+    fun annotate(word: String, kana: String): String {
+        val runs = kanjiRun.findAll(word).toList()
+        if (runs.isEmpty()) return word
+        val pattern = StringBuilder("^")
+        var last = 0
+        for (run in runs) {
+            pattern.append(Regex.escape(word.substring(last, run.range.first))).append("(.+?)")
+            last = run.range.last + 1
+        }
+        pattern.append(Regex.escape(word.substring(last))).append('$')
+        val readings = Regex(pattern.toString()).find(kana) ?: return "$word{$kana}"
+        val result = StringBuilder()
+        last = 0
+        runs.forEachIndexed { i, run ->
+            result.append(word, last, run.range.first).append(run.value)
+                .append('{').append(readings.groupValues[i + 1]).append('}')
+            last = run.range.last + 1
+        }
+        return result.append(word.substring(last)).toString()
+    }
+
+    private const val NO_LINE_START = "、。，．！？!?」』）)】〉》・：；:;,.ー〜…ぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮ々"
+    private const val NO_LINE_END = "「『（(【〈《"
+
+    /**
+     * Chia thành các cụm không được ngắt dòng ở giữa: mỗi cụm furigana, mỗi chữ Nhật, mỗi từ Latin hay số.
+     * Dấu câu đi cùng cụm trước, dấu mở ngoặc đi cùng cụm sau.
+     */
+    fun units(segments: List<RubySegment>): List<List<RubySegment>> {
+        val units = mutableListOf<MutableList<RubySegment>>()
+        var joinNext = false
+        var previousAscii = false
+        fun add(segment: RubySegment, joinPrevious: Boolean) {
+            if ((joinPrevious || joinNext) && units.isNotEmpty()) units.last() += segment
+            else units += mutableListOf(segment)
+            joinNext = false
+        }
+        for (segment in segments) {
+            if (segment.reading != null) {
+                add(segment, false)
+                previousAscii = false
+                continue
+            }
+            for (char in segment.base) {
+                val ascii = char.code in 0x21..0x7e && char.isLetterOrDigit()
+                add(RubySegment(char.toString()), (ascii && previousAscii) || char in NO_LINE_START)
+                if (char in NO_LINE_END) joinNext = true
+                previousAscii = ascii
+            }
+        }
+        // Gộp các đoạn chữ thường liền nhau trong cùng cụm.
+        return units.map { unit ->
+            unit.fold(mutableListOf()) { merged, next ->
+                val last = merged.lastOrNull()
+                if (last != null && last.reading == null && next.reading == null) {
+                    merged[merged.lastIndex] = RubySegment(last.base + next.base)
+                } else merged += next
+                merged
+            }
+        }
+    }
+}

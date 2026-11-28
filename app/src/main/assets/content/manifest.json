@@ -1,4 +1,13 @@
 {
-  "version": 1,
-  "files": []
+  "version": 3,
+  "files": [
+    {
+      "type": "ja_word",
+      "path": "ja/words.json"
+    },
+    {
+      "type": "en_word",
+      "path": "en/words.json"
+    }
+  ]
 }

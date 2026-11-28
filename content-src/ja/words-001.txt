@@ -1,0 +1,51 @@
+# word|kana|pos|Hán Việt|nghĩa Việt|nghĩa Anh|ví dụ 1|dịch 1|ví dụ 2|dịch 2   (【】 đánh dấu đoạn chứa từ)
+モーター|モーター|n||động cơ, mô-tơ|motor, engine|扇風機{せんぷうき}の【モーター】が壊{こわ}れた。|Mô-tơ của quạt điện bị hỏng.|この車{くるま}は電気{でんき}【モーター】で走{はし}る。|Chiếc xe này chạy bằng mô-tơ điện.
+リズム|リズム|n||nhịp điệu|rhythm|音楽{おんがく}の【リズム】に合{あ}わせて踊{おど}る。|Nhảy theo nhịp điệu của âm nhạc.|夜更{よふ}かしで生活{せいかつ}の【リズム】が崩{くず}れた。|Thức khuya làm nhịp sinh hoạt bị đảo lộn.
+チョーク|チョーク|n||phấn viết bảng|chalk|先生{せんせい}は白{しろ}い【チョーク】で字{じ}を書{か}いた。|Thầy giáo viết chữ bằng phấn trắng.|黒板{こくばん}の下{した}に【チョーク】が落{お}ちている。|Có viên phấn rơi dưới bảng đen.
+ダイヤル|ダイヤル|n||mặt số, núm xoay; việc quay số|dial|金庫{きんこ}の【ダイヤル】を右{みぎ}に回{まわ}す。|Xoay núm số của két sắt sang phải.|ラジオの【ダイヤル】を合{あ}わせてニュースを聞{き}く。|Chỉnh núm dò đài để nghe tin tức.
+通ずる|つうずる|v|THÔNG|thông tới, dẫn đến; hiểu được|to lead to, to be understood|この道{みち}は駅前{えきまえ}の広場{ひろば}に【通{つう}ずる】。|Con đường này dẫn ra quảng trường trước ga.|彼{かれ}には冗談{じょうだん}が【通{つう}じない】。|Anh ta không hiểu được lời nói đùa.
+作者|さくしゃ|n|TÁC GIẢ|tác giả|author, creator|この小説{しょうせつ}の【作者{さくしゃ}】はまだ若{わか}い。|Tác giả cuốn tiểu thuyết này vẫn còn trẻ.|絵{え}の【作者{さくしゃ}】の名前{なまえ}は分{わ}からない。|Không rõ tên tác giả bức tranh.
+絞る|しぼる|v|GIẢO|vắt, ép; thu hẹp lại|to wring, to squeeze, to narrow down|ぬれたタオルを固{かた}く【絞{しぼ}る】。|Vắt thật kiệt chiếc khăn ướt.|候補者{こうほしゃ}を三人{さんにん}に【絞{しぼ}った】。|Đã thu hẹp danh sách ứng viên còn ba người.
+雑音|ざつおん|n|TẠP ÂM|tạp âm, tiếng ồn, nhiễu|noise, static|電話{でんわ}に【雑音{ざつおん}】が入{はい}って聞{き}こえにくい。|Điện thoại bị nhiễu nên khó nghe.|周{まわ}りの【雑音{ざつおん}】を気{き}にせず勉強{べんきょう}する。|Học mà không bận tâm tiếng ồn xung quanh.
+筆記|ひっき|n|BÚT KÝ|sự ghi chép, viết tay|writing, note-taking|明日{あした}は【筆記{ひっき}】試験{しけん}がある。|Ngày mai có bài thi viết.|【筆記{ひっき}】用具{ようぐ}を持{も}ってきてください。|Hãy mang theo dụng cụ viết.
+恐縮|きょうしゅく|n|KHỦNG SÚC|áy náy, ngại ngùng; rất cảm kích|feeling obliged or sorry|お忙{いそが}しいところ【恐縮{きょうしゅく}】ですが、ご確認{かくにん}ください。|Thật ngại làm phiền lúc anh chị đang bận, xin vui lòng kiểm tra giúp.|先生{せんせい}にほめられて【恐縮{きょうしゅく}】した。|Được thầy khen, tôi thấy ngại.
+地点|ちてん|n|ĐỊA ĐIỂM|địa điểm, điểm (trên bản đồ, tuyến đường)|spot, point, place|事故{じこ}があった【地点{ちてん}】を調{しら}べる。|Điều tra địa điểm xảy ra tai nạn.|ゴールまで残{のこ}り五{ご}キロの【地点{ちてん}】を通過{つうか}した。|Đã qua điểm còn cách đích năm ki-lô-mét.
+生存|せいぞん|n|SINH TỒN|sự sinh tồn, sống sót|survival, existence|乗客{じょうきゃく}全員{ぜんいん}の【生存{せいぞん}】が確認{かくにん}された。|Đã xác nhận toàn bộ hành khách còn sống.|水{みず}は人間{にんげん}の【生存{せいぞん}】に欠{か}かせない。|Nước là thứ không thể thiếu cho sự sinh tồn của con người.
+キャンパス|キャンパス|n||khuôn viên trường đại học|campus|この大学{だいがく}の【キャンパス】は広{ひろ}い。|Khuôn viên trường đại học này rộng.|昼休{ひるやす}みに【キャンパス】を散歩{さんぽ}した。|Tôi đi dạo trong khuôn viên trường lúc nghỉ trưa.
+溶岩|ようがん|n|DUNG NHAM|dung nham|lava|火山{かざん}から【溶岩{ようがん}】が流{なが}れ出{で}た。|Dung nham chảy ra từ núi lửa.|この岩{いわ}は【溶岩{ようがん}】が冷{ひ}えて固{かた}まったものだ。|Tảng đá này là dung nham nguội đi rồi đông cứng lại.
+便箋|びんせん|n|TIỆN TIÊN|giấy viết thư|writing paper, stationery|花柄{はながら}の【便箋{びんせん}】に手紙{てがみ}を書{か}いた。|Tôi viết thư trên giấy in hoa.|【便箋{びんせん}】と封筒{ふうとう}を買{か}いに行{い}く。|Đi mua giấy viết thư và phong bì.
+髭|ひげ|n|TỲ|râu, ria|beard, moustache, whiskers|父{ちち}は毎朝{まいあさ}【髭{ひげ}】を剃{そ}る。|Bố tôi cạo râu mỗi sáng.|猫{ねこ}の【髭{ひげ}】はとても敏感{びんかん}だ。|Ria mèo rất nhạy cảm.
+早口|はやくち|n|TẢO KHẨU|nói nhanh, tật nói nhanh|fast talking|彼女{かのじょ}は【早口{はやくち}】で聞{き}き取{と}りにくい。|Cô ấy nói nhanh nên khó nghe kịp.|緊張{きんちょう}すると【早口{はやくち}】になる。|Hễ căng thẳng là tôi nói nhanh.
+祭る|まつる|v|TẾ|thờ cúng, thờ phụng|to deify, to enshrine, to worship|この神社{じんじゃ}は学問{がくもん}の神様{かみさま}を【祭{まつ}っている】。|Đền này thờ vị thần học vấn.|村人{むらびと}は先祖{せんぞ}を大切{たいせつ}に【祭{まつ}る】。|Dân làng thờ cúng tổ tiên chu đáo.
+引っ掛かる|ひっかかる|v|DẪN QUẢI|bị mắc, vướng vào; bị lừa; thấy lấn cấn|to get caught, to be stuck, to be deceived|凧{たこ}が木{き}の枝{えだ}に【引{ひ}っ掛{か}かった】。|Con diều mắc vào cành cây.|彼{かれ}の言{い}い方{かた}が少{すこ}し心{こころ}に【引{ひ}っ掛{か}かる】。|Cách nói của anh ấy khiến tôi hơi lấn cấn.
+呼び出す|よびだす|v|HÔ XUẤT|gọi ra, triệu tập; nhắn gọi|to call out, to summon, to page|駅{えき}の放送{ほうそう}で友達{ともだち}を【呼{よ}び出{だ}した】。|Tôi nhờ loa phát thanh ở ga gọi bạn.|上司{じょうし}に会議室{かいぎしつ}へ【呼{よ}び出{だ}された】。|Tôi bị sếp gọi vào phòng họp.
+停車|ていしゃ|n|ĐÌNH XA|sự dừng xe, dừng tàu|stopping (of a vehicle)|この電車{でんしゃ}は各駅{かくえき}に【停車{ていしゃ}】します。|Chuyến tàu này dừng ở mọi ga.|信号{しんごう}故障{こしょう}で列車{れっしゃ}が【停車{ていしゃ}】した。|Tàu dừng lại do hỏng tín hiệu.
+好き好き|すきずき|n|HẢO HẢO|sở thích mỗi người một khác|matter of taste|どの色{いろ}を選{えら}ぶかは人{ひと}の【好{す}き好{ず}き】だ。|Chọn màu nào là tùy sở thích mỗi người.|辛{から}い料理{りょうり}が好{す}きかどうかは【好{す}き好{ず}き】だろう。|Thích món cay hay không có lẽ tùy khẩu vị từng người.
+いきなり|いきなり|adv||đột ngột, bất thình lình|suddenly, abruptly|子供{こども}が【いきなり】道{みち}に飛{と}び出{だ}した。|Đứa trẻ bất ngờ lao ra đường.|【いきなり】質問{しつもん}されて答{こた}えられなかった。|Bị hỏi đột ngột nên tôi không trả lời được.
+別荘|べっそう|n|BIỆT TRANG|biệt thự nghỉ dưỡng|holiday house, villa|夏{なつ}は山{やま}の【別荘{べっそう}】で過{す}ごす。|Mùa hè tôi ở biệt thự nghỉ dưỡng trên núi.|彼{かれ}は海辺{うみべ}に【別荘{べっそう}】を持{も}っている。|Anh ấy có một biệt thự bên bờ biển.
+這う|はう|v|GIÁ|bò, trườn|to crawl, to creep|赤{あか}ちゃんが床{ゆか}を【這{は}っている】。|Em bé đang bò trên sàn.|壁{かべ}をつたが【這{は}う】古{ふる}い家{いえ}がある。|Có ngôi nhà cũ với dây leo bò trên tường.
+盆|ぼん|n|BỒN|cái khay; lễ Obon|tray, Bon festival|お茶{ちゃ}を【盆{ぼん}】に載{の}せて運{はこ}ぶ。|Đặt trà lên khay rồi bưng đi.|今年{ことし}の【盆{ぼん}】は実家{じっか}に帰{かえ}るつもりだ。|Lễ Obon năm nay tôi định về quê.
+固まる|かたまる|v|CỐ|đông cứng, đông lại; được củng cố, trở nên chắc chắn|to harden, to solidify, to become firm|寒{さむ}さで油{あぶら}が白{しろ}く【固{かた}まった】。|Trời lạnh làm dầu đông trắng lại.|ようやく留学{りゅうがく}する決心{けっしん}が【固{かた}まった】。|Cuối cùng tôi đã quyết tâm chắc chắn đi du học.
+蒔く|まく|v|THÌ|gieo (hạt)|to sow, to plant seeds|春{はる}に花{はな}の種{たね}を【蒔{ま}く】。|Gieo hạt hoa vào mùa xuân.|畑{はたけ}に麦{むぎ}を【蒔{ま}いた】。|Đã gieo lúa mì ngoài đồng.
+混合|こんごう|n|HỖN HỢP|sự trộn lẫn, hỗn hợp|mixing, mixture|二種類{にしゅるい}の液体{えきたい}を【混合{こんごう}】する。|Trộn hai loại chất lỏng.|テニスの【混合{こんごう}】ダブルスに出場{しゅつじょう}した。|Tôi đã thi đấu nội dung đôi nam nữ quần vợt.
+スライド|スライド|n||trang trình chiếu, phim đèn chiếu; sự trượt|slide|発表{はっぴょう}の【スライド】を準備{じゅんび}する。|Chuẩn bị trang chiếu cho bài thuyết trình.|次{つぎ}の【スライド】をご覧{らん}ください。|Xin mời xem trang chiếu tiếp theo.
+積む|つむ|v|TÍCH|chất, xếp chồng; tích lũy|to pile up, to load, to accumulate|トラックに荷物{にもつ}を【積{つ}む】。|Chất hàng lên xe tải.|若{わか}いうちに経験{けいけん}を【積{つ}みたい】。|Tôi muốn tích lũy kinh nghiệm khi còn trẻ.
+冠|かんむり|n|QUAN|vương miện, mũ miện|crown, coronet|王様{おうさま}は金{きん}の【冠{かんむり}】をかぶっていた。|Nhà vua đội vương miện vàng.|博物館{はくぶつかん}で古代{こだい}の【冠{かんむり}】を見{み}た。|Tôi đã xem mũ miện cổ đại ở bảo tàng.
+張り切る|はりきる|v|TRƯƠNG THIẾT|hăng hái, đầy khí thế|to be enthusiastic, to be full of vigour|新入{しんにゅう}社員{しゃいん}は【張{は}り切{き}って】いる。|Nhân viên mới đang rất hăng hái.|運動会{うんどうかい}で息子{むすこ}は【張{は}り切{き}って】走{はし}った。|Ở hội thao, con trai tôi hăng hái chạy.
+不潔|ふけつ|adj-na|BẤT KHIẾT|bẩn thỉu, mất vệ sinh|unclean, dirty|【不潔{ふけつ}】な手{て}で食{た}べ物{もの}に触{さわ}ってはいけない。|Không được chạm vào đồ ăn bằng tay bẩn.|台所{だいどころ}を【不潔{ふけつ}】にしておくと虫{むし}が出{で}る。|Để bếp bẩn thì sẽ có côn trùng.
+物語る|ものがたる|v|VẬT NGỮ|kể lại; nói lên, cho thấy|to tell, to indicate|傷{きず}だらけの机{つくえ}が長{なが}い歴史{れきし}を【物語{ものがた}っている】。|Chiếc bàn đầy vết xước nói lên bề dày lịch sử.|この数字{すうじ}は景気{けいき}の悪{わる}さを【物語{ものがた}る】。|Con số này cho thấy kinh tế đang xấu.
+どなる|どなる|v||quát, hét lên giận dữ|to shout angrily, to yell|父{ちち}は怒{おこ}って大声{おおごえ}で【どなった】。|Bố tức giận quát to.|そんなに【どなら】なくても聞{き}こえる。|Không cần quát thế cũng nghe thấy.
+敬語|けいご|n|KÍNH NGỮ|kính ngữ|honorific language|日本語{にほんご}の【敬語{けいご}】は難{むずか}しい。|Kính ngữ tiếng Nhật rất khó.|お客様{きゃくさま}には【敬語{けいご}】を使{つか}いましょう。|Hãy dùng kính ngữ với khách hàng.
+背負う|せおう|v|BỐI PHỤ|cõng, đeo trên lưng; gánh vác|to carry on one's back, to shoulder|大{おお}きなリュックを【背負{せお}って】山{やま}に登{のぼ}る。|Đeo ba lô to leo núi.|彼{かれ}は会社{かいしゃ}の将来{しょうらい}を【背負{せお}っている】。|Anh ấy đang gánh vác tương lai công ty.
+刺す|さす|v|THÍCH|đâm, chích; (côn trùng) đốt|to stab, to prick, to sting|腕{うで}を蚊{か}に【刺{さ}された】。|Tay tôi bị muỗi đốt.|肉{にく}をフォークで【刺{さ}して】焼{や}き加減{かげん}を見{み}る。|Xiên nĩa vào thịt để xem độ chín.
+ひとまず|ひとまず|adv||tạm thời, trước mắt|for now, for the time being|【ひとまず】休憩{きゅうけい}にしましょう。|Tạm thời chúng ta nghỉ giải lao đã.|熱{ねつ}が下{さ}がったので【ひとまず】安心{あんしん}した。|Hạ sốt rồi nên tạm yên tâm.
+倣う|ならう|v|PHỎNG|làm theo, noi theo, bắt chước|to imitate, to follow|前例{ぜんれい}に【倣{なら}って】式{しき}を行{おこな}う。|Tổ chức buổi lễ theo tiền lệ.|多{おお}くの会社{かいしゃ}がその方法{ほうほう}に【倣{なら}った】。|Nhiều công ty đã làm theo phương pháp đó.
+煎る|いる|v|TIÊN|rang (hạt, đậu)|to roast, to parch|フライパンでごまを【煎{い}る】。|Rang vừng trên chảo.|【煎{い}った】豆{まめ}は香{かお}りがいい。|Đậu rang rất thơm.
+更ける|ふける|v|CANH|(đêm, mùa) về khuya, trở nên muộn|to get late, to advance|話{はな}しているうちに夜{よ}が【更{ふ}けた】。|Mải nói chuyện mà đêm đã khuya.|秋{あき}が【更{ふ}ける】につれて寒{さむ}くなる。|Càng về cuối thu trời càng lạnh.
+険しい|けわしい|adj-i|HIỂM|hiểm trở, dốc đứng; (vẻ mặt) khắc nghiệt|steep, rugged, stern|頂上{ちょうじょう}まで【険{けわ}しい】道{みち}が続{つづ}く。|Đường hiểm trở kéo dài đến đỉnh núi.|部長{ぶちょう}は【険{けわ}しい】表情{ひょうじょう}をしていた。|Trưởng phòng có vẻ mặt căng thẳng.
+作成|さくせい|n|TÁC THÀNH|việc soạn, lập (tài liệu, kế hoạch)|drawing up, creating (a document)|明日{あした}までに報告書{ほうこくしょ}を【作成{さくせい}】してください。|Hãy soạn báo cáo trước ngày mai.|予算案{よさんあん}の【作成{さくせい}】に時間{じかん}がかかった。|Việc lập dự thảo ngân sách tốn nhiều thời gian.
+初級|しょきゅう|n|SƠ CẤP|trình độ sơ cấp|elementary level|私{わたし}は【初級{しょきゅう}】のクラスで中国語{ちゅうごくご}を習{なら}っている。|Tôi học tiếng Trung ở lớp sơ cấp.|この本{ほん}は【初級{しょきゅう}】者{しゃ}向{む}けです。|Sách này dành cho người mới học.
+鈍い|のろい|adj-i|ĐỘN|chậm chạp, lề mề|slow, sluggish|彼{かれ}は仕事{しごと}が【鈍{のろ}い】が正確{せいかく}だ。|Anh ấy làm việc chậm nhưng chính xác.|渋滞{じゅうたい}で車{くるま}の進{すす}みが【鈍{のろ}い】。|Kẹt xe nên xe nhích rất chậm.
+通貨|つうか|n|THÔNG HÓA|tiền tệ|currency|日本{にほん}の【通貨{つうか}】は円{えん}だ。|Tiền tệ của Nhật là đồng yên.|【通貨{つうか}】の価値{かち}が下{さ}がっている。|Giá trị đồng tiền đang giảm.
+乾杯|かんぱい|n|CAN BÔI|sự cạn ly, nâng cốc chúc mừng|toast, cheers|皆{みな}さんの健康{けんこう}を祝{いわ}って【乾杯{かんぱい}】しましょう。|Hãy cùng nâng ly chúc sức khỏe mọi người.|社長{しゃちょう}が【乾杯{かんぱい}】の音頭{おんど}を取{と}った。|Giám đốc đứng ra hô nâng ly.
+暖まる|あたたまる|v|NOÃN|ấm lên, sưởi ấm|to warm up|ストーブをつけると部屋{へや}が【暖{あたた}まる】。|Bật lò sưởi thì phòng ấm lên.|こたつに入{はい}って体{からだ}が【暖{あたた}まった】。|Chui vào bàn sưởi, người ấm hẳn lên.

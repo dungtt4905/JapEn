@@ -1,0 +1,89 @@
+package com.funnylanguage.app.ui
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.Row
+import androidx.compose.material3.LocalTextStyle
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.intl.LocaleList
+import androidx.compose.ui.text.style.LineHeightStyle
+import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.em
+import com.funnylanguage.app.domain.Furigana
+
+/**
+ * Chữ Nhật kèm furigana. Mỗi cụm là một khối không ngắt, các khối tự xuống dòng trong [FlowRow].
+ * Tắt [showReading] thì chỉ còn chữ gốc. [highlight] là đoạn (cùng cú pháp furigana) cần làm nổi.
+ */
+@Composable
+fun RubyText(
+    text: String,
+    showReading: Boolean,
+    modifier: Modifier = Modifier,
+    style: TextStyle = LocalTextStyle.current,
+    highlight: String? = null,
+    centered: Boolean = false,
+) {
+    val plain = remember(text) { Furigana.plain(text) }
+    val units = remember(text) { Furigana.units(Furigana.parse(text)) }
+    val marked = remember(text, highlight) {
+        val target = highlight?.let(Furigana::plain)
+        val start = if (target.isNullOrEmpty()) -1 else plain.indexOf(target)
+        if (start < 0) IntRange.EMPTY else start until start + target!!.length
+    }
+    val japanese = style.merge(
+        TextStyle(
+            localeList = LocaleList("ja-JP"),
+            lineHeight = 1.3.em,
+            lineHeightStyle = LineHeightStyle(LineHeightStyle.Alignment.Center, LineHeightStyle.Trim.None),
+        )
+    )
+    val readingStyle = japanese.copy(
+        fontSize = japanese.fontSize * 0.55f,
+        letterSpacing = 0.em,
+        color = if (japanese.color == Color.Unspecified) MaterialTheme.colorScheme.onSurfaceVariant else japanese.color,
+    )
+    val accent = SpanStyle(color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
+
+    FlowRow(
+        modifier = modifier.clearAndSetSemantics { contentDescription = plain },
+        horizontalArrangement = if (centered) Arrangement.Center else Arrangement.Start,
+        verticalArrangement = Arrangement.spacedBy(2.dp),
+        itemVerticalAlignment = Alignment.Bottom,
+    ) {
+        var offset = 0
+        for (unit in units) {
+            Row(verticalAlignment = Alignment.Bottom) {
+                for (segment in unit) {
+                    val start = offset
+                    offset += segment.base.length
+                    val base = buildAnnotatedString {
+                        segment.base.forEachIndexed { i, char ->
+                            if (start + i in marked) withStyle(accent) { append(char) } else append(char)
+                        }
+                    }
+                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                        if (showReading && segment.reading != null) {
+                            Text(segment.reading, style = readingStyle, softWrap = false)
+                        }
+                        Text(base, style = japanese)
+                    }
+                }
+            }
+        }
+    }
+}

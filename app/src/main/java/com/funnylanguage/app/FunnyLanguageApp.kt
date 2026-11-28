@@ -7,6 +7,7 @@ import com.funnylanguage.app.data.content.ContentImporter
 import com.funnylanguage.app.data.db.AppDatabase
 import com.funnylanguage.app.data.progress.ProgressRepository
 import com.funnylanguage.app.data.settings.SettingsRepository
+import com.funnylanguage.app.data.study.StudyRepository
 import java.time.Clock
 import java.time.Instant
 import java.time.ZoneId
@@ -24,6 +25,7 @@ class AppContainer(context: Context) {
     val database by lazy { AppDatabase.open(context) }
     val settings by lazy { SettingsRepository(context.settingsStore) }
     val progress by lazy { ProgressRepository(database, LocalClock) }
+    val study by lazy { StudyRepository(database, progress, settings, LocalClock) }
     val contentImporter by lazy {
         ContentImporter(database) { path ->
             context.assets.open("content/$path").bufferedReader().use { it.readText() }

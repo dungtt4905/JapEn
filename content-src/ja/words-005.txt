@@ -1,0 +1,42 @@
+# Các từ ở vị trí 153–191, 201 và 208 trong danh sách học.
+溜息|ためいき|n|LƯU TỨC|tiếng thở dài|sigh|彼{かれ}は深{ふか}い【溜息{ためいき}】をついた。|Anh ấy thở dài thườn thượt.|テストの結果{けっか}を見{み}て【溜息{ためいき}】が出{で}た。|Nhìn kết quả bài kiểm tra, tôi bật tiếng thở dài.
+消耗|しょうもう|n|TIÊU HAO|sự tiêu hao, hao mòn, kiệt sức|consumption, exhaustion|暑{あつ}さで体力{たいりょく}を【消耗{しょうもう}】した。|Cái nóng làm tôi hao kiệt thể lực.|タイヤの【消耗{しょうもう}】が激{はげ}しい。|Lốp xe mòn rất nhanh.
+広々|ひろびろ|adv|QUẢNG QUẢNG|rộng rãi, thênh thang|spaciously, extensively|【広々{ひろびろ}】とした公園{こうえん}で遊{あそ}ぶ。|Vui chơi trong công viên thênh thang.|引{ひ}っ越{こ}して部屋{へや}が【広々{ひろびろ}】した。|Chuyển nhà xong thấy phòng rộng rãi hẳn.
+配る|くばる|v|PHỐI|phân phát; để tâm chu đáo|to distribute, to hand out|会議{かいぎ}の前{まえ}に資料{しりょう}を【配{くば}る】。|Phát tài liệu trước cuộc họp.|彼女{かのじょ}はいつも周{まわ}りに気{き}を【配{くば}っている】。|Cô ấy luôn để ý chu đáo đến mọi người xung quanh.
+削る|けずる|v|TƯỚC|gọt, bào; cắt giảm|to shave, to sharpen, to cut down|ナイフで鉛筆{えんぴつ}を【削{けず}る】。|Dùng dao gọt bút chì.|会社{かいしゃ}は広告費{こうこくひ}を【削{けず}った】。|Công ty đã cắt giảm chi phí quảng cáo.
+争う|あらそう|v|TRANH|tranh giành, cạnh tranh; cãi nhau|to compete, to quarrel|二人{ふたり}は優勝{ゆうしょう}を【争{あらそ}った】。|Hai người tranh chức vô địch.|つまらないことで【争{あらそ}う】のはやめよう。|Đừng cãi nhau vì chuyện vặt nữa.
+ダブル|ダブル|n||đôi, gấp đôi; phòng giường đôi|double|ホテルの【ダブル】の部屋{へや}を予約{よやく}した。|Tôi đặt phòng giường đôi ở khách sạn.|今月{こんげつ}は家賃{やちん}と税金{ぜいきん}の【ダブル】の出費{しゅっぴ}だ。|Tháng này chi gấp đôi vì cả tiền nhà lẫn thuế.
+学力|がくりょく|n|HỌC LỰC|học lực|scholastic ability|子供{こども}の【学力{がくりょく}】が向上{こうじょう}した。|Học lực của con đã tiến bộ.|【学力{がくりょく}】テストが行{おこな}われる。|Sẽ tổ chức kiểm tra học lực.
+こないだ|こないだ|adv||hôm nọ, dạo trước|the other day, recently|【こないだ】借{か}りた本{ほん}を返{かえ}すよ。|Tớ trả cuốn sách mượn hôm nọ đây.|【こないだ】駅{えき}で先生{せんせい}に会{あ}った。|Hôm trước tôi gặp thầy ở ga.
+隙間|すきま|n|KHÍCH GIAN|khe hở, kẽ hở; thời gian rảnh xen giữa|gap, opening, spare moment|戸{と}の【隙間{すきま}】から風{かぜ}が入{はい}る。|Gió lùa qua khe cửa.|【隙間{すきま}】の時間{じかん}に単語{たんご}を覚{おぼ}える。|Tranh thủ thời gian rảnh xen kẽ để học từ.
+真っ暗|まっくら|adj-na|CHÂN ÁM|tối đen như mực|pitch-dark|停電{ていでん}で部屋{へや}が【真{ま}っ暗{くら}】になった。|Mất điện nên phòng tối om.|外{そと}はもう【真{ま}っ暗{くら}】だ。|Ngoài trời đã tối mịt.
+文体|ぶんたい|n|VĂN THỂ|văn phong, thể văn|literary style|この作家{さっか}の【文体{ぶんたい}】は読{よ}みやすい。|Văn phong của nhà văn này dễ đọc.|手紙{てがみ}と論文{ろんぶん}では【文体{ぶんたい}】が違{ちが}う。|Thư từ và luận văn có thể văn khác nhau.
+真っ青|まっさお|adj-na|CHÂN THANH|xanh thẫm; (mặt) tái mét|deep blue, deathly pale|【真{ま}っ青{さお}】な空{そら}が広{ひろ}がっている。|Bầu trời xanh ngắt trải rộng.|事故{じこ}を見{み}て彼{かれ}は【真{ま}っ青{さお}】になった。|Chứng kiến tai nạn, mặt anh ấy tái mét.
+揃う|そろう|v|TIỄN|tập hợp đủ; đều nhau, đồng đều|to be complete, to be all present|全員{ぜんいん}が【揃{そろ}った】ら出発{しゅっぱつ}します。|Đủ người thì xuất phát.|この店{みせ}は品物{しなもの}がよく【揃{そろ}っている】。|Cửa hàng này đầy đủ mặt hàng.
+みじめ|みじめ|adj-na||thảm hại, khốn khổ|miserable, wretched|試合{しあい}は【みじめ】な結果{けっか}に終{お}わった。|Trận đấu kết thúc với kết quả thảm hại.|一人{ひとり}だけ失敗{しっぱい}して【みじめ】な気持{きも}ちになった。|Chỉ mình thất bại nên tôi thấy tủi hổ khổ sở.
+和英|わえい|n|HÒA ANH|Nhật – Anh; từ điển Nhật – Anh|Japanese-English|【和英{わえい}】辞典{じてん}で単語{たんご}を調{しら}べる。|Tra từ bằng từ điển Nhật – Anh.|この電子{でんし}辞書{じしょ}には【和英{わえい}】も入{はい}っている。|Từ điển điện tử này có cả phần Nhật – Anh.
+どっと|どっと|adv||ồ lên, ùa vào cùng lúc|in a rush, bursting out|彼{かれ}の冗談{じょうだん}にみんなが【どっと】笑{わら}った。|Mọi người cười ồ trước câu đùa của anh ấy.|帰宅{きたく}すると【どっと】疲{つか}れが出{で}た。|Về đến nhà, cơn mệt ập đến.
+符号|ふごう|n|PHÙ HIỆU|ký hiệu, dấu|sign, mark, symbol|プラスとマイナスの【符号{ふごう}】に注意{ちゅうい}する。|Chú ý dấu cộng và dấu trừ.|地図{ちず}にはいろいろな【符号{ふごう}】が使{つか}われる。|Bản đồ dùng nhiều loại ký hiệu.
+整う|ととのう|v|CHỈNH|được chuẩn bị xong; ngay ngắn, cân đối|to be ready, to be in order|出発{しゅっぱつ}の準備{じゅんび}が【整{ととの}った】。|Việc chuẩn bị xuất phát đã xong xuôi.|彼女{かのじょ}は【整{ととの}った】顔立{かおだ}ちをしている。|Cô ấy có khuôn mặt cân đối.
+出掛ける|でかける|v|XUẤT QUẢI|đi ra ngoài|to go out|週末{しゅうまつ}は家族{かぞく}と【出掛{でか}ける】。|Cuối tuần tôi đi chơi với gia đình.|【出掛{でか}けよう】とした時{とき}、電話{でんわ}が鳴{な}った。|Đúng lúc định ra ngoài thì điện thoại reo.
+ナンバー|ナンバー|n||số, biển số|number, license plate|車{くるま}の【ナンバー】を控{ひか}えておく。|Ghi lại biển số xe.|会員{かいいん}【ナンバー】を入力{にゅうりょく}してください。|Vui lòng nhập số hội viên.
+整備|せいび|n|CHỈNH BỊ|sự bảo dưỡng; sự xây dựng, hoàn thiện|maintenance, putting in place|飛行機{ひこうき}の【整備{せいび}】は欠{か}かせない。|Bảo dưỡng máy bay là việc không thể thiếu.|市{し}は道路{どうろ}の【整備{せいび}】を進{すす}めている。|Thành phố đang đẩy mạnh hoàn thiện đường sá.
+落し物|おとしもの|n|LẠC VẬT|đồ đánh rơi|lost property|駅{えき}に【落{おと}し物{もの}】を届{とど}けた。|Tôi mang đồ nhặt được đến nộp ở ga.|【落{おと}し物{もの}】を交番{こうばん}で受{う}け取{と}った。|Tôi nhận lại đồ đánh rơi ở đồn cảnh sát.
+通路|つうろ|n|THÔNG LỘ|lối đi|passage, aisle|【通路{つうろ}】に荷物{にもつ}を置{お}かないでください。|Xin đừng để hành lý ở lối đi.|飛行機{ひこうき}では【通路{つうろ}】側{がわ}の席{せき}を選{えら}んだ。|Trên máy bay tôi chọn ghế phía lối đi.
+下書き|したがき|n|HẠ THƯ|bản nháp|draft, rough copy|作文{さくぶん}の【下書{したが}き】を書{か}く。|Viết nháp bài văn.|メールを【下書{したが}き】に保存{ほぞん}した。|Tôi lưu thư vào mục bản nháp.
+座布団|ざぶとん|n|TỌA BỐ ĐOÀN|đệm ngồi|floor cushion|お客{きゃく}さんに【座布団{ざぶとん}】を勧{すす}める。|Mời khách ngồi lên đệm.|畳{たたみ}の上{うえ}に【座布団{ざぶとん}】を敷{し}いた。|Trải đệm ngồi lên chiếu tatami.
+普及|ふきゅう|n|PHỔ CẬP|sự phổ cập, lan rộng|spread, diffusion|スマートフォンが急速{きゅうそく}に【普及{ふきゅう}】した。|Điện thoại thông minh lan rộng nhanh chóng.|再生{さいせい}可能{かのう}エネルギーの【普及{ふきゅう}】が課題{かだい}だ。|Phổ cập năng lượng tái tạo là vấn đề cần giải quyết.
+主役|しゅやく|n|CHỦ DỊCH|vai chính, nhân vật trung tâm|leading role|彼女{かのじょ}は映画{えいが}の【主役{しゅやく}】を演{えん}じた。|Cô ấy đóng vai chính trong phim.|今日{きょう}の【主役{しゅやく}】は新郎{しんろう}新婦{しんぷ}だ。|Nhân vật chính hôm nay là cô dâu chú rể.
+平気|へいき|adj-na|BÌNH KHÍ|bình thản, không hề gì|calm, all right|彼{かれ}は【平気{へいき}】な顔{かお}でうそをつく。|Anh ta nói dối mà mặt tỉnh bơ.|少{すこ}しぐらいの雨{あめ}なら【平気{へいき}】だ。|Mưa chút ít thì chẳng hề gì.
+姪|めい|n|ĐIỆT|cháu gái (con của anh chị em)|niece|【姪{めい}】は今年{ことし}小学生{しょうがくせい}になった。|Cháu gái tôi năm nay vào tiểu học.|【姪{めい}】に誕生日{たんじょうび}の贈{おく}り物{もの}をした。|Tôi tặng quà sinh nhật cho cháu gái.
+草履|ぞうり|n|THẢO LÝ|dép zori kiểu Nhật|zori sandals|着物{きもの}に合{あ}わせて【草履{ぞうり}】を履{は}く。|Đi dép zori cho hợp với kimono.|玄関{げんかん}に【草履{ぞうり}】がそろえてある。|Đôi dép zori được xếp ngay ngắn ở cửa.
+コレクション|コレクション|n||bộ sưu tập|collection|父{ちち}の切手{きって}の【コレクション】は立派{りっぱ}だ。|Bộ sưu tập tem của bố tôi rất đáng nể.|春{はる}の新作{しんさく}【コレクション】が発表{はっぴょう}された。|Bộ sưu tập mới mùa xuân đã được công bố.
+人通り|ひとどおり|n|NHÂN THÔNG|người qua lại|pedestrian traffic|この道{みち}は夜{よる}になると【人通{ひとどお}り】が少{すく}ない。|Con đường này về đêm vắng người qua lại.|【人通{ひとどお}り】の多{おお}い場所{ばしょ}に店{みせ}を出{だ}す。|Mở quán ở nơi đông người qua lại.
+真っ先|まっさき|n|CHÂN TIÊN|đầu tiên, trước nhất|the very first|彼{かれ}は【真{ま}っ先{さき}】に手{て}を挙{あ}げた。|Anh ấy giơ tay đầu tiên.|地震{じしん}の時{とき}は【真{ま}っ先{さき}】に火{ひ}を消{け}す。|Khi động đất, trước hết phải tắt lửa.
+戸棚|とだな|n|HỘ BẰNG|tủ chạn, tủ có cánh|cupboard|皿{さら}を【戸棚{とだな}】にしまう。|Cất đĩa vào tủ chạn.|【戸棚{とだな}】の奥{おく}にお菓子{かし}がある。|Có bánh kẹo ở tận trong tủ.
+卑怯|ひきょう|adj-na|TI KHIẾP|hèn nhát, chơi bẩn|cowardly, unfair|陰{かげ}で悪口{わるくち}を言{い}うのは【卑怯{ひきょう}】だ。|Nói xấu sau lưng là hèn hạ.|【卑怯{ひきょう}】な手段{しゅだん}は使{つか}いたくない。|Tôi không muốn dùng thủ đoạn bẩn.
+体系|たいけい|n|THỂ HỆ|hệ thống|system|賃金{ちんぎん}の【体系{たいけい}】を見直{みなお}す。|Rà soát lại hệ thống tiền lương.|文法{ぶんぽう}を【体系{たいけい}】的{てき}に学{まな}ぶ。|Học ngữ pháp một cách có hệ thống.
+こしらえる|こしらえる|v||làm ra, chế tạo; sắm sửa|to make, to manufacture|母{はは}が弁当{べんとう}を【こしらえて】くれた。|Mẹ làm cơm hộp cho tôi.|庭{にわ}に小{ちい}さな池{いけ}を【こしらえた】。|Tôi đã làm một cái ao nhỏ trong vườn.
+写生|しゃせい|n|TẢ SINH|vẽ phác từ cảnh thật|sketching from nature|公園{こうえん}で花{はな}を【写生{しゃせい}】する。|Vẽ phác hoa ở công viên.|【写生{しゃせい}】大会{たいかい}に参加{さんか}した。|Tôi đã tham gia cuộc thi vẽ ngoài trời.
+バック|バック|n||phía sau, phông nền; sự lùi|back, background|山{やま}を【バック】に写真{しゃしん}を撮{と}る。|Chụp ảnh với phông nền là núi.|車{くるま}を【バック】させて駐車{ちゅうしゃ}する。|Lùi xe để đỗ.
+枚数|まいすう|n|MAI SỐ|số tờ, số tấm|number of flat items|コピーする【枚数{まいすう}】を教{おし}えてください。|Cho tôi biết số tờ cần sao chụp.|切符{きっぷ}の【枚数{まいすう}】を確{たし}かめる。|Kiểm tra số vé.

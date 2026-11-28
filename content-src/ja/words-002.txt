@@ -1,0 +1,50 @@
+日時|にちじ|n|NHẬT THỜI|ngày giờ|date and time|会議{かいぎ}の【日時{にちじ}】が決{き}まりました。|Ngày giờ họp đã được quyết định.|出発{しゅっぱつ}の【日時{にちじ}】をメールで知{し}らせる。|Báo ngày giờ xuất phát qua thư điện tử.
+満員|まんいん|n|MÃN VIÊN|kín chỗ, chật kín người|full house, no vacancy|朝{あさ}の電車{でんしゃ}はいつも【満員{まんいん}】だ。|Tàu buổi sáng lúc nào cũng chật kín.|コンサート会場{かいじょう}は【満員{まんいん}】だった。|Hội trường buổi hòa nhạc kín chỗ.
+心当たり|こころあたり|n|TÂM ĐƯƠNG|điều gợi nhớ, manh mối mình biết|having an idea or clue|財布{さいふ}をなくした場所{ばしょ}に【心当{こころあ}たり】はありますか。|Bạn có nhớ ra chỗ nào mình làm mất ví không?|その名前{なまえ}には全{まった}く【心当{こころあ}たり】がない。|Tôi hoàn toàn không có manh mối gì về cái tên đó.
+括弧|かっこ|n|QUÁT HỒ|dấu ngoặc|brackets, parentheses|【括弧{かっこ}】の中{なか}に答{こた}えを書{か}きなさい。|Hãy viết đáp án vào trong ngoặc.|読{よ}み方{かた}は【括弧{かっこ}】に入{い}れて示{しめ}す。|Cách đọc được ghi trong ngoặc.
+貸間|かしま|n|THẢI GIAN|phòng cho thuê|room for rent|駅{えき}の近{ちか}くで【貸間{かしま}】を探{さが}している。|Tôi đang tìm phòng cho thuê gần ga.|入口{いりぐち}に「【貸間{かしま}】あり」と書{か}いてある。|Ở lối vào có ghi "Có phòng cho thuê".
+巡る|めぐる|v|TUẦN|đi vòng quanh, đi thăm nhiều nơi; xoay quanh (vấn đề)|to go around, to surround, to concern|休暇{きゅうか}に京都{きょうと}の寺{てら}を【巡{めぐ}った】。|Kỳ nghỉ tôi đã đi thăm các chùa ở Kyoto.|遺産{いさん}を【巡{めぐ}る】争{あらそ}いが起{お}きた。|Đã nổ ra tranh chấp xoay quanh di sản.
+中身|なかみ|n|TRUNG THÂN|thứ bên trong, nội dung|contents, substance|箱{はこ}の【中身{なかみ}】を確{たし}かめる。|Kiểm tra bên trong hộp.|話{はなし}は長{なが}いが【中身{なかみ}】がない。|Nói dài mà không có nội dung.
+広さ|ひろさ|n|QUẢNG|độ rộng, diện tích|extent, area, width|この部屋{へや}の【広{ひろ}さ】は六畳{ろくじょう}です。|Phòng này rộng sáu chiếu.|庭{にわ}の【広{ひろ}さ】に驚{おどろ}いた。|Tôi ngạc nhiên vì khu vườn rộng đến thế.
+タイア|タイア|n||lốp xe|tyre, tire|自転車{じてんしゃ}の【タイア】がパンクした。|Lốp xe đạp bị thủng.|雪{ゆき}の前{まえ}に車{くるま}の【タイア】を交換{こうかん}する。|Thay lốp ô tô trước mùa tuyết.
+灯台|とうだい|n|ĐĂNG ĐÀI|ngọn hải đăng|lighthouse|岬{みさき}に白{しろ}い【灯台{とうだい}】が立{た}っている。|Trên mũi đất có ngọn hải đăng trắng.|【灯台{とうだい}】の光{ひかり}が船{ふね}を導{みちび}く。|Ánh sáng hải đăng dẫn đường cho tàu.
+専制|せんせい|n|CHUYÊN CHẾ|chế độ chuyên chế, độc đoán|despotism, autocracy|国民{こくみん}は王{おう}の【専制{せんせい}】に苦{くる}しんだ。|Người dân khổ sở dưới sự chuyên chế của nhà vua.|【専制{せんせい}】政治{せいじ}に反対{はんたい}する運動{うんどう}が広{ひろ}がった。|Phong trào phản đối nền chính trị chuyên chế lan rộng.
+書道|しょどう|n|THƯ ĐẠO|thư pháp|calligraphy|祖母{そぼ}は【書道{しょどう}】の先生{せんせい}だ。|Bà tôi là giáo viên thư pháp.|週{しゅう}に一回{いっかい}【書道{しょどう}】を習{なら}っている。|Tôi học thư pháp mỗi tuần một lần.
+彫刻|ちょうこく|n|ĐIÊU KHẮC|điêu khắc, tác phẩm chạm khắc|sculpture, carving|公園{こうえん}に大{おお}きな【彫刻{ちょうこく}】がある。|Trong công viên có tác phẩm điêu khắc lớn.|柱{はしら}に美{うつく}しい【彫刻{ちょうこく}】が施{ほどこ}されている。|Cột được chạm khắc rất đẹp.
+実力|じつりょく|n|THỰC LỰC|thực lực, năng lực thật|real ability, capability|試験{しけん}で【実力{じつりょく}】を出{だ}し切{き}った。|Tôi đã phát huy hết thực lực trong kỳ thi.|彼{かれ}は【実力{じつりょく}】で今{いま}の地位{ちい}を得{え}た。|Anh ấy đạt được vị trí hiện tại bằng thực lực.
+下車|げしゃ|n|HẠ XA|sự xuống xe, xuống tàu|getting off (a vehicle)|次{つぎ}の駅{えき}で【下車{げしゃ}】してください。|Xin xuống tàu ở ga kế tiếp.|美術館{びじゅつかん}は上野駅{うえのえき}で【下車{げしゃ}】して五分{ごふん}です。|Xuống ga Ueno rồi đi năm phút là tới bảo tàng mỹ thuật.
+日陰|ひかげ|n|NHẬT ÂM|bóng râm, chỗ râm|shade|暑{あつ}いので【日陰{ひかげ}】で休{やす}もう。|Nóng quá, nghỉ trong bóng râm đi.|この花{はな}は【日陰{ひかげ}】でもよく育{そだ}つ。|Loài hoa này mọc tốt cả ở chỗ râm.
+流域|りゅういき|n|LƯU VỰC|lưu vực|river basin|この川{かわ}の【流域{りゅういき}】は米作{こめづく}りが盛{さか}んだ。|Lưu vực sông này trồng lúa rất phát triển.|大雨{おおあめ}で下流{かりゅう}の【流域{りゅういき}】が浸水{しんすい}した。|Mưa lớn làm lưu vực hạ nguồn bị ngập.
+狙い|ねらい|n|THƯ|mục tiêu nhắm tới, ý đồ; sự ngắm bắn|aim, objective|この企画{きかく}の【狙{ねら}い】は若者{わかもの}を呼{よ}ぶことだ。|Mục tiêu của dự án này là thu hút giới trẻ.|的{まと}に【狙{ねら}い】を定{さだ}める。|Ngắm chuẩn vào bia.
+曲げる|まげる|v|KHÚC|uốn cong, bẻ cong; làm trái (nguyên tắc)|to bend, to distort|膝{ひざ}を【曲{ま}げて】ください。|Xin hãy co đầu gối lại.|彼{かれ}は自分{じぶん}の意見{いけん}を決{けっ}して【曲{ま}げない】。|Anh ấy quyết không thay đổi ý kiến của mình.
+斜|はす|n|TÀ|đường chéo, nghiêng xiên|diagonal, slant|道{みち}を【斜{はす}】に横切{よこぎ}る。|Băng chéo qua đường.|郵便局{ゆうびんきょく}はうちの【斜{はす}】向{む}かいにある。|Bưu điện nằm chéo đối diện nhà tôi.
+見送る|みおくる|v|KIẾN TỐNG|tiễn (người đi); hoãn lại, bỏ qua|to see off, to pass up|空港{くうこう}まで友人{ゆうじん}を【見送{みおく}った】。|Tôi ra tận sân bay tiễn bạn.|今回{こんかい}は計画{けいかく}の実施{じっし}を【見送{みおく}る】。|Lần này sẽ hoãn thực hiện kế hoạch.
+留守番|るすばん|n|LƯU THỦ PHIÊN|việc trông nhà; người trông nhà|house-sitting, caretaking|子供{こども}が一人{ひとり}で【留守番{るすばん}】している。|Đứa trẻ ở nhà trông nhà một mình.|旅行中{りょこうちゅう}の【留守番{るすばん}】を弟{おとうと}に頼{たの}んだ。|Tôi nhờ em trai trông nhà khi đi du lịch.
+若々しい|わかわかしい|adj-i|NHƯỢC NHƯỢC|trẻ trung|youthful|母{はは}は年{とし}より【若々{わかわか}しい】。|Mẹ tôi trẻ trung hơn tuổi.|彼{かれ}の【若々{わかわか}しい】声{こえ}が会場{かいじょう}に響{ひび}いた。|Giọng trẻ trung của anh ấy vang khắp hội trường.
+攻める|せめる|v|CÔNG|tấn công|to attack|敵{てき}の城{しろ}を【攻{せ}める】。|Tấn công thành của địch.|後半{こうはん}は相手{あいて}チームが激{はげ}しく【攻{せ}めてきた】。|Hiệp hai đội bạn tấn công dữ dội.
+見舞う|みまう|v|KIẾN VŨ|thăm hỏi (người ốm); (tai họa) ập đến|to visit (the sick), to strike|入院中{にゅういんちゅう}の祖父{そふ}を【見舞{みま}った】。|Tôi đã vào viện thăm ông.|その地方{ちほう}は大地震{おおじしん}に【見舞{みま}われた】。|Vùng đó đã hứng chịu trận động đất lớn.
+向う|むかう|v|HƯỚNG|hướng về, đi tới; đối diện|to head towards, to face|台風{たいふう}は北{きた}へ【向{む}かって】いる。|Bão đang hướng về phía bắc.|机{つくえ}に【向{む}かって】仕事{しごと}をする。|Ngồi vào bàn làm việc.
+相撲|すもう|n|TƯƠNG PHÁC|môn vật sumo|sumo wrestling|祖父{そふ}はテレビで【相撲{すもう}】を見{み}るのが好{す}きだ。|Ông tôi thích xem sumo trên tivi.|子供{こども}たちが砂{すな}の上{うえ}で【相撲{すもう}】を取{と}っている。|Bọn trẻ đang đấu vật trên cát.
+含める|ふくめる|v|HÀM|bao gồm, tính cả|to include|料金{りょうきん}は税金{ぜいきん}を【含{ふく}めて】三千円{さんぜんえん}です。|Giá là ba nghìn yên đã gồm thuế.|私{わたし}も人数{にんずう}に【含{ふく}めて】ください。|Hãy tính cả tôi vào số người.
+砕く|くだく|v|TOÁI|đập vụn, nghiền nát; làm tan vỡ|to smash, to crush|氷{こおり}を細{こま}かく【砕{くだ}く】。|Đập đá thành mảnh nhỏ.|その一言{ひとこと}が彼{かれ}の希望{きぼう}を【砕{くだ}いた】。|Một lời đó làm tan vỡ hy vọng của anh ấy.
+高等|こうとう|adj-na|CAO ĐẲNG|cao cấp, bậc cao|high-grade, advanced|彼{かれ}は【高等{こうとう}】な技術{ぎじゅつ}を身{み}につけた。|Anh ấy đã nắm được kỹ thuật cao cấp.|人間{にんげん}は【高等{こうとう}】な知能{ちのう}を持{も}つ。|Con người có trí tuệ bậc cao.
+神話|しんわ|n|THẦN THOẠI|thần thoại|myth, mythology|ギリシャの【神話{しんわ}】を読{よ}んだ。|Tôi đã đọc thần thoại Hy Lạp.|安全{あんぜん}【神話{しんわ}】は崩{くず}れた。|Huyền thoại về sự an toàn đã sụp đổ.
+狡い|ずるい|adj-i|GIẢO|gian xảo, ranh mãnh, chơi không đẹp|sly, unfair|自分{じぶん}だけ先{さき}に帰{かえ}るなんて【狡{ずる}い】。|Về trước một mình thì thật không công bằng.|彼{かれ}は【狡{ずる}い】方法{ほうほう}で勝{か}った。|Anh ta thắng bằng cách gian xảo.
+規律|きりつ|n|QUY LUẬT|kỷ luật, quy củ|discipline, rules|この学校{がっこう}は【規律{きりつ}】が厳{きび}しい。|Trường này kỷ luật nghiêm.|【規律{きりつ}】正{ただ}しい生活{せいかつ}を送{おく}る。|Sống có nề nếp quy củ.
+万歳|ばんざい|n|VẠN TUẾ|tiếng hô vạn tuế, hoan hô|banzai, hurrah|合格{ごうかく}を知{し}って【万歳{ばんざい}】と叫{さけ}んだ。|Biết mình đỗ, tôi hét lên hoan hô.|全員{ぜんいん}で【万歳{ばんざい}】三唱{さんしょう}をした。|Mọi người cùng hô vạn tuế ba lần.
+火傷|やけど|n|HỎA THƯƠNG|vết bỏng, sự bị bỏng|burn, scald|熱{あつ}いお湯{ゆ}で指{ゆび}に【火傷{やけど}】をした。|Tôi bị bỏng ngón tay vì nước sôi.|【火傷{やけど}】はすぐに水{みず}で冷{ひ}やしてください。|Bị bỏng thì hãy làm mát ngay bằng nước.
+溶け込む|とけこむ|v|DUNG VÀO|hòa tan vào; hòa nhập|to melt into, to blend in|転校生{てんこうせい}はすぐクラスに【溶{と}け込{こ}んだ】。|Học sinh mới chuyển đến đã hòa nhập với lớp ngay.|塩{しお}が水{みず}に完全{かんぜん}に【溶{と}け込{こ}む】。|Muối tan hoàn toàn vào nước.
+耕す|たがやす|v|CANH|cày, xới đất|to plough, to cultivate|農家{のうか}の人{ひと}が畑{はたけ}を【耕{たがや}している】。|Người nông dân đang cày ruộng.|春{はる}になったら庭{にわ}の土{つち}を【耕{たがや}そう】。|Sang xuân sẽ xới đất trong vườn.
+加熱|かねつ|n|GIA NHIỆT|sự đun nóng, gia nhiệt|heating|この食品{しょくひん}は【加熱{かねつ}】してから食{た}べてください。|Thực phẩm này cần làm nóng trước khi ăn.|【加熱{かねつ}】しすぎると味{あじ}が落{お}ちる。|Đun quá lâu thì mất ngon.
+ためらう|ためらう|v||do dự, ngần ngại|to hesitate|彼{かれ}は返事{へんじ}を【ためらった】。|Anh ấy ngần ngại trả lời.|分{わ}からなければ【ためらわ】ずに聞{き}いてください。|Không hiểu thì cứ hỏi, đừng ngại.
+貸家|かしや|n|THẢI GIA|nhà cho thuê|house for rent|郊外{こうがい}の【貸家{かしや}】に住{す}んでいる。|Tôi sống trong nhà thuê ở ngoại ô.|この辺{へん}には【貸家{かしや}】が少{すく}ない。|Khu này ít nhà cho thuê.
+鳴らす|ならす|v|MINH|làm kêu, rung, bấm (chuông, còi)|to ring, to sound|玄関{げんかん}のベルを【鳴{な}らす】。|Bấm chuông cửa.|後{うし}ろの車{くるま}がクラクションを【鳴{な}らした】。|Xe phía sau bấm còi.
+名所|めいしょ|n|DANH SỞ|danh thắng, nơi nổi tiếng|famous place|ここは桜{さくら}の【名所{めいしょ}】として知{し}られている。|Nơi này nổi tiếng là danh thắng ngắm anh đào.|京都{きょうと}には【名所{めいしょ}】がたくさんある。|Kyoto có rất nhiều danh thắng.
+目覚し|めざまし|n|MỤC GIÁC|đồng hồ báo thức; sự làm tỉnh ngủ|alarm clock|【目覚{めざま}し】を六時{ろくじ}にセットした。|Tôi đặt báo thức lúc sáu giờ.|【目覚{めざま}し】が鳴{な}っても起{お}きられなかった。|Báo thức kêu mà tôi vẫn không dậy nổi.
+運河|うんが|n|VẬN HÀ|kênh đào|canal|この【運河{うんが}】は百年{ひゃくねん}前{まえ}に造{つく}られた。|Con kênh này được đào cách đây một trăm năm.|船{ふね}が【運河{うんが}】をゆっくり進{すす}む。|Thuyền chầm chậm đi trên kênh đào.
+ともかく|ともかく|adv||dù sao thì; chưa bàn tới|anyway, setting aside|【ともかく】一度{いちど}やってみよう。|Dù sao cứ thử một lần xem.|味{あじ}は【ともかく】、量{りょう}は十分{じゅうぶん}だ。|Chưa nói đến vị, riêng lượng thì đủ.
+創作|そうさく|n|SÁNG TÁC|sự sáng tác; hư cấu|creation, creative work|彼女{かのじょ}は詩{し}の【創作{そうさく}】に打{う}ち込{こ}んでいる。|Cô ấy đang dồn sức sáng tác thơ.|この話{はなし}は全{まった}くの【創作{そうさく}】だ。|Câu chuyện này hoàn toàn là hư cấu.
+従姉妹|いとこ|n|TÒNG TỶ MUỘI|chị em họ|female cousin|夏休{なつやす}みに【従姉妹{いとこ}】が遊{あそ}びに来{き}た。|Kỳ nghỉ hè chị em họ tới chơi.|私{わたし}と【従姉妹{いとこ}】は同{おな}い年{どし}だ。|Tôi và cô em họ bằng tuổi nhau.
+列島|れっとう|n|LIỆT ĐẢO|quần đảo|archipelago|日本{にほん}【列島{れっとう}】は南北{なんぼく}に長{なが}い。|Quần đảo Nhật Bản trải dài theo hướng bắc nam.|寒波{かんぱ}が【列島{れっとう}】全体{ぜんたい}を覆{おお}った。|Đợt rét bao trùm toàn quần đảo.
+まぶしい|まぶしい|adj-i||chói mắt|dazzling, glaring|朝日{あさひ}が【まぶしい】。|Nắng sớm chói mắt.|【まぶしく】て目{め}を開{あ}けられない。|Chói quá không mở mắt được.
+儲ける|もうける|v|TRỮ|kiếm lời|to earn, to make a profit|彼{かれ}は株{かぶ}で大金{たいきん}を【儲{もう}けた】。|Anh ta kiếm được số tiền lớn nhờ cổ phiếu.|【儲{もう}ける】ことだけが商売{しょうばい}の目的{もくてき}ではない。|Kiếm lời không phải mục đích duy nhất của buôn bán.

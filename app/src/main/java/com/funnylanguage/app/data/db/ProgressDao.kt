@@ -2,8 +2,10 @@ package com.funnylanguage.app.data.db
 
 import androidx.room3.Dao
 import androidx.room3.Insert
+import androidx.room3.OnConflictStrategy
 import androidx.room3.Query
 import androidx.room3.Upsert
+import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.ContentType
 
 @Dao
@@ -30,6 +32,35 @@ interface ProgressDao {
 
     @Query("SELECT COUNT(*) FROM item_progress WHERE type = :type AND status = 'LEARNING' AND firstSeenDay = :day")
     suspend fun introducedOn(type: ContentType, day: Long): Int
+
+    @Query("SELECT * FROM item_progress WHERE type = :type")
+    suspend fun allProgress(type: ContentType): List<ItemProgressEntity>
+
+    @Query("SELECT COUNT(*) FROM review_log WHERE type = :type AND day = :day")
+    suspend fun answersOn(type: ContentType, day: Long): Int
+
+    /** Trả về -1 nếu buổi này đã được ghi. */
+    @Insert(onConflict = OnConflictStrategy.IGNORE)
+    suspend fun logActivity(entry: ActivityLogEntity): Long
+
+    @Query("SELECT COUNT(*) FROM activity_log WHERE kind = :kind AND day = :day")
+    suspend fun activityCount(kind: ActivityKind, day: Long): Int
+
+    @Query("SELECT * FROM meaning_override WHERE itemId LIKE :prefix || '%'")
+    suspend fun overrides(prefix: String): List<MeaningOverrideEntity>
+
+    @Upsert suspend fun upsert(override: MeaningOverrideEntity)
+
+    @Query("DELETE FROM meaning_override WHERE itemId = :itemId")
+    suspend fun deleteOverride(itemId: String)
+
+    @Query("SELECT * FROM issue_report WHERE area = :area ORDER BY reportedAt DESC")
+    suspend fun reports(area: Area): List<IssueReportEntity>
+
+    @Upsert suspend fun upsert(report: IssueReportEntity)
+
+    @Query("DELETE FROM issue_report WHERE itemId = :itemId")
+    suspend fun deleteReport(itemId: String)
 
     @Insert suspend fun log(entry: ReviewLogEntity)
 

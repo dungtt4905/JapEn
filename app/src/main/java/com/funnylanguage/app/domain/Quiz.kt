@@ -1,0 +1,148 @@
+package com.funnylanguage.app.domain
+
+import kotlin.random.Random
+
+enum class QuestionKind(val label: String, val explainRequest: String) {
+    MEANING("Chọn nghĩa", "Giải nghĩa từng lựa chọn, sắc thái khác nhau, cho 1 ví dụ với đáp án đúng."),
+    WORD("Chọn từ", "Giải nghĩa từng lựa chọn, sắc thái khác nhau, cho 1 ví dụ với đáp án đúng."),
+    CLOZE("Điền từ vào câu", "Dịch câu, giải thích vì sao từng từ hợp hoặc không hợp, nêu cụm từ hay đi cùng."),
+    READING("Chọn cách đọc", "Nêu cách đọc đúng, âm Hán Việt, âm on/kun và bẫy trường âm, âm ngắt, âm đục."),
+    SYNONYM("Từ đồng nghĩa", "So sánh sắc thái, ngữ cảnh và từ đi kèm của các lựa chọn."),
+    N2_GRAMMAR("Ngữ pháp N2", "Dịch câu; với từng mẫu nêu nghĩa, cách nối và lý do đúng hoặc sai."),
+    TOEIC_GRAMMAR(
+        "Ngữ pháp TOEIC",
+        "Chỉ ra dấu hiệu trong câu, cấu trúc áp dụng, lý do loại từng đáp án và bẫy thường gặp.",
+    ),
+}
+
+/** [prompt], [context] và [options] có thể chứa furigana; câu cách đọc thì không bao giờ có. */
+data class Question(
+    val itemId: String,
+    val kind: QuestionKind,
+    val prompt: String,
+    val options: List<String>,
+    val answerIndex: Int,
+    val hint: String? = null,
+    val note: String? = null,
+    val context: String? = null,
+) {
+    val area: Area get() = ContentType.fromId(itemId).area
+}
+
+object QuizGenerator {
+    const val BLANK = "＿＿＿"
+    const val DICTIONARY_FORM_NOTE = "Các đáp án ở dạng từ điển."
+    private const val DISTRACTORS = 3
+
+    private val vocabKinds = listOf(
+        QuestionKind.MEANING, QuestionKind.WORD, QuestionKind.CLOZE, QuestionKind.READING, QuestionKind.SYNONYM,
+    )
+
+    fun kinds(word: Word, pool: List<Word>): List<QuestionKind> {
+        val random = Random(0)
+        return vocabKinds.filter { build(word, pool, it, random) != null }
+    }
+
+    /** Chọn dạng câu ít dùng nhất trong số dạng làm được cho từ này, để đổi dạng liên tục. */
+    fun generate(word: Word, pool: List<Word>, random: Random, used: Map<QuestionKind, Int> = emptyMap()): Question? =
+        vocabKinds.shuffled(random)
+            .sortedBy { used[it] ?: 0 }
+            .firstNotNullOfOrNull { build(word, pool, it, random) }
+
+    fun build(word: Word, pool: List<Word>, kind: QuestionKind, random: Random): Question? {
+        // Đáp án nhiễu luôn cùng từ loại và không trùng nghĩa với từ đang hỏi.
+        val others = pool.filter { it.area == word.area && it.pos == word.pos && !sameMeaning(word, it) }
+            .shuffled(random)
+        return when (kind) {
+            QuestionKind.MEANING -> question(
+                word, kind, word.ruby, word.meaningVi, others.map { it.meaningVi }, random,
+            )
+            QuestionKind.WORD -> question(word, kind, word.meaningVi, word.ruby, others.map { it.ruby }, random)
+            QuestionKind.CLOZE -> {
+                val example = word.examples.randomOrNull(random) ?: return null
+                val inflected = !Furigana.plain(example.target).equals(word.headword, ignoreCase = true)
+                question(
+                    word, kind, example.text.replaceFirst(example.target, BLANK), word.ruby,
+                    others.map { it.ruby }, random,
+                    hint = example.translation,
+                    note = DICTIONARY_FORM_NOTE.takeIf { inflected },
+                )
+            }
+            QuestionKind.READING -> {
+                val kana = word.kana ?: return null
+                if (!Furigana.hasKanji(word.headword)) return null
+                question(word, kind, word.headword, kana, readingDistractors(word, pool, random), random)
+            }
+            QuestionKind.SYNONYM -> {
+                if (word.area != Area.EN) return null
+                val correct = word.synonyms.randomOrNull(random) ?: return null
+                val forbidden = (word.synonyms + word.headword).mapTo(HashSet()) { it.lowercase() }
+                val distractors = others.flatMap { it.synonyms.shuffled(random).take(1) + it.synonyms }
+                    .filter { it.lowercase() !in forbidden }
+                question(word, kind, word.headword, correct, distractors, random)
+            }
+            QuestionKind.N2_GRAMMAR, QuestionKind.TOEIC_GRAMMAR -> null
+        }
+    }
+
+    private fun question(
+        word: Word,
+        kind: QuestionKind,
+        prompt: String,
+        correct: String,
+        distractors: List<String>,
+        random: Random,
+        hint: String? = null,
+        note: String? = null,
+    ): Question? {
+        val correctKey = Furigana.plain(correct).lowercase()
+        val wrong = distractors.distinctBy { Furigana.plain(it).lowercase() }
+            .filter { Furigana.plain(it).lowercase() != correctKey }
+            .take(DISTRACTORS)
+        if (wrong.size < DISTRACTORS) return null
+        val options = (wrong + correct).shuffled(random)
+        return Question(word.id, kind, prompt, options, options.indexOf(correct), hint, note)
+    }
+
+    /**
+     * Ưu tiên cách đọc có cùng đuôi kana với từ đang hỏi (nếu không, đuôi sẽ lộ đáp án),
+     * thiếu thì ghép đuôi đó vào cách đọc của từ khác.
+     */
+    private fun readingDistractors(word: Word, pool: List<Word>, random: Random): List<String> {
+        val kana = word.kana!!
+        val suffix = word.headword.takeLastWhile { !Furigana.hasKanji(it.toString()) }
+        val candidates = pool.filter {
+            it.kana != null && it.kana != kana && it.headword != word.headword && Furigana.hasKanji(it.headword)
+        }.shuffled(random)
+        val samePos = candidates.sortedBy { if (it.pos == word.pos) 0 else 1 }
+        val matching = samePos.filter { it.kana!!.endsWith(suffix) }
+            .sortedBy { kotlin.math.abs(it.kana!!.length - kana.length) }
+            .map { it.kana!! }
+        if (suffix.isEmpty()) return matching
+        val composed = samePos.mapNotNull { other ->
+            val otherSuffix = other.headword.takeLastWhile { !Furigana.hasKanji(it.toString()) }
+            val stem = other.kana!!.removeSuffix(otherSuffix)
+            (stem + suffix).takeIf { stem.isNotEmpty() && it != kana }
+        }
+        return matching + composed
+    }
+
+    private fun senses(text: String): Set<String> =
+        text.replace(Regex("\\([^)]*\\)|（[^）]*）"), "")
+            .split(',', ';', '/')
+            .map { it.trim().lowercase() }
+            .filter { it.isNotEmpty() }
+            .toSet()
+
+    /** Coi là trùng nghĩa (hoặc dễ thành hai đáp án đúng) nên không dùng làm đáp án nhiễu. */
+    fun sameMeaning(a: Word, b: Word): Boolean {
+        if (a.id == b.id || a.headword.equals(b.headword, ignoreCase = true)) return true
+        if (a.kana != null && a.kana == b.kana) return true
+        if (senses(a.meaningVi).intersect(senses(b.meaningVi)).isNotEmpty()) return true
+        if (senses(a.meaningEn).intersect(senses(b.meaningEn)).isNotEmpty()) return true
+        val aSynonyms = a.synonyms.map { it.lowercase() }.toSet()
+        val bSynonyms = b.synonyms.map { it.lowercase() }.toSet()
+        return a.headword.lowercase() in bSynonyms || b.headword.lowercase() in aSynonyms ||
+            aSynonyms.intersect(bSynonyms).isNotEmpty()
+    }
+}

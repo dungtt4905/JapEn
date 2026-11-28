@@ -1,0 +1,142 @@
+// Kiểm tra nội dung trong content-src/ rồi đóng gói vào app/src/main/assets/content/.
+// Dùng: node tools/content/build.mjs [--jmdict <JMdict_e>]
+// Có lỗi thì không ghi gì và thoát với mã 1. Tăng content-src/version.txt mỗi khi đổi nội dung.
+import { createHash } from 'node:crypto';
+import { createReadStream, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { createInterface } from 'node:readline';
+import { pathToFileURL } from 'node:url';
+import { checkEnWord, checkJaWord, furiganaPairs, parseEnLine, parseJaLine } from './rules.mjs';
+
+const errors = [];
+const warnings = [];
+const read = (path) => readFileSync(path, 'utf8').replace(/^﻿/, '');
+
+function lines(dir) {
+  return readdirSync(dir).filter((f) => /^words-\d+\.txt$/.test(f)).sort().flatMap((file) =>
+    read(`${dir}/${file}`).split(/\r?\n/)
+      .map((text, i) => ({ text, where: `${file}:${i + 1}` }))
+      .filter((l) => l.text.trim() && !l.text.startsWith('#')));
+}
+
+function load(dir, parse, check) {
+  const items = [];
+  for (const { text, where } of lines(dir)) {
+    try {
+      const item = parse(text);
+      check(item).forEach((e) => errors.push(`${where} ${item.word}: ${e}`));
+      items.push(item);
+    } catch (e) {
+      errors.push(`${where}: ${e.message}`);
+    }
+  }
+  return items;
+}
+
+const candidates = JSON.parse(read('content-src/ja/candidates.json'));
+const candidateIds = new Map(candidates.map((c, i) => [c.id, i]));
+const englishList = new Set(['TSL_12_stats.csv', 'BSL_120_stats.csv'].flatMap((f) =>
+  read(`content-src/sources/${f}`).split(/[\r\n]+/).slice(1).map((l) => l.split(',')[0].trim().toLowerCase())));
+
+const ja = load('content-src/ja', parseJaLine, checkJaWord);
+const en = load('content-src/en', parseEnLine, checkEnWord);
+
+for (const w of ja) if (!candidateIds.has(w.id)) errors.push(`${w.id}: không có trong danh sách N2 đã đối chiếu JMdict`);
+for (const w of en) if (!englishList.has(w.word)) errors.push(`${w.id}: không có trong TSL 1.2 hoặc BSL 1.2`);
+
+for (const [name, items] of [['Nhật', ja], ['Anh', en]]) {
+  const ids = new Set();
+  const meanings = new Map();
+  const examples = new Set();
+  const posCount = new Map();
+  for (const w of items) {
+    if (ids.has(w.id)) errors.push(`${w.id}: trùng ID`);
+    ids.add(w.id);
+    const meaning = w.meaningVi.toLowerCase();
+    if (meanings.has(meaning)) warnings.push(`${w.id}: nghĩa Việt trùng hệt ${meanings.get(meaning)}`);
+    meanings.set(meaning, w.id);
+    for (const e of w.examples) {
+      if (examples.has(e.text)) errors.push(`${w.id}: trùng câu ví dụ`);
+      examples.add(e.text);
+    }
+    posCount.set(w.pos, (posCount.get(w.pos) ?? 0) + 1);
+  }
+  // Trắc nghiệm cần ít nhất 3 đáp án nhiễu cùng từ loại.
+  for (const [pos, n] of posCount) if (n < 4) errors.push(`Khu ${name}: từ loại ${pos} chỉ có ${n} từ (cần từ 4)`);
+}
+
+// Đối chiếu cách đọc của cụm từ 2 kanji trở lên với JMdict (chỉ cảnh báo, cần người xem).
+const jmdictFlag = process.argv.indexOf('--jmdict');
+if (jmdictFlag > 0) {
+  const pairs = new Map();
+  for (const w of ja) for (const e of w.examples) {
+    for (const [base, reading] of furiganaPairs(e.text)) {
+      if ([...base].length >= 2) pairs.set(`${base}|${reading}`, w.id);
+    }
+  }
+  const bases = new Set([...pairs.keys()].map((k) => k.split('|')[0]));
+  const known = new Map();
+  let block = null;
+  for await (const line of createInterface({ input: createReadStream(process.argv[jmdictFlag + 1], 'utf8'), crlfDelay: Infinity })) {
+    if (line === '<entry>') block = { kebs: [], rebs: [] };
+    else if (line === '</entry>') {
+      for (const k of block.kebs) if (bases.has(k)) {
+        const set = known.get(k) ?? known.set(k, new Set()).get(k);
+        block.rebs.forEach((r) => set.add(r));
+      }
+      block = null;
+    } else if (block) {
+      const k = line.match(/^<keb>(.*)<\/keb>$/);
+      const r = line.match(/^<reb>(.*)<\/reb>$/);
+      if (k) block.kebs.push(k[1]);
+      if (r) block.rebs.push(r[1]);
+    }
+  }
+  for (const [key, id] of pairs) {
+    const [base, reading] = key.split('|');
+    if (!known.has(base)) warnings.push(`${id}: JMdict không có mục "${base}" (đọc ${reading})`);
+    else if (!known.get(base).has(reading)) {
+      warnings.push(`${id}: "${base}" đọc ${reading}, JMdict ghi ${[...known.get(base)].join('/')}`);
+    }
+  }
+}
+
+console.log(`Từ N2: ${ja.length} · Từ TOEIC: ${en.length}`);
+console.log(`Lỗi: ${errors.length} · Cảnh báo: ${warnings.length}`);
+[...errors.map((e) => `LỖI ${e}`), ...warnings.map((w) => `CẢNH BÁO ${w}`)].forEach((m) => console.log(m));
+if (errors.length) process.exit(1);
+
+const version = Number(read('content-src/version.txt').trim());
+const out = 'app/src/main/assets/content';
+const write = (path, data) => {
+  mkdirSync(`${out}/${path}`.replace(/\/[^/]+$/, ''), { recursive: true });
+  writeFileSync(`${out}/${path}`, data);
+};
+const itemsJson = (items) => `{"items":[\n${items.map((i) => JSON.stringify(i)).join(',\n')}\n]}\n`;
+// Thứ tự trong file là thứ tự học; theo danh sách ứng viên để đợt sau nối tiếp được.
+ja.sort((a, b) => candidateIds.get(a.id) - candidateIds.get(b.id));
+write('ja/words.json', itemsJson(ja));
+write('en/words.json', itemsJson(en));
+write('manifest.json', `${JSON.stringify({
+  version,
+  files: [{ type: 'ja_word', path: 'ja/words.json' }, { type: 'en_word', path: 'en/words.json' }],
+}, null, 2)}\n`);
+
+// Mẫu ngẫu nhiên 5% mỗi loại để người dùng xem.
+const sample = (items) => [...items]
+  .sort((a, b) => hash(`${version}${a.id}`).localeCompare(hash(`${version}${b.id}`)))
+  .slice(0, Math.ceil(items.length * 0.05));
+function hash(s) { return createHash('sha1').update(s).digest('hex'); }
+const show = (w) => [
+  `### ${w.word}${w.kana && w.kana !== w.word ? `（${w.kana}）` : ''} — ${w.pos}`,
+  w.hanViet ? `- Hán Việt: ${w.hanViet}` : null,
+  `- Nghĩa: ${w.meaningVi}`,
+  `- English: ${w.meaningEn}`,
+  w.collocations ? `- Đi kèm: ${w.collocations.join('; ')}` : null,
+  w.synonyms ? `- Đồng nghĩa: ${w.synonyms.join('; ')}` : null,
+  w.wordFamily ? `- Họ từ: ${w.wordFamily.join('; ')}` : null,
+  ...w.examples.map((e) => `- ${e.text}\n  - ${e.translation}`),
+].filter(Boolean).join('\n');
+mkdirSync('docs/mau', { recursive: true });
+writeFileSync(`docs/mau/mau-v${version}.md`,
+  `# Mẫu ngẫu nhiên 5% — nội dung phiên bản ${version}\n\n## Tiếng Nhật\n\n${sample(ja).map(show).join('\n\n')}\n\n## Tiếng Anh\n\n${sample(en).map(show).join('\n\n')}\n`);
+console.log(`Đã đóng gói phiên bản ${version}; mẫu: docs/mau/mau-v${version}.md`);

@@ -28,6 +28,12 @@ interface ContentDao {
     @Query("SELECT * FROM ja_word WHERE id = :id")
     suspend fun jaWord(id: String): JaWordEntity?
 
+    @Query("SELECT * FROM ja_word WHERE retired = 0 ORDER BY sortOrder")
+    suspend fun jaWords(): List<JaWordEntity>
+
+    @Query("SELECT * FROM en_word WHERE retired = 0 ORDER BY sortOrder")
+    suspend fun enWords(): List<EnWordEntity>
+
     @Query("SELECT COUNT(*) FROM ja_word WHERE retired = 0") suspend fun jaWordCount(): Int
     @Query("SELECT COUNT(*) FROM en_word WHERE retired = 0") suspend fun enWordCount(): Int
     @Query("SELECT COUNT(*) FROM grammar_pattern WHERE retired = 0") suspend fun patternCount(): Int

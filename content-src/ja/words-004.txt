@@ -1,0 +1,40 @@
+マスク|マスク|n||khẩu trang, mặt nạ|mask|風邪{かぜ}を引{ひ}いたので【マスク】をする。|Bị cảm nên tôi đeo khẩu trang.|花粉{かふん}の季節{きせつ}は【マスク】が欠{か}かせない。|Mùa phấn hoa không thể thiếu khẩu trang.
+淡水|たんすい|n|ĐẠM THỦY|nước ngọt|fresh water|この魚{さかな}は【淡水{たんすい}】に住{す}んでいる。|Loài cá này sống ở nước ngọt.|海水{かいすい}を【淡水{たんすい}】に変{か}える技術{ぎじゅつ}がある。|Có công nghệ biến nước biển thành nước ngọt.
+定規|じょうぎ|n|ĐỊNH QUY|thước kẻ|ruler|【定規{じょうぎ}】で線{せん}を引{ひ}く。|Kẻ đường bằng thước.|筆箱{ふでばこ}に【定規{じょうぎ}】を入{い}れ忘{わす}れた。|Tôi quên bỏ thước vào hộp bút.
+釜|かま|n|PHỦ|nồi (nấu cơm), nồi gang|iron pot, kettle|【釜{かま}】で炊{た}いたご飯{はん}はおいしい。|Cơm nấu bằng nồi gang rất ngon.|大{おお}きな【釜{かま}】で湯{ゆ}を沸{わ}かす。|Đun nước bằng cái nồi lớn.
+的確|てきかく|adj-na|ĐÍCH XÁC|chính xác, đúng trọng tâm|accurate, precise|先輩{せんぱい}は【的確{てきかく}】な助言{じょげん}をくれた。|Đàn anh cho tôi lời khuyên rất đúng trọng tâm.|状況{じょうきょう}を【的確{てきかく}】に判断{はんだん}する。|Phán đoán chính xác tình hình.
+演劇|えんげき|n|DIỄN KỊCH|kịch, sân khấu|drama, theatre|大学{だいがく}で【演劇{えんげき}】部{ぶ}に入{はい}った。|Ở đại học tôi vào câu lạc bộ kịch.|週末{しゅうまつ}に【演劇{えんげき}】を見{み}に行{い}った。|Cuối tuần tôi đi xem kịch.
+受取|うけとり|n|THỤ THỦ|sự nhận (hàng, tiền)|receiving, receipt|荷物{にもつ}の【受取{うけとり}】には印鑑{いんかん}が必要{ひつよう}です。|Nhận hàng cần có con dấu.|保険金{ほけんきん}の【受取{うけとり}】人{にん}を妻{つま}にした。|Tôi để vợ là người nhận tiền bảo hiểm.
+伯母さん|おばさん|n|BÁ MẪU|bác gái, dì (lớn tuổi hơn bố mẹ)|aunt|【伯母{おば}さん】が果物{くだもの}を送{おく}ってくれた。|Bác gái gửi hoa quả cho tôi.|週末{しゅうまつ}は【伯母{おば}さん】の家{いえ}に泊{と}まる。|Cuối tuần tôi ngủ lại nhà bác.
+武士|ぶし|n|VŨ SĨ|võ sĩ, samurai|samurai, warrior|【武士{ぶし}】は刀{かたな}を持{も}っていた。|Võ sĩ mang theo kiếm.|この町{まち}には【武士{ぶし}】の屋敷{やしき}が残{のこ}っている。|Thị trấn này còn lại dinh thự của võ sĩ.
+ゼミ|ゼミ|n||lớp chuyên đề, hội thảo nhóm ở đại học|seminar|金曜日{きんようび}に【ゼミ】の発表{はっぴょう}がある。|Thứ sáu tôi có bài trình bày ở lớp chuyên đề.|どの先生{せんせい}の【ゼミ】に入{はい}るか迷{まよ}っている。|Tôi đang phân vân vào lớp chuyên đề của thầy nào.
+治める|おさめる|v|TRỊ|cai trị; dẹp yên|to govern, to subdue|昔{むかし}、この国{くに}は女王{じょおう}が【治{おさ}めていた】。|Xưa kia nước này do nữ vương cai trị.|彼{かれ}は争{あらそ}いを上手{じょうず}に【治{おさ}めた】。|Anh ấy khéo léo dàn xếp cuộc tranh chấp.
+丼|どんぶり|n|ĐẢM|bát tô; món cơm bát tô|large bowl, rice bowl dish|大{おお}きな【丼{どんぶり}】にうどんを入{い}れる。|Cho mì udon vào bát tô lớn.|昼{ひる}ご飯{はん}に親子{おやこ}【丼{どんぶり}】を食{た}べた。|Bữa trưa tôi ăn cơm gà trứng.
+行事|ぎょうじ|n|HÀNH SỰ|sự kiện, lễ hội định kỳ|event, function|学校{がっこう}の年間{ねんかん}【行事{ぎょうじ}】が発表{はっぴょう}された。|Lịch sự kiện cả năm của trường đã được công bố.|正月{しょうがつ}は大切{たいせつ}な【行事{ぎょうじ}】だ。|Tết là một dịp lễ quan trọng.
+書店|しょてん|n|THƯ ĐIẾM|hiệu sách|bookshop|帰{かえ}りに【書店{しょてん}】に寄{よ}った。|Trên đường về tôi ghé hiệu sách.|この本{ほん}はどの【書店{しょてん}】でも買{か}える。|Cuốn này hiệu sách nào cũng mua được.
+仲良し|なかよし|n|TRỌNG LƯƠNG|bạn thân, sự thân thiết|good friends|二人{ふたり}は子供{こども}の時{とき}からの【仲良{なかよ}し】だ。|Hai người là bạn thân từ nhỏ.|クラスのみんなは【仲良{なかよ}し】だ。|Cả lớp rất thân nhau.
+功績|こうせき|n|CÔNG TÍCH|công lao, thành tích đóng góp|achievement, meritorious service|長年{ながねん}の【功績{こうせき}】がたたえられた。|Công lao nhiều năm được vinh danh.|彼{かれ}は研究{けんきゅう}で大{おお}きな【功績{こうせき}】を残{のこ}した。|Ông ấy để lại công lao lớn trong nghiên cứu.
+遊園地|ゆうえんち|n|DU VIÊN ĐỊA|công viên giải trí|amusement park|子供{こども}を【遊園地{ゆうえんち}】に連{つ}れて行{い}く。|Đưa con đi công viên giải trí.|【遊園地{ゆうえんち}】の観覧車{かんらんしゃ}に乗{の}った。|Tôi đã đi đu quay ở công viên giải trí.
+教わる|おそわる|v|GIÁO|được dạy, học từ ai|to be taught, to learn from|祖母{そぼ}に料理{りょうり}を【教{おそ}わった】。|Tôi được bà dạy nấu ăn.|先輩{せんぱい}から仕事{しごと}のやり方{かた}を【教{おそ}わる】。|Học cách làm việc từ đàn anh.
+紺|こん|n|CÁM|màu xanh navy|navy blue|面接{めんせつ}には【紺{こん}】のスーツを着{き}て行{い}く。|Mặc vest xanh navy đi phỏng vấn.|制服{せいふく}の色{いろ}は【紺{こん}】だ。|Đồng phục màu xanh navy.
+汚す|よごす|v|Ô|làm bẩn|to soil, to pollute|子供{こども}が服{ふく}を泥{どろ}で【汚{よご}した】。|Đứa trẻ làm bẩn quần áo bằng bùn.|部屋{へや}を【汚{よご}さ】ないでください。|Xin đừng làm bẩn phòng.
+秤|はかり|n|XỨNG|cái cân|scales|【秤{はかり}】で荷物{にもつ}の重{おも}さを調{しら}べる。|Dùng cân kiểm tra trọng lượng hành lý.|この【秤{はかり}】は一{いち}グラムまで量{はか}れる。|Cái cân này cân chính xác tới một gam.
+手拭い|てぬぐい|n|THỦ THỨC|khăn tay bằng vải bông kiểu Nhật|tenugui, hand towel|【手拭{てぬぐ}い】で汗{あせ}をふく。|Lau mồ hôi bằng khăn vải.|お土産{みやげ}に藍色{あいいろ}の【手拭{てぬぐ}い】をもらった。|Tôi được tặng chiếc khăn vải màu chàm làm quà.
+占う|うらなう|v|CHIÊM|bói, xem bói; dự đoán|to tell fortunes, to predict|星{ほし}の動{うご}きで運勢{うんせい}を【占{うらな}う】。|Xem vận mệnh qua chuyển động của các vì sao.|この選挙{せんきょ}は今後{こんご}の政治{せいじ}を【占{うらな}う】ものだ。|Cuộc bầu cử này là phép thử dự đoán chính trường sắp tới.
+勝負|しょうぶ|n|THẮNG PHỤ|sự thắng thua, trận đấu|match, contest|試合{しあい}は最後{さいご}まで【勝負{しょうぶ}】が分{わ}からなかった。|Trận đấu đến phút cuối vẫn chưa biết thắng thua.|もう一度{いちど}【勝負{しょうぶ}】しよう。|Đấu thêm ván nữa đi.
+リボン|リボン|n||ruy băng, nơ|ribbon|プレゼントに赤{あか}い【リボン】を結{むす}ぶ。|Thắt nơ đỏ cho món quà.|彼女{かのじょ}は髪{かみ}に【リボン】を付{つ}けている。|Cô ấy cài nơ trên tóc.
+ボーナス|ボーナス|n||tiền thưởng|bonus|夏{なつ}の【ボーナス】で旅行{りょこう}する。|Dùng tiền thưởng mùa hè đi du lịch.|今年{ことし}は【ボーナス】が減{へ}った。|Năm nay tiền thưởng giảm.
+コンクリート|コンクリート|n||bê tông|concrete|この建物{たてもの}は【コンクリート】でできている。|Tòa nhà này làm bằng bê tông.|道{みち}の穴{あな}を【コンクリート】で固{かた}めた。|Đã đổ bê tông lấp hố trên đường.
+伝記|でんき|n|TRUYỆN KÝ|tiểu sử, truyện ký|biography|子供{こども}の頃{ころ}、偉人{いじん}の【伝記{でんき}】をよく読{よ}んだ。|Hồi nhỏ tôi hay đọc tiểu sử vĩ nhân.|その科学者{かがくしゃ}の【伝記{でんき}】が出版{しゅっぱん}された。|Tiểu sử nhà khoa học ấy đã được xuất bản.
+片仮名|かたかな|n|PHIẾN GIẢ DANH|chữ katakana|katakana|外来語{がいらいご}は【片仮名{かたかな}】で書{か}く。|Từ ngoại lai viết bằng katakana.|名前{なまえ}の読{よ}み方{かた}を【片仮名{かたかな}】で記入{きにゅう}してください。|Hãy ghi cách đọc tên bằng katakana.
+毛皮|けがわ|n|MAO BÌ|da lông thú|fur, pelt|【毛皮{けがわ}】のコートは高価{こうか}だ。|Áo khoác lông thú rất đắt.|熊{くま}の【毛皮{けがわ}】が床{ゆか}に敷{し}いてある。|Tấm da gấu được trải trên sàn.
+分類|ぶんるい|n|PHÂN LOẠI|sự phân loại|classification|本{ほん}を内容{ないよう}ごとに【分類{ぶんるい}】する。|Phân loại sách theo nội dung.|この動物{どうぶつ}は哺乳類{ほにゅうるい}に【分類{ぶんるい}】される。|Loài vật này được xếp vào lớp thú.
+響く|ひびく|v|HƯỞNG|vang vọng; ảnh hưởng đến|to resound, to affect|鐘{かね}の音{おと}が町{まち}中{じゅう}に【響{ひび}く】。|Tiếng chuông vang khắp thị trấn.|寝不足{ねぶそく}は仕事{しごと}に【響{ひび}く】。|Thiếu ngủ ảnh hưởng đến công việc.
+唇|くちびる|n|THẦN|môi|lips|寒{さむ}さで【唇{くちびる}】が荒{あ}れた。|Trời lạnh làm môi nứt nẻ.|彼{かれ}は悔{くや}しそうに【唇{くちびる}】をかんだ。|Anh ấy cắn môi đầy tiếc nuối.
+サンプル|サンプル|n||hàng mẫu, mẫu|sample|化粧品{けしょうひん}の【サンプル】をもらった。|Tôi được tặng mẫu thử mỹ phẩm.|注文{ちゅうもん}の前{まえ}に【サンプル】を確認{かくにん}する。|Kiểm tra hàng mẫu trước khi đặt hàng.
+慶び|よろこび|n|KHÁNH|niềm vui mừng (dịp chúc tụng)|joy, congratulatory delight|新年{しんねん}のお【慶{よろこ}び】を申{もう}し上{あ}げます。|Xin gửi lời chúc mừng năm mới.|ご結婚{けっこん}の【慶{よろこ}び】を心{こころ}よりお祝{いわ}いします。|Xin chân thành chúc mừng niềm vui kết hôn của anh chị.
+ちぎる|ちぎる|v||xé vụn, bứt ra|to tear off, to shred|パンを小{ちい}さく【ちぎって】鳥{とり}にやる。|Xé nhỏ bánh mì cho chim ăn.|手紙{てがみ}を細{こま}かく【ちぎった】。|Tôi xé vụn lá thư.
+ランニング|ランニング|n||chạy bộ|running|毎朝{まいあさ}【ランニング】をしている。|Sáng nào tôi cũng chạy bộ.|【ランニング】用{よう}の靴{くつ}を買{か}った。|Tôi đã mua giày chạy bộ.
+自習|じしゅう|n|TỰ TẬP|sự tự học|self-study|先生{せんせい}が休{やす}みで【自習{じしゅう}】になった。|Thầy nghỉ nên lớp chuyển sang tự học.|図書館{としょかん}の【自習{じしゅう}】室{しつ}を使{つか}う。|Dùng phòng tự học của thư viện.
+周辺|しゅうへん|n|CHU BIÊN|vùng xung quanh|surroundings, periphery|駅{えき}の【周辺{しゅうへん}】は再開発{さいかいはつ}が進{すす}んでいる。|Khu quanh ga đang được tái phát triển mạnh.|この【周辺{しゅうへん}】に病院{びょういん}はありますか。|Quanh đây có bệnh viện không?
+短期|たんき|n|ĐOẢN KỲ|ngắn hạn|short term|夏休{なつやす}みに【短期{たんき}】のアルバイトをした。|Kỳ nghỉ hè tôi làm thêm ngắn hạn.|【短期{たんき}】間{かん}で成果{せいか}を出{だ}すのは難{むずか}しい。|Khó tạo ra thành quả trong thời gian ngắn.

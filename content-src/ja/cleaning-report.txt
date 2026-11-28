@@ -1,0 +1,38 @@
+Dòng nguồn: 1846
+Sau làm sạch: 1837
+Khớp JMdict: 1812
+
+BỎ (cặp kana lệch): アイデア,アイ
+BỎ (cặp kana lệch): アイ,アイデア
+BỎ (trùng): た,た
+BỎ (cặp kana lệch): しいんと,（する）
+BỎ (cặp kana lệch): じゅうたん,（カーペット）
+BỎ (cặp kana lệch): だいいち,（副）
+BỎ (cặp kana lệch): ×,ばつ
+BỎ (cặp kana lệch): ミリ,（メートル）
+BỎ (trùng): ン,ン
+CẦN XEM (không khớp JMdict): あひら,あひら
+CẦN XEM (không khớp JMdict): 一段と,いちだんと
+CẦN XEM (không khớp JMdict): いっていらっし,いっていらっし
+CẦN XEM (không khớp JMdict): ゃい,ゃい
+CẦN XEM (không khớp JMdict): いってらっしゃ,いってらっしゃ
+CẦN XEM (không khớp JMdict): いってまいりま,いってまいりま
+CẦN XEM (không khớp JMdict): オートメーショ,オートメーショ
+CẦN XEM (không khớp JMdict): おげんきで,おげんきで
+CẦN XEM (không khớp JMdict): お手伝いさ,おてつだいさん
+CẦN XEM (không khớp JMdict): おまたせしまし,おまたせしまし
+CẦN XEM (không khớp JMdict): おまちください,おまちください
+CẦN XEM (không khớp JMdict): 思い掛けな,おもいがけない
+CẦN XEM (không khớp JMdict): かしこまりまし,かしこまりまし
+CẦN XEM (không khớp JMdict): ごぞんじですか,ごぞんじですか
+CẦN XEM (không khớp JMdict): 塵芥,ごみ
+CẦN XEM (không khớp JMdict): 消極的,しょうきょくて
+CẦN XEM (không khớp JMdict): 滑れる,ずれる
+CẦN XEM (không khớp JMdict): 田ぼ,たんぼ
+CẦN XEM (không khớp JMdict): 傾らか,なだらか
+CẦN XEM (không khớp JMdict): 引っ繰り返,ひっくりかえす
+CẦN XEM (không khớp JMdict): 引っ繰り返,ひっくりかえる
+CẦN XEM (không khớp JMdict): ぺん,ぺん
+CẦN XEM (không khớp JMdict): 待ち合わせ,まちあわせる
+CẦN XEM (không khớp JMdict): やたらに,やたらに
+CẦN XEM (không khớp JMdict): レクリェーショ,レクリェーショ
