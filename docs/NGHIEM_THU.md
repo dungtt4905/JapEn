@@ -1,6 +1,6 @@
-# Nghiệm thu bản 1.0 (ngày 28/11/2026)
+# Nghiệm thu bản 1.1 (ngày 28/11/2026)
 
-File cài: `dist/FunnyLanguage-1.0.apk` (không đưa vào git). Nội dung phiên bản 30. Ký bằng khóa riêng ngoài dự án.
+File cài: `dist/FunnyLanguage-1.1.apk` (không đưa vào git). Nội dung phiên bản 31. Ký bằng khóa riêng ngoài dự án.
 
 ## Dữ liệu
 
@@ -10,14 +10,14 @@ File cài: `dist/FunnyLanguage-1.0.apk` (không đưa vào git). Nội dung phi�
 | Từ TOEIC | 1.512 | khoảng 1.500 | đạt |
 | Câu ngữ pháp TOEIC | 1.000 (175 câu Part 6) | khoảng 1.000 | đạt |
 | Chủ điểm TOEIC | 40 | khoảng 40 | đạt |
-| Mẫu ngữ pháp N2 | 104 | 180–200 | **chưa đạt**, người dùng quyết định tạm dừng |
+| Mẫu ngữ pháp N2 | 183 | 180–200 | đạt |
 
 ## Tiêu chí nghiệm thu trong đặc tả
 
 | Tiêu chí | Trạng thái |
 |---|---|
 | Chế độ máy bay | **Chưa thử trên máy.** APK không xin quyền INTERNET |
-| Dữ liệu đạt mục tiêu, script không lỗi | **Một phần:** thiếu ngữ pháp N2; script 0 lỗi |
+| Dữ liệu đạt mục tiêu, script không lỗi | Đạt về số lượng; script 0 lỗi |
 | Unit test (ôn, giới hạn ôn, lịch kỹ năng, đếm ngược, chuỗi ngày) | Đạt, 125/125 |
 | Cập nhật nội dung, cài đè không mất tiến độ | Có unit test cho nạp nội dung; đã cài đè nhiều lần trên máy nhưng chưa đối chiếu tiến độ thật |
 | Xuất sao lưu, xóa app, cài lại, nhập | Có unit test; **chưa thử trên máy** |

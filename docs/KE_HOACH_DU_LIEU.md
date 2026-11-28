@@ -8,7 +8,7 @@
 | Từ TOEIC | 156 | khoảng 1.500 | khoảng 1.340 | khoảng 75 ngày |
 | Câu ngữ pháp TOEIC | 100 | khoảng 1.000 | 900 | khoảng 33 ngày |
 | Chủ điểm TOEIC | 14 | khoảng 40 | 26 | |
-| Mẫu ngữ pháp N2 | 104 | 180–200 | tạm dừng theo yêu cầu người dùng | khoảng 52 buổi |
+| Mẫu ngữ pháp N2 | 104 | 180–200 | tạm dừng lúc lập kế hoạch, sau đó soạn tiếp đến 183 | khoảng 52 buổi |
 
 Ứng viên còn lại: N2 1.396 từ, TOEIC 1.873 từ, đủ cho mục tiêu.
 
