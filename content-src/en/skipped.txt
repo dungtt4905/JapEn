@@ -108,3 +108,41 @@ umbrella|quá cơ bản với người học TOEIC 920
 hiker|quá cơ bản với người học TOEIC 920
 spy|quá cơ bản với người học TOEIC 920
 cabin|quá cơ bản với người học TOEIC 920
+physics|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+raincoat|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+motorcycle|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+vanilla|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+pasta|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+windy|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+bullet|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+genocide|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+classmate|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+wristwatch|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+sweater|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+gram|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+killer|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+cloudy|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+kilogram|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+soccer|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+candy|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+helicopter|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+cookie|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+sofa|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+headphone|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+sleepy|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+zoo|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+firework|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+jazz|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+yoga|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+bathroom|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+tuple|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+neo|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+mini|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+pre|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+sub|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+quasi|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+semi|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+info|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+taker|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+reflexive|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+skateboard|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
