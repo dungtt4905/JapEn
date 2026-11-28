@@ -5,7 +5,7 @@ const FURIGANA = /([㐀-鿿々]+)\{([^{}]*)\}/g;
 const HIRAGANA = /^[ぁ-ゖー]+$/;
 const JA_POS = ['n', 'v', 'adj-i', 'adj-na', 'adv'];
 const EN_POS = ['n', 'v', 'adj', 'adv'];
-const IRREGULAR = { mislead: ['misled'], withhold: ['withheld'] };
+const IRREGULAR = { mislead: ['misled'], withhold: ['withheld'], rebuild: ['rebuilt'], axis: ['axes'], businessman: ['businessmen'] };
 
 const list = (s) => s.split(';').map((x) => x.trim()).filter(Boolean);
 
