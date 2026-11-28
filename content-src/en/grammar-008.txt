@@ -1,0 +1,124 @@
+@topic|indirect-question|Câu hỏi gián tiếp|Trong câu hỏi gián tiếp, chủ ngữ đứng trước động từ và không mượn trợ động từ do.
+1|Could you tell me where _____?|the station is;is the station;does the station be;the station be|Câu hỏi gián tiếp giữ trật tự S + V.|Không đảo động từ.|where + S + V
+2|I do not know when the shop _____.|opens;does open it;open does;opening|Sau từ hỏi dùng trật tự câu kể.|Không dùng "does".|when + S + V
+3|Please let us know _____ you will attend.|whether;that if;what;which of|whether = có ... hay không.|what không đi với mệnh đề đủ.|know whether + S + V
+4|She asked how much _____.|the ticket cost;did the ticket cost;cost did the ticket;does cost the ticket|Sau "how much" giữ S + V.|Thì lùi theo "asked".|how much + S + V
+5|Do you know who _____ the meeting room yesterday?|booked;did book it by;booking;to be booked|"who" là chủ ngữ nên theo sau là động từ.|Không cần "did".|who + V
+6|We are not sure what _____ the delay.|caused;did cause by;causing of;to cause it|what làm chủ ngữ + V.|Thì quá khứ.|what + V
+7|Can you explain why the figures _____ different?|are;do be;being;to be|Mẫu cần nhớ: why + S + V.|Không đảo.|why + S + are
+8|I wonder _____ the package has arrived.|if;that what;which;unless|wonder if = tự hỏi liệu.|whether cũng đúng.|wonder if + S + V
+9|The form asks how long you _____ at your current address.|have lived;do live have;living;lives|Mẫu cần nhớ: how long + S + have V3.|Hiện tại hoàn thành.|how long S have V3
+10|Please confirm which date _____ best for you.|is;it be;does be;being|"which date" làm chủ ngữ + is.|Không đảo thêm.|which date is
+11|Nobody could say _____ the manager would return.|when;what time at;which when;whose|Mẫu cần nhớ: when + S + V.|"whose" phải đi với danh từ.|say when + S + V
+12|Could you check whether the order _____ shipped?|has been;have been;being;to been|the order số ít: has been V3.|Bị động hiện tại hoàn thành.|whether S has been V3
+13|I would like to know how _____ for the program.|to apply;apply to;applying to be;applies|Mẫu cần nhớ: how + to V.|Rút gọn mệnh đề hỏi.|how to V
+14|The guide showed us where _____ our bags.|to leave;leaving;leave to;left to be|Mẫu cần nhớ: where + to V.|Nghĩa "để ở đâu".|where to V
+15|We have not decided _____ to hire a new designer.|whether;if or;that;what|whether + to V; "if" không đi với "to V".|Chỉ whether + to V.|whether to V
+16|The question is _____ we can afford it.|whether;unless;despite;during|Sau "is" dùng whether để mở mệnh đề danh ngữ.|if ít dùng sau be.|The question is whether
+17|Ask the receptionist what time the tour _____.|begins;does begin it;begin does;beginning|S + V trong câu hỏi gián tiếp.|the tour số ít.|what time + S + V
+18|I cannot remember where _____ my keys.|I put;did I put;put did I;I did putting|Mẫu cần nhớ: where + S + V.|put ở quá khứ.|where I put
+19|Do you have any idea how many guests _____ coming?|are;do;is being;does|Mẫu cần nhớ: how many guests + are + V-ing.|guests số nhiều.|how many N are V-ing
+20|The memo explains what employees _____ do in an emergency.|should;should to;are should;shoulding|Mẫu cần nhớ: what + S + should + V.|modal không đi với "to".|what S should V
+21|P6:We are planning the year-end party. Please tell us whether you _____ bring a guest.|will;will to;are will;willing|Mẫu cần nhớ: whether + S + will V.|Không thêm "to".|whether you will V
+22|P6:Thank you for contacting us. Could you let us know when the problem first _____?|appeared;did appear it;appearing;to appear|Câu hỏi gián tiếp: S + V quá khứ.|Không đảo.|when S + V2
+23|P6:Our survey is short. It asks how often you _____ our online store.|visit;do visit you;visiting;to visit|Mẫu cần nhớ: how often + S + V.|Thói quen dùng hiện tại đơn.|how often you V
+24|P6:The schedule is not final yet. We will announce _____ the interviews will be held as soon as possible.|where;what;who;which|"where" hỏi địa điểm tổ chức phỏng vấn.|what cần mệnh đề thiếu thành phần.|announce where S will be V3
+25|P6:Before ordering, please check _____ the part fits your model.|whether;what;whose;during|check whether = kiểm tra liệu.|if cũng đúng.|check whether
+26|P6:New staff often ask how _____ a meeting room. Simply use the online calendar.|to reserve;reserve to;reserving of;reserved|Mẫu cần nhớ: how to V.|Rút gọn.|how to V
+27|P6:If you are not sure which size _____ need, our staff can help you.|you;do you;your;yourself|Mẫu cần nhớ: which size + S + V.|Không đảo.|which size you need
+28|P6:We received your complaint. We are now investigating why your order _____ twice.|was charged;did charge;charging;charge was|why + S + bị động.|Đơn hàng bị tính tiền.|why S was V3
+29|P6:The attached guide describes what _____ before your first day.|to prepare;prepare to;preparing to be;prepares|Mẫu cần nhớ: what to V.|Cần chuẩn bị gì.|what to V
+30|P6:Please indicate on the form whether you would prefer a morning _____ an afternoon session.|or;nor;but also;than|Mẫu cần nhớ: whether A or B.|Cặp whether ... or.|whether A or B
+@topic|reduced-clause|Mệnh đề trạng ngữ rút gọn|Khi hai vế cùng chủ ngữ: V-ing cho chủ động, V3 cho bị động.
+1|_____ the report, please check the figures.|Before submitting;Before submit;Before submitted;Before to submit|before + V-ing (chủ động).|Chủ ngữ ngầm là "bạn".|Before V-ing
+2|When _____ the machine, wear safety glasses.|operating;operate;operated;to operating|Mẫu cần nhớ: when + V-ing.|Cùng chủ ngữ, chủ động.|When V-ing
+3|If _____ in a cool place, the product lasts a year.|stored;storing;store;to store|Sản phẩm được cất giữ nên dùng V3.|Bị động rút gọn.|If V3
+4|While _____ for the bus, she answered e-mails.|waiting;waited;wait;to waiting|Mẫu cần nhớ: while + V-ing.|Chủ động.|While V-ing
+5|Unless otherwise _____, all prices include tax.|stated;stating;state;to state|unless otherwise stated = trừ khi ghi khác.|Cụm cố định.|Unless otherwise V3
+6|After _____ the contract, Mr. Ng returned it by mail.|signing;signed;sign;to sign|Mẫu cần nhớ: after + V-ing.|Chủ động.|After V-ing
+7|As _____ in the manual, restart the device first.|described;describing;describe;description|as described = như đã mô tả.|Bị động rút gọn.|As V3
+8|_____ with last year, sales have doubled.|Compared;Comparing to be;Compare;Comparison|Compared with = so với.|Cụm cố định.|Compared with
+9|When _____, the file will be saved automatically.|closed;closing it;close;to close|Tập tin được đóng nên dùng V3.|Chủ ngữ chung "the file".|When V3
+10|Having _____ the training, staff may use the equipment.|completed;complete;completing;to complete|Having + V3: việc xong trước.|Chủ động hoàn thành.|Having V3
+11|Once _____, the order cannot be changed.|confirmed;confirming;confirm;confirmation|Đơn hàng được xác nhận.|Once + V3.|Once V3
+12|_____ unable to attend, Ms. Ruiz sent a colleague.|Being;Be;Been;To being|Being + adj chỉ nguyên nhân.|Rút gọn "Because she was".|Being + adj
+13|Although _____ small, the team is very productive.|relatively;relate;relating to be;relation|Mẫu cần nhớ: Although (it is) relatively small.|Trạng từ bổ nghĩa cho "small".|Although + adv + adj
+14|Please read all instructions before _____ the appliance.|using;used;use;to use|before + V-ing + tân ngữ.|Giới từ + V-ing.|before V-ing
+15|_____ in 1990, the company now employs 500 people.|Founded;Founding;Found;To founding|Công ty được thành lập: V3.|Bị động.|V3 ..., S V
+16|_____ the high cost, the board rejected the plan.|Considering;Considered to be;Consider;Consideration|Considering = xét đến.|Dùng như giới từ.|Considering + N
+17|If _____, please keep the original box.|possible;possibility;possibly be;possibles|If possible = nếu được.|Rút gọn "If it is possible".|If + adj
+18|The items, once _____, will be delivered within two days.|paid for;paying for;pay for;to pay|Hàng được thanh toán: V3 + giới từ.|Giữ "for".|once V3
+19|_____ no experience, he still did very well.|Despite having;Despite have;Although having had been;In spite|Mẫu cần nhớ: Despite + V-ing.|"In spite" thiếu "of".|Despite V-ing
+20|Since _____ the new system, we have saved time.|installing;installed by;install;to install|since + V-ing (chủ động).|Chủ ngữ "we" cài hệ thống.|Since V-ing
+21|P6:Thank you for your purchase. Before _____ the shelf, please check that all parts are included.|assembling;assembled;assemble;to assemble|Mẫu cần nhớ: before + V-ing.|Chủ động.|before V-ing
+22|P6:Your voucher is attached. Unless otherwise _____, it is valid at all branches.|noted;noting;note;to note|Mẫu cần nhớ: unless otherwise noted.|Cụm cố định.|unless otherwise V3
+23|P6:We inspected the elevator yesterday. While _____ the work, our technician found a worn cable.|doing;done;do;to do|Mẫu cần nhớ: while + V-ing.|Kỹ thuật viên đang làm.|while V-ing
+24|P6:The medicine should be kept at home safely. When _____ properly, it remains effective for two years.|stored;storing;store;to store|Thuốc được bảo quản.|Bị động rút gọn.|When V3
+25|P6:Our annual report is now available. As _____ in it, revenue grew by eight percent.|shown;showing;show;to show|As shown = như được trình bày.|Bị động.|As V3
+26|P6:Ms. Dar has managed the team for five years. Before _____ us, she worked at a bank.|joining;joined;join;to join|Mẫu cần nhớ: before + V-ing.|Chủ động.|before V-ing
+27|P6:We are pleased with the response. _____ the number of applications, we will extend the review period.|Given;Giving to;Give;Gave|Given = xét thấy.|Dùng như giới từ.|Given + N
+28|P6:The tickets are nonrefundable. Once _____, they cannot be exchanged.|issued;issuing;issue;to issue|Vé được phát hành.|Once + V3.|Once V3
+29|P6:If _____ with our service, please tell your friends.|satisfied;satisfying;satisfy;satisfaction|Khách cảm thấy hài lòng: satisfied.|Rút gọn "If you are".|If + V3
+30|P6:After _____ your application, we would like to invite you to an interview.|reviewing;reviewed;review;to review|Mẫu cần nhớ: after + V-ing.|Chủ động.|After V-ing
+@topic|collocation|Kết hợp từ: make, do, take, give|Học cả cụm; động từ đi với danh từ theo thói quen, không dịch từng chữ.
+1|We need to _____ a decision by Friday.|make;do;give;bring|make a decision = đưa ra quyết định.|Không nói "do a decision".|make a decision
+2|Please _____ me a call when you arrive.|give;make to;do;take|give someone a call = gọi cho ai.|"make me a call" không tự nhiên.|give sb a call
+3|The team will _____ research on customer habits.|do;make;give;take to|do research = nghiên cứu.|Không nói "make research".|do research
+4|You may _____ a break after two hours.|take;do;make to;give|take a break = nghỉ giải lao.|have a break cũng đúng.|take a break
+5|The company hopes to _____ a profit this year.|make;do;take to;give|make a profit = có lãi.|Không nói "do a profit".|make a profit
+6|Could you _____ me a favor?|do;make;take;give to|do sb a favor = giúp ai.|Không nói "make a favor".|do sb a favor
+7|Please _____ note of the new opening hours.|take;make to;do;give|take note of = lưu ý.|make a note of cần "a".|take note of
+8|The manager will _____ a speech at the dinner.|give;do;take;say|give a speech = phát biểu.|make a speech cũng đúng.|give a speech
+9|We will _____ every effort to meet your needs.|make;do;give to;take|make an effort = nỗ lực.|Không nói "do effort".|make every effort
+10|All visitors must _____ part in the safety briefing.|take;make;do;give|Mẫu cần nhớ: take part in = tham gia.|participate in.|take part in
+11|Our firm has _____ business with them for ten years.|done;made;taken;given|do business with = làm ăn với.|Không nói "make business".|do business with
+12|Please _____ an appointment before visiting.|make;do;give;take to|make an appointment = đặt hẹn.|Không nói "do an appointment".|make an appointment
+13|The new law will _____ effect in July.|take;make;do;give|take effect = có hiệu lực.|come into effect.|take effect
+14|Technicians will _____ a test of the alarm system.|carry out;make up;take up;give in|carry out a test = tiến hành kiểm tra.|do a test cũng đúng.|carry out a test
+15|The report _____ reference to last year's figures.|makes;does;takes;gives to|make reference to = đề cập đến.|refer to.|make reference to
+16|We should _____ advantage of the low prices.|take;make;do;give|take advantage of = tận dụng.|Cụm cố định.|take advantage of
+17|The staff _____ a good impression on the client.|made;did;took;gave to|make an impression on = gây ấn tượng.|Cụm cố định.|make an impression on
+18|Please _____ attention to the following rules.|pay;make;do;take|pay attention to = chú ý.|Cụm cố định.|pay attention to
+19|The company will _____ responsibility for the damage.|take;make;do;pay to|take responsibility for = chịu trách nhiệm.|accept cũng đúng.|take responsibility for
+20|The change will not _____ any difference to your bill.|make;do;take;give|make a difference = tạo khác biệt.|Không nói "do a difference".|make a difference
+21|P6:We have reviewed your request. Before we _____ a final decision, we need one more document.|make;do;give;bring to|Mẫu cần nhớ: make a decision.|Không dùng "do".|make a decision
+22|P6:The office will be cleaned this weekend. Please _____ care of your personal items before you leave.|take;make;do;give|take care of = trông giữ, lo liệu.|Cụm cố định.|take care of
+23|P6:Your opinion matters to us. Please _____ a few minutes to complete our survey.|take;make;do;pay|take a few minutes = dành vài phút.|spend cần "completing".|take + time + to V
+24|P6:The workshop went very well. Our guest speaker _____ an excellent presentation.|gave;did to;took;said|give a presentation = thuyết trình.|make a presentation cũng đúng.|give a presentation
+25|P6:Construction will start Monday. Workers will _____ their best to keep noise low.|do;make;take;give|do one's best = cố hết sức.|Không nói "make one's best".|do one's best
+26|P6:We are sorry for the error. We will _____ sure that it does not happen again.|make;do;take;give|make sure = bảo đảm.|Cụm cố định.|make sure that
+27|P6:The museum is popular on weekends. We suggest that you _____ a reservation in advance.|make;do;give;take to|make a reservation = đặt chỗ.|Cụm cố định.|make a reservation
+28|P6:Our new branch opens soon. The celebration will _____ place on June 3.|take;make;do;hold|take place = diễn ra.|"be held" là bị động.|take place
+29|P6:Thank you for reporting the leak. A plumber will _____ a look at it this afternoon.|take;make;do;give to|Mẫu cần nhớ: take a look at = xem qua.|have a look.|take a look at
+30|P6:You have done great work this year. Keep up the effort, and you will _____ progress even faster.|make;do;take;give|make progress = tiến bộ.|Không nói "do progress".|make progress
+@topic|reported-speech|Câu tường thuật|Động từ tường thuật ở quá khứ thì lùi thì; chọn say, tell, ask, suggest theo cấu trúc theo sau.
+1|Mr. Ito said that he _____ busy that week.|was;is being to;be;been|Tường thuật quá khứ: lùi thì "am" thành "was".|Cần động từ chia.|said that S was
+2|She _____ me that the meeting was canceled.|told;said;spoke;talked|tell + người + that.|say không đi thẳng với người.|tell sb that
+3|The manager _____ that sales had improved.|said;told to;spoke us;talked about that|say that + mệnh đề.|told cần tân ngữ chỉ người.|say that
+4|He asked us _____ the doors closed.|to keep;keep;kept to;keeping|Mẫu cần nhớ: ask sb to V.|Yêu cầu.|ask sb to V
+5|The sign told visitors _____ the exhibits.|not to touch;to not touching;don't touch;not touch|Mẫu cần nhớ: tell sb not to V.|Phủ định đặt "not" trước "to".|tell sb not to V
+6|Ms. Vo suggested _____ the launch until May.|delaying;to delay;delay to;delayed|Mẫu cần nhớ: suggest + V-ing.|suggest không đi với "to V".|suggest V-ing
+7|The consultant recommended that the firm _____ its prices.|lower;lowers to;lowering;to lower|recommend that S + V nguyên mẫu.|Giả định cách.|recommend that S V
+8|They announced that the store _____ close the following week.|would;will to;is;would to|will lùi thành would.|Không thêm "to".|announced that S would V
+9|She said she _____ the file the day before.|had sent;sends;will send;has been send|"the day before" cần quá khứ hoàn thành.|Lùi từ quá khứ đơn.|said S had V3
+10|The clerk asked whether I _____ a receipt.|needed;need to be;needing;to need|Câu hỏi tường thuật lùi thì.|whether + S + V.|asked whether S V2
+11|He promised _____ the money by Friday.|to return;returning;that return;return|Mẫu cần nhớ: promise to V.|Lời hứa.|promise to V
+12|The guard warned us _____ park there.|not to;to not to;don't;not|Mẫu cần nhớ: warn sb not to V.|Cảnh báo.|warn sb not to V
+13|Our director _____ to the staff that changes were coming.|explained;told;informed;asked|Mẫu cần nhớ: explain to sb that.|told và informed không cần "to".|explain to sb that
+14|The e-mail reminded employees _____ their time sheets.|to submit;submitting of;submit;that submit|Mẫu cần nhớ: remind sb to V.|Nhắc nhở.|remind sb to V
+15|She denied _____ the document.|deleting;to delete;delete;to deleting|Mẫu cần nhớ: deny + V-ing.|Không dùng "to V".|deny V-ing
+16|The client agreed _____ the new terms.|to accept;accepting to;accept;that accepting|Mẫu cần nhớ: agree to V.|Đồng ý làm gì.|agree to V
+17|He apologized for _____ late.|being;be;been;to be|Mẫu cần nhớ: apologize for V-ing.|Sau giới từ dùng V-ing.|apologize for V-ing
+18|The agent informed us _____ the flight was delayed.|that;what;to;of that|inform sb that + mệnh đề.|"of" đi với danh từ.|inform sb that
+19|The trainer advised us _____ regular breaks.|to take;taking to;take;that taking|Mẫu cần nhớ: advise sb to V.|Lời khuyên.|advise sb to V
+20|Mr. Qi insisted on _____ for lunch.|paying;pay;to pay;paid|Mẫu cần nhớ: insist on V-ing.|Khăng khăng.|insist on V-ing
+21|P6:I spoke with the landlord this morning. She said that a repairman _____ come the next day.|would;will to;is;would be to|Mẫu cần nhớ: said + would.|Lùi thì.|said S would V
+22|P6:Our supplier called yesterday. He told us that the shipment _____ already left the port.|had;has been;have;was|already + trước thời điểm gọi: had V3.|Quá khứ hoàn thành.|told us S had V3
+23|P6:At the meeting, the director asked each team _____ a short plan by Monday.|to prepare;preparing;prepare;that prepare|Mẫu cần nhớ: ask sb to V.|Yêu cầu.|ask sb to V
+24|P6:Several customers have commented on the long lines. One suggested _____ a second counter.|opening;to open;open;opened to|Mẫu cần nhớ: suggest V-ing.|Không dùng "to V".|suggest V-ing
+25|P6:The airline sent a notice. It _____ passengers that the gate had changed.|informed;said;explained;announced|inform + người + that.|said, explained, announced không đi thẳng với người.|inform sb that
+26|P6:I asked the hotel about parking. The receptionist replied that it _____ free for guests.|was;be;being;to be|Tường thuật: lùi thành was.|Cần động từ chia.|replied that S was
+27|P6:Our manager was clear. She reminded us _____ share customer details with anyone.|not to;to not to;don't;never to not|Mẫu cần nhớ: remind sb not to V.|Phủ định.|remind sb not to V
+28|P6:The inspector visited last week. He recommended that the exit signs _____ replaced.|be;to be;being;are to|Mẫu cần nhớ: recommend that S + be V3.|Giả định cách.|recommend that S be V3
+29|P6:Ms. Faro wrote to confirm. She said that she _____ forward to the visit.|was looking;looks to be;look;looking|said + quá khứ tiếp diễn.|look forward to.|said S was V-ing
+30|P6:We contacted the vendor about the error, and they offered _____ the full amount.|to refund;refunding to;refund;that refund|Mẫu cần nhớ: offer to V.|Đề nghị làm gì.|offer to V

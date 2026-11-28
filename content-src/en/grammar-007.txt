@@ -1,0 +1,124 @@
+@topic|degree|too, enough, so, such|Xác định từ đứng sau là tính từ hay cụm danh từ, rồi xem vế sau là "to V" hay "that".
+1|The box is _____ heavy for one person to lift.|too;enough;so;such|too + adj + to V = quá ... không thể.|so đi với "that".|too + adj + for sb to V
+2|The room is large _____ to hold fifty people.|enough;too;so;very|Mẫu cần nhớ: adj + enough + to V.|enough đứng sau tính từ.|adj + enough to V
+3|It was _____ a successful event that we plan to repeat it.|such;so;too;very|Mẫu cần nhớ: such + a + adj + N + that.|so không đứng trước "a + adj + N".|such a + adj + N + that
+4|The demand was _____ high that the item sold out in a day.|so;such;too;enough|Mẫu cần nhớ: so + adj + that.|such cần danh từ.|so + adj + that
+5|We do not have _____ chairs for all the guests.|enough;too;so;such|enough + danh từ.|enough đứng trước danh từ.|enough + N
+6|The instructions were _____ complicated for new users to follow.|too;enough;such;so that|Mẫu cần nhớ: too + adj + for sb + to V.|Vế sau là "to V" nên dùng too.|too + adj + to V
+7|Ms. Lee spoke _____ quickly that we could not take notes.|so;such;too;enough|so + trạng từ + that.|such không đi với trạng từ.|so + adv + that
+8|They are _____ reliable suppliers that we rarely check their work.|such;so;too;enough|such + adj + danh từ số nhiều + that.|Có danh từ "suppliers".|such + adj + N(nhiều)
+9|The deadline is _____ soon to hire new staff.|too;so;such;enough|too + adj + to V: quá gấp để làm.|so cần "that".|too soon to V
+10|Is the report detailed _____ to send to the client?|enough;too;so;such|Mẫu cần nhớ: adj + enough.|Không đặt enough trước tính từ.|adj + enough
+11|There was _____ much traffic that we arrived late.|so;such;too;enough|so much + N không đếm được + that.|such much là sai.|so much + N + that
+12|It is _____ useful information that I printed it out.|such;so;too;enough|such + adj + N không đếm được.|information không đếm được, không có "a".|such + adj + N
+13|This laptop is light _____ to carry everywhere.|enough;so;too;such|Mẫu cần nhớ: adj + enough + to V.|so ... as to là dạng khác.|light enough to V
+14|He arrived _____ late to attend the opening speech.|too;enough;such;so that|Mẫu cần nhớ: too + adv + to V.|Nghĩa phủ định: không dự được.|too late to V
+15|So _____ people registered that we moved to a larger hall.|many;much;such;enough|"people" đếm được nên dùng "so many".|so much đi với danh từ không đếm được.|so many + N + that
+16|The coffee is still _____ hot to drink.|too;enough;such;so as|too hot to drink = nóng quá chưa uống được.|too mang nghĩa quá mức.|too + adj + to V
+17|The software is simple enough _____ anyone to use.|for;to;that;of|Mẫu cần nhớ: enough + for sb + to V.|Chủ thể của "to V" đi sau "for".|enough for sb to V
+18|The view was _____ that many guests took photographs.|so beautiful;such beautiful;too beautiful;beautiful enough|Mẫu cần nhớ: so + adj + that.|such cần danh từ.|so + adj + that
+19|We have _____ little time that the meeting must be short.|so;very;too;enough|so little + N không đếm được + that.|so little = quá ít.|so little + N + that
+20|Her proposal was impressive. _____ was its quality that the board approved it at once.|Such;So;Too;Enough|Đảo ngữ: Such was + N + that.|So phải đi với tính từ.|Such was + N + that
+21|P6:Thank you for your suggestion about the parking area. Unfortunately, the space is _____ small to add more places.|too;enough;such;so that|too small to V = quá nhỏ không thể.|so cần "that".|too + adj + to V
+22|P6:Our spring workshop was fully booked within two days. It was _____ a popular course that we will offer it again in June.|such;so;too;very|Mẫu cần nhớ: such a + adj + N + that.|so không đứng trước "a".|such a + adj + N
+23|P6:Please do not leave personal items in the hall. It is not wide _____ for carts to pass if bags are there.|enough;too;so;such|Mẫu cần nhớ: adj + enough + for + to V.|enough đứng sau tính từ.|adj + enough
+24|P6:The new heating system works well. In fact, the office became _____ warm that several staff asked us to lower the setting.|so;such;too;enough|Mẫu cần nhớ: so + adj + that.|too không đi với "that".|so + adj + that
+25|P6:We apologize for the delay. We received _____ many orders last week that our team could not process them on time.|so;such;too;very|Mẫu cần nhớ: so many + N + that.|too many không nối với "that".|so many + N + that
+26|P6:Before you travel, check your passport. It must be valid long _____ to cover your whole stay.|enough;so;such;too|long enough to V = đủ lâu để.|Cụm "long enough".|adv + enough to V
+27|P6:The printer on this floor is too old _____ repaired economically, so we will replace it.|to be;for being;that is;being|Mẫu cần nhớ: too + adj + to be V3.|Bị động sau "too ... to".|too + adj + to be V3
+28|P6:Seats for the dinner are limited. If you wait, there may not be _____ left for your whole group.|enough;too;so;such|"enough left" = còn đủ.|enough đóng vai trò đại từ.|enough + left
+29|P6:Our guide spoke clearly. The explanation was easy _____ for even first-time visitors to understand.|enough;too;so;such|easy enough = đủ dễ.|Đặt sau tính từ.|adj + enough
+30|P6:The response to our survey was _____ strong that we have extended it for another week.|so;such;enough;too|Mẫu cần nhớ: so + adj + that.|such cần danh từ.|so + adj + that
+@topic|time-clause|Thì trong mệnh đề thời gian và điều kiện|Sau when, before, after, until, as soon as, nói về tương lai nhưng dùng thì hiện tại.
+1|We will call you when the order _____.|arrives;will arrive;arrived;arriving|Mệnh đề "when" chỉ tương lai dùng hiện tại đơn.|Không dùng will sau when ở đây.|will V when S + V(s)
+2|Please wait here until the manager _____.|returns;will return;returning;to return|until + hiện tại đơn.|Không dùng will sau until.|until + S + V(s)
+3|As soon as we _____ the results, we will post them.|receive;will receive;received yet;receiving|as soon as + hiện tại đơn khi nói về tương lai.|Vế chính dùng will.|As soon as + present
+4|Before you _____ the office, please turn off the lights.|leave;will leave;left;leaving to|before + hiện tại đơn.|Vế chính là mệnh lệnh.|Before you + V
+5|After the renovation _____ complete, the café will reopen.|is;will be;being;be|after + hiện tại đơn.|Không dùng will trong mệnh đề thời gian.|After S + is
+6|By the time you arrive, we _____ the meeting room.|will have prepared;prepare;prepared;have been preparing since|By the time + hiện tại, vế chính tương lai hoàn thành.|Việc xong trước mốc tương lai.|will have V3
+7|By the time the auditor arrived, the staff _____ all the records.|had organized;organize;will organize;have organizing|Việc xong trước mốc quá khứ dùng quá khứ hoàn thành.|By the time + past.|had V3
+8|While Ms. Kim _____ on the phone, a visitor arrived.|was talking;talks;will talk;has talk|Hành động đang diễn ra trong quá khứ.|while + quá khứ tiếp diễn.|While S + was V-ing
+9|Since the new manager _____, sales have improved.|joined;joins;will join;has joining|since + quá khứ đơn, vế chính hiện tại hoàn thành.|Mốc bắt đầu.|have V3 since S + V2
+10|We cannot ship the goods until we _____ payment.|have received;will receive;receiving;to receive|until + hiện tại hoàn thành nhấn mạnh đã xong.|Không dùng will.|until S + have V3
+11|Once you _____ the form, click the "Send" button.|have completed;will complete;completing;to complete|Once + hiện tại hoàn thành = một khi đã xong.|once đi như "after".|Once S + have V3
+12|If the weather _____ fine tomorrow, the event will be held outside.|is;will be;was being;be|Điều kiện loại 1: if + hiện tại.|Không dùng will sau if.|If + present, will V
+13|Employees may leave early as long as their work _____ finished.|is;will be;being;be to|as long as + hiện tại.|Nghĩa "miễn là".|as long as S + is
+14|The next time you _____ our store, show this coupon.|visit;will visit;visited;visiting|The next time + hiện tại đơn.|Hoạt động như liên từ thời gian.|The next time S + V
+15|When Mr. Cho retires next year, he _____ here for thirty years.|will have worked;works;worked;has been work|Tính đến mốc tương lai dùng tương lai hoàn thành.|for + khoảng thời gian.|will have V3 for
+16|I will e-mail you the file before I _____ home today.|go;will go;went;gone|before + hiện tại đơn.|Tương lai trong mệnh đề thời gian.|before I + V
+17|The alarm sounded just as we _____ the building.|were leaving;leave;will leave;have left from|"just as" + quá khứ tiếp diễn: đúng lúc đang.|Hai sự việc quá khứ.|just as S + were V-ing
+18|Unless the supplier _____ the price, we will look elsewhere.|lowers;will lower;lowered to;lowering|unless + hiện tại đơn.|unless = if not.|Unless S + V(s)
+19|Every time the system _____, a report is sent to IT.|fails;will fail;failing;fail to be|Sự thật lặp lại dùng hiện tại đơn.|Every time + S số ít + V-s.|Every time S + V(s)
+20|We will not start the presentation until everyone _____ seated.|is;will be;are;being|everyone là số ít, mệnh đề until dùng hiện tại.|everyone + is.|until everyone is
+21|P6:Your new card has been mailed. When it _____, please activate it by calling the number on the back.|arrives;will arrive;arrived;arriving|when + hiện tại đơn cho tương lai.|Không dùng will.|When S + V(s)
+22|P6:The library system will be offline on Sunday. It will remain unavailable until the update _____ complete.|is;will be;was;being|until + hiện tại đơn.|Vế chính đã có will.|until S + is
+23|P6:We are processing your application. As soon as a decision _____ made, we will contact you.|has been;will be;is being to;was been|as soon as + hiện tại hoàn thành bị động.|Không dùng will.|As soon as S + has been V3
+24|P6:Thank you for staying with us. Before you _____ out, please return your room key to the desk.|check;will check;checked;checking to|before + hiện tại đơn.|check out = trả phòng.|Before you + V
+25|P6:Construction on the second floor began in May. By the end of August, the workers _____ all the new offices.|will have finished;finished;have finished since;finish already|"By the end of August" (tương lai so với tháng 5) dùng tương lai hoàn thành.|By + mốc tương lai.|will have V3
+26|P6:Mr. Ode started with us as an intern. Since he _____ a full-time employee, he has led several projects.|became;becomes;will become;becoming|since + quá khứ đơn.|Vế chính hiện tại hoàn thành.|Since S + V2
+27|P6:If you _____ any problems with the new software, please call the help desk.|have;will have;had been;having|Điều kiện loại 1 dùng hiện tại đơn.|Vế chính là mệnh lệnh.|If you + V
+28|P6:Please keep your ticket with you. Staff may ask to see it while you _____ in the exhibition.|are;will be;were been;being|while + hiện tại.|Không dùng will.|while you are
+29|P6:Our office moved last week. When the movers came, we _____ everything into boxes the night before.|had already packed;already pack;will already pack;have already packing|Việc đóng gói xong trước khi người chuyển đến.|Quá khứ hoàn thành.|had V3
+30|P6:The sale ends Friday. After that date, prices _____ to normal.|will return;returned;had returned;returning|"After that date" chỉ tương lai ở mệnh đề chính.|Mệnh đề chính dùng will.|will V
+@topic|purpose|Mệnh đề và cụm chỉ mục đích|Sau "to / in order to" là động từ nguyên mẫu; sau "so that" là mệnh đề có can, could, will.
+1|We arrived early _____ get good seats.|to;for;so that;in order that|to + V chỉ mục đích.|so that cần mệnh đề.|to + V
+2|Please speak louder _____ everyone can hear you.|so that;in order to;so as to;for|Mẫu cần nhớ: so that + S + can.|in order to cần động từ.|so that + S + can
+3|The firm hired more staff in order _____ demand.|to meet;meeting;meet;for meet|Mẫu cần nhớ: in order to + V.|Không dùng V-ing.|in order to V
+4|This room is used _____ storing old files.|for;to;so;that|for + V-ing chỉ công dụng.|to đi với V nguyên mẫu.|be used for V-ing
+5|She saved the file twice so as _____ lose it.|not to;to not be;not;for not|Phủ định: so as not to V.|"not" đứng trước "to".|so as not to V
+6|He wrote down the number so that he _____ forget it.|would not;not to;for not;without|so that + S + would not + V (quá khứ).|Vế chính ở quá khứ.|so that S + would
+7|We use a tracking system in order that customers _____ check their parcels.|can;to;for;being|Mẫu cần nhớ: in order that + S + can.|Trang trọng hơn so that.|in order that S + can
+8|The company offers discounts _____ attract new clients.|to;so that;for to;in order that|Mẫu cần nhớ: to + V.|Không nói "for to".|to + V
+9|Take an umbrella _____ case it rains.|in;on;for;at|in case = phòng khi.|in case + mệnh đề.|in case + S + V
+10|The gate stays locked to prevent visitors _____ entering at night.|from;of;to;against to|Mẫu cần nhớ: prevent sb from V-ing.|Cụm cố định.|prevent from V-ing
+11|Please arrive early _____ avoid waiting in line.|to;for;so that;so|Mẫu cần nhớ: to avoid + V-ing.|so that cần mệnh đề.|to V
+12|The manual was rewritten so that new users _____ understand it easily.|could;to;would to;being|Mẫu cần nhớ: so that + S + could.|Vế chính quá khứ.|so that S + could
+13|Funds were set aside _____ the repair of the roof.|for;to;so as;in order|for + danh từ chỉ mục đích.|to cần động từ.|for + N
+14|He stood up _____ order to get a better view.|in;on;for;at|in order to = để.|Cụm cố định.|in order to V
+15|We label each box _____ that staff can find items quickly.|so;in;as;for|so that = để.|in order that cũng đúng nhưng cần "order".|so that
+16|The device has a lock to keep children from _____ it.|opening;open;to open;opened|Mẫu cần nhớ: keep sb from V-ing.|Sau giới từ dùng V-ing.|keep from V-ing
+17|Ms. Han studies at night with a view to _____ a certificate.|earning;earn;earned;be earned|Mẫu cần nhớ: with a view to + V-ing.|"to" ở đây là giới từ.|with a view to V-ing
+18|For the _____ of safety, helmets must be worn.|sake;aim of;goal;target|for the sake of = vì.|Cụm cố định.|for the sake of
+19|The purpose of this meeting is _____ the new budget.|to discuss;discuss;discussed;discussing about|Mẫu cần nhớ: The purpose is + to V.|discuss không đi với about.|purpose is to V
+20|Save your work often _____ you do not lose data.|so that;in order to;so as to;because of|so that + mệnh đề.|"in order to" cần động từ.|so that S + V
+21|P6:We are updating our records. Please reply to this message _____ confirm your current address.|to;for;so that;in order that|to + V chỉ mục đích.|so that cần mệnh đề.|to + V
+22|P6:The side entrance will be closed this week _____ that painters can work safely.|so;in;as;for|so that + mệnh đề.|Cụm "so that".|so that
+23|P6:Our staff will wear badges at the fair _____ order to be easily recognized.|in;on;for;by|in order to = để.|Cụm cố định.|in order to
+24|P6:Please store chemicals on the lower shelf to prevent them _____ falling.|from;of;off to;against to|Mẫu cần nhớ: prevent ... from V-ing.|Cụm cố định.|prevent sth from V-ing
+25|P6:We have added a second help line so that callers _____ wait so long.|will not have to;not have to;to not have;without having|Mẫu cần nhớ: so that + S + will not have to.|Cần động từ chia.|so that S + will
+26|P6:The conference room has been reserved _____ the quarterly review. Please be on time.|for;to;so;in order|for + danh từ.|to cần động từ.|reserved for + N
+27|P6:Bring a photo ID with you in _____ the guard asks for it.|case;order;spite;favor|in case = phòng khi.|in order cần "to" hoặc "that".|in case
+28|P6:To _____ energy, please switch off monitors at the end of the day.|save;saving;saved;saves|To + V nguyên mẫu mở đầu câu.|Chỉ mục đích.|To V, ...
+29|P6:We recorded the training session so that absent staff _____ watch it later.|can;to;for;are able|Mẫu cần nhớ: so that + S + can.|"are able" thiếu "to".|so that S + can
+30|P6:Orders must be placed by noon in order _____ shipped the same day.|to be;being;that be;for be|Mẫu cần nhớ: in order to be V3.|Bị động sau "in order to".|in order to be V3
+@topic|inversion|Đảo ngữ|Trạng từ phủ định hoặc "only" đứng đầu câu thì trợ động từ đứng trước chủ ngữ.
+1|Never _____ such a well-organized event.|have I seen;I have seen;I saw;seeing I|Never đứng đầu câu cần đảo trợ động từ.|have + S + V3.|Never have S V3
+2|Rarely _____ our deliveries arrive late.|do;are;have been;is|Rarely + do + S + V nguyên mẫu.|Chủ ngữ số nhiều.|Rarely do S V
+3|Not only _____ the report on time, but he also added charts.|did he finish;he finished;he did finished;finishing he|Not only + trợ động từ + S + V.|Vế sau có "but also".|Not only did S V
+4|Only after the meeting _____ the news.|did we hear;we heard;we did heard;heard we did|Only after ... + đảo ở mệnh đề chính.|did + S + V.|Only after X did S V
+5|Under no circumstances _____ share your password.|should you;you should;you must to;should to|Mẫu cần nhớ: Under no circumstances + modal + S.|Nghĩa "tuyệt đối không".|Under no circumstances should S V
+6|_____ you need any help, please call us.|Should;If should;Would;Do|Mẫu cần nhớ: Should + S + V = If + S + V.|Dạng lịch sự trong thư.|Should you V
+7|_____ I known about the delay, I would have waited.|Had;If;Have;Should|Mẫu cần nhớ: Had + S + V3 = If + S + had V3.|Điều kiện loại 3.|Had S V3
+8|Seldom _____ the manager miss a meeting.|does;is;has been;do|Seldom + does + S số ít + V.|Chủ ngữ số ít.|Seldom does S V
+9|No sooner had we sat down _____ the fire alarm rang.|than;when;then;that|Mẫu cần nhớ: No sooner ... than.|Hardly đi với "when".|No sooner had S V3 than
+10|Hardly had the store opened _____ customers rushed in.|when;than;then;that|Mẫu cần nhớ: Hardly ... when.|No sooner đi với "than".|Hardly had S V3 when
+11|Not until Friday _____ the contract.|did they sign;they signed;they did sign;signed they did|Not until + mốc + trợ động từ + S + V.|Đảo ở mệnh đề chính.|Not until X did S V
+12|Only by working together _____ meet the deadline.|can we;we can;we are able;can to we|Mẫu cần nhớ: Only by V-ing + modal + S + V.|Đảo modal.|Only by V-ing can S V
+13|So great _____ the demand that we hired extra staff.|was;did;has;were|Mẫu cần nhớ: So + adj + be + S + that.|Chủ ngữ "the demand" số ít.|So adj was S that
+14|_____ it not for your support, we could not continue.|Were;Was it;If;Had been|Were it not for = nếu không nhờ.|Dạng trang trọng.|Were it not for
+15|At no time _____ customer data at risk.|was;did;has been being;were|Mẫu cần nhớ: At no time + be + S.|data ở đây đi với động từ số ít.|At no time was S
+16|Little _____ that the offer would be so popular.|did we expect;we expected;we did expected;expecting we|Little + did + S + V = không hề ngờ.|Đảo trợ động từ.|Little did S V
+17|Enclosed _____ a copy of your receipt.|is;it is;are being;has|Đảo ngữ với "Enclosed": chủ ngữ "a copy" số ít.|Hay gặp trong thư.|Enclosed is + N
+18|Attached _____ the minutes of last week's meeting.|are;it is;being;is being|Chủ ngữ "the minutes" số nhiều.|minutes = biên bản, số nhiều.|Attached are + N(nhiều)
+19|Neither the manager nor the staff were informed, and neither _____ the client.|was;were;being;been|"neither was the client" = khách hàng cũng không (được báo).|Chủ ngữ số ít.|neither + be + S
+20|We have not received the parts, and nor _____ the invoice.|have we received;we have received;we received;received we have|Sau "nor" đảo trợ động từ.|nor + aux + S + V.|nor have S V3
+21|P6:Thank you for your order. _____ you wish to change it, please contact us within 24 hours.|Should;Unless;Would;Do|Mẫu cần nhớ: Should + S + V = If.|"Unless" cần động từ chia và sai nghĩa.|Should you wish
+22|P6:Our new service has been very successful. Not only _____ costs fallen, but delivery times have also improved.|have;are;did be;has|Not only + have + S (số nhiều) + V3.|costs số nhiều.|Not only have S V3
+23|P6:Please note the safety rules. Under no circumstances _____ visitors enter the laboratory alone.|may;they;are;to|Mẫu cần nhớ: Under no circumstances + modal + S + V.|Nghĩa cấm.|Under no circumstances may S V
+24|P6:We regret the mistake in your bill. _____ we noticed it sooner, we would have corrected it before sending.|Had;If;Have;Should|Mẫu cần nhớ: Had + S + V3 thay cho "If S had V3".|"If we noticed" sai thì.|Had S V3
+25|P6:The seminar filled up quickly. Only a few hours after registration opened _____ every seat taken.|was;did;had been being;were|Only + cụm thời gian + be + S + V3.|every seat số ít.|Only ... was S V3
+26|P6:Thank you for your inquiry. Enclosed _____ our latest catalog and price list.|are;is;being;has|Chủ ngữ "catalog and price list" số nhiều.|Hai danh từ.|Enclosed are
+27|P6:We value our customers. Rarely _____ we increase prices without notice.|do;are;have been;does|Mẫu cần nhớ: Rarely + do + we + V.|Chủ ngữ "we".|Rarely do we V
+28|P6:The new rule is strict. At no time _____ the rear doors be left open.|should;is;does;has|Mẫu cần nhớ: At no time + modal + S + be V3.|should + S + be.|At no time should S V
+29|P6:Ms. Abe joined only last year. Never before _____ a new employee earned this award so quickly.|has;did;is;was|Mẫu cần nhớ: Never before + has + S + V3.|earned là V3.|Never before has S V3
+30|P6:The store will close early on Monday. Not until the following morning _____ normal hours resume.|will;are;have;is|Not until + mốc + will + S + V.|resume là động từ nguyên mẫu.|Not until X will S V

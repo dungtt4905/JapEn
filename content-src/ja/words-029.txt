@@ -1,0 +1,50 @@
+重なる|かさなる|v|TRỌNG|chồng lên; trùng vào|to overlap, to coincide|会議{かいぎ}と出張{しゅっちょう}の日{ひ}が【重{かさ}なった】。|Ngày họp trùng ngày công tác.|不運{ふうん}が【重{かさ}なる】。|Xui xẻo dồn dập.
+ねじ|ねじ|n||ốc vít|screw|【ねじ】をしっかり締{し}める。|Vặn chặt ốc.|いすの【ねじ】が緩{ゆる}んでいる。|Ốc ghế bị lỏng.
+編集|へんしゅう|n|BIÊN TẬP|biên tập|editing|雑誌{ざっし}を【編集{へんしゅう}】する。|Biên tập tạp chí.|動画{どうが}の【編集{へんしゅう}】に時間{じかん}がかかる。|Dựng video tốn thời gian.
+書留|かきとめ|n|THƯ LƯU|thư bảo đảm|registered mail|現金{げんきん}は【書留{かきとめ}】で送{おく}る。|Gửi tiền mặt bằng thư bảo đảm.|【書留{かきとめ}】を受{う}け取{と}るには印鑑{いんかん}が要{い}る。|Nhận thư bảo đảm cần con dấu.
+坊や|ぼうや|n|PHƯỜNG|cậu bé|little boy|【坊{ぼう}や】、お名前{なまえ}は。|Cháu trai, tên gì nào?|【坊{ぼう}や】がすやすや眠{ねむ}っている。|Cậu bé đang ngủ ngon.
+特売|とくばい|n|ĐẶC MẠI|bán giá đặc biệt|special sale|今日{きょう}は卵{たまご}の【特売{とくばい}】日{び}だ。|Hôm nay bán trứng giá rẻ.|【特売{とくばい}】の品{しな}はすぐ売{う}れる。|Hàng khuyến mãi bán nhanh.
+浮ぶ|うかぶ|v|PHÙ|nổi lên; hiện ra (trong đầu)|to float, to come to mind|空{そら}に雲{くも}が【浮{う}かぶ】。|Mây trôi trên trời.|いい案{あん}が【浮{う}かんだ】。|Nảy ra phương án hay.
+せめて|せめて|adv||ít ra thì|at least|【せめて】一日{いちにち}休{やす}みたい。|Muốn nghỉ ít nhất một ngày.|【せめて】声{こえ}だけでも聞{き}きたい。|Dù chỉ nghe giọng cũng được.
+消化|しょうか|n|TIÊU HÓA|tiêu hóa|digestion|おかゆは【消化{しょうか}】がいい。|Cháo dễ tiêu.|習{なら}ったことをまだ【消化{しょうか}】できていない。|Chưa tiêu hóa được điều đã học.
+用途|ようと|n|DỤNG ĐỒ|công dụng, mục đích dùng|use, purpose|この道具{どうぐ}は【用途{ようと}】が広{ひろ}い。|Dụng cụ này nhiều công dụng.|【用途{ようと}】に応{おう}じて選{えら}ぶ。|Chọn tùy mục đích dùng.
+特長|とくちょう|n|ĐẶC TRƯỜNG|điểm mạnh nổi trội|strong point|新製品{しんせいひん}の【特長{とくちょう}】を説明{せつめい}する。|Giải thích ưu điểm sản phẩm mới.|軽{かる}さがこの車{くるま}の【特長{とくちょう}】だ。|Nhẹ là điểm mạnh của xe này.
+角度|かくど|n|GIÁC ĐỘ|góc độ|angle|【角度{かくど}】を測{はか}る。|Đo góc.|違{ちが}う【角度{かくど}】から考{かんが}える。|Suy nghĩ từ góc khác.
+私立|しりつ|n|TƯ LẬP|tư thục, tư lập|private|娘{むすめ}は【私立{しりつ}】の学校{がっこう}に通{かよ}う。|Con gái học trường tư.|【私立{しりつ}】大学{だいがく}は学費{がくひ}が高{たか}い。|Đại học tư học phí cao.
+役目|やくめ|n|DỊCH MỤC|vai trò, phận sự|role, duty|掃除{そうじ}は私{わたし}の【役目{やくめ}】だ。|Dọn dẹp là phần việc của tôi.|古{ふる}い橋{はし}は【役目{やくめ}】を終{お}えた。|Cây cầu cũ đã hết nhiệm vụ.
+神様|かみさま|n|THẦN DẠNG|thần, Chúa|god|【神様{かみさま}】にお祈{いの}りする。|Cầu nguyện thần linh.|彼{かれ}はサッカーの【神様{かみさま}】と呼{よ}ばれた。|Ông được gọi là thánh bóng đá.
+あふれる|あふれる|v||tràn đầy, tràn ra|to overflow|川{かわ}の水{みず}が【あふれた】。|Nước sông tràn bờ.|会場{かいじょう}は熱気{ねっき}に【あふれて】いた。|Hội trường tràn khí thế.
+輸送|ゆそう|n|THÂU TỐNG|vận chuyển|transport|貨物{かもつ}を船{ふね}で【輸送{ゆそう}】する。|Chở hàng bằng tàu.|【輸送{ゆそう}】費{ひ}が値上{ねあ}がりした。|Cước vận chuyển tăng.
+夕日|ゆうひ|n|TỊCH NHẬT|mặt trời chiều|evening sun|【夕日{ゆうひ}】が海{うみ}に沈{しず}む。|Mặt trời chiều lặn xuống biển.|【夕日{ゆうひ}】で空{そら}が赤{あか}く染{そ}まった。|Nắng chiều nhuộm đỏ trời.
+オイル|オイル|n||dầu|oil|車{くるま}の【オイル】を交換{こうかん}する。|Thay dầu xe.|肌{はだ}に【オイル】を塗{ぬ}る。|Bôi dầu dưỡng da.
+よこす|よこす|v||gửi đến, đưa sang (phía mình)|to send over|息子{むすこ}がたまに手紙{てがみ}を【よこす】。|Thỉnh thoảng con trai gửi thư về.|会社{かいしゃ}は担当者{たんとうしゃ}を【よこした】。|Công ty cử người phụ trách đến.
+ガム|ガム|n||kẹo cao su|chewing gum|運転中{うんてんちゅう}に【ガム】をかむ。|Nhai kẹo cao su khi lái xe.|【ガム】は紙{かみ}に包{つつ}んで捨{す}てる。|Gói kẹo cao su vào giấy rồi vứt.
+所々|ところどころ|n|SỞ SỞ|đây đó, vài chỗ|here and there|道{みち}は【所々{ところどころ}】凍{こお}っている。|Đường đóng băng vài chỗ.|【所々{ところどころ}】に間違{まちが}いがある。|Rải rác có lỗi sai.
+家主|やぬし|n|GIA CHỦ|chủ nhà cho thuê|landlord|【家主{やぬし}】に家賃{やちん}を払{はら}う。|Trả tiền nhà cho chủ.|【家主{やぬし}】は二階{にかい}に住{す}んでいる。|Chủ nhà ở tầng hai.
+クリーニング|クリーニング|n||giặt là|dry cleaning|スーツを【クリーニング】に出{だ}す。|Đem vest đi giặt là.|【クリーニング】店{てん}で服{ふく}を受{う}け取{と}る。|Lấy đồ ở tiệm giặt.
+省略|しょうりゃく|n|TỈNH LƯỢC|lược bỏ|omission|説明{せつめい}を【省略{しょうりゃく}】する。|Lược phần giải thích.|主語{しゅご}の【省略{しょうりゃく}】はよくあることだ。|Lược chủ ngữ là chuyện thường.
+小学生|しょうがくせい|n|TIỂU HỌC SINH|học sinh tiểu học|elementary student|息子{むすこ}は【小学生{しょうがくせい}】だ。|Con trai tôi là học sinh tiểu học.|【小学生{しょうがくせい}】向{む}けの辞書{じしょ}を買{か}う。|Mua từ điển cho học sinh tiểu học.
+欄|らん|n|LAN|cột, mục (trên giấy, báo)|column, field|名前{なまえ}の【欄{らん}】に記入{きにゅう}する。|Điền vào ô tên.|新聞{しんぶん}の投書{とうしょ}【欄{らん}】を読{よ}む。|Đọc mục thư độc giả.
+定価|ていか|n|ĐỊNH GIÁ|giá niêm yết|list price|本{ほん}は【定価{ていか}】で売{う}られる。|Sách bán đúng giá bìa.|【定価{ていか}】の二割引{にわりび}きで買{か}った。|Mua giảm hai mươi phần trăm giá gốc.
+覗く|のぞく|v|TỨ|nhòm, ngó|to peek|穴{あな}から中{なか}を【覗{のぞ}く】。|Nhòm qua lỗ.|帰{かえ}りに本屋{ほんや}を【覗{のぞ}いた】。|Trên đường về ghé ngó hiệu sách.
+直線|ちょくせん|n|TRỰC TUYẾN|đường thẳng|straight line|定規{じょうぎ}で【直線{ちょくせん}】を引{ひ}く。|Dùng thước kẻ đường thẳng.|駅{えき}まで【直線{ちょくせん}】距離{きょり}で一{いち}キロだ。|Đến ga một ki-lô-mét theo đường chim bay.
+箸|はし|n|TRỨ|đũa|chopsticks|【箸{はし}】で豆{まめ}をつまむ。|Gắp đậu bằng đũa.|【箸{はし}】の持{も}ち方{かた}を習{なら}う。|Học cầm đũa.
+流石|さすが|adv|LƯU THẠCH|quả là, đúng là|as expected|【流石{さすが}】プロは違{ちが}う。|Quả là chuyên nghiệp có khác.|【流石{さすが}】の彼{かれ}も疲{つか}れたようだ。|Ngay anh ấy cũng có vẻ mệt.
+不規則|ふきそく|adj-na|BẤT QUY TẮC|không đều đặn|irregular|【不規則{ふきそく}】な生活{せいかつ}は体{からだ}に悪{わる}い。|Sinh hoạt thất thường hại sức khỏe.|この動詞{どうし}は【不規則{ふきそく}】に変化{へんか}する。|Động từ này chia bất quy tắc.
+乗車|じょうしゃ|n|THỪA XA|lên xe, lên tàu|boarding|【乗車{じょうしゃ}】の際{さい}は足元{あしもと}にご注意{ちゅうい}ください。|Khi lên xe xin chú ý bước chân.|【乗車{じょうしゃ}】券{けん}を拝見{はいけん}します。|Xin cho xem vé xe.
+気配|けはい|n|KHÍ PHỐI|dấu hiệu, cảm giác có|sign, indication|後{うし}ろに人{ひと}の【気配{けはい}】を感{かん}じた。|Cảm thấy có người phía sau.|雨{あめ}はやむ【気配{けはい}】がない。|Mưa không có dấu hiệu tạnh.
+助教授|じょきょうじゅ|n|TRỢ GIÁO THỤ|phó giáo sư (cách gọi cũ)|assistant professor|彼{かれ}は大学{だいがく}の【助教授{じょきょうじゅ}】になった。|Anh ấy thành phó giáo sư đại học.|【助教授{じょきょうじゅ}】の研究室{けんきゅうしつ}を訪{たず}ねた。|Đến phòng nghiên cứu của phó giáo sư.
+酌む|くむ|v|CHƯỚC|rót rượu; cùng uống|to pour sake|友{とも}と酒{さけ}を【酌{く}み】交{か}わす。|Cụng chén với bạn.|相手{あいて}の事情{じじょう}を【酌{く}む】。|Thông cảm hoàn cảnh đối phương.
+ビタミン|ビタミン|n||vitamin|vitamin|果物{くだもの}は【ビタミン】が豊富{ほうふ}だ。|Trái cây giàu vitamin.|【ビタミン】不足{ぶそく}に注意{ちゅうい}する。|Chú ý thiếu vitamin.
+繋がり|つながり|n|HỆ|mối liên hệ|connection|二{ふた}つの事件{じけん}には【繋{つな}がり】がある。|Hai vụ việc có liên hệ.|地域{ちいき}の【繋{つな}がり】を大切{たいせつ}にする。|Trân trọng gắn kết địa phương.
+碁|ご|n|KỲ|cờ vây|game of go|祖父{そふ}は【碁{ご}】を打{う}つのが好{す}きだ。|Ông thích chơi cờ vây.|【碁{ご}】の大会{たいかい}に出{で}た。|Dự giải cờ vây.
+遠足|えんそく|n|VIỄN TÚC|chuyến dã ngoại (trường học)|school excursion|明日{あした}は学校{がっこう}の【遠足{えんそく}】だ。|Mai trường đi dã ngoại.|【遠足{えんそく}】で動物園{どうぶつえん}に行{い}った。|Dã ngoại đi sở thú.
+西暦|せいれき|n|TÂY LỊCH|dương lịch, Công nguyên|Western calendar|生年{せいねん}は【西暦{せいれき}】で書{か}いてください。|Năm sinh xin ghi theo dương lịch.|【西暦{せいれき}】二千年{にせんねん}に生{う}まれた。|Sinh năm 2000 Công nguyên.
+特色|とくしょく|n|ĐẶC SẮC|nét đặc trưng|characteristic|この学校{がっこう}の【特色{とくしょく}】は英語{えいご}教育{きょういく}だ。|Nét riêng của trường là dạy tiếng Anh.|地方{ちほう}の【特色{とくしょく}】を生{い}かす。|Phát huy bản sắc địa phương.
+話し掛ける|はなしかける|v|THOẠI QUẢI|bắt chuyện|to address, to speak to|知{し}らない人{ひと}に【話{はな}し掛{か}けられた】。|Bị người lạ bắt chuyện.|思{おも}い切{き}って【話{はな}し掛{か}ける】。|Mạnh dạn bắt chuyện.
+扇子|せんす|n|PHIẾN TỬ|quạt xếp|folding fan|暑{あつ}いので【扇子{せんす}】であおぐ。|Nóng nên quạt bằng quạt xếp.|土産{みやげ}に【扇子{せんす}】を買{か}った。|Mua quạt xếp làm quà.
+鉢|はち|n|BÁT|chậu, tô|bowl, pot|【鉢{はち}】に花{はな}を植{う}える。|Trồng hoa vào chậu.|大{おお}きな【鉢{はち}】にサラダを盛{も}る。|Bày salad vào tô lớn.
+四角い|しかくい|adj-i|TỨ GIÁC|vuông vắn|square|【四角{しかく}い】箱{はこ}に入{い}れる。|Cho vào hộp vuông.|【四角{しかく}い】テーブルを囲{かこ}む。|Ngồi quanh bàn vuông.
+あらすじ|あらすじ|n||tóm tắt cốt truyện|outline, synopsis|小説{しょうせつ}の【あらすじ】を紹介{しょうかい}する。|Giới thiệu tóm tắt tiểu thuyết.|映画{えいが}の【あらすじ】を読{よ}んだ。|Đọc nội dung tóm lược phim.
+敷く|しく|v|PHU|trải ra, lát|to spread, to lay|布団{ふとん}を【敷{し}く】。|Trải đệm.|床{ゆか}にじゅうたんを【敷{し}いた】。|Trải thảm lên sàn.
+両側|りょうがわ|n|LƯỠNG TRẮC|hai bên|both sides|道{みち}の【両側{りょうがわ}】に店{みせ}がある。|Hai bên đường có cửa hàng.|紙{かみ}の【両側{りょうがわ}】に印刷{いんさつ}する。|In cả hai mặt giấy.

@@ -1,0 +1,49 @@
+坊っちゃん|ぼっちゃん|n|PHƯỜNG|cậu (con trai người khác), cậu ấm|boy, young master|お宅{たく}の【坊{ぼ}っちゃん】は元気{げんき}ですか。|Cậu nhà dạo này khỏe không?|彼{かれ}は【坊{ぼ}っちゃん】育{そだ}ちだ。|Anh ta được nuôi như cậu ấm.
+突っ込む|つっこむ|v|ĐỘT NHẬP|nhét vào; lao vào; vặn hỏi|to thrust into|ポケットに手{て}を【突{つ}っ込{こ}む】。|Đút tay vào túi.|車{くるま}が店{みせ}に【突{つ}っ込{こ}んだ】。|Ô tô lao vào cửa hàng.
+お手伝いさん|おてつだいさん|n|THỦ TRUYỀN|người giúp việc|housekeeper, maid|週{しゅう}二回{にかい}【お手伝{てつだ}いさん】が来{く}る。|Người giúp việc đến hai lần mỗi tuần.|祖母{そぼ}は昔{むかし}【お手伝{てつだ}いさん】をしていた。|Bà tôi từng đi giúp việc.
+生き生き|いきいき|adv|SINH SINH|sinh động, tràn sức sống|lively|子供{こども}たちは【生{い}き生{い}き】と遊{あそ}んでいる。|Bọn trẻ chơi tràn đầy sức sống.|彼女{かのじょ}は仕事{しごと}で【生{い}き生{い}き】している。|Cô ấy rạng rỡ trong công việc.
+畳む|たたむ|v|ĐIỆP|gấp lại; đóng cửa (tiệm)|to fold; to close down|洗濯物{せんたくもの}を【畳{たた}む】。|Gấp quần áo.|父{ちち}は長年{ながねん}の店{みせ}を【畳{たた}んだ】。|Bố đóng cửa tiệm lâu năm.
+一旦|いったん|adv|NHẤT ĐÁN|một khi; tạm thời|once, temporarily|【一旦{いったん}】家{いえ}に帰{かえ}ります。|Tôi tạm về nhà đã.|【一旦{いったん}】決{き}めたら変{か}えない。|Một khi quyết thì không đổi.
+児童|じどう|n|NHI ĐỒNG|nhi đồng, học sinh tiểu học|children|この小学校{しょうがっこう}の【児童{じどう}】は三百人{さんびゃくにん}だ。|Trường tiểu học này có ba trăm em.|【児童{じどう}】向{む}けの本{ほん}を選{えら}ぶ。|Chọn sách cho thiếu nhi.
+表紙|ひょうし|n|BIỂU CHỈ|bìa sách|cover|雑誌{ざっし}の【表紙{ひょうし}】を飾{かざ}る。|Lên trang bìa tạp chí.|【表紙{ひょうし}】が破{やぶ}れた本{ほん}を直{なお}す。|Sửa cuốn sách rách bìa.
+内科|ないか|n|NỘI KHOA|khoa nội|internal medicine|熱{ねつ}が出{で}たので【内科{ないか}】を受診{じゅしん}した。|Sốt nên đi khám khoa nội.|駅{えき}の近{ちか}くに【内科{ないか}】がある。|Gần ga có phòng khám nội.
+勝敗|しょうはい|n|THẮNG BẠI|thắng bại|victory or defeat|【勝敗{しょうはい}】はまだ決{き}まらない。|Chưa phân thắng bại.|【勝敗{しょうはい}】よりも内容{ないよう}が大切{たいせつ}だ。|Nội dung quan trọng hơn thắng thua.
+書取|かきとり|n|THƯ THỦ|chính tả|dictation|漢字{かんじ}の【書取{かきとり}】テストがある。|Có bài kiểm tra viết chữ Hán.|毎朝{まいあさ}【書取{かきとり}】の練習{れんしゅう}をする。|Sáng nào cũng luyện chính tả.
+診る|みる|v|CHẨN|khám bệnh|to examine a patient|医者{いしゃ}に【診{み}て】もらう。|Đi cho bác sĩ khám.|先生{せんせい}は患者{かんじゃ}を丁寧{ていねい}に【診{み}る】。|Bác sĩ khám bệnh nhân kỹ lưỡng.
+並木|なみき|n|TỊNH MỘC|hàng cây ven đường|roadside trees|桜{さくら}の【並木{なみき}】が美{うつく}しい。|Hàng cây anh đào đẹp.|【並木{なみき}】道{みち}を散歩{さんぽ}する。|Dạo trên con đường rợp cây.
+さっさと|さっさと|adv||nhanh nhẹn, mau lẹ|quickly, promptly|【さっさと】宿題{しゅくだい}を済{す}ませなさい。|Làm bài tập cho mau đi.|彼{かれ}は【さっさと】帰{かえ}ってしまった。|Anh ta về phắt mất.
+マンション|マンション|n||căn hộ chung cư|condominium|駅{えき}の近{ちか}くの【マンション】に住{す}む。|Sống ở chung cư gần ga.|新築{しんちく}の【マンション】を買{か}った。|Mua căn hộ mới xây.
+公共|こうきょう|n|CÔNG CỘNG|công cộng|public|【公共{こうきょう}】の場{ば}では静{しず}かにする。|Giữ yên lặng nơi công cộng.|【公共{こうきょう}】交通機関{こうつうきかん}を利用{りよう}してください。|Xin dùng phương tiện công cộng.
+注す|さす|v|CHÚ|nhỏ, rót vào|to pour, to apply drops|目薬{めぐすり}を【注{さ}す】。|Nhỏ thuốc mắt.|機械{きかい}に油{あぶら}を【注{さ}した】。|Tra dầu vào máy.
+面接|めんせつ|n|DIỆN TIẾP|phỏng vấn|interview|明日{あした}は会社{かいしゃ}の【面接{めんせつ}】がある。|Mai phỏng vấn xin việc.|【面接{めんせつ}】で緊張{きんちょう}した。|Phỏng vấn mà căng thẳng.
+カロリー|カロリー|n||ca-lo|calorie|この料理{りょうり}は【カロリー】が高{たか}い。|Món này nhiều ca-lo.|一日{いちにち}の【カロリー】を計算{けいさん}する。|Tính lượng ca-lo mỗi ngày.
+枯れる|かれる|v|KHÔ|héo, khô chết|to wither|水不足{みずぶそく}で花{はな}が【枯{か}れた】。|Thiếu nước hoa héo.|秋{あき}になると草{くさ}が【枯{か}れる】。|Sang thu cỏ úa.
+中年|ちゅうねん|n|TRUNG NIÊN|trung niên|middle age|【中年{ちゅうねん}】の男性{だんせい}が立{た}っている。|Một người đàn ông trung niên đang đứng.|【中年{ちゅうねん}】になって運動{うんどう}を始{はじ}めた。|Đến tuổi trung niên mới tập thể dục.
+美容|びよう|n|MỸ DUNG|làm đẹp|beauty|睡眠{すいみん}は【美容{びよう}】にいい。|Ngủ tốt cho sắc đẹp.|彼女{かのじょ}は【美容{びよう}】院{いん}で働{はたら}いている。|Cô ấy làm ở thẩm mỹ viện tóc.
+本部|ほんぶ|n|BẢN BỘ|trụ sở chính, ban chỉ huy|headquarters|【本部{ほんぶ}】は東京{とうきょう}に置{お}かれている。|Trụ sở đặt ở Tokyo.|災害{さいがい}対策{たいさく}【本部{ほんぶ}】が設{もう}けられた。|Ban chỉ huy chống thiên tai được lập.
+湧く|わく|v|DŨNG|trào ra, nảy sinh|to well up|山{やま}の中{なか}で水{みず}が【湧{わ}く】。|Nước phun lên trong núi.|急{きゅう}に勇気{ゆうき}が【湧{わ}いた】。|Bỗng dâng lên dũng khí.
+やっぱり|やっぱり|adv||quả nhiên; vẫn|as expected, after all|【やっぱり】雨{あめ}になった。|Quả nhiên trời mưa.|【やっぱり】家{いえ}が一番{いちばん}いい。|Rốt cuộc nhà vẫn là nhất.
+混ざる|まざる|v|HỖN|bị trộn lẫn|to be mixed|米{こめ}に石{いし}が【混{ま}ざって】いた。|Gạo lẫn sạn.|油{あぶら}と水{みず}は【混{ま}ざらない】。|Dầu và nước không hòa lẫn.
+小指|こゆび|n|TIỂU CHỈ|ngón út|little finger|【小指{こゆび}】をドアにぶつけた。|Va ngón út vào cửa.|約束{やくそく}の印{しるし}に【小指{こゆび}】を絡{から}める。|Móc ngón út hứa hẹn.
+昼寝|ひるね|n|TRÚ TẨM|ngủ trưa|nap|食後{しょくご}に【昼寝{ひるね}】をする。|Ăn xong ngủ trưa.|赤{あか}ん坊{ぼう}は【昼寝{ひるね}】中{ちゅう}だ。|Em bé đang ngủ trưa.
+どうせ|どうせ|adv||đằng nào thì cũng|anyway, after all|【どうせ】行{い}くなら早{はや}く行{い}こう。|Đằng nào cũng đi thì đi sớm.|【どうせ】間{ま}に合{あ}わないと諦{あきら}めた。|Nghĩ đằng nào cũng không kịp nên bỏ.
+捻る|ひねる|v|NIỆM|vặn, xoáy; trẹo|to twist|蛇口{じゃぐち}を【捻{ひね}る】。|Vặn vòi nước.|転{ころ}んで足首{あしくび}を【捻{ひね}った】。|Ngã trẹo cổ chân.
+磁石|じしゃく|n|TỪ THẠCH|nam châm|magnet|【磁石{じしゃく}】は鉄{てつ}を引{ひ}き付{つ}ける。|Nam châm hút sắt.|冷蔵庫{れいぞうこ}に【磁石{じしゃく}】でメモを貼{は}る。|Dính giấy nhớ lên tủ lạnh bằng nam châm.
+通知|つうち|n|THÔNG TRI|thông báo|notice|合格{ごうかく}の【通知{つうち}】が届{とど}いた。|Giấy báo đỗ đã đến.|結果{けっか}はメールで【通知{つうち}】します。|Kết quả sẽ báo qua thư.
+なぐる|なぐる|v||đấm, đánh|to hit, to punch|人{ひと}を【なぐる】のは犯罪{はんざい}だ。|Đánh người là phạm tội.|怒{おこ}って壁{かべ}を【なぐった】。|Tức giận đấm tường.
+叔父さん|おじさん|n|THÚC PHỤ|chú, cậu (em của bố mẹ)|uncle (younger than parent)|【叔父{おじ}さん】は父{ちち}の弟{おとうと}だ。|Chú là em trai bố.|休{やす}みに【叔父{おじ}さん】を訪{たず}ねた。|Kỳ nghỉ đến thăm cậu.
+たちまち|たちまち|adv||thoáng chốc, ngay lập tức|in an instant|切符{きっぷ}は【たちまち】売{う}り切{き}れた。|Vé bán hết trong chớp mắt.|空{そら}は【たちまち】暗{くら}くなった。|Trời sầm lại tức thì.
+撮影|さつえい|n|TOÁT ẢNH|chụp ảnh, quay phim|photography, filming|ここは【撮影{さつえい}】禁止{きんし}です。|Chỗ này cấm chụp ảnh.|映画{えいが}の【撮影{さつえい}】が始{はじ}まった。|Phim đã bấm máy.
+溜まる|たまる|v|LƯU|ứ đọng, dồn lại|to accumulate|仕事{しごと}が【溜{た}まって】いる。|Công việc đang tồn đọng.|ストレスが【溜{た}まる】。|Căng thẳng tích lại.
+御手洗|おてあらい|n|NGỰ THỦ TẨY|nhà vệ sinh (lịch sự)|restroom|【御手洗{おてあらい}】はどちらですか。|Nhà vệ sinh ở đâu ạ?|【御手洗{おてあらい}】をお借{か}りします。|Cho tôi mượn nhà vệ sinh.
+原産|げんさん|n|NGUYÊN SẢN|nguồn gốc xuất xứ|place of origin|この植物{しょくぶつ}は南米{なんべい}【原産{げんさん}】だ。|Cây này gốc Nam Mỹ.|コーヒー豆{まめ}の【原産{げんさん}】地{ち}を表示{ひょうじ}する。|Ghi xuất xứ hạt cà phê.
+方程式|ほうていしき|n|PHƯƠNG TRÌNH THỨC|phương trình|equation|【方程式{ほうていしき}】を解{と}く。|Giải phương trình.|成功{せいこう}の【方程式{ほうていしき}】はない。|Không có công thức thành công.
+うっかり|うっかり|adv||lơ đễnh, vô ý|carelessly|【うっかり】約束{やくそく}を忘{わす}れた。|Lỡ quên mất hẹn.|【うっかり】秘密{ひみつ}を話{はな}してしまった。|Lỡ miệng nói bí mật.
+司会|しかい|n|TƯ HỘI|chủ trì, dẫn chương trình|master of ceremonies|結婚式{けっこんしき}の【司会{しかい}】を頼{たの}まれた。|Được nhờ dẫn đám cưới.|【司会{しかい}】者{しゃ}が開会{かいかい}を告{つ}げた。|Người dẫn tuyên bố khai mạc.
+転がす|ころがす|v|CHUYỂN|lăn (vật)|to roll|子供{こども}がボールを【転{ころ}がす】。|Trẻ lăn bóng.|さいころを【転{ころ}がして】順番{じゅんばん}を決{き}めた。|Gieo xúc xắc chọn lượt.
+部品|ぶひん|n|BỘ PHẨM|linh kiện|part, component|車{くるま}の【部品{ぶひん}】を交換{こうかん}する。|Thay linh kiện xe.|この工場{こうじょう}は電子{でんし}【部品{ぶひん}】を作{つく}る。|Nhà máy này làm linh kiện điện tử.
+防止|ぼうし|n|PHÒNG CHỈ|phòng ngừa|prevention|事故{じこ}の【防止{ぼうし}】に努{つと}める。|Nỗ lực phòng tai nạn.|盗難{とうなん}【防止{ぼうし}】のカメラを付{つ}けた。|Lắp camera chống trộm.
+親類|しんるい|n|THÂN LOẠI|họ hàng|relatives|正月{しょうがつ}に【親類{しんるい}】が集{あつ}まる。|Tết họ hàng tụ họp.|彼{かれ}とは遠{とお}い【親類{しんるい}】に当{あ}たる。|Anh ấy là họ xa.
+ずれる|ずれる|v||lệch|to slip out of place|眼鏡{めがね}が【ずれた】。|Kính bị lệch.|彼{かれ}の考{かんが}えは世間{せけん}と【ずれて】いる。|Suy nghĩ của anh ta lệch với số đông.
+再来年|さらいねん|n|TÁI LAI NIÊN|năm sau nữa|year after next|【再来年{さらいねん}】卒業{そつぎょう}する予定{よてい}だ。|Dự định năm sau nữa tốt nghiệp.|新駅{しんえき}は【再来年{さらいねん}】開業{かいぎょう}する。|Ga mới mở năm sau nữa.
+直通|ちょくつう|n|TRỰC THÔNG|thông suốt, trực tiếp|direct service|空港{くうこう}まで【直通{ちょくつう}】バスがある。|Có xe buýt thẳng ra sân bay.|これは私{わたし}の【直通{ちょくつう}】番号{ばんごう}です。|Đây là số trực tiếp của tôi.

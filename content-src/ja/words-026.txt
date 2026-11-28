@@ -1,0 +1,49 @@
+飽くまで|あくまで|adv|BÃO|đến cùng; chỉ là|to the end, strictly|彼{かれ}は【飽{あ}くまで】反対{はんたい}した。|Anh ấy phản đối đến cùng.|これは【飽{あ}くまで】私{わたし}の意見{いけん}だ。|Đây chỉ là ý kiến của tôi.
+甚だしい|はなはだしい|adj-i|THẬM|quá đỗi, nghiêm trọng|extreme|それは【甚{はなは}だしい】誤解{ごかい}だ。|Đó là hiểu lầm nghiêm trọng.|被害{ひがい}は【甚{はなは}だしい】。|Thiệt hại rất nặng.
+誓う|ちかう|v|THỆ|thề|to swear|二度{にど}と遅刻{ちこく}しないと【誓{ちか}う】。|Thề không đi muộn nữa.|二人{ふたり}は永遠{えいえん}の愛{あい}を【誓{ちか}った】。|Hai người thề yêu nhau mãi mãi.
+湿気|しっき|n|THẤP KHÍ|độ ẩm, hơi ẩm|humidity|地下室{ちかしつ}は【湿気{しっき}】が多{おお}い。|Tầng hầm ẩm thấp.|【湿気{しっき}】を取{と}る薬剤{やくざい}を置{お}く。|Đặt gói hút ẩm.
+日帰り|ひがえり|n|NHẬT QUY|đi về trong ngày|day trip|【日帰{ひがえ}り】で温泉{おんせん}に行{い}く。|Đi suối nóng trong ngày.|今回{こんかい}の出張{しゅっちょう}は【日帰{ひがえ}り】だ。|Chuyến công tác này đi về trong ngày.
+しびれる|しびれる|v||tê|to go numb|正座{せいざ}して足{あし}が【しびれた】。|Ngồi quỳ tê chân.|寒{さむ}さで指先{ゆびさき}が【しびれる】。|Lạnh tê đầu ngón tay.
+刺身|さしみ|n|THÍCH THÂN|sashimi, cá sống thái lát|sashimi|新鮮{しんせん}な【刺身{さしみ}】を食{た}べた。|Ăn sashimi tươi.|【刺身{さしみ}】にしょうゆをつける。|Chấm sashimi với nước tương.
+炭鉱|たんこう|n|THÁN KHOÁNG|mỏ than|coal mine|この町{まち}は【炭鉱{たんこう}】で栄{さか}えた。|Phố này phát đạt nhờ mỏ than.|【炭鉱{たんこう}】が閉鎖{へいさ}された。|Mỏ than đã đóng cửa.
+天皇|てんのう|n|THIÊN HOÀNG|Thiên hoàng|Emperor of Japan|【天皇{てんのう}】は日本{にほん}の象徴{しょうちょう}だ。|Thiên hoàng là biểu tượng nước Nhật.|【天皇{てんのう}】の誕生日{たんじょうび}は祝日{しゅくじつ}だ。|Sinh nhật Thiên hoàng là ngày lễ.
+点々|てんてん|adv|ĐIỂM ĐIỂM|rải rác, lốm đốm|here and there, in dots|島{しま}が【点々{てんてん}】と浮{う}かぶ。|Đảo nổi rải rác.|血{ち}の跡{あと}が【点々{てんてん}】と続{つづ}いていた。|Vết máu nhỏ giọt kéo dài.
+連合|れんごう|n|LIÊN HỢP|liên minh, liên hiệp|union, alliance|二{ふた}つの会社{かいしゃ}が【連合{れんごう}】した。|Hai công ty liên minh.|労働組合{ろうどうくみあい}の【連合{れんごう}】が結成{けっせい}された。|Liên hiệp công đoàn được lập.
+生ずる|しょうずる|v|SINH|phát sinh|to arise, to produce|問題{もんだい}が【生{しょう}じた】。|Đã phát sinh vấn đề.|誤解{ごかい}を【生{しょう}じる】恐{おそ}れがある。|Có nguy cơ gây hiểu lầm.
+隔てる|へだてる|v|CÁCH|ngăn cách|to separate|川{かわ}を【隔{へだ}てて】二{ふた}つの町{まち}がある。|Hai thị trấn cách nhau con sông.|十年{じゅうねん}の歳月{さいげつ}を【隔{へだ}てて】再会{さいかい}した。|Gặp lại sau mười năm xa cách.
+浮く|うく|v|PHÙ|nổi; dư ra|to float, to be saved|木{き}は水{みず}に【浮{う}く】。|Gỗ nổi trên nước.|交通費{こうつうひ}が少{すこ}し【浮{う}いた】。|Tiết kiệm được chút tiền xe.
+思い込む|おもいこむ|v|TƯ NHẬP|đinh ninh, tin chắc (nhầm)|to be convinced|彼{かれ}は休{やす}みだと【思{おも}い込{こ}んで】いた。|Anh ấy đinh ninh là ngày nghỉ.|一度{いちど}【思{おも}い込{こ}む】と考{かんが}えを変{か}えない。|Đã tin thì không đổi ý.
+個体|こたい|n|CÁ THỂ|cá thể|individual organism|同{おな}じ種{しゅ}でも【個体{こたい}】差{さ}がある。|Cùng loài vẫn có khác biệt cá thể.|研究者{けんきゅうしゃ}は百{ひゃく}の【個体{こたい}】を調{しら}べた。|Nhà nghiên cứu khảo sát một trăm cá thể.
+生年月日|せいねんがっぴ|n|SINH NIÊN NGUYỆT NHẬT|ngày tháng năm sinh|date of birth|【生年月日{せいねんがっぴ}】を記入{きにゅう}してください。|Xin điền ngày sinh.|本人{ほんにん}確認{かくにん}で【生年月日{せいねんがっぴ}】を聞{き}かれた。|Bị hỏi ngày sinh để xác minh.
+夫妻|ふさい|n|PHU THÊ|vợ chồng (trang trọng)|husband and wife|田中{たなか}【夫妻{ふさい}】を招待{しょうたい}した。|Mời ông bà Tanaka.|大使{たいし}【夫妻{ふさい}】が出席{しゅっせき}した。|Vợ chồng đại sứ đã dự.
+あいまい|あいまい|adj-na||mơ hồ|vague|彼{かれ}は【あいまい】な返事{へんじ}をした。|Anh ta trả lời mơ hồ.|この表現{ひょうげん}は意味{いみ}が【あいまい】だ。|Cách diễn đạt này nghĩa không rõ.
+転がる|ころがる|v|CHUYỂN|lăn; nằm lăn lóc|to roll, to lie about|ボールが坂{さか}を【転{ころ}がる】。|Bóng lăn xuống dốc.|空{あ}き缶{かん}が道{みち}に【転{ころ}がって】いる。|Lon rỗng lăn lóc trên đường.
+基礎|きそ|n|CƠ SỞ|nền tảng, cơ bản|foundation, basics|日本語{にほんご}の【基礎{きそ}】を学{まな}ぶ。|Học cơ bản tiếng Nhật.|何事{なにごと}も【基礎{きそ}】が大切{たいせつ}だ。|Việc gì nền tảng cũng quan trọng.
+電柱|でんちゅう|n|ĐIỆN TRỤ|cột điện|utility pole|車{くるま}が【電柱{でんちゅう}】にぶつかった。|Xe đâm vào cột điện.|【電柱{でんちゅう}】に張{は}り紙{がみ}がある。|Trên cột điện có tờ dán.
+ついで|ついで|n||nhân tiện, dịp tiện thể|opportunity, convenience|買{か}い物{もの}の【ついで】に郵便局{ゆうびんきょく}に寄{よ}る。|Nhân đi mua sắm ghé bưu điện.|【ついで】があれば届{とど}けてください。|Tiện đường thì mang đến giúp.
+保健|ほけん|n|BẢO KIỆN|giữ gìn sức khỏe, y tế học đường|health care|学校{がっこう}の【保健{ほけん}】室{しつ}で休{やす}む。|Nghỉ ở phòng y tế trường.|【保健{ほけん}】所{じょ}で検査{けんさ}を受{う}けた。|Khám ở trung tâm y tế dự phòng.
+改造|かいぞう|n|CẢI TẠO|cải tạo, cải biến|remodeling|古{ふる}い倉庫{そうこ}を店{みせ}に【改造{かいぞう}】した。|Cải tạo kho cũ thành quán.|車{くるま}の違法{いほう}【改造{かいぞう}】は禁止{きんし}だ。|Cấm độ xe trái phép.
+ずうずうしい|ずうずうしい|adj-i||trơ tráo|shameless|【ずうずうしい】頼{たの}みを断{ことわ}った。|Từ chối lời nhờ trơ tráo.|彼{かれ}は本当{ほんとう}に【ずうずうしい】。|Hắn thật mặt dày.
+シリーズ|シリーズ|n||loạt, xê-ri|series|この小説{しょうせつ}は人気{にんき}【シリーズ】だ。|Đây là bộ tiểu thuyết ăn khách.|新{あたら}しい【シリーズ】が始{はじ}まる。|Loạt mới sắp bắt đầu.
+入れ物|いれもの|n|NHẬP VẬT|đồ đựng|container|お菓子{かし}を【入{い}れ物{もの}】に移{うつ}す。|Chuyển bánh kẹo sang hộp đựng.|ふたのある【入{い}れ物{もの}】を探{さが}す。|Tìm đồ đựng có nắp.
+無数|むすう|adj-na|VÔ SỐ|vô số|countless|空{そら}に【無数{むすう}】の星{ほし}がある。|Trời có vô số sao.|方法{ほうほう}は【無数{むすう}】にある。|Cách làm có vô vàn.
+おととし|おととし|n||năm kia (cách nói thông thường)|year before last|【おととし】日本{にほん}へ来{き}た。|Tôi đến Nhật năm kia.|【おととし】の夏{なつ}は特{とく}に暑{あつ}かった。|Hè năm kia đặc biệt nóng.
+塩辛い|しおからい|adj-i|DIÊM TÂN|mặn|salty|このスープは【塩辛{しおから}い】。|Súp này mặn.|【塩辛{しおから}い】物{もの}を食{た}べすぎない。|Đừng ăn quá nhiều đồ mặn.
+失恋|しつれん|n|THẤT LUYẾN|thất tình|lost love|彼女{かのじょ}は【失恋{しつれん}】して落{お}ち込{こ}んでいる。|Cô ấy thất tình đang buồn.|【失恋{しつれん}】の歌{うた}を聞{き}く。|Nghe bài hát thất tình.
+フリー|フリー|adj-na||tự do, hành nghề tự do|free, freelance|彼{かれ}は【フリー】の記者{きしゃ}だ。|Anh ấy là phóng viên tự do.|午後{ごご}は【フリー】な時間{じかん}です。|Buổi chiều là thời gian tự do.
+又は|または|adv|HỰU|hoặc là|or|黒{くろ}【又{また}は】青{あお}のペンで書{か}いてください。|Viết bằng bút đen hoặc xanh.|電話{でんわ}【又{また}は】メールで連絡{れんらく}する。|Liên lạc qua điện thoại hoặc thư.
+口実|こうじつ|n|KHẨU THỰC|cớ, lý do bịa|excuse, pretext|病気{びょうき}を【口実{こうじつ}】に休{やす}んだ。|Lấy cớ ốm để nghỉ.|それは単{たん}なる【口実{こうじつ}】だ。|Đó chỉ là cái cớ.
+ばからしい|ばからしい|adj-i||ngớ ngẩn, uổng công|absurd|そんな話{はなし}は【ばからしい】。|Chuyện đó thật ngớ ngẩn.|怒{おこ}るのも【ばからしい】。|Đến giận cũng thấy phí.
+シャッター|シャッター|n||cửa cuốn; nút chụp|shutter|店{みせ}の【シャッター】が下{お}りている。|Cửa cuốn của tiệm đã hạ.|【シャッター】を押{お}してもらえますか。|Bấm máy giúp tôi được không?
+蛍光灯|けいこうとう|n|HUỲNH QUANG ĐĂNG|đèn huỳnh quang|fluorescent lamp|【蛍光灯{けいこうとう}】が切{き}れた。|Đèn tuýp cháy.|部屋{へや}の【蛍光灯{けいこうとう}】を取{と}り替{か}える。|Thay đèn huỳnh quang trong phòng.
+務める|つとめる|v|VỤ|đảm nhiệm vai trò|to serve as|会議{かいぎ}の司会{しかい}を【務{つと}める】。|Làm chủ trì cuộc họp.|彼{かれ}は十年間{じゅうねんかん}会長{かいちょう}を【務{つと}めた】。|Ông ấy làm chủ tịch mười năm.
+不通|ふつう|n|BẤT THÔNG|gián đoạn, không thông|suspension, interruption|大雪{おおゆき}で電車{でんしゃ}が【不通{ふつう}】になった。|Tuyết lớn làm tàu ngừng chạy.|電話{でんわ}は一時{いちじ}【不通{ふつう}】だった。|Điện thoại từng mất liên lạc một lúc.
+能率|のうりつ|n|NĂNG SUẤT|hiệu suất|efficiency|作業{さぎょう}の【能率{のうりつ}】を上{あ}げる。|Tăng hiệu suất công việc.|暑{あつ}いと勉強{べんきょう}の【能率{のうりつ}】が下{さ}がる。|Nóng thì học kém hiệu quả.
+休業|きゅうぎょう|n|HƯU NGHIỆP|nghỉ kinh doanh|closure of business|本日{ほんじつ}は臨時{りんじ}【休業{きゅうぎょう}】します。|Hôm nay tạm nghỉ đột xuất.|改装{かいそう}のため一週間{いっしゅうかん}【休業{きゅうぎょう}】する。|Nghỉ một tuần để sửa sang.
+募集|ぼしゅう|n|MỘ TẬP|tuyển mộ|recruitment|アルバイトを【募集{ぼしゅう}】している。|Đang tuyển người làm thêm.|参加者{さんかしゃ}の【募集{ぼしゅう}】は終{お}わった。|Đã hết tuyển người tham gia.
+ウーマン|ウーマン|n||phụ nữ (trong từ ghép)|woman|彼女{かのじょ}はキャリア【ウーマン】だ。|Cô ấy là phụ nữ có sự nghiệp.|働{はたら}く【ウーマン】向{む}けの雑誌{ざっし}だ。|Tạp chí dành cho phụ nữ đi làm.
+こぼれる|こぼれる|v||tràn, rơi vãi|to spill, to overflow|コップの水{みず}が【こぼれた】。|Nước trong cốc bị đổ.|彼女{かのじょ}の目{め}から涙{なみだ}が【こぼれる】。|Nước mắt trào ra khỏi mắt cô.
+稽古|けいこ|n|KÊ CỔ|luyện tập (nghệ thuật, võ)|practice, training|毎週{まいしゅう}ピアノの【稽古{けいこ}】がある。|Tuần nào cũng có buổi tập piano.|役者{やくしゃ}は舞台{ぶたい}の【稽古{けいこ}】をする。|Diễn viên tập kịch.
+憧れる|あこがれる|v|SUNG|ngưỡng mộ, khao khát|to long for, to admire|子供{こども}の頃{ころ}から宇宙{うちゅう}に【憧{あこが}れた】。|Từ nhỏ đã mê vũ trụ.|彼女{かのじょ}は先輩{せんぱい}に【憧{あこが}れて】いる。|Cô ấy ngưỡng mộ đàn chị.
+私鉄|してつ|n|TƯ THIẾT|đường sắt tư nhân|private railway|【私鉄{してつ}】に乗{の}り換{か}える。|Đổi sang tàu tư nhân.|この沿線{えんせん}は【私鉄{してつ}】が便利{べんり}だ。|Dọc tuyến này đi tàu tư tiện.
+鈴|すず|n|LINH|cái chuông nhỏ, lục lạc|small bell|猫{ねこ}の首{くび}に【鈴{すず}】を付{つ}ける。|Đeo chuông vào cổ mèo.|【鈴{すず}】の音{おと}がかわいい。|Tiếng lục lạc dễ thương.

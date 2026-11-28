@@ -13,3 +13,20 @@ j:水曜:すいよう|quá cơ bản (câu chào, từ N5)
 j:女の人:おんなのひと|quá cơ bản (câu chào, từ N5)
 j:オートメーション:オートメーション|ít dùng, cách nói cũ
 j:佚:いつ|chữ hiếm, không phù hợp với N2
+j:ローマじ:ローマじ|mục từ viết lẫn kana, không phù hợp
+j:さようなら:さようなら|quá cơ bản (câu chào)
+j:き:き|trợ động từ cổ, không phải từ vựng
+j:おまちどおさま:おまちどおさま|câu chào hỏi, quá cơ bản
+j:お帰り:おかえり|câu chào hỏi, quá cơ bản
+j:ひゃっかじてん:ひゃっかじてん|mục từ viết toàn kana của 百科事典
+j:ごくろうさま:ごくろうさま|câu chào hỏi
+j:ン:ン|mục từ không dùng được
+j:おきのどくに:おきのどくに|câu nói xã giao
+j:おはよう:おはよう|quá cơ bản
+j:はじめまして:はじめまして|quá cơ bản
+j:おだいじに:おだいじに|câu nói xã giao
+j:御免:ごめん|câu xin lỗi cơ bản
+j:ええと:ええと|từ đệm khi nói
+j:た:た|trợ động từ, không phải từ vựng
+j:アイ:アイ|tên cây hiếm
+j:そういえば:そういえば|cụm liên kết khi nói

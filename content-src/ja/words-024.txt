@@ -1,0 +1,50 @@
+明き|あき|n|MINH|chỗ trống, khoảng hở|vacancy, space|席{せき}に【明{あ}き】がありますか。|Còn chỗ trống không?|棚{たな}に少{すこ}し【明{あ}き】がある。|Trên giá còn chút chỗ.
+店屋|みせや|n|ĐIẾM ỐC|cửa tiệm|shop|角{かど}に小{ちい}さな【店屋{みせや}】がある。|Ở góc đường có tiệm nhỏ.|この辺{へん}は【店屋{みせや}】が少{すく}ない。|Quanh đây ít cửa tiệm.
+おめでたい|おめでたい|adj-i||đáng mừng; ngờ nghệch|happy, auspicious; naive|今日{きょう}は【おめでたい】日{ひ}だ。|Hôm nay là ngày vui.|彼{かれ}は少{すこ}し【おめでたい】ところがある。|Anh ta hơi ngây thơ quá.
+清む|すむ|v|THANH|trong trở lại (nước, không khí)|to become clear|雨{あめ}の後{あと}、空気{くうき}が【清{す}んで】いる。|Sau mưa không khí trong lành.|濁{にご}った水{みず}がやがて【清{す}んだ】。|Nước đục rồi cũng trong.
+先程|さきほど|n|TIÊN TRÌNH|ban nãy|a while ago|【先程{さきほど}】お電話{でんわ}がありました。|Ban nãy có điện thoại.|【先程{さきほど}】は失礼{しつれい}しました。|Lúc nãy tôi thất lễ.
+半島|はんとう|n|BÁN ĐẢO|bán đảo|peninsula|この町{まち}は【半島{はんとう}】の先{さき}にある。|Thị trấn nằm ở mũi bán đảo.|【半島{はんとう}】を一周{いっしゅう}する旅{たび}に出{で}た。|Đi du lịch vòng quanh bán đảo.
+イコール|イコール|adj-na||bằng nhau, đồng nghĩa với|equal|高{たか}い物{もの}が【イコール】良{よ}い物{もの}とは限{かぎ}らない。|Đồ đắt chưa chắc đồng nghĩa đồ tốt.|二{に}足{た}す三{さん}【イコール】五{ご}だ。|Hai cộng ba bằng năm.
+油断|ゆだん|n|DU ĐOẠN|sự lơ là, chủ quan|carelessness|【油断{ゆだん}】すると事故{じこ}が起{お}きる。|Chủ quan là tai nạn xảy ra.|最後{さいご}まで【油断{ゆだん}】できない試合{しあい}だった。|Trận đấu không thể lơ là đến phút cuối.
+発つ|たつ|v|PHÁT|khởi hành, rời đi|to depart|朝{あさ}六時{ろくじ}に東京{とうきょう}を【発{た}つ】。|Rời Tokyo lúc sáu giờ sáng.|彼{かれ}は昨日{きのう}アメリカへ【発{た}った】。|Hôm qua anh ấy đã đi Mỹ.
+断水|だんすい|n|ĐOẠN THỦY|cắt nước|water outage|工事{こうじ}で明日{あした}は【断水{だんすい}】する。|Mai cắt nước do thi công.|【断水{だんすい}】に備{そな}えて水{みず}をためる。|Trữ nước phòng khi cắt nước.
+繋がる|つながる|v|HỆ|được nối, liên kết|to be connected|電話{でんわ}がなかなか【繋{つな}がらない】。|Gọi mãi không được.|努力{どりょく}が成功{せいこう}に【繋{つな}がった】。|Nỗ lực đã dẫn tới thành công.
+濁る|にごる|v|TRỌC|bị đục, vẩn|to become muddy|大雨{おおあめ}で川{かわ}が【濁{にご}った】。|Mưa lớn làm sông đục.|空気{くうき}が【濁{にご}って】いるので窓{まど}を開{あ}けよう。|Không khí ngột ngạt, mở cửa sổ đi.
+例える|たとえる|v|LỆ|ví von, so sánh|to compare, to liken|人生{じんせい}を旅{たび}に【例{たと}える】。|Ví đời người như chuyến đi.|彼女{かのじょ}の笑顔{えがお}は太陽{たいよう}に【例{たと}えられる】。|Nụ cười cô ấy được ví như mặt trời.
+蝋燭|ろうそく|n|LẠP CHÚC|cây nến|candle|停電{ていでん}で【蝋燭{ろうそく}】をともした。|Mất điện nên thắp nến.|ケーキに【蝋燭{ろうそく}】を立{た}てる。|Cắm nến lên bánh.
+引分け|ひきわけ|n|DẪN PHÂN|trận hòa|draw, tie|試合{しあい}は【引分{ひきわ}け】に終{お}わった。|Trận đấu kết thúc hòa.|勝負{しょうぶ}は【引分{ひきわ}け】だ。|Hai bên bất phân thắng bại.
+蒸し暑い|むしあつい|adj-i|CHƯNG THỬ|nóng ẩm, oi bức|hot and humid|日本{にほん}の夏{なつ}は【蒸{む}し暑{あつ}い】。|Mùa hè Nhật oi bức.|【蒸{む}し暑{あつ}く】て眠{ねむ}れなかった。|Oi quá không ngủ được.
+羊毛|ようもう|n|DƯƠNG MAO|lông cừu|wool|このじゅうたんは【羊毛{ようもう}】でできている。|Tấm thảm này làm từ lông cừu.|その国{くに}は【羊毛{ようもう}】を輸出{ゆしゅつ}している。|Nước đó xuất khẩu lông cừu.
+伯父さん|おじさん|n|BÁ PHỤ|bác trai|uncle (older than parent)|父{ちち}の兄{あに}である【伯父{おじ}さん】は医者{いしゃ}だ。|Bác trai, anh của bố, là bác sĩ.|夏{なつ}は【伯父{おじ}さん】の家{いえ}に泊{と}まる。|Mùa hè tôi ở nhà bác.
+突く|つく|v|ĐỘT|đâm, chọc, thúc|to poke, to thrust|棒{ぼう}でボールを【突{つ}く】。|Dùng gậy chọc bóng.|彼{かれ}は相手{あいて}の弱点{じゃくてん}を【突{つ}いた】。|Anh ta đánh trúng điểm yếu đối phương.
+都心|としん|n|ĐÔ TÂM|trung tâm đô thị|city center|会社{かいしゃ}は【都心{としん}】にある。|Công ty ở trung tâm thành phố.|【都心{としん}】の家賃{やちん}は高{たか}い。|Tiền nhà khu trung tâm đắt.
+サークル|サークル|n||câu lạc bộ, nhóm sở thích|club, circle|大学{だいがく}で写真{しゃしん}の【サークル】に入{はい}った。|Vào câu lạc bộ ảnh ở đại học.|【サークル】の仲間{なかま}と旅行{りょこう}する。|Đi du lịch với bạn trong câu lạc bộ.
+格別|かくべつ|adj-na|CÁCH BIỆT|đặc biệt, khác hẳn|exceptional|仕事{しごと}の後{あと}の一杯{いっぱい}は【格別{かくべつ}】だ。|Ly sau giờ làm thật khác hẳn.|【格別{かくべつ}】のお引{ひ}き立{た}てをいただき感謝{かんしゃ}します。|Cảm tạ quý khách đã đặc biệt ủng hộ.
+羨ましい|うらやましい|adj-i|TIỆN|ghen tị, đáng thèm muốn|envious, enviable|君{きみ}の自由{じゆう}な生活{せいかつ}が【羨{うらや}ましい】。|Thèm cuộc sống tự do của cậu.|彼{かれ}は【羨{うらや}ましい】ほど元気{げんき}だ。|Ông ấy khỏe đến phát ghen.
+そそっかしい|そそっかしい|adj-i||hấp tấp, đãng trí|careless, hasty|私{わたし}は【そそっかしい】性格{せいかく}だ。|Tôi tính hấp tấp.|【そそっかしい】間違{まちが}いをした。|Mắc lỗi do vội vàng.
+桁|けた|n|HÀNH|hàng (chữ số); xà ngang|digit; beam|四{よん}【桁{けた}】の番号{ばんごう}を入力{にゅうりょく}する。|Nhập mã bốn chữ số.|彼{かれ}の収入{しゅうにゅう}は【桁{けた}】が違{ちが}う。|Thu nhập của anh ấy khác hẳn đẳng cấp.
+逆様|さかさま|adj-na|NGHỊCH DẠNG|lộn ngược|upside down|地図{ちず}が【逆様{さかさま}】だ。|Bản đồ bị lộn ngược.|本{ほん}を【逆様{さかさま}】に持{も}っている。|Đang cầm sách ngược.
+測量|そくりょう|n|TRẮC LƯỢNG|đo đạc địa hình|surveying|土地{とち}を【測量{そくりょう}】する。|Đo đạc đất.|建設前{けんせつまえ}に【測量{そくりょう}】が必要{ひつよう}だ。|Cần đo đạc trước khi xây.
+直後|ちょくご|n|TRỰC HẬU|ngay sau đó|immediately after|地震{じしん}の【直後{ちょくご}】に停電{ていでん}した。|Ngay sau động đất thì mất điện.|食事{しょくじ}の【直後{ちょくご}】は運動{うんどう}を避{さ}ける。|Tránh vận động ngay sau ăn.
+延ばす|のばす|v|DUYÊN|kéo dài, hoãn|to extend, to postpone|締{し}め切{き}りを三日{みっか}【延{の}ばす】。|Gia hạn ba ngày.|出発{しゅっぱつ}を明日{あした}に【延{の}ばした】。|Hoãn khởi hành đến mai.
+反映|はんえい|n|PHẢN ÁNH|sự phản ánh|reflection|価格{かかく}は需要{じゅよう}を【反映{はんえい}】する。|Giá phản ánh nhu cầu.|意見{いけん}を計画{けいかく}に【反映{はんえい}】させた。|Đưa ý kiến vào kế hoạch.
+各自|かくじ|n|CÁC TỰ|mỗi người tự|each person|昼食{ちゅうしょく}は【各自{かくじ}】で用意{ようい}してください。|Bữa trưa mỗi người tự chuẩn bị.|【各自{かくじ}】の荷物{にもつ}を確認{かくにん}する。|Mỗi người kiểm tra hành lý mình.
+垂直|すいちょく|adj-na|THÙY TRỰC|thẳng đứng, vuông góc|vertical, perpendicular|壁{かべ}は床{ゆか}に【垂直{すいちょく}】だ。|Tường vuông góc với sàn.|ロケットは【垂直{すいちょく}】に上昇{じょうしょう}した。|Tên lửa bay thẳng đứng lên.
+にこにこ|にこにこ|adv||tươi cười|smilingly|祖母{そぼ}はいつも【にこにこ】している。|Bà lúc nào cũng tươi cười.|子供{こども}が【にこにこ】と近{ちか}づいてきた。|Đứa trẻ cười tươi đi lại gần.
+知合い|しりあい|n|TRI HỢP|người quen|acquaintance|彼{かれ}は昔{むかし}からの【知合{しりあ}い】だ。|Anh ấy là người quen cũ.|この町{まち}には【知合{しりあ}い】がいない。|Ở phố này tôi không quen ai.
+休養|きゅうよう|n|HƯU DƯỠNG|nghỉ dưỡng sức|rest|十分{じゅうぶん}な【休養{きゅうよう}】が必要{ひつよう}だ。|Cần nghỉ ngơi đầy đủ.|病気{びょうき}で一週間{いっしゅうかん}【休養{きゅうよう}】した。|Nghỉ dưỡng bệnh một tuần.
+割と|わりと|adv|CÁT|tương đối, khá|comparatively|今日{きょう}の試験{しけん}は【割{わり}と】易{やさ}しかった。|Đề hôm nay khá dễ.|この店{みせ}は【割{わり}と】空{す}いている。|Quán này khá vắng.
+姿勢|しせい|n|TƯ THẾ|tư thế; thái độ|posture, attitude|正{ただ}しい【姿勢{しせい}】で座{すわ}る。|Ngồi đúng tư thế.|前向{まえむ}きな【姿勢{しせい}】が大切{たいせつ}だ。|Thái độ tích cực rất quan trọng.
+掻く|かく|v|TAO|gãi, cào|to scratch|かゆい所{ところ}を【掻{か}く】。|Gãi chỗ ngứa.|彼{かれ}は恥{は}ずかしそうに頭{あたま}を【掻{か}いた】。|Anh ấy ngượng ngùng gãi đầu.
+言付ける|ことづける|v|NGÔN PHÓ|nhắn gửi, nhờ chuyển|to send word|母{はは}に伝言{でんごん}を【言付{ことづ}けた】。|Tôi nhắn lời cho mẹ.|友人{ゆうじん}に荷物{にもつ}を【言付{ことづ}ける】。|Nhờ bạn chuyển món đồ.
+燃やす|もやす|v|NHIÊN|đốt|to burn|落{お}ち葉{ば}を【燃{も}やす】。|Đốt lá rụng.|彼{かれ}は仕事{しごと}に情熱{じょうねつ}を【燃{も}やして】いる。|Anh ấy cháy hết mình vì công việc.
+あわただしい|あわただしい|adj-i||tất bật, vội vã|hurried, busy|年末{ねんまつ}は【あわただしい】。|Cuối năm tất bật.|【あわただしい】一日{いちにち}を過{す}ごした。|Trải qua một ngày hối hả.
+エプロン|エプロン|n||tạp dề|apron|料理{りょうり}の時{とき}は【エプロン】をする。|Nấu ăn thì đeo tạp dề.|花柄{はながら}の【エプロン】を買{か}った。|Mua tạp dề hoa.
+言葉遣い|ことばづかい|n|NGÔN DIỆP KHIỂN|cách ăn nói|choice of words|【言葉遣{ことばづか}い】に気{き}を付{つ}けなさい。|Chú ý cách ăn nói.|彼女{かのじょ}は【言葉遣{ことばづか}い】が丁寧{ていねい}だ。|Cô ấy nói năng lịch sự.
+集合|しゅうごう|n|TẬP HỢP|tập trung, tập hợp|assembly, gathering|駅前{えきまえ}に九時{くじ}【集合{しゅうごう}】です。|Tập trung trước ga lúc chín giờ.|【集合{しゅうごう}】時間{じかん}に遅{おく}れた。|Đến muộn giờ tập trung.
+一応|いちおう|adv|NHẤT ỨNG|tạm thời, đề phòng, cũng đã|for the time being, just in case|【一応{いちおう}】確認{かくにん}しておきます。|Tôi cứ kiểm tra cho chắc.|宿題{しゅくだい}は【一応{いちおう}】終{お}わった。|Bài tập tạm coi là xong.
+役所|やくしょ|n|DỊCH SỞ|cơ quan hành chính|government office|【役所{やくしょ}】で書類{しょるい}をもらう。|Lấy giấy tờ ở ủy ban.|【役所{やくしょ}】は土日{どにち}が休{やす}みだ。|Cơ quan nghỉ thứ bảy chủ nhật.
+待ち合わせる|まちあわせる|v|ĐÃI HỢP|hẹn gặp|to meet at an arranged place|駅{えき}で友達{ともだち}と【待{ま}ち合{あ}わせる】。|Hẹn gặp bạn ở ga.|六時{ろくじ}に【待{ま}ち合{あ}わせた】。|Chúng tôi hẹn lúc sáu giờ.
+略す|りゃくす|v|LƯỢC|lược bớt, viết tắt|to abbreviate, to omit|敬称{けいしょう}は【略{りゃく}す】。|Xin được lược kính ngữ.|この言葉{ことば}はよく【略{りゃく}して】使{つか}われる。|Từ này hay được dùng dạng tắt.
+物凄い|ものすごい|adj-i|VẬT THÊ|khủng khiếp, dữ dội|tremendous|【物凄{ものすご}い】音{おと}がした。|Có tiếng động dữ dội.|会場{かいじょう}は【物凄{ものすご}い】人{ひと}だった。|Hội trường đông khủng khiếp.
+移転|いてん|n|DI CHUYỂN|chuyển địa điểm|relocation|本社{ほんしゃ}は大阪{おおさか}に【移転{いてん}】した。|Trụ sở chuyển đến Osaka.|店{みせ}の【移転{いてん}】のお知{し}らせ。|Thông báo chuyển địa điểm cửa hàng.

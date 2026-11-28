@@ -1,0 +1,49 @@
+講師|こうし|n|GIẢNG SƯ|giảng viên, diễn giả|lecturer|大学{だいがく}で非常勤{ひじょうきん}【講師{こうし}】をしている。|Dạy thỉnh giảng ở đại học.|今日{きょう}の【講師{こうし}】は有名{ゆうめい}な作家{さっか}だ。|Diễn giả hôm nay là nhà văn nổi tiếng.
+民間|みんかん|n|DÂN GIAN|khu vực tư nhân; dân gian|private sector|【民間{みんかん}】の企業{きぎょう}に勤{つと}める。|Làm ở doanh nghiệp tư nhân.|昔{むかし}から伝{つた}わる【民間{みんかん}】療法{りょうほう}だ。|Phương thuốc dân gian lâu đời.
+めちゃくちゃ|めちゃくちゃ|adj-na||lộn xộn, vô lý|messy, absurd|地震{じしん}で部屋{へや}が【めちゃくちゃ】になった。|Động đất làm phòng tan hoang.|彼{かれ}の説明{せつめい}は【めちゃくちゃ】だ。|Lời giải thích của anh ta rối tinh.
+終了|しゅうりょう|n|CHUNG LIỄU|kết thúc|end, completion|受付{うけつけ}は五時{ごじ}に【終了{しゅうりょう}】します。|Tiếp nhận kết thúc lúc năm giờ.|試験{しけん}【終了{しゅうりょう}】の合図{あいず}が鳴{な}った。|Hiệu lệnh hết giờ thi vang lên.
+初旬|しょじゅん|n|SƠ TUẦN|thượng tuần (đầu tháng)|first ten days of a month|四月{しがつ}の【初旬{しょじゅん}】に桜{さくら}が咲{さ}く。|Đầu tháng tư anh đào nở.|来月{らいげつ}【初旬{しょじゅん}】に伺{うかが}います。|Đầu tháng sau tôi sẽ đến.
+御中|おんちゅう|n|NGỰ TRUNG|kính gửi (cơ quan, đoàn thể)|Messrs., attention|封筒{ふうとう}の会社名{かいしゃめい}の後{あと}に【御中{おんちゅう}】と書{か}く。|Sau tên công ty trên phong bì ghi "onchu".|個人{こじん}あてには【御中{おんちゅう}】を使{つか}わない。|Gửi cá nhân thì không dùng "onchu".
+乗換|のりかえ|n|THỪA HOÁN|đổi tàu xe|transfer|次{つぎ}の駅{えき}で【乗換{のりかえ}】です。|Đổi tàu ở ga sau.|【乗換{のりかえ}】の案内{あんない}を確認{かくにん}する。|Xem hướng dẫn chuyển tuyến.
+植木|うえき|n|THỰC MỘC|cây cảnh trồng vườn|garden plant|【植木{うえき}】に水{みず}をやる。|Tưới cây cảnh.|父{ちち}は【植木{うえき}】の手入{てい}れが好{す}きだ。|Bố thích chăm cây.
+ほどく|ほどく|v||tháo, gỡ nút|to untie|靴{くつ}のひもを【ほどく】。|Tháo dây giày.|包{つつ}みを【ほどいて】中{なか}を見{み}た。|Mở gói xem bên trong.
+自衛|じえい|n|TỰ VỆ|tự vệ|self-defense|【自衛{じえい}】のための手段{しゅだん}だ。|Đó là biện pháp tự vệ.|彼{かれ}は【自衛{じえい}】隊{たい}に入{はい}った。|Anh ấy vào lực lượng phòng vệ.
+紅葉|もみじ|n|HỒNG DIỆP|cây phong, lá phong đỏ|Japanese maple|庭{にわ}の【紅葉{もみじ}】が赤{あか}くなった。|Cây phong trong vườn đỏ lá.|【紅葉{もみじ}】の葉{は}を栞{しおり}にする。|Lấy lá phong làm dấu sách.
+塊|かたまり|n|KHỐI|cục, tảng|lump, mass|肉{にく}の【塊{かたまり}】を切{き}り分{わ}ける。|Xẻ tảng thịt.|彼{かれ}は好奇心{こうきしん}の【塊{かたまり}】だ。|Anh ấy đầy ắp tò mò.
+機関車|きかんしゃ|n|CƠ QUAN XA|đầu máy xe lửa|locomotive|蒸気{じょうき}【機関車{きかんしゃ}】が走{はし}る。|Đầu máy hơi nước chạy.|博物館{はくぶつかん}に古{ふる}い【機関車{きかんしゃ}】がある。|Bảo tàng có đầu máy cũ.
+自然科学|しぜんかがく|n|TỰ NHIÊN KHOA HỌC|khoa học tự nhiên|natural science|【自然科学{しぜんかがく}】を専攻{せんこう}する。|Chuyên ngành khoa học tự nhiên.|物理学{ぶつりがく}は【自然科学{しぜんかがく}】の一分野{いちぶんや}だ。|Vật lý là một ngành khoa học tự nhiên.
+一斉|いっせい|n|NHẤT TỀ|đồng loạt|simultaneity|生徒{せいと}が【一斉{いっせい}】に立{た}った。|Học sinh đồng loạt đứng dậy.|【一斉{いっせい}】清掃{せいそう}の日{ひ}を決{き}める。|Chọn ngày tổng vệ sinh.
+高度|こうど|n|CAO ĐỘ|độ cao; trình độ cao|altitude; advanced|飛行機{ひこうき}は【高度{こうど}】一万{いちまん}メートルを飛{と}ぶ。|Máy bay bay ở độ cao mười nghìn mét.|【高度{こうど}】な技術{ぎじゅつ}が必要{ひつよう}だ。|Cần kỹ thuật cao.
+オーケストラ|オーケストラ|n||dàn nhạc giao hưởng|orchestra|【オーケストラ】の演奏{えんそう}を聞{き}く。|Nghe dàn nhạc biểu diễn.|彼女{かのじょ}は【オーケストラ】でバイオリンを弾{ひ}く。|Cô ấy chơi vĩ cầm trong dàn nhạc.
+日程|にってい|n|NHẬT TRÌNH|lịch trình|schedule|旅行{りょこう}の【日程{にってい}】を組{く}む。|Lập lịch chuyến đi.|会議{かいぎ}の【日程{にってい}】が変{か}わった。|Lịch họp đã đổi.
+下町|したまち|n|HẠ ĐINH|khu phố bình dân cũ|old downtown district|【下町{したまち}】の雰囲気{ふんいき}が好{す}きだ。|Thích không khí phố cổ bình dân.|彼{かれ}は東京{とうきょう}の【下町{したまち}】育{そだ}ちだ。|Anh ấy lớn lên ở phố bình dân Tokyo.
+先々月|せんせんげつ|n|TIÊN TIÊN NGUYỆT|tháng trước nữa|month before last|【先々月{せんせんげつ}】引{ひ}っ越{こ}した。|Chuyển nhà tháng trước nữa.|【先々月{せんせんげつ}】の料金{りょうきん}がまだ未払{みはら}いだ。|Phí tháng trước nữa chưa trả.
+チップ|チップ|n||tiền boa; vi mạch|tip; chip|ホテルで【チップ】を渡{わた}す。|Đưa tiền boa ở khách sạn.|このカードには【チップ】が入{はい}っている。|Thẻ này gắn chip.
+法則|ほうそく|n|PHÁP TẮC|định luật, quy luật|law, rule|自然{しぜん}の【法則{ほうそく}】を研究{けんきゅう}する。|Nghiên cứu quy luật tự nhiên.|そこには一定{いってい}の【法則{ほうそく}】がある。|Ở đó có quy luật nhất định.
+広場|ひろば|n|QUẢNG TRƯỜNG|quảng trường|public square|駅前{えきまえ}の【広場{ひろば}】で待{ま}つ。|Đợi ở quảng trường trước ga.|子供{こども}たちが【広場{ひろば}】で遊{あそ}んでいる。|Trẻ con chơi ở bãi rộng.
+見本|みほん|n|KIẾN BẢN|hàng mẫu|sample|商品{しょうひん}の【見本{みほん}】を送{おく}る。|Gửi hàng mẫu.|【見本{みほん}】の通{とお}りに作{つく}ってください。|Làm đúng theo mẫu.
+小便|しょうべん|n|TIỂU TIỆN|nước tiểu|urine|夜中{よなか}に【小便{しょうべん}】で起{お}きた。|Nửa đêm dậy đi tiểu.|立{た}ち【小便{しょうべん}】は禁止{きんし}だ。|Cấm tiểu bậy.
+引越し|ひっこし|n|DẪN VIỆT|việc chuyển nhà|moving house|来週{らいしゅう}【引越{ひっこ}し】をする。|Tuần sau chuyển nhà.|【引越{ひっこ}し】の費用{ひよう}を見積{みつ}もる。|Dự toán phí chuyển nhà.
+貝|かい|n|BỐI|sò, ốc, vỏ sò|shellfish|海岸{かいがん}で【貝{かい}】を拾{ひろ}う。|Nhặt vỏ sò ở bờ biển.|この【貝{かい}】は食{た}べられる。|Loại sò này ăn được.
+裏返す|うらがえす|v|LÝ PHẢN|lật mặt trong ra|to turn over|肉{にく}を【裏返{うらがえ}す】。|Lật miếng thịt.|シャツを【裏返{うらがえ}して】干{ほ}した。|Lộn trái áo đem phơi.
+凹む|へこむ|v|AO|bị móp; chán nản|to be dented, to feel down|車{くるま}のドアが【凹{へこ}んだ】。|Cửa xe bị móp.|失敗{しっぱい}して少{すこ}し【凹{へこ}んで】いる。|Thất bại nên hơi chán.
+開通|かいつう|n|KHAI THÔNG|thông xe, đưa vào sử dụng|opening to traffic|新{あたら}しいトンネルが【開通{かいつう}】した。|Hầm mới đã thông xe.|鉄道{てつどう}の【開通{かいつう}】を祝{いわ}う。|Mừng thông tuyến đường sắt.
+外科|げか|n|NGOẠI KHOA|khoa ngoại|surgery department|けがをして【外科{げか}】に行{い}った。|Bị thương nên đến khoa ngoại.|彼{かれ}は【外科{げか}】の医師{いし}だ。|Anh ấy là bác sĩ ngoại khoa.
+毛糸|けいと|n|MAO TI|len sợi|knitting wool|【毛糸{けいと}】でマフラーを編{あ}む。|Đan khăn bằng len.|赤{あか}い【毛糸{けいと}】を一玉{ひとたま}買{か}った。|Mua một cuộn len đỏ.
+小遣い|こづかい|n|TIỂU KHIỂN|tiền tiêu vặt|pocket money|毎月{まいつき}【小遣{こづか}い】をもらう。|Hằng tháng được tiền tiêu vặt.|【小遣{こづか}い】で漫画{まんが}を買{か}った。|Mua truyện bằng tiền tiêu vặt.
+漸く|ようやく|adv|TIỆM|cuối cùng cũng; dần dần|finally|【漸{ようや}く】仕事{しごと}が終{お}わった。|Cuối cùng cũng xong việc.|春{はる}が【漸{ようや}く】訪{おとず}れた。|Mùa xuân rốt cuộc đã đến.
+交差|こうさ|n|GIAO SAI|sự giao cắt|crossing|二本{にほん}の道路{どうろ}がここで【交差{こうさ}】する。|Hai con đường cắt nhau ở đây.|立体{りったい}【交差{こうさ}】の工事{こうじ}が進{すす}む。|Đang thi công nút giao khác mức.
+脂|あぶら|n|CHI|mỡ (động vật)|fat, grease|この肉{にく}は【脂{あぶら}】が多{おお}い。|Thịt này nhiều mỡ.|魚{さかな}に【脂{あぶら}】が乗{の}っておいしい。|Cá béo ngậy ngon.
+消防署|しょうぼうしょ|n|TIÊU PHÒNG THỰ|trạm cứu hỏa|fire station|【消防署{しょうぼうしょ}】に通報{つうほう}する。|Báo cho trạm cứu hỏa.|【消防署{しょうぼうしょ}】の訓練{くんれん}を見学{けんがく}した。|Xem trạm cứu hỏa diễn tập.
+茶色い|ちゃいろい|adj-i|TRÀ SẮC|màu nâu|brown|【茶色{ちゃいろ}い】かばんを持{も}っている。|Cầm cái túi nâu.|髪{かみ}が少{すこ}し【茶色{ちゃいろ}い】。|Tóc hơi nâu.
+重量|じゅうりょう|n|TRỌNG LƯỢNG|trọng lượng|weight|荷物{にもつ}の【重量{じゅうりょう}】を量{はか}る。|Cân hành lý.|【重量{じゅうりょう}】制限{せいげん}を超{こ}えた。|Quá giới hạn trọng lượng.
+焦点|しょうてん|n|TIÊU ĐIỂM|tiêu điểm|focus|レンズの【焦点{しょうてん}】を合{あ}わせる。|Chỉnh tiêu cự ống kính.|議論{ぎろん}の【焦点{しょうてん}】を絞{しぼ}る。|Thu hẹp trọng tâm tranh luận.
+ハンドル|ハンドル|n||vô lăng, tay lái|steering wheel, handle|【ハンドル】を右{みぎ}に切{き}る。|Đánh lái sang phải.|自転車{じてんしゃ}の【ハンドル】を握{にぎ}る。|Nắm ghi đông xe đạp.
+ランチ|ランチ|n||bữa trưa|lunch|同僚{どうりょう}と【ランチ】に行{い}く。|Đi ăn trưa với đồng nghiệp.|この店{みせ}の【ランチ】は安{やす}い。|Suất trưa quán này rẻ.
+分る|わかる|v|PHÂN|hiểu, biết|to understand|説明{せつめい}を聞{き}いてよく【分{わ}かった】。|Nghe giải thích đã hiểu rõ.|答{こた}えは誰{だれ}にも【分{わ}からない】。|Không ai biết đáp án.
+発想|はっそう|n|PHÁT TƯỞNG|ý tưởng, lối nghĩ|idea, way of thinking|彼{かれ}の【発想{はっそう}】は面白{おもしろ}い。|Lối nghĩ của anh ấy thú vị.|自由{じゆう}な【発想{はっそう}】が求{もと}められる。|Cần tư duy tự do.
+纏まる|まとまる|v|TRIỀN|được thống nhất, gom lại|to be settled, to be organized|話{はな}し合{あ}いがやっと【纏{まと}まった】。|Thảo luận cuối cùng đã ngã ngũ.|考{かんが}えがまだ【纏{まと}まらない】。|Ý nghĩ còn chưa gọn lại.
+醤油|しょうゆ|n|TƯƠNG DU|nước tương|soy sauce|料理{りょうり}に【醤油{しょうゆ}】を加{くわ}える。|Thêm nước tương vào món.|【醤油{しょうゆ}】を切{き}らしてしまった。|Hết nước tương mất rồi.
+目立つ|めだつ|v|MỤC LẬP|nổi bật|to stand out|赤{あか}い服{ふく}は【目立{めだ}つ】。|Áo đỏ nổi bật.|彼{かれ}は【目立{めだ}たない】存在{そんざい}だった。|Anh ấy từng là người mờ nhạt.
+汁|しる|n|TRẤP|nước ép; canh|juice, soup|レモンの【汁{しる}】をかける。|Vắt nước chanh lên.|温{あたた}かい【汁{しる}】を飲{の}んだ。|Húp bát canh nóng.
+テンポ|テンポ|n||nhịp độ|tempo|この曲{きょく}は【テンポ】が速{はや}い。|Bản nhạc này nhịp nhanh.|話{はなし}の【テンポ】が心地{ここち}よい。|Nhịp nói chuyện dễ nghe.

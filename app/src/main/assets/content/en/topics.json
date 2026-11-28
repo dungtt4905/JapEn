@@ -30,5 +30,13 @@
 {"id":"g:topic:confusing-words","name":"Cặp từ dễ nhầm","structure":"Phân biệt từ gần âm, gần nghĩa bằng từ loại và tân ngữ đi sau."},
 {"id":"g:topic:causative","name":"Cấu trúc sai khiến","structure":"Xác định động từ chính (make, have, let, get, help) để chọn dạng động từ theo sau."},
 {"id":"g:topic:parallel","name":"Cấu trúc song song","structure":"Các thành phần nối bằng and, or, but, as well as trong một danh sách phải cùng dạng."},
-{"id":"g:topic:complex-prep","name":"Cụm giới từ","structure":"Sau cụm giới từ là danh từ hoặc V-ing; chọn theo quan hệ nghĩa giữa hai vế."}
+{"id":"g:topic:complex-prep","name":"Cụm giới từ","structure":"Sau cụm giới từ là danh từ hoặc V-ing; chọn theo quan hệ nghĩa giữa hai vế."},
+{"id":"g:topic:degree","name":"too, enough, so, such","structure":"Xác định từ đứng sau là tính từ hay cụm danh từ, rồi xem vế sau là \"to V\" hay \"that\"."},
+{"id":"g:topic:time-clause","name":"Thì trong mệnh đề thời gian và điều kiện","structure":"Sau when, before, after, until, as soon as, nói về tương lai nhưng dùng thì hiện tại."},
+{"id":"g:topic:purpose","name":"Mệnh đề và cụm chỉ mục đích","structure":"Sau \"to / in order to\" là động từ nguyên mẫu; sau \"so that\" là mệnh đề có can, could, will."},
+{"id":"g:topic:inversion","name":"Đảo ngữ","structure":"Trạng từ phủ định hoặc \"only\" đứng đầu câu thì trợ động từ đứng trước chủ ngữ."},
+{"id":"g:topic:indirect-question","name":"Câu hỏi gián tiếp","structure":"Trong câu hỏi gián tiếp, chủ ngữ đứng trước động từ và không mượn trợ động từ do."},
+{"id":"g:topic:reduced-clause","name":"Mệnh đề trạng ngữ rút gọn","structure":"Khi hai vế cùng chủ ngữ: V-ing cho chủ động, V3 cho bị động."},
+{"id":"g:topic:collocation","name":"Kết hợp từ: make, do, take, give","structure":"Học cả cụm; động từ đi với danh từ theo thói quen, không dịch từng chữ."},
+{"id":"g:topic:reported-speech","name":"Câu tường thuật","structure":"Động từ tường thuật ở quá khứ thì lùi thì; chọn say, tell, ask, suggest theo cấu trúc theo sau."}
 ]}

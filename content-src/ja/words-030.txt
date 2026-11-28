@@ -1,0 +1,53 @@
+補う|おぎなう|v|BỔ|bổ sung, bù vào|to supplement|不足{ふそく}を【補{おぎな}う】。|Bù phần thiếu.|経験不足{けいけんぶそく}を努力{どりょく}で【補{おぎな}った】。|Lấy nỗ lực bù thiếu kinh nghiệm.
+単数|たんすう|n|ĐƠN SỐ|số ít|singular|この名詞{めいし}は【単数{たんすう}】形{けい}だ。|Danh từ này ở dạng số ít.|主語{しゅご}が【単数{たんすう}】の場合{ばあい}に注意{ちゅうい}する。|Chú ý khi chủ ngữ số ít.
+属する|ぞくする|v|THUỘC|thuộc về|to belong to|営業部{えいぎょうぶ}に【属{ぞく}する】社員{しゃいん}は十人{じゅうにん}だ。|Nhân viên thuộc phòng kinh doanh có mười người.|鯨{くじら}はほ乳類{にゅうるい}に【属{ぞく}する】。|Cá voi thuộc lớp thú.
+岬|みさき|n|GIÁP|mũi đất|cape|【岬{みさき}】の先{さき}に灯台{とうだい}がある。|Cuối mũi đất có hải đăng.|【岬{みさき}】から海{うみ}を眺{なが}めた。|Ngắm biển từ mũi đất.
+増やす|ふやす|v|TĂNG|làm tăng|to increase|貯金{ちょきん}を【増{ふ}やす】。|Tăng tiền tiết kiệm.|社員{しゃいん}を十人{じゅうにん}【増{ふ}やした】。|Tuyển thêm mười nhân viên.
+おおざっぱ|おおざっぱ|adj-na||đại khái, qua loa|rough, sloppy|【おおざっぱ】な計算{けいさん}をした。|Tính nhẩm đại khái.|彼{かれ}は性格{せいかく}が【おおざっぱ】だ。|Anh ta tính xuề xòa.
+月末|げつまつ|n|NGUYỆT MẠT|cuối tháng|end of month|【月末{げつまつ}】は仕事{しごと}が忙{いそが}しい。|Cuối tháng công việc bận.|代金{だいきん}は【月末{げつまつ}】に支払{しはら}う。|Thanh toán tiền vào cuối tháng.
+実る|みのる|v|THỰC|ra quả; có kết quả|to bear fruit|秋{あき}になると稲{いね}が【実{みの}る】。|Sang thu lúa chín.|長年{ながねん}の努力{どりょく}が【実{みの}った】。|Nỗ lực nhiều năm đã kết trái.
+白髪|しらが|n|BẠCH PHÁT|tóc bạc|grey hair|父{ちち}に【白髪{しらが}】が増{ふ}えた。|Tóc bố bạc thêm.|【白髪{しらが}】を染{そ}める。|Nhuộm tóc bạc.
+稀|まれ|adj-na|HY|hiếm có|rare|こんな大雪{おおゆき}は【稀{まれ}】だ。|Tuyết lớn thế này hiếm.|世{よ}にも【稀{まれ}】な才能{さいのう}の持{も}ち主{ぬし}だ。|Người có tài năng hiếm có.
+先祖|せんぞ|n|TIÊN TỔ|tổ tiên (dòng họ)|ancestors|【先祖{せんぞ}】の墓{はか}を守{まも}る。|Giữ gìn mộ tổ.|我{わ}が家{や}の【先祖{せんぞ}】は農家{のうか}だった。|Tổ tiên nhà tôi làm nông.
+匙|さじ|n|THI|cái thìa|spoon|砂糖{さとう}を【匙{さじ}】で一杯{いっぱい}入{い}れる。|Cho một thìa đường.|医者{いしゃ}も【匙{さじ}】を投{な}げた。|Bác sĩ cũng bó tay.
+半径|はんけい|n|BÁN KÍNH|bán kính|radius|円{えん}の【半径{はんけい}】を測{はか}る。|Đo bán kính hình tròn.|【半径{はんけい}】五{ご}キロ以内{いない}は立{た}ち入{い}り禁止{きんし}だ。|Cấm vào trong bán kính năm ki-lô-mét.
+組合せ|くみあわせ|n|TỔ HỢP|sự kết hợp, cặp đấu|combination|色{いろ}の【組合{くみあわ}せ】がいい。|Phối màu đẹp.|試合{しあい}の【組合{くみあわ}せ】が発表{はっぴょう}された。|Cặp đấu đã được công bố.
+話合い|はなしあい|n|THOẠI HỢP|cuộc bàn bạc|discussion|【話合{はなしあ}い】で解決{かいけつ}する。|Giải quyết bằng đối thoại.|【話合{はなしあ}い】は深夜{しんや}まで続{つづ}いた。|Cuộc bàn kéo đến khuya.
+下降|かこう|n|HẠ GIÁNG|đi xuống, hạ xuống|descent, decline|飛行機{ひこうき}は【下降{かこう}】を始{はじ}めた。|Máy bay bắt đầu hạ độ cao.|景気{けいき}が【下降{かこう}】している。|Kinh tế đang đi xuống.
+すっぱい|すっぱい|adj-i||chua|sour|このみかんは【すっぱい】。|Quả quýt này chua.|牛乳{ぎゅうにゅう}が【すっぱく】なった。|Sữa bị chua.
+反省|はんせい|n|PHẢN TỈNH|tự kiểm điểm|reflection, remorse|自分{じぶん}の行動{こうどう}を【反省{はんせい}】する。|Nhìn lại hành vi của mình.|彼{かれ}には【反省{はんせい}】の色{いろ}がない。|Anh ta không có vẻ hối lỗi.
+小数|しょうすう|n|TIỂU SỐ|số thập phân|decimal fraction|【小数{しょうすう}】の計算{けいさん}を習{なら}う。|Học tính số thập phân.|【小数{しょうすう}】点{てん}以下{いか}は切{き}り捨{す}てる。|Bỏ phần sau dấu thập phân.
+恵まれる|めぐまれる|v|HUỆ|được ưu đãi, may mắn có|to be blessed with|この国{くに}は資源{しげん}に【恵{めぐ}まれて】いる。|Nước này giàu tài nguyên.|旅行{りょこう}は天気{てんき}に【恵{めぐ}まれた】。|Chuyến đi được thời tiết ủng hộ.
+払い戻す|はらいもどす|v|PHẤT LỆ|hoàn tiền|to refund|切符{きっぷ}の代金{だいきん}を【払{はら}い戻{もど}す】。|Hoàn tiền vé.|中止{ちゅうし}になったので料金{りょうきん}が【払{はら}い戻{もど}された】。|Bị hủy nên được hoàn phí.
+リットル|リットル|n||lít|liter|水{みず}を一日{いちにち}二{に}【リットル】飲{の}む。|Uống hai lít nước mỗi ngày.|ガソリンを二十{にじゅう}【リットル】入{い}れた。|Đổ hai mươi lít xăng.
+四季|しき|n|TỨ QUÝ|bốn mùa|four seasons|日本{にほん}には【四季{しき}】がある。|Nhật có bốn mùa.|庭{にわ}で【四季{しき}】の花{はな}を楽{たの}しむ。|Thưởng hoa bốn mùa trong vườn.
+櫛|くし|n|TRẤT|cái lược|comb|【櫛{くし}】で髪{かみ}をとかす。|Chải tóc bằng lược.|つげの【櫛{くし}】をもらった。|Được tặng lược gỗ hoàng dương.
+言い付ける|いいつける|v|NGÔN PHÓ|sai bảo; mách|to order, to tell on|母{はは}は子供{こども}に掃除{そうじ}を【言{い}い付{つ}けた】。|Mẹ sai con dọn dẹp.|弟{おとうと}は何{なん}でも先生{せんせい}に【言{い}い付{つ}ける】。|Em tôi cái gì cũng mách thầy.
+缶詰|かんづめ|n|QUÁN CẬT|đồ hộp|canned food|非常用{ひじょうよう}に【缶詰{かんづめ}】を備{そな}える。|Trữ đồ hộp phòng khẩn cấp.|桃{もも}の【缶詰{かんづめ}】を開{あ}ける。|Khui hộp đào.
+差し引き|さしひき|n|SAI DẪN|khấu trừ; số còn lại sau trừ|deduction, balance|収入{しゅうにゅう}と支出{ししゅつ}の【差{さ}し引{ひ}き】を計算{けいさん}する。|Tính chênh lệch thu chi.|【差{さ}し引{ひ}き】千円{せんえん}の得{とく}だ。|Trừ đi trừ lại lời một nghìn yên.
+手洗い|てあらい|n|THỦ TẨY|rửa tay; giặt tay|hand washing|帰宅後{きたくご}は【手洗{てあら}い】をする。|Về nhà thì rửa tay.|この服{ふく}は【手洗{てあら}い】してください。|Áo này xin giặt tay.
+性能|せいのう|n|TÍNH NĂNG|tính năng, hiệu năng|performance|このパソコンは【性能{せいのう}】がいい。|Máy tính này hiệu năng tốt.|エンジンの【性能{せいのう}】を高{たか}める。|Nâng hiệu năng động cơ.
+扇風機|せんぷうき|n|PHIẾN PHONG CƠ|quạt điện|electric fan|【扇風機{せんぷうき}】を回{まわ}す。|Bật quạt.|夏{なつ}は【扇風機{せんぷうき}】が欠{か}かせない。|Mùa hè không thể thiếu quạt.
+水分|すいぶん|n|THỦY PHÂN|nước, độ ẩm|water content|こまめに【水分{すいぶん}】を取{と}る。|Uống nước thường xuyên.|野菜{やさい}の【水分{すいぶん}】をよく切{き}る。|Vẩy ráo nước rau.
+手入れ|ていれ|n|THỦ NHẬP|chăm sóc, bảo dưỡng|care, maintenance|庭{にわ}の【手入{てい}れ】をする。|Chăm sóc vườn.|革靴{かわぐつ}は【手入{てい}れ】が必要{ひつよう}だ。|Giày da cần bảo dưỡng.
+溶かす|とかす|v|DUNG|làm tan|to melt, to dissolve|砂糖{さとう}を湯{ゆ}に【溶{と}かす】。|Hòa tan đường trong nước nóng.|フライパンでバターを【溶{と}かした】。|Đun chảy bơ trên chảo.
+うんと|うんと|adv||thật nhiều, rất|a great deal|今日{きょう}は【うんと】食{た}べよう。|Hôm nay ăn cho thỏa.|【うんと】勉強{べんきょう}して合格{ごうかく}した。|Học thật nhiều nên đỗ.
+月給|げっきゅう|n|NGUYỆT CẤP|lương tháng|monthly salary|【月給{げっきゅう}】は二十五日{にじゅうごにち}に出{で}る。|Lương tháng phát ngày hai mươi lăm.|【月給{げっきゅう}】が少{すこ}し上{あ}がった。|Lương tháng tăng chút.
+却って|かえって|adv|KHƯỚC|trái lại, ngược lại|on the contrary|薬{くすり}を飲{の}んで【却{かえ}って】悪{わる}くなった。|Uống thuốc lại càng tệ.|急{いそ}ぐと【却{かえ}って】時間{じかん}がかかる。|Vội lại hóa lâu.
+分かれる|わかれる|v|PHÂN|chia ra, tách ra|to branch off|道{みち}が二{ふた}つに【分{わ}かれる】。|Đường chia làm hai.|意見{いけん}が大{おお}きく【分{わ}かれた】。|Ý kiến chia rẽ mạnh.
+潜る|もぐる|v|TIỀM|lặn, chui xuống|to dive|海{うみ}に【潜{もぐ}って】貝{かい}を取{と}る。|Lặn xuống biển bắt sò.|寒{さむ}いので布団{ふとん}に【潜{もぐ}った】。|Lạnh nên chui vào chăn.
+応用|おうよう|n|ỨNG DỤNG|ứng dụng, vận dụng|application|この技術{ぎじゅつ}は医療{いりょう}に【応用{おうよう}】できる。|Kỹ thuật này ứng dụng được vào y tế.|【応用{おうよう}】問題{もんだい}は難{むずか}しい。|Bài vận dụng khó.
+点ける|つける|v|ĐIỂM|bật, thắp|to switch on|暗{くら}いので電気{でんき}を【点{つ}ける】。|Tối nên bật đèn.|ストーブを【点{つ}けた】。|Đã bật lò sưởi.
+空中|くうちゅう|n|KHÔNG TRUNG|trên không|in the air|鳥{とり}が【空中{くうちゅう}】を舞{ま}う。|Chim lượn trên không.|【空中{くうちゅう}】から町{まち}を撮影{さつえい}した。|Quay phố từ trên không.
+驚かす|おどろかす|v|KINH|làm kinh ngạc, hù|to surprise|急{きゅう}に声{こえ}をかけて友達{ともだち}を【驚{おどろ}かす】。|Gọi bất ngờ làm bạn giật mình.|そのニュースは世界{せかい}を【驚{おどろ}かした】。|Tin đó làm cả thế giới kinh ngạc.
+体制|たいせい|n|THỂ CHẾ|thể chế, bộ máy tổ chức|system, setup|会社{かいしゃ}は新{しん}【体制{たいせい}】に移{うつ}った。|Công ty chuyển sang bộ máy mới.|救急{きゅうきゅう}の受{う}け入{い}れ【体制{たいせい}】を整{ととの}える。|Hoàn thiện cơ chế tiếp nhận cấp cứu.
+手帳|てちょう|n|THỦ TRƯỚNG|sổ tay|pocket notebook|予定{よてい}を【手帳{てちょう}】に書{か}く。|Ghi lịch vào sổ tay.|【手帳{てちょう}】をどこかに忘{わす}れた。|Để quên sổ tay đâu đó.
+養分|ようぶん|n|DƯỠNG PHÂN|chất dinh dưỡng|nutrient|根{ね}は土{つち}から【養分{ようぶん}】を吸{す}う。|Rễ hút dinh dưỡng từ đất.|この土{つち}は【養分{ようぶん}】が少{すく}ない。|Đất này nghèo dinh dưỡng.
+素直|すなお|adj-na|TỐ TRỰC|ngoan, thật thà|obedient, honest|彼女{かのじょ}は【素直{すなお}】な性格{せいかく}だ。|Cô ấy tính thật thà.|忠告{ちゅうこく}を【素直{すなお}】に聞{き}く。|Ngoan ngoãn nghe lời khuyên.
+来日|らいにち|n|LAI NHẬT|đến Nhật|visit to Japan|大統領{だいとうりょう}が来週{らいしゅう}【来日{らいにち}】する。|Tổng thống đến Nhật tuần sau.|彼{かれ}は五年前{ごねんまえ}に【来日{らいにち}】した。|Anh ấy sang Nhật năm năm trước.
+フライパン|フライパン|n||chảo rán|frying pan|【フライパン】で卵{たまご}を焼{や}く。|Rán trứng bằng chảo.|【フライパン】に油{あぶら}を引{ひ}く。|Láng dầu vào chảo.
+湯気|ゆげ|n|THANG KHÍ|hơi nước bốc lên|steam|熱{あつ}いお茶{ちゃ}から【湯気{ゆげ}】が立{た}つ。|Trà nóng bốc hơi.|【湯気{ゆげ}】で鏡{かがみ}が曇{くも}った。|Hơi nước làm mờ gương.
+こうして|こうして|adv||cứ thế, như vậy|thus, in this way|【こうして】長{なが}い旅{たび}が終{お}わった。|Cứ thế chuyến đi dài kết thúc.|【こうして】並{なら}べると違{ちが}いが分{わ}かる。|Xếp thế này thì thấy khác biệt.
+帰す|かえす|v|QUY|cho về|to send someone back|熱{ねつ}のある社員{しゃいん}を早{はや}く【帰{かえ}す】。|Cho nhân viên bị sốt về sớm.|先生{せんせい}は生徒{せいと}を家{いえ}に【帰{かえ}した】。|Thầy cho học sinh về nhà.
+惜しい|おしい|adj-i|TÍCH|đáng tiếc, tiếc|regrettable|【惜{お}しい】ところで試合{しあい}に負{ま}けた。|Thua trận trong gang tấc thật tiếc.|時間{じかん}が【惜{お}しい】。|Tiếc thời gian.
+実績|じっせき|n|THỰC TÍCH|thành tích thực tế|achievements, track record|彼{かれ}は営業{えいぎょう}で【実績{じっせき}】を上{あ}げた。|Anh ấy lập thành tích trong bán hàng.|この会社{かいしゃ}は【実績{じっせき}】がある。|Công ty này có bề dày thành tích.
