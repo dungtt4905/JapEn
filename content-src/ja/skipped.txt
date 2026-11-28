@@ -30,3 +30,10 @@ j:ええと:ええと|từ đệm khi nói
 j:た:た|trợ động từ, không phải từ vựng
 j:アイ:アイ|tên cây hiếm
 j:そういえば:そういえば|cụm liên kết khi nói
+j:ごちそうさま:ごちそうさま|câu chào hỏi, quá cơ bản
+j:おねがいします:おねがいします|quá cơ bản
+j:バイバイ:バイバイ|quá cơ bản
+j:い:い|tên cây cói, mục từ không phù hợp
+j:御無沙汰:ごぶさた|trùng với 無沙汰 đã soạn
+j:寝巻:ねまき|trùng với 寝間着 đã soạn
+j:存じる:ぞんじる|trùng với 存ずる đã soạn

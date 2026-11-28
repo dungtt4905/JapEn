@@ -1,0 +1,50 @@
+売買|ばいばい|n|MẠI MÃI|mua bán|buying and selling|土地{とち}を【売買{ばいばい}】する。|Mua bán đất.|【売買{ばいばい}】の契約{けいやく}を結{むす}んだ。|Ký hợp đồng mua bán.
+俳句|はいく|n|BÀI CÚ|thơ haiku|haiku|季節{きせつ}を詠{よ}んだ【俳句{はいく}】を作{つく}る。|Làm thơ haiku tả mùa.|【俳句{はいく}】は五七五{ごしちご}の詩{し}だ。|Haiku là thơ 5-7-5 âm.
+知人|ちじん|n|TRI NHÂN|người quen (trang trọng hơn)|acquaintance|【知人{ちじん}】の紹介{しょうかい}で就職{しゅうしょく}した。|Đi làm nhờ người quen giới thiệu.|旅先{たびさき}で【知人{ちじん}】に会{あ}った。|Gặp người quen khi đi xa.
+過程|かてい|n|QUÁ TRÌNH|quá trình|process|成長{せいちょう}の【過程{かてい}】を記録{きろく}する。|Ghi lại quá trình trưởng thành.|結果{けっか}より【過程{かてい}】が大事{だいじ}だ。|Quá trình quan trọng hơn kết quả.
+交通機関|こうつうきかん|n|GIAO THÔNG CƠ QUAN|phương tiện giao thông|means of transportation|公共{こうきょう}の【交通機関{こうつうきかん}】を使{つか}う。|Dùng phương tiện công cộng.|大雪{おおゆき}で【交通機関{こうつうきかん}】が乱{みだ}れた。|Tuyết lớn làm giao thông rối loạn.
+直径|ちょっけい|n|TRỰC KÍNH|đường kính|diameter|円{えん}の【直径{ちょっけい}】は十{じゅっ}センチだ。|Đường kính hình tròn là mười xen-ti-mét.|【直径{ちょっけい}】一{いち}メートルの大木{たいぼく}がある。|Có cây cổ thụ đường kính một mét.
+送り仮名|おくりがな|n|TỐNG GIẢ DANH|kana viết sau chữ Hán|okurigana|【送{おく}り仮名{がな}】を間違{まちが}えた。|Viết sai phần kana đuôi.|【送{おく}り仮名{がな}】の付{つ}け方{かた}を学{まな}ぶ。|Học cách viết okurigana.
+何分|なにぶん|adv|HÀ PHÂN|dù sao thì (xin thông cảm)|anyway, please|【何分{なにぶん}】よろしくお願{ねが}いします。|Mong được anh chị giúp đỡ.|【何分{なにぶん}】初{はじ}めてのことで不安{ふあん}です。|Dù sao cũng là lần đầu nên lo.
+ぶつける|ぶつける|v||va vào, ném vào; trút|to hit against|机{つくえ}の角{かど}に足{あし}を【ぶつけた】。|Va chân vào góc bàn.|不満{ふまん}を人{ひと}に【ぶつける】のはよくない。|Trút bực bội lên người khác là không tốt.
+矢印|やじるし|n|THỈ ẤN|dấu mũi tên|arrow symbol|【矢印{やじるし}】の方向{ほうこう}に進{すす}んでください。|Xin đi theo hướng mũi tên.|地図{ちず}に【矢印{やじるし}】を書{か}き込{こ}む。|Vẽ mũi tên lên bản đồ.
+垣根|かきね|n|VIÊN CĂN|hàng rào|fence, hedge|庭{にわ}の【垣根{かきね}】を刈{か}り込{こ}む。|Tỉa hàng rào cây trong vườn.|世代{せだい}の【垣根{かきね}】を越{こ}えて交流{こうりゅう}する。|Giao lưu vượt rào cản thế hệ.
+公正|こうせい|adj-na|CÔNG CHÍNH|công bằng, ngay thẳng|fair, just|【公正{こうせい}】な判断{はんだん}を求{もと}める。|Đòi phán xét công bằng.|選挙{せんきょ}は【公正{こうせい}】に行{おこな}われた。|Bầu cử diễn ra công minh.
+実感|じっかん|n|THỰC CẢM|cảm nhận thực sự|actual feeling|春{はる}が来{き}たことを【実感{じっかん}】する。|Cảm nhận rõ xuân đã về.|合格{ごうかく}の【実感{じっかん}】がまだない。|Vẫn chưa có cảm giác mình đã đỗ.
+園芸|えんげい|n|VIÊN NGHỆ|nghề làm vườn|gardening|母{はは}の趣味{しゅみ}は【園芸{えんげい}】だ。|Sở thích của mẹ là làm vườn.|【園芸{えんげい}】用品{ようひん}の店{みせ}に寄{よ}った。|Ghé tiệm đồ làm vườn.
+瞳|ひとみ|n|ĐỒNG|con ngươi, đôi mắt|pupil, eyes|彼女{かのじょ}は黒{くろ}い【瞳{ひとみ}】をしている。|Cô ấy có đôi mắt đen.|子供{こども}の【瞳{ひとみ}】が輝{かがや}いた。|Mắt đứa trẻ sáng lên.
+思い掛けない|おもいがけない|adj-i|TƯ QUẢI|không ngờ tới|unexpected|【思{おも}い掛{が}けない】贈{おく}り物{もの}をもらった。|Nhận món quà bất ngờ.|旅{たび}で【思{おも}い掛{が}けない】出会{であ}いがあった。|Chuyến đi có cuộc gặp không ngờ.
+統一|とういつ|n|THỐNG NHẤT|thống nhất|unification|意見{いけん}を【統一{とういつ}】する。|Thống nhất ý kiến.|書式{しょしき}の【統一{とういつ}】が必要{ひつよう}だ。|Cần thống nhất mẫu văn bản.
+目次|もくじ|n|MỤC THỨ|mục lục|table of contents|【目次{もくじ}】で章{しょう}を探{さが}す。|Tìm chương ở mục lục.|本{ほん}の【目次{もくじ}】を見{み}れば内容{ないよう}が分{わ}かる。|Xem mục lục là biết nội dung.
+牧畜|ぼくちく|n|MỤC SÚC|chăn nuôi gia súc|stock farming|この国{くに}は【牧畜{ぼくちく}】が盛{さか}んだ。|Nước này chăn nuôi phát triển.|祖父{そふ}は【牧畜{ぼくちく}】を営{いとな}んでいた。|Ông từng làm nghề chăn nuôi.
+感想|かんそう|n|CẢM TƯỞNG|cảm tưởng|impressions|映画{えいが}の【感想{かんそう}】を話{はな}し合{あ}う。|Trò chuyện cảm nhận về phim.|ご意見{いけん}ご【感想{かんそう}】をお寄{よ}せください。|Xin gửi ý kiến và cảm nhận.
+偉い|えらい|adj-i|VĨ|vĩ đại, giỏi; chức cao|great, admirable|自分{じぶん}で起{お}きて【偉{えら}い】ね。|Tự dậy giỏi quá.|会社{かいしゃ}の【偉{えら}い】人{ひと}が来{き}た。|Sếp lớn của công ty đã đến.
+通訳|つうやく|n|THÔNG DỊCH|phiên dịch nói|interpretation|彼{かれ}は会議{かいぎ}の【通訳{つうやく}】をした。|Anh ấy phiên dịch cho cuộc họp.|【通訳{つうやく}】を介{かい}して話{はな}す。|Nói chuyện qua phiên dịch.
+退く|どく|v|THOÁI|tránh sang một bên|to step aside|ちょっと【退{ど}いて】ください。|Xin tránh ra một chút.|車{くるま}が来{き}たので道{みち}の端{はし}に【退{ど}いた】。|Xe đến nên tôi tránh vào lề.
+交替|こうたい|n|GIAO THẾ|thay phiên|taking turns|運転{うんてん}を【交替{こうたい}】する。|Đổi lái.|三{さん}【交替{こうたい}】で勤務{きんむ}している。|Làm việc theo ba ca.
+果して|はたして|adv|QUẢ|quả nhiên; liệu có thật|as expected, really|【果{はた}して】成功{せいこう}するだろうか。|Liệu có thành công thật không?|【果{はた}して】彼{かれ}の予想{よそう}は当{あ}たった。|Quả nhiên dự đoán của anh ấy đúng.
+問答|もんどう|n|VẤN ĐÁP|hỏi đáp|questions and answers|先生{せんせい}と生徒{せいと}の【問答{もんどう}】が続{つづ}く。|Thầy trò hỏi đáp liên tục.|説明会{せつめいかい}の後{あと}に【問答{もんどう}】の時間{じかん}がある。|Sau buổi giới thiệu có giờ hỏi đáp.
+回転|かいてん|n|HỒI CHUYỂN|sự quay vòng|rotation|地球{ちきゅう}は【回転{かいてん}】している。|Trái Đất đang quay.|この店{みせ}は客{きゃく}の【回転{かいてん}】が速{はや}い。|Quán này khách xoay vòng nhanh.
+測る|はかる|v|TRẮC|đo (chiều dài, mức độ)|to measure|身長{しんちょう}を【測{はか}る】。|Đo chiều cao.|体温{たいおん}を【測{はか}った】。|Đã đo thân nhiệt.
+出迎える|でむかえる|v|XUẤT NGHÊNH|ra đón|to go out to meet|空港{くうこう}で客{きゃく}を【出迎{でむか}える】。|Ra sân bay đón khách.|家族{かぞく}が駅{えき}で【出迎{でむか}えて】くれた。|Gia đình ra ga đón tôi.
+コーラス|コーラス|n||hợp xướng|chorus|学校{がっこう}の【コーラス】部{ぶ}に入{はい}った。|Vào đội hợp xướng của trường.|美{うつく}しい【コーラス】が聞{き}こえる。|Nghe tiếng hợp xướng tuyệt đẹp.
+俄|にわか|adj-na|NGA|đột ngột|sudden|【俄{にわか}】に空{そら}が曇{くも}った。|Trời bỗng tối sầm.|【俄{にわか}】な変化{へんか}に驚{おどろ}いた。|Ngạc nhiên trước thay đổi đột ngột.
+液体|えきたい|n|DỊCH THỂ|chất lỏng|liquid|水{みず}は【液体{えきたい}】だ。|Nước là chất lỏng.|機内{きない}への【液体{えきたい}】の持{も}ち込{こ}みは制限{せいげん}される。|Hạn chế mang chất lỏng lên máy bay.
+酒場|さかば|n|TỬU TRƯỜNG|quán rượu|bar, tavern|駅裏{えきうら}の【酒場{さかば}】で飲{の}んだ。|Uống ở quán rượu sau ga.|町{まち}の【酒場{さかば}】はにぎやかだ。|Quán rượu trong phố náo nhiệt.
+純粋|じゅんすい|adj-na|THUẦN TÚY|thuần khiết|pure|彼{かれ}は【純粋{じゅんすい}】な心{こころ}の持{も}ち主{ぬし}だ。|Anh ấy có tâm hồn trong sáng.|これは【純粋{じゅんすい}】な蜂蜜{はちみつ}だ。|Đây là mật ong nguyên chất.
+ファスナー|ファスナー|n||khóa kéo|zip fastener|かばんの【ファスナー】を閉{し}める。|Kéo khóa túi.|【ファスナー】が壊{こわ}れてしまった。|Khóa kéo hỏng mất rồi.
+芯|しん|n|TÂM|lõi, ruột, bấc|core, wick|鉛筆{えんぴつ}の【芯{しん}】が折{お}れた。|Gãy ruột bút chì.|ご飯{はん}にまだ【芯{しん}】がある。|Cơm còn sượng lõi.
+水素|すいそ|n|THỦY TỐ|khí hiđrô|hydrogen|水{みず}は【水素{すいそ}】と酸素{さんそ}からできている。|Nước gồm hiđrô và ôxy.|【水素{すいそ}】で走{はし}る車{くるま}が開発{かいはつ}された。|Xe chạy hiđrô đã được phát triển.
+分量|ぶんりょう|n|PHÂN LƯỢNG|phân lượng|quantity|調味料{ちょうみりょう}の【分量{ぶんりょう}】を量{はか}る。|Cân lượng gia vị.|仕事{しごと}の【分量{ぶんりょう}】が多{おお}すぎる。|Khối lượng việc quá nhiều.
+あきれる|あきれる|v||ngán ngẩm, chán đến sững sờ|to be amazed, to be appalled|彼{かれ}の言{い}い訳{わけ}に【あきれた】。|Ngán ngẩm trước lời bao biện của anh ta.|【あきれて】物{もの}も言{い}えない。|Chán đến không nói nên lời.
+競馬|けいば|n|CẠNH MÃ|đua ngựa|horse racing|父{ちち}は【競馬{けいば}】が好{す}きだ。|Bố thích đua ngựa.|【競馬{けいば}】場{じょう}は人{ひと}でいっぱいだ。|Trường đua chật người.
+リポート|リポート|n||báo cáo, tường trình|report|金曜日{きんようび}までに【リポート】を出{だ}す。|Nộp báo cáo trước thứ sáu.|記者{きしゃ}が現地{げんち}から【リポート】した。|Phóng viên tường thuật từ hiện trường.
+羽根|はね|n|VŨ CĂN|lông vũ; cánh (quạt)|feather, blade|鳥{とり}の【羽根{はね}】を拾{ひろ}った。|Nhặt được lông chim.|扇風機{せんぷうき}の【羽根{はね}】を洗{あら}う。|Rửa cánh quạt.
+照る|てる|v|CHIẾU|(mặt trời, trăng) chiếu sáng|to shine|日{ひ}が【照{て}る】うちに干{ほ}そう。|Phơi khi còn nắng.|月{つき}が明{あか}るく【照{て}って】いる。|Trăng chiếu sáng.
+片道|かたみち|n|PHIẾN ĐẠO|một chiều|one way|【片道{かたみち}】の切符{きっぷ}を買{か}う。|Mua vé một chiều.|通勤{つうきん}は【片道{かたみち}】一時間{いちじかん}だ。|Đi làm mỗi chiều một tiếng.
+予備|よび|n|DỰ BỊ|dự phòng|reserve, spare|【予備{よび}】の電池{でんち}を持{も}つ。|Mang pin dự phòng.|大学{だいがく}の【予備{よび}】校{こう}に通{かよ}う。|Học ở trường luyện thi đại học.
+過半数|かはんすう|n|QUÁ BÁN SỐ|đa số quá bán|majority|【過半数{かはんすう}】の賛成{さんせい}で可決{かけつ}された。|Được thông qua với đa số tán thành.|出席者{しゅっせきしゃ}が【過半数{かはんすう}】に達{たっ}した。|Người dự đã quá nửa.
+高層|こうそう|n|CAO TẦNG|cao tầng|high-rise|【高層{こうそう}】ビルが立{た}ち並{なら}ぶ。|Nhà cao tầng san sát.|彼{かれ}は【高層{こうそう}】マンションに住{す}んでいる。|Anh ấy ở chung cư cao tầng.
+慶ぶ|よろこぶ|v|KHÁNH|vui mừng (trong việc hỷ)|to be delighted|ご結婚{けっこん}を心{こころ}から【慶{よろこ}んで】おります。|Xin chân thành chúc mừng hôn lễ.|一同{いちどう}、発展{はってん}を【慶{よろこ}ぶ】次第{しだい}です。|Toàn thể vui mừng trước sự phát triển.
+嫌がる|いやがる|v|HIỀM|tỏ ra không thích|to dislike openly|子供{こども}が薬{くすり}を【嫌{いや}がる】。|Trẻ không chịu uống thuốc.|彼女{かのじょ}は写真{しゃしん}を撮{と}られるのを【嫌{いや}がった】。|Cô ấy không thích bị chụp ảnh.
+気圧|きあつ|n|KHÍ ÁP|áp suất khí quyển|atmospheric pressure|山{やま}の上{うえ}は【気圧{きあつ}】が低{ひく}い。|Trên núi áp suất thấp.|【気圧{きあつ}】の変化{へんか}で頭痛{ずつう}がする。|Áp suất thay đổi làm đau đầu.

@@ -1,0 +1,50 @@
+造る|つくる|v|TẠO|chế tạo, xây dựng (quy mô lớn)|to build, to manufacture|この工場{こうじょう}では船{ふね}を【造{つく}る】。|Nhà máy này đóng tàu.|米{こめ}から酒{さけ}を【造{つく}る】。|Ủ rượu từ gạo.
+射す|さす|v|XẠ|(ánh sáng) chiếu vào|to shine in|窓{まど}から日{ひ}が【射{さ}す】。|Nắng rọi qua cửa sổ.|雲{くも}の間{あいだ}から光{ひかり}が【射{さ}した】。|Ánh sáng rọi qua kẽ mây.
+学部|がくぶ|n|HỌC BỘ|khoa (đại học)|university faculty|経済{けいざい}【学部{がくぶ}】に入学{にゅうがく}した。|Vào học khoa kinh tế.|この大学{だいがく}には五{いつ}つの【学部{がくぶ}】がある。|Trường này có năm khoa.
+盗難|とうなん|n|ĐẠO NẠN|nạn mất trộm|theft|車{くるま}の【盗難{とうなん}】が増{ふ}えている。|Nạn trộm xe đang tăng.|【盗難{とうなん}】届{とどけ}を出{だ}した。|Đã trình báo mất trộm.
+人差指|ひとさしゆび|n|NHÂN SAI CHỈ|ngón trỏ|index finger|【人差指{ひとさしゆび}】で地図{ちず}を指{さ}した。|Lấy ngón trỏ chỉ bản đồ.|【人差指{ひとさしゆび}】を口{くち}に当{あ}てる。|Đặt ngón trỏ lên môi.
+吊る|つる|v|ĐIẾU|treo|to hang|天井{てんじょう}からランプを【吊{つ}る】。|Treo đèn từ trần.|蚊帳{かや}を【吊{つ}って】寝{ね}た。|Mắc màn ngủ.
+斬る|きる|v|TRẢM|chém|to slash with a blade|侍{さむらい}が刀{かたな}で敵{てき}を【斬{き}る】。|Võ sĩ dùng kiếm chém địch.|彼{かれ}は政府{せいふ}の政策{せいさく}を鋭{するど}く【斬{き}った】。|Anh ấy phê phán sắc bén chính sách.
+南極|なんきょく|n|NAM CỰC|Nam Cực|South Pole|【南極{なんきょく}】は氷{こおり}に覆{おお}われている。|Nam Cực phủ đầy băng.|【南極{なんきょく}】観測隊{かんそくたい}が出発{しゅっぱつ}した。|Đoàn khảo sát Nam Cực đã lên đường.
+子孫|しそん|n|TỬ TÔN|con cháu|descendants|この自然{しぜん}を【子孫{しそん}】に残{のこ}したい。|Muốn để lại thiên nhiên này cho con cháu.|彼{かれ}は武士{ぶし}の【子孫{しそん}】だ。|Anh ấy là hậu duệ võ sĩ.
+解散|かいさん|n|GIẢI TÁN|giải tán|breakup, dissolution|会{かい}は五時{ごじ}に【解散{かいさん}】した。|Buổi họp giải tán lúc năm giờ.|首相{しゅしょう}は国会{こっかい}を【解散{かいさん}】した。|Thủ tướng giải tán quốc hội.
+落着く|おちつく|v|LẠC TRƯỚC|bình tĩnh, ổn định|to calm down, to settle|深呼吸{しんこきゅう}して【落着{おちつ}く】。|Hít sâu cho bình tĩnh.|新{あたら}しい生活{せいかつ}にも【落着{おちつ}いた】。|Cuộc sống mới đã ổn định.
+休息|きゅうそく|n|HƯU TỨC|nghỉ ngơi|rest|仕事{しごと}の後{あと}は【休息{きゅうそく}】が必要{ひつよう}だ。|Sau làm việc cần nghỉ ngơi.|木陰{こかげ}で【休息{きゅうそく}】を取{と}った。|Nghỉ chân dưới bóng cây.
+寝台|しんだい|n|TẨM ĐÀI|giường nằm|bed, berth|【寝台{しんだい}】列車{れっしゃ}で旅{たび}をする。|Đi du lịch bằng tàu giường nằm.|病室{びょうしつ}に【寝台{しんだい}】が二{ふた}つある。|Phòng bệnh có hai giường.
+四つ角|よつかど|n|TỨ GIÁC|ngã tư|crossroads|次{つぎ}の【四{よ}つ角{かど}】を右{みぎ}に曲{ま}がる。|Rẽ phải ở ngã tư tới.|【四{よ}つ角{かど}】に郵便局{ゆうびんきょく}がある。|Ở ngã tư có bưu điện.
+斜め|ななめ|adj-na|TÀ|nghiêng, chéo|diagonal, slanting|紙{かみ}を【斜{なな}め】に切{き}る。|Cắt giấy chéo.|駅{えき}は銀行{ぎんこう}の【斜{なな}め】向{む}かいにある。|Ga ở chéo đối diện ngân hàng.
+煮える|にえる|v|CHỬ|chín nhừ (khi nấu)|to be cooked by boiling|豆{まめ}が柔{やわ}らかく【煮{に}えた】。|Đậu đã chín mềm.|野菜{やさい}はすぐに【煮{に}える】。|Rau chín nhanh.
+ピストル|ピストル|n||súng lục|pistol|警官{けいかん}は【ピストル】を持{も}っている。|Cảnh sát mang súng lục.|運動会{うんどうかい}で【ピストル】が鳴{な}った。|Súng hiệu nổ ở hội thao.
+蕎麦|そば|n|KIỀU MẠCH|mì soba, kiều mạch|buckwheat noodles|大晦日{おおみそか}に【蕎麦{そば}】を食{た}べる。|Đêm giao thừa ăn mì soba.|この地方{ちほう}は【蕎麦{そば}】の産地{さんち}だ。|Vùng này trồng kiều mạch.
+給与|きゅうよ|n|CẤP DỮ|tiền lương|salary, pay|【給与{きゅうよ}】は毎月{まいつき}振{ふ}り込{こ}まれる。|Lương chuyển khoản hằng tháng.|【給与{きゅうよ}】の明細{めいさい}を確認{かくにん}する。|Kiểm tra bảng lương chi tiết.
+定休日|ていきゅうび|n|ĐỊNH HƯU NHẬT|ngày nghỉ cố định|regular closing day|この店{みせ}の【定休日{ていきゅうび}】は水曜日{すいようび}だ。|Quán nghỉ cố định thứ tư.|今日{きょう}は【定休日{ていきゅうび}】で閉{し}まっている。|Hôm nay ngày nghỉ nên đóng cửa.
+蘇る|よみがえる|v|TÔ|sống lại, hồi sinh|to revive|写真{しゃしん}を見{み}ると記憶{きおく}が【蘇{よみがえ}る】。|Xem ảnh ký ức sống lại.|雨{あめ}で草花{くさばな}が【蘇{よみがえ}った】。|Mưa làm cỏ hoa hồi sinh.
+兼ねる|かねる|v|KIÊM|kiêm; khó mà (làm)|to serve both as, to be unable to|この部屋{へや}は書斎{しょさい}と寝室{しんしつ}を【兼{か}ねる】。|Phòng này kiêm thư phòng và phòng ngủ.|趣味{しゅみ}と実益{じつえき}を【兼{か}ねた】仕事{しごと}だ。|Công việc vừa là sở thích vừa có thu nhập.
+揚げる|あげる|v|DƯƠNG|rán ngập dầu; kéo lên|to deep-fry, to hoist|魚{さかな}を油{あぶら}で【揚{あ}げる】。|Rán cá ngập dầu.|正月{しょうがつ}に凧{たこ}を【揚{あ}げた】。|Ngày Tết thả diều.
+緩い|ゆるい|adj-i|HOÃN|lỏng; thoải|loose, gentle|ベルトが【緩{ゆる}い】。|Thắt lưng lỏng.|【緩{ゆる}い】坂{さか}を下{くだ}る。|Xuống con dốc thoải.
+引出す|ひきだす|v|DẪN XUẤT|rút ra, khơi gợi|to pull out, to draw out|銀行{ぎんこう}で金{かね}を【引出{ひきだ}す】。|Rút tiền ở ngân hàng.|先生{せんせい}は生徒{せいと}の才能{さいのう}を【引出{ひきだ}した】。|Thầy khơi dậy tài năng học trò.
+手首|てくび|n|THỦ THỦ|cổ tay|wrist|【手首{てくび}】に時計{とけい}をはめる。|Đeo đồng hồ ở cổ tay.|転{ころ}んで【手首{てくび}】を痛{いた}めた。|Ngã đau cổ tay.
+縮れる|ちぢれる|v|SÚC|xoăn, quăn|to be curly|彼{かれ}の髪{かみ}は【縮{ちぢ}れて】いる。|Tóc anh ấy xoăn.|熱{ねつ}で糸{いと}が【縮{ちぢ}れる】。|Sợi chỉ quăn lại vì nhiệt.
+尖る|とがる|v|TIÊM|nhọn|to be pointed|この鉛筆{えんぴつ}は先{さき}が【尖{とが}って】いる。|Bút chì này đầu nhọn.|彼{かれ}は神経{しんけい}が【尖{とが}って】いる。|Thần kinh anh ấy đang căng.
+囁く|ささやく|v|CHIẾP|thì thầm|to whisper|耳元{みみもと}で【囁{ささや}く】。|Thì thầm bên tai.|二人{ふたり}は何{なに}かを【囁{ささや}き】合{あ}っていた。|Hai người thầm thì gì đó.
+ずらす|ずらす|v||xê dịch, lùi (giờ)|to shift, to stagger|机{つくえ}を少{すこ}し右{みぎ}へ【ずらす】。|Xê bàn sang phải chút.|昼休{ひるやす}みの時間{じかん}を【ずらした】。|Đã lùi giờ nghỉ trưa.
+長男|ちょうなん|n|TRƯỞNG NAM|con trai trưởng|eldest son|【長男{ちょうなん}】は大学生{だいがくせい}です。|Con trai cả là sinh viên.|彼{かれ}は【長男{ちょうなん}】として家業{かぎょう}を継{つ}いだ。|Là trưởng nam, anh ấy nối nghiệp nhà.
+実習|じっしゅう|n|THỰC TẬP|thực tập, thực hành|practical training|病院{びょういん}で看護{かんご}の【実習{じっしゅう}】をする。|Thực tập điều dưỡng ở bệnh viện.|料理{りょうり}【実習{じっしゅう}】は楽{たの}しい。|Giờ thực hành nấu ăn rất vui.
+直流|ちょくりゅう|n|TRỰC LƯU|dòng điện một chiều|direct current|電池{でんち}は【直流{ちょくりゅう}】を流{なが}す。|Pin phát dòng một chiều.|【直流{ちょくりゅう}】と交流{こうりゅう}の違{ちが}いを学{まな}ぶ。|Học sự khác nhau giữa một chiều và xoay chiều.
+投書|とうしょ|n|ĐẦU THƯ|thư độc giả gửi đến|letter to the editor|新聞{しんぶん}に【投書{とうしょ}】する。|Gửi thư cho báo.|読者{どくしゃ}の【投書{とうしょ}】が載{の}った。|Thư độc giả được đăng.
+エチケット|エチケット|n||phép lịch sự|etiquette|食事{しょくじ}の【エチケット】を守{まも}る。|Giữ phép lịch sự khi ăn.|音{おと}を立{た}てるのは【エチケット】違反{いはん}だ。|Gây tiếng động là thiếu lịch sự.
+薬缶|やかん|n|DƯỢC QUÁN|ấm đun nước|kettle|【薬缶{やかん}】で湯{ゆ}を沸{わ}かす。|Đun nước bằng ấm.|熱{あつ}い【薬缶{やかん}】に触{さわ}るな。|Đừng chạm ấm nóng.
+飢える|うえる|v|CƠ|đói; khát khao|to starve, to crave|多{おお}くの人{ひと}が【飢{う}えて】いる。|Nhiều người đang đói.|彼{かれ}は愛情{あいじょう}に【飢{う}えて】いた。|Anh ấy khát khao tình thương.
+四捨五入|ししゃごにゅう|n|TỨ XẢ NGŨ NHẬP|làm tròn số|rounding off|小数点以下{しょうすうてんいか}を【四捨五入{ししゃごにゅう}】する。|Làm tròn phần thập phân.|【四捨五入{ししゃごにゅう}】すると百{ひゃく}になる。|Làm tròn thì thành một trăm.
+学年|がくねん|n|HỌC NIÊN|niên khóa, khối lớp|school year, grade|弟{おとうと}は同{おな}じ【学年{がくねん}】だ。|Em ấy cùng khối.|【学年{がくねん}】末{まつ}の試験{しけん}が近{ちか}い。|Sắp thi cuối năm học.
+バンド|バンド|n||ban nhạc; dây đai|band|高校{こうこう}で【バンド】を組{く}んだ。|Lập ban nhạc thời cấp ba.|時計{とけい}の【バンド】を交換{こうかん}する。|Thay dây đồng hồ.
+混ぜる|まぜる|v|HỖN|trộn|to mix|卵{たまご}と砂糖{さとう}を【混{ま}ぜる】。|Trộn trứng với đường.|絵{え}の具{ぐ}を【混{ま}ぜて】緑{みどり}を作{つく}る。|Pha màu vẽ ra màu xanh lá.
+めまい|めまい|n||chóng mặt|dizziness|急{きゅう}に立{た}つと【めまい】がする。|Đứng dậy đột ngột thì chóng mặt.|暑{あつ}さで【めまい】を起{お}こした。|Nóng quá bị choáng.
+なんとも|なんとも|adv||thật là; (không) sao cả|really, nothing at all|それは【なんとも】残念{ざんねん}です。|Thật là đáng tiếc.|けがは【なんとも】ありません。|Vết thương không sao cả.
+上級|じょうきゅう|n|THƯỢNG CẤP|trình độ cao cấp|advanced level|【上級{じょうきゅう}】クラスに進{すす}んだ。|Lên lớp nâng cao.|これは【上級{じょうきゅう}】者{しゃ}向{む}けの教材{きょうざい}だ。|Đây là tài liệu cho người trình độ cao.
+仲直り|なかなおり|n|TRỌNG TRỰC|làm hòa|reconciliation|けんかした二人{ふたり}が【仲直{なかなお}り】した。|Hai người cãi nhau đã làm hòa.|早{はや}く【仲直{なかなお}り】したほうがいい。|Nên làm hòa sớm.
+有難い|ありがたい|adj-i|HỮU NAN|đáng biết ơn|grateful|ご支援{しえん}は本当{ほんとう}に【有難{ありがた}い】。|Sự hỗ trợ thật đáng quý.|【有難{ありがた}い】ことに雨{あめ}がやんだ。|May quá mưa đã tạnh.
+殖える|ふえる|v|THỰC|sinh sôi, (tiền) tăng lên|to multiply|財産{ざいさん}が【殖{ふ}える】。|Của cải sinh sôi.|池{いけ}の魚{さかな}が【殖{ふ}えた】。|Cá trong ao sinh sôi.
+糊|のり|n|HỒ|hồ dán|paste, starch|【糊{のり}】で封筒{ふうとう}を閉{と}じる。|Dán phong bì bằng hồ.|シャツに【糊{のり}】を付{つ}ける。|Hồ cứng áo sơ mi.
+裂く|さく|v|LIỆT|xé, chia cắt|to tear, to split|布{ぬの}を二{ふた}つに【裂{さ}く】。|Xé vải làm đôi.|忙{いそが}しい中{なか}、時間{じかん}を【裂{さ}いて】くれた。|Anh ấy dành thời gian dù bận.
+針金|はりがね|n|CHÂM KIM|dây kẽm|wire|【針金{はりがね}】で束{たば}ねる。|Buộc bó bằng dây kẽm.|【針金{はりがね}】を曲{ま}げて形{かたち}を作{つく}る。|Uốn dây kẽm tạo hình.

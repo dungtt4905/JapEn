@@ -1,0 +1,49 @@
+東西|とうざい|n|ĐÔNG TÂY|đông tây|east and west|道{みち}は【東西{とうざい}】に伸{の}びている。|Con đường chạy theo hướng đông tây.|【東西{とうざい}】の文化{ぶんか}を比{くら}べる。|So sánh văn hóa Đông Tây.
+おしゃれ|おしゃれ|adj-na||sành điệu, ăn diện|stylish|彼女{かのじょ}はいつも【おしゃれ】だ。|Cô ấy lúc nào cũng sành điệu.|駅前{えきまえ}に【おしゃれ】なカフェができた。|Trước ga mở quán cà phê đẹp mắt.
+のこぎり|のこぎり|n||cái cưa|saw|【のこぎり】で板{いた}を切{き}る。|Cưa tấm ván.|【のこぎり】の刃{は}が錆{さ}びた。|Lưỡi cưa bị gỉ.
+外部|がいぶ|n|NGOẠI BỘ|bên ngoài|outside|情報{じょうほう}が【外部{がいぶ}】に漏{も}れた。|Thông tin rò ra ngoài.|【外部{がいぶ}】の専門家{せんもんか}に相談{そうだん}する。|Hỏi ý kiến chuyên gia bên ngoài.
+果実|かじつ|n|QUẢ THỰC|quả, thành quả|fruit|秋{あき}は【果実{かじつ}】が実{みの}る。|Mùa thu quả chín.|この梅{うめ}の【果実{かじつ}】で酒{さけ}を造{つく}る。|Ủ rượu bằng quả mơ này.
+死体|したい|n|TỬ THỂ|xác chết|dead body|川{かわ}で動物{どうぶつ}の【死体{したい}】が見{み}つかった。|Phát hiện xác động vật dưới sông.|警察{けいさつ}は【死体{したい}】の身元{みもと}を調{しら}べた。|Cảnh sát điều tra danh tính thi thể.
+応援|おうえん|n|ỨNG VIỆN|cổ vũ, hỗ trợ|support, cheering|地元{じもと}のチームを【応援{おうえん}】する。|Cổ vũ đội nhà.|人手{ひとで}が足{た}りず【応援{おうえん}】を頼{たの}んだ。|Thiếu người nên nhờ chi viện.
+伝染|でんせん|n|TRUYỀN NHIỄM|lây nhiễm|contagion|この病気{びょうき}は【伝染{でんせん}】する。|Bệnh này lây.|【伝染{でんせん}】を防{ふせ}ぐために手{て}を洗{あら}う。|Rửa tay phòng lây nhiễm.
+ビニール|ビニール|n||nhựa vi-nin, ni-lông|vinyl|【ビニール】の傘{かさ}を買{か}った。|Mua ô ni-lông.|野菜{やさい}を【ビニール】袋{ぶくろ}に入{い}れる。|Cho rau vào túi ni-lông.
+ネックレス|ネックレス|n||dây chuyền|necklace|真珠{しんじゅ}の【ネックレス】を付{つ}ける。|Đeo dây chuyền ngọc trai.|誕生日{たんじょうび}に【ネックレス】をもらった。|Sinh nhật được tặng dây chuyền.
+坊さん|ぼうさん|n|PHƯỜNG|nhà sư|Buddhist priest|寺{てら}の【坊{ぼう}さん】がお経{きょう}を読{よ}む。|Sư ở chùa tụng kinh.|【坊{ぼう}さん】の話{はなし}を聞{き}いた。|Nghe sư thuyết giảng.
+皮膚|ひふ|n|BÌ PHU|da|skin|【皮膚{ひふ}】が赤{あか}くなった。|Da bị đỏ.|【皮膚{ひふ}】科{か}で薬{くすり}をもらう。|Nhận thuốc ở khoa da liễu.
+剃刀|かみそり|n|THẾ ĐAO|dao cạo|razor|【剃刀{かみそり}】でひげを剃{そ}る。|Cạo râu bằng dao cạo.|この【剃刀{かみそり}】はよく切{き}れる。|Dao cạo này rất sắc.
+安易|あんい|adj-na|AN DỊ|dễ dãi, đơn giản hóa|easy-going, simplistic|【安易{あんい}】な考{かんが}えは危{あぶ}ない。|Suy nghĩ dễ dãi rất nguy hiểm.|【安易{あんい}】に約束{やくそく}してはいけない。|Không được hứa bừa.
+工事|こうじ|n|CÔNG SỰ|công trình thi công|construction work|道路{どうろ}の【工事{こうじ}】が行{おこな}われている。|Đang thi công đường.|【工事{こうじ}】中{ちゅう}につき立{た}ち入{い}り禁止{きんし}。|Đang thi công, cấm vào.
+消極的|しょうきょくてき|adj-na|TIÊU CỰC ĐÍCH|tiêu cực, thụ động|passive, negative|彼{かれ}は会議{かいぎ}で【消極的{しょうきょくてき}】だ。|Anh ấy thụ động trong họp.|会社{かいしゃ}は投資{とうし}に【消極的{しょうきょくてき}】だ。|Công ty dè dặt trong đầu tư.
+プラスチック|プラスチック|n||nhựa|plastic|【プラスチック】のごみを減{へ}らす。|Giảm rác nhựa.|この箱{はこ}は【プラスチック】製{せい}だ。|Hộp này bằng nhựa.
+重点|じゅうてん|n|TRỌNG ĐIỂM|trọng tâm|important point|会話{かいわ}に【重点{じゅうてん}】を置{お}く。|Đặt trọng tâm vào hội thoại.|【重点{じゅうてん}】を絞{しぼ}って説明{せつめい}する。|Giải thích tập trung vào điểm chính.
+夜行|やこう|n|DẠ HÀNH|chạy đêm|night travel|【夜行{やこう}】バスで大阪{おおさか}へ行{い}く。|Đi Osaka bằng xe đêm.|ふくろうは【夜行{やこう}】性{せい}だ。|Cú là loài hoạt động ban đêm.
+オーバーコート|オーバーコート|n||áo khoác dài|overcoat|寒{さむ}いので【オーバーコート】を着{き}る。|Lạnh nên mặc áo khoác dài.|【オーバーコート】を掛{か}けてください。|Xin treo áo khoác lên.
+政党|せいとう|n|CHÍNH ĐẢNG|chính đảng|political party|新{あたら}しい【政党{せいとう}】が結成{けっせい}された。|Một đảng mới được thành lập.|どの【政党{せいとう}】を支持{しじ}しますか。|Bạn ủng hộ đảng nào?
+敷地|しきち|n|PHU ĐỊA|khuôn viên, mặt bằng|site, premises|学校{がっこう}の【敷地{しきち}】は広{ひろ}い。|Khuôn viên trường rộng.|【敷地{しきち}】内{ない}は禁煙{きんえん}です。|Cấm hút thuốc trong khuôn viên.
+体操|たいそう|n|THỂ THAO|thể dục|gymnastics, exercises|毎朝{まいあさ}【体操{たいそう}】をする。|Sáng nào cũng tập thể dục.|【体操{たいそう}】の選手{せんしゅ}にあこがれる。|Ngưỡng mộ vận động viên thể dục.
+散らす|ちらす|v|TÁN|làm rơi rụng, rải tán|to scatter|風{かぜ}が花{はな}を【散{ち}らす】。|Gió làm hoa rụng.|紙{かみ}を床{ゆか}に【散{ち}らした】。|Vung giấy khắp sàn.
+崩れる|くずれる|v|BĂNG|sụp đổ, xấu đi|to collapse|大雨{おおあめ}で崖{がけ}が【崩{くず}れた】。|Mưa lớn làm sạt vách.|午後{ごご}から天気{てんき}が【崩{くず}れる】。|Từ chiều thời tiết xấu đi.
+ぶつぶつ|ぶつぶつ|adv||lẩm bẩm; lấm tấm|muttering, spotty|彼{かれ}は【ぶつぶつ】文句{もんく}を言{い}う。|Anh ta lẩm bẩm phàn nàn.|顔{かお}に【ぶつぶつ】ができた。|Mặt nổi mụn lấm tấm.
+透明|とうめい|adj-na|THẤU MINH|trong suốt, minh bạch|transparent|【透明{とうめい}】なガラスの瓶{びん}だ。|Đó là lọ thủy tinh trong suốt.|経営{けいえい}を【透明{とうめい}】にする。|Làm cho quản lý minh bạch.
+訳す|やくす|v|DỊCH|dịch|to translate|英語{えいご}を日本語{にほんご}に【訳{やく}す】。|Dịch tiếng Anh sang tiếng Nhật.|この小説{しょうせつ}は多{おお}くの言葉{ことば}に【訳{やく}された】。|Tiểu thuyết này được dịch ra nhiều thứ tiếng.
+通勤|つうきん|n|THÔNG CẦN|đi làm hằng ngày|commuting|電車{でんしゃ}で【通勤{つうきん}】している。|Đi làm bằng tàu.|【通勤{つうきん}】時間{じかん}に本{ほん}を読{よ}む。|Đọc sách trên đường đi làm.
+観測|かんそく|n|QUAN TRẮC|quan trắc|observation|星{ほし}を【観測{かんそく}】する。|Quan sát sao.|気象{きしょう}の【観測{かんそく}】を続{つづ}けている。|Tiếp tục quan trắc khí tượng.
+大工|だいく|n|ĐẠI CÔNG|thợ mộc|carpenter|【大工{だいく}】が家{いえ}を建{た}てている。|Thợ mộc đang dựng nhà.|日曜{にちよう}【大工{だいく}】で棚{たな}を作{つく}った。|Chủ nhật tự làm mộc đóng kệ.
+地名|ちめい|n|ĐỊA DANH|địa danh|place name|この【地名{ちめい}】は読{よ}みにくい。|Địa danh này khó đọc.|【地名{ちめい}】の由来{ゆらい}を調{しら}べる。|Tìm hiểu nguồn gốc địa danh.
+ウエートレス|ウエートレス|n||nữ phục vụ bàn|waitress|姉{あね}は喫茶店{きっさてん}で【ウエートレス】をしている。|Chị làm phục vụ ở quán cà phê.|【ウエートレス】に注文{ちゅうもん}を伝{つた}えた。|Gọi món với cô phục vụ.
+くれぐれも|くれぐれも|adv||xin hết sức (chú ý), kính (chúc)|earnestly|【くれぐれも】お体{からだ}を大切{たいせつ}に。|Xin hết sức giữ gìn sức khỏe.|【くれぐれも】忘{わす}れないでください。|Xin chớ quên.
+漢和|かんわ|n|HÁN HÒA|Hán – Nhật (từ điển)|Chinese-Japanese|【漢和{かんわ}】辞典{じてん}で漢字{かんじ}を引{ひ}く。|Tra chữ Hán trong từ điển Hán–Nhật.|【漢和{かんわ}】辞典{じてん}は部首{ぶしゅ}で調{しら}べる。|Từ điển Hán–Nhật tra theo bộ thủ.
+官庁|かんちょう|n|QUAN SẢNH|cơ quan chính phủ|government office|兄{あに}は【官庁{かんちょう}】に勤{つと}めている。|Anh làm ở cơ quan chính phủ.|この地区{ちく}には【官庁{かんちょう}】が集{あつ}まっている。|Khu này tập trung nhiều cơ quan nhà nước.
+方面|ほうめん|n|PHƯƠNG DIỆN|hướng, lĩnh vực|direction, field|東京{とうきょう}【方面{ほうめん}】の電車{でんしゃ}に乗{の}る。|Lên tàu hướng Tokyo.|彼{かれ}は各{かく}【方面{ほうめん}】で活動{かつどう}している。|Anh ấy hoạt động trên nhiều lĩnh vực.
+代える|かえる|v|ĐẠI|thay bằng|to substitute|挨拶{あいさつ}に【代{か}えて】手紙{てがみ}を送{おく}る。|Gửi thư thay lời chào.|命{いのち}に【代{か}える】ものはない。|Không gì thay được sinh mạng.
+力強い|ちからづよい|adj-i|LỰC CƯỜNG|mạnh mẽ, vững tâm|powerful, reassuring|彼{かれ}の【力強{ちからづよ}い】声{こえ}が響{ひび}いた。|Giọng mạnh mẽ của anh vang lên.|君{きみ}がいると【力強{ちからづよ}い】。|Có cậu thì vững tâm.
+殖やす|ふやす|v|THỰC|làm sinh sôi (tiền, giống)|to increase|投資{とうし}で財産{ざいさん}を【殖{ふ}やす】。|Làm tăng tài sản bằng đầu tư.|株分{かぶわ}けで花{はな}を【殖{ふ}やした】。|Nhân giống hoa bằng tách gốc.
+取り出す|とりだす|v|THỦ XUẤT|lấy ra|to take out|かばんから財布{さいふ}を【取{と}り出{だ}す】。|Lấy ví ra khỏi túi.|冷蔵庫{れいぞうこ}から卵{たまご}を【取{と}り出{だ}した】。|Lấy trứng ra khỏi tủ lạnh.
+要旨|ようし|n|YẾU CHỈ|đại ý|gist, main point|論文{ろんぶん}の【要旨{ようし}】をまとめる。|Tóm tắt đại ý luận văn.|話{はなし}の【要旨{ようし}】は分{わ}かった。|Đã hiểu ý chính.
+地味|じみ|adj-na|ĐỊA VỊ|giản dị, không nổi bật|plain, quiet|彼女{かのじょ}は【地味{じみ}】な服{ふく}を着{き}ている。|Cô ấy mặc đồ giản dị.|研究{けんきゅう}は【地味{じみ}】な作業{さぎょう}の連続{れんぞく}だ。|Nghiên cứu là chuỗi việc thầm lặng.
+通り掛かる|とおりかかる|v|THÔNG QUẢI|tình cờ đi ngang|to happen to pass by|店{みせ}の前{まえ}を【通{とお}り掛{か}かる】。|Đi ngang trước quán.|ちょうど【通{とお}り掛{か}かった】人{ひと}が助{たす}けてくれた。|Người đi ngang đã giúp tôi.
+住まい|すまい|n|TRÚ|chỗ ở|dwelling|【住{す}まい】はどちらですか。|Anh chị sống ở đâu?|新{あたら}しい【住{す}まい】を探{さが}している。|Đang tìm nơi ở mới.
+ぼろ|ぼろ|n||giẻ rách; đồ tồi tàn; sơ hở|rags, flaws|【ぼろ】で床{ゆか}を拭{ふ}く。|Lau sàn bằng giẻ rách.|話{はな}し続{つづ}けると【ぼろ】が出{で}る。|Nói mãi sẽ lộ sơ hở.
+農薬|のうやく|n|NÔNG DƯỢC|thuốc trừ sâu|agricultural chemical|【農薬{のうやく}】を使{つか}わない野菜{やさい}を買{か}う。|Mua rau không dùng thuốc trừ sâu.|畑{はたけ}に【農薬{のうやく}】をまく。|Phun thuốc ra ruộng.
+可決|かけつ|n|KHẢ QUYẾT|thông qua (nghị quyết)|approval, passage|予算案{よさんあん}が【可決{かけつ}】された。|Dự toán đã được thông qua.|法案{ほうあん}の【可決{かけつ}】を目指{めざ}す。|Hướng tới thông qua dự luật.
+領事|りょうじ|n|LĨNH SỰ|lãnh sự|consul|【領事{りょうじ}】館{かん}でビザを申請{しんせい}する。|Xin thị thực ở lãnh sự quán.|彼{かれ}は【領事{りょうじ}】として赴任{ふにん}した。|Ông ấy nhậm chức lãnh sự.

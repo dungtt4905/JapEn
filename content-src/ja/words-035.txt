@@ -1,0 +1,51 @@
+閉会|へいかい|n|BẾ HỘI|bế mạc|closing of a meeting|大会{たいかい}は【閉会{へいかい}】した。|Đại hội đã bế mạc.|【閉会{へいかい}】の辞{じ}を述{の}べる。|Đọc lời bế mạc.
+循環|じゅんかん|n|TUẦN HOÀN|tuần hoàn|circulation|血液{けつえき}の【循環{じゅんかん}】をよくする。|Cải thiện tuần hoàn máu.|市内{しない}を【循環{じゅんかん}】するバスがある。|Có xe buýt chạy vòng trong thành phố.
+材木|ざいもく|n|TÀI MỘC|gỗ xây dựng|lumber|【材木{ざいもく}】を運{はこ}ぶトラックが通{とお}る。|Xe chở gỗ chạy qua.|この店{みせ}は【材木{ざいもく}】を扱{あつか}っている。|Tiệm này bán gỗ.
+次ぐ|つぐ|v|THỨ|đứng sau, tiếp theo|to rank next to|大阪{おおさか}は東京{とうきょう}に【次{つ}ぐ】大都市{だいとし}だ。|Osaka là đô thị lớn chỉ sau Tokyo.|事故{じこ}に【次{つ}いで】火事{かじ}が起{お}きた。|Sau tai nạn lại xảy ra hỏa hoạn.
+自治|じち|n|TỰ TRỊ|tự trị, tự quản|self-government|地方{ちほう}【自治{じち}】を強化{きょうか}する。|Tăng cường tự quản địa phương.|学生{がくせい}の【自治{じち}】会{かい}が開{ひら}かれた。|Hội tự quản sinh viên đã họp.
+先端|せんたん|n|TIÊN ĐOAN|đầu mút; mũi nhọn tiên tiến|tip, cutting edge|針{はり}の【先端{せんたん}】は鋭{するど}い。|Đầu kim rất nhọn.|【先端{せんたん}】技術{ぎじゅつ}を研究{けんきゅう}する。|Nghiên cứu công nghệ mũi nhọn.
+初めに|はじめに|adv|SƠ|mở đầu, trước tiên|at first|【初{はじ}めに】目的{もくてき}を述{の}べます。|Trước tiên tôi xin nêu mục đích.|【初{はじ}めに】会{あ}った時{とき}は静{しず}かな人{ひと}だと思{おも}った。|Lần đầu gặp tôi nghĩ đó là người trầm lặng.
+テニスコート|テニスコート|n||sân quần vợt|tennis court|公園{こうえん}の【テニスコート】を予約{よやく}した。|Đặt sân quần vợt ở công viên.|【テニスコート】は雨{あめ}で使{つか}えない。|Sân quần vợt không dùng được vì mưa.
+載せる|のせる|v|TÁI|đặt lên; đăng tải|to place on, to publish|棚{たな}に箱{はこ}を【載{の}せる】。|Đặt hộp lên giá.|雑誌{ざっし}に記事{きじ}を【載{の}せた】。|Đăng bài lên tạp chí.
+照らす|てらす|v|CHIẾU|rọi sáng; đối chiếu|to illuminate|月{つき}が道{みち}を【照{て}らす】。|Trăng soi đường.|事実{じじつ}に【照{て}らして】判断{はんだん}する。|Đối chiếu với sự thật mà phán đoán.
+標識|ひょうしき|n|TIÊU THỨC|biển báo|sign, marker|道路{どうろ}【標識{ひょうしき}】を守{まも}る。|Tuân theo biển báo giao thông.|工事{こうじ}を知{し}らせる【標識{ひょうしき}】がある。|Có biển báo công trường.
+有料|ゆうりょう|n|HỮU LIỆU|có thu phí|fee-charging|この駐車場{ちゅうしゃじょう}は【有料{ゆうりょう}】だ。|Bãi đỗ này thu phí.|【有料{ゆうりょう}】道路{どうろ}を通{とお}る。|Đi đường thu phí.
+清書|せいしょ|n|THANH THƯ|chép lại sạch sẽ|fair copy|下書{したが}きを【清書{せいしょ}】する。|Chép sạch bản nháp.|【清書{せいしょ}】した作文{さくぶん}を提出{ていしゅつ}した。|Nộp bài văn đã chép sạch.
+継続|けいぞく|n|KẾ TỤC|tiếp tục duy trì|continuation|契約{けいやく}を【継続{けいぞく}】する。|Tiếp tục hợp đồng.|【継続{けいぞく}】は力{ちから}なり。|Kiên trì là sức mạnh.
+早速|さっそく|adv|TẢO TỐC|ngay lập tức|at once|【早速{さっそく}】返事{へんじ}を書{か}いた。|Tôi viết thư trả lời ngay.|【早速{さっそく}】ですが、本題{ほんだい}に入{はい}ります。|Xin vào thẳng vấn đề ngay.
+わりあいに|わりあいに|adv||khá, tương đối (hơn dự tính)|comparatively|この問題{もんだい}は【わりあいに】簡単{かんたん}だ。|Bài này tương đối đơn giản.|【わりあいに】早{はや}く着{つ}いた。|Đến nơi khá sớm.
+受験|じゅけん|n|THỤ NGHIỆM|dự thi|taking an examination|大学{だいがく}を【受験{じゅけん}】する。|Thi đại học.|【受験{じゅけん}】の準備{じゅんび}で忙{いそが}しい。|Bận chuẩn bị đi thi.
+鉄橋|てっきょう|n|THIẾT KIỀU|cầu sắt|railway bridge|列車{れっしゃ}が【鉄橋{てっきょう}】を渡{わた}る。|Tàu qua cầu sắt.|川{かわ}に古{ふる}い【鉄橋{てっきょう}】がかかっている。|Trên sông có cầu sắt cũ.
+系統|けいとう|n|HỆ THỐNG|hệ thống, dòng|system, lineage|【系統{けいとう}】立{だ}てて説明{せつめい}する。|Giải thích có hệ thống.|このバスは三{さん}【系統{けいとう}】だ。|Đây là xe buýt tuyến số ba.
+そのため|そのため|adv||vì thế|therefore|大雪{おおゆき}が降{ふ}り、【そのため】電車{でんしゃ}が遅{おく}れた。|Tuyết lớn, vì thế tàu trễ.|彼{かれ}は努力{どりょく}した。【そのため】成功{せいこう}した。|Anh ấy nỗ lực. Vì vậy đã thành công.
+面積|めんせき|n|DIỆN TÍCH|diện tích|area|部屋{へや}の【面積{めんせき}】を測{はか}る。|Đo diện tích phòng.|この国{くに}は【面積{めんせき}】が広{ひろ}い。|Nước này diện tích rộng.
+録音|ろくおん|n|LỤC ÂM|ghi âm|audio recording|会議{かいぎ}を【録音{ろくおん}】する。|Ghi âm cuộc họp.|【録音{ろくおん}】を聞{き}き直{なお}した。|Nghe lại bản ghi âm.
+幼稚|ようち|adj-na|ẤU TRĨ|ấu trĩ|childish|彼{かれ}の考{かんが}えは【幼稚{ようち}】だ。|Suy nghĩ của anh ta ấu trĩ.|【幼稚{ようち}】な言{い}い訳{わけ}はやめなさい。|Thôi bao biện kiểu trẻ con đi.
+方針|ほうしん|n|PHƯƠNG CHÂM|phương châm, đường lối|policy, course|会社{かいしゃ}の【方針{ほうしん}】に従{したが}う。|Theo đường lối công ty.|今後{こんご}の【方針{ほうしん}】を決{き}める。|Quyết định phương hướng sắp tới.
+クーラー|クーラー|n||máy lạnh|air conditioner|【クーラー】をつけて寝{ね}る。|Bật máy lạnh đi ngủ.|【クーラー】が故障{こしょう}した。|Máy lạnh hỏng.
+末っ子|すえっこ|n|MẠT TỬ|con út|youngest child|私{わたし}は三人{さんにん}兄弟{きょうだい}の【末{すえ}っ子{こ}】だ。|Tôi là con út trong ba anh em.|【末{すえ}っ子{こ}】は甘{あま}えん坊{ぼう}だ。|Con út hay nũng nịu.
+快晴|かいせい|n|KHOÁI TÌNH|trời quang đãng|clear weather|今日{きょう}は【快晴{かいせい}】だ。|Hôm nay trời trong vắt.|【快晴{かいせい}】の空{そら}の下{した}で式{しき}を挙{あ}げた。|Làm lễ dưới trời quang.
+煙突|えんとつ|n|YÊN ĐỘT|ống khói|chimney|工場{こうじょう}の【煙突{えんとつ}】から煙{けむり}が出{で}ている。|Khói bốc từ ống khói nhà máy.|サンタは【煙突{えんとつ}】から入{はい}るそうだ。|Nghe nói ông già Noel chui qua ống khói.
+超える|こえる|v|SIÊU|vượt qua, vượt mức|to exceed|予算{よさん}を【超{こ}える】。|Vượt ngân sách.|応募者{おうぼしゃ}は千人{せんにん}を【超{こ}えた】。|Người ứng tuyển vượt một nghìn.
+文房具|ぶんぼうぐ|n|VĂN PHÒNG CỤ|văn phòng phẩm|stationery|【文房具{ぶんぼうぐ}】を買{か}いに行{い}く。|Đi mua văn phòng phẩm.|この【文房具{ぶんぼうぐ}】店{てん}は品{しな}ぞろえがいい。|Tiệm văn phòng phẩm này nhiều hàng.
+揉む|もむ|v|NHU|xoa bóp, vò|to massage, to rub|祖母{そぼ}の肩{かた}を【揉{も}む】。|Bóp vai cho bà.|きゅうりを塩{しお}で【揉{も}んだ】。|Bóp dưa chuột với muối.
+憎らしい|にくらしい|adj-i|TĂNG|đáng ghét|hateful, annoying|生意気{なまいき}な口{くち}をきいて【憎{にく}らしい】。|Ăn nói hỗn xược thật đáng ghét.|【憎{にく}らしい】ほど強{つよ}い選手{せんしゅ}だ。|Tuyển thủ mạnh đến phát ghét.
+工芸|こうげい|n|CÔNG NGHỆ|thủ công mỹ nghệ|industrial arts, crafts|伝統{でんとう}【工芸{こうげい}】を守{まも}る。|Gìn giữ nghề thủ công truyền thống.|【工芸{こうげい}】品{ひん}の展示会{てんじかい}がある。|Có triển lãm đồ mỹ nghệ.
+幼稚園|ようちえん|n|ẤU TRĨ VIÊN|trường mẫu giáo|kindergarten|娘{むすめ}は【幼稚園{ようちえん}】に通{かよ}っている。|Con gái đang học mẫu giáo.|【幼稚園{ようちえん}】の先生{せんせい}になりたい。|Muốn làm cô giáo mầm non.
+花嫁|はなよめ|n|HOA GIÁ|cô dâu|bride|【花嫁{はなよめ}】は白{しろ}いドレスを着{き}ていた。|Cô dâu mặc váy trắng.|【花嫁{はなよめ}】の父{ちち}が涙{なみだ}を流{なが}した。|Cha cô dâu rơi nước mắt.
+点く|つく|v|ĐIỂM|(đèn, lửa) bật sáng|to be lit|部屋{へや}に明{あ}かりが【点{つ}く】。|Đèn trong phòng sáng.|ストーブがなかなか【点{つ}かない】。|Lò sưởi mãi không bắt lửa.
+明け方|あけがた|n|MINH PHƯƠNG|lúc rạng sáng|dawn|【明{あ}け方{がた}】に雨{あめ}が降{ふ}った。|Rạng sáng trời mưa.|【明{あ}け方{がた}】まで勉強{べんきょう}した。|Học đến tờ mờ sáng.
+南北|なんぼく|n|NAM BẮC|nam bắc|north and south|日本{にほん}は【南北{なんぼく}】に長{なが}い。|Nhật Bản trải dài theo hướng bắc nam.|川{かわ}が町{まち}を【南北{なんぼく}】に分{わ}けている。|Con sông chia phố thành nam và bắc.
+調節|ちょうせつ|n|ĐIỀU TIẾT|điều chỉnh mức độ|regulation, control|音量{おんりょう}を【調節{ちょうせつ}】する。|Chỉnh âm lượng.|室温{しつおん}の【調節{ちょうせつ}】が難{むずか}しい。|Khó điều chỉnh nhiệt độ phòng.
+匂う|におう|v|MÙI|tỏa mùi|to smell|台所{だいどころ}からカレーが【匂{にお}う】。|Mùi cà ri bay ra từ bếp.|ガスが【匂{にお}った】ので窓{まど}を開{あ}けた。|Ngửi thấy mùi ga nên mở cửa sổ.
+ひとりでに|ひとりでに|adv||tự nhiên, tự động|by itself|ドアが【ひとりでに】開{あ}いた。|Cửa tự mở.|傷{きず}は【ひとりでに】治{なお}った。|Vết thương tự lành.
+大学院|だいがくいん|n|ĐẠI HỌC VIỆN|cao học|graduate school|【大学院{だいがくいん}】に進学{しんがく}する。|Học lên cao học.|兄{あに}は【大学院{だいがくいん}】で物理{ぶつり}を研究{けんきゅう}している。|Anh nghiên cứu vật lý ở cao học.
+無地|むじ|n|VÔ ĐỊA|trơn, không hoa văn|plain, unpatterned|【無地{むじ}】のシャツを選{えら}ぶ。|Chọn áo trơn.|この紙{かみ}は【無地{むじ}】です。|Giấy này không có dòng kẻ hay hoa văn.
+改正|かいせい|n|CẢI CHÍNH|sửa đổi (luật, quy định)|revision, amendment|法律{ほうりつ}が【改正{かいせい}】された。|Luật đã được sửa đổi.|料金{りょうきん}の【改正{かいせい}】を知{し}らせる。|Thông báo điều chỉnh giá.
+削除|さくじょ|n|TƯỚC TRỪ|xóa bỏ|deletion|不要{ふよう}な行{ぎょう}を【削除{さくじょ}】する。|Xóa dòng thừa.|データの【削除{さくじょ}】には注意{ちゅうい}が必要{ひつよう}だ。|Xóa dữ liệu cần cẩn thận.
+防犯|ぼうはん|n|PHÒNG PHẠM|phòng chống tội phạm|crime prevention|【防犯{ぼうはん}】カメラを設置{せっち}した。|Đã lắp camera an ninh.|地域{ちいき}で【防犯{ぼうはん}】活動{かつどう}をする。|Hoạt động phòng tội phạm ở địa phương.
+案外|あんがい|adv|ÁN NGOẠI|ngoài dự đoán|unexpectedly|テストは【案外{あんがい}】易{やさ}しかった。|Bài kiểm tra dễ hơn tưởng.|彼{かれ}は【案外{あんがい}】料理{りょうり}がうまい。|Không ngờ anh ấy nấu ăn giỏi.
+段階|だんかい|n|ĐOẠN GIAI|giai đoạn, cấp độ|stage, step|計画{けいかく}は最終{さいしゅう}【段階{だんかい}】だ。|Kế hoạch ở giai đoạn cuối.|五{ご}【段階{だんかい}】で評価{ひょうか}する。|Đánh giá theo năm bậc.
+石鹸|せっけん|n|THẠCH KIỀM|xà phòng|soap|【石鹸{せっけん}】で手{て}を洗{あら}う。|Rửa tay bằng xà phòng.|洗濯{せんたく}用{よう}の【石鹸{せっけん}】を買{か}った。|Mua xà phòng giặt.
+アンテナ|アンテナ|n||ăng-ten|antenna|屋根{やね}に【アンテナ】を立{た}てる。|Dựng ăng-ten trên mái.|彼{かれ}は流行{りゅうこう}の【アンテナ】が高{たか}い。|Anh ấy nhạy bén với xu hướng.
+ロッカー|ロッカー|n||tủ khóa|locker|荷物{にもつ}を【ロッカー】に入{い}れる。|Cho đồ vào tủ khóa.|駅{えき}の【ロッカー】はいっぱいだ。|Tủ khóa ở ga đã đầy.
