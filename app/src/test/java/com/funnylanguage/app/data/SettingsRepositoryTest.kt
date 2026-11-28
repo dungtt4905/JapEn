@@ -1,0 +1,40 @@
+package com.funnylanguage.app.data
+
+import androidx.datastore.preferences.core.PreferenceDataStoreFactory
+import com.funnylanguage.app.data.settings.Settings
+import com.funnylanguage.app.data.settings.SettingsRepository
+import com.funnylanguage.app.domain.Area
+import com.funnylanguage.app.domain.CustomAmount
+import com.funnylanguage.app.domain.StudyLevel
+import java.io.File
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.test.runTest
+import org.junit.Assert.assertEquals
+import org.junit.Rule
+import org.junit.Test
+import org.junit.rules.TemporaryFolder
+
+class SettingsRepositoryTest {
+    @get:Rule val folder = TemporaryFolder()
+
+    @Test
+    fun defaultsAreBusyWithFuriganaAndAreasAreIndependent() = runTest {
+        val store = PreferenceDataStoreFactory.create(scope = backgroundScope) {
+            File(folder.root, "settings.preferences_pb")
+        }
+        val repo = SettingsRepository(store)
+        assertEquals(Settings(), repo.settings.first())
+        assertEquals(StudyLevel.BUSY, repo.settings.first().area(Area.JA).level)
+        assertEquals(StudyLevel.BUSY, repo.settings.first().area(Area.EN).level)
+
+        repo.setLevel(Area.JA, StudyLevel.CUSTOM)
+        repo.setCustom(Area.JA, CustomAmount(newWords = 8))
+        repo.setShowFurigana(false)
+
+        val settings = repo.settings.first()
+        assertEquals(StudyLevel.CUSTOM, settings.japanese.level)
+        assertEquals(8, settings.japanese.custom.newWords)
+        assertEquals(StudyLevel.BUSY, settings.english.level)
+        assertEquals(false, settings.showFurigana)
+    }
+}

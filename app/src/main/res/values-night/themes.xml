@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.FunnyLanguage" parent="android:Theme.Material.NoActionBar" />
+</resources>

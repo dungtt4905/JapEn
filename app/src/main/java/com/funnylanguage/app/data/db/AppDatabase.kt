@@ -1,0 +1,49 @@
+package com.funnylanguage.app.data.db
+
+import android.content.Context
+import androidx.room3.ColumnTypeConverters
+import androidx.room3.Database
+import androidx.room3.Room
+import androidx.room3.RoomDatabase
+import androidx.sqlite.driver.AndroidSQLiteDriver
+
+/**
+ * Cấm migration phá hủy dữ liệu: không bao giờ gọi fallbackToDestructiveMigration.
+ * Đổi lược đồ thì tăng version và viết migration.
+ */
+@Database(
+    entities = [
+        JaWordEntity::class,
+        EnWordEntity::class,
+        GrammarPatternEntity::class,
+        GrammarQuestionEntity::class,
+        ToeicTopicEntity::class,
+        ToeicQuestionEntity::class,
+        ContentMetaEntity::class,
+        ItemProgressEntity::class,
+        ReviewLogEntity::class,
+        MeaningOverrideEntity::class,
+        IssueReportEntity::class,
+        ActivityLogEntity::class,
+        SkillScheduleEntity::class,
+        RunningTimerEntity::class,
+        WeeklyGoalEntity::class,
+        MilestoneShownEntity::class,
+    ],
+    version = 1,
+    exportSchema = true,
+)
+@ColumnTypeConverters(Converters::class)
+abstract class AppDatabase : RoomDatabase() {
+    abstract fun contentDao(): ContentDao
+    abstract fun progressDao(): ProgressDao
+
+    companion object {
+        const val NAME = "funnylanguage.db"
+
+        fun open(context: Context, name: String = NAME): AppDatabase =
+            Room.databaseBuilder<AppDatabase>(context.applicationContext, context.getDatabasePath(name).absolutePath)
+                .setDriver(AndroidSQLiteDriver())
+                .build()
+    }
+}

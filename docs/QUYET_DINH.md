@@ -1,0 +1,39 @@
+# Quyết định đã chốt (28/11/2026)
+
+Bổ sung cho `spec.md`. Chỗ nào khác đặc tả thì theo file này.
+
+## Chung
+
+- Tên app: FunnyLanguage; tên gói: `com.funnylanguage.app`. Không đổi tên gói sau khi đã cài thật.
+- Máy đích: Redmi Note 14, Android 16.
+- "Sao chép để hỏi AI": dùng mục thứ hai trong đặc tả (khung tiếng Việt, yêu cầu giải thích theo dạng câu,
+  thêm dòng "Tôi đã chọn" sau khi trả lời, nút "Sao chép hỏi AI"). Bỏ mẫu tiếng Anh.
+- Dữ liệu: giai đoạn 2–3 soạn thật các đợt nhỏ (200 từ N2, khoảng 50 từ TOEIC, 40 câu TOEIC, 10 mẫu N2);
+  giai đoạn 5 soạn đầy đủ N2 và TOEIC.
+- **Bỏ lượt rà thứ hai độc lập** (khác đặc tả, để tiết kiệm hạn mức). Vẫn có script kiểm tra tự động,
+  nhưng script không phát hiện được nghĩa, Hán Việt hay furigana sai.
+- Danh sách TOEIC/Business: dùng bản 1.2 từ trang gốc.
+
+## Quy tắc học
+
+- Tính chuỗi ngày: hoàn thành một phiên từ vựng, bộ ngữ pháp TOEIC, buổi ngữ pháp N2 hoặc đồng hồ đọc/nghe.
+  Thoát giữa chừng không tính.
+- Ngày nghỉ bù không cộng vào chuỗi; cứ 5 ngày có học thì thêm 1; đứt chuỗi thì số ngày nghỉ bù về lại 1.
+- "Học hết phiên từ vựng của ngày": xong phiên đầu gồm đủ từ mới và mục ôn trong giới hạn.
+  Phần ôn vượt giới hạn không chặn. Đổi mức giữa ngày thì tính theo mức mới trừ phần đã học;
+  thói quen đã xong vẫn giữ.
+- Đổi kỹ năng hôm nay sang kỹ năng khác lượt đang chờ: học xong thì vòng không tiến.
+  Mỗi ngày chỉ tính một kỹ năng.
+- Giới hạn ôn mức Tùy chỉnh: khu Nhật = 6 × từ mới; khu Anh = 6 × (từ mới + câu ngữ pháp); tối thiểu 20.
+  Giới hạn ôn chỉ áp cho phiên từ vựng; câu ngữ pháp TOEIC đến hạn nằm trong số câu mỗi ngày.
+- Ngữ pháp N2: mẫu mới làm 2 câu, câu đầu quyết định bậc; mẫu đến hạn làm 1 câu, xoay vòng trong 4 câu;
+  luyện ngẫu nhiên không đổi lịch.
+- Chuỗi ngày và cột mốc tính theo khu. Lịch tháng: "đủ" = 3/3, "một phần" = 1–2/3,
+  "nghỉ bù" = không học gì nhưng có khu dùng ngày nghỉ bù.
+
+## Kỹ thuật
+
+- Tắt sao lưu tự động của Android. Nhập file sao lưu sẽ thay toàn bộ tiến độ sau khi xác nhận.
+- Đồng hồ đọc/nghe dùng báo thức chính xác; nhắc học dùng WorkManager (có thể trễ khi máy tiết kiệm pin).
+  Nếu app bị "buộc dừng", buổi học được ghi khi mở lại.
+- minSdk 26. Test database chạy trên JVM bằng Robolectric (Android 16).

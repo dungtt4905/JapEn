@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">FunnyLanguage</string>
+    <string name="area_japanese">Tiếng Nhật</string>
+    <string name="area_english">Tiếng Anh</string>
+    <string name="counts_japanese">%1$d từ N2 · %2$d mẫu ngữ pháp</string>
+    <string name="counts_english">%1$d từ TOEIC · %2$d câu ngữ pháp</string>
+    <string name="content_error">Không nạp được nội dung: %1$s</string>
+</resources>
