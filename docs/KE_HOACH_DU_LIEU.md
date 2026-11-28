@@ -1,6 +1,6 @@
 # Kế hoạch bổ sung dữ liệu (lập ngày 28/11/2026)
 
-## Hiện trạng
+## Hiện trạng lúc lập kế hoạch (kết quả cuối: xem NGHIEM_THU.md)
 
 | Loại | Hiện có | Mục tiêu | Còn thiếu | Đủ dùng ở mức Bận |
 |---|---|---|---|---|
@@ -26,7 +26,7 @@ Thứ tự ưu tiên phần hết sớm nhất. Số "token" là ước tính th
 | 9 ✓ | 350 từ N2, 240 câu TOEIC | 1.477 / 818 / 790 | ~70 nghìn |
 | 10 ✓ | 350 từ TOEIC | 1.477 / 1.168 / 790 | ~60 nghìn |
 | 11 ✓ | 300 từ N2, 210 câu TOEIC | 1.777 / 1.168 / 1.000 | ~70 nghìn |
-| 12 | 332 từ TOEIC, kiểm tra tổng, đóng gói APK | 1.777 / 1.500 / 1.000 | ~60 nghìn |
+| 12 ✓ | 344 từ TOEIC, kiểm tra tổng, đóng gói APK | 1.777 / 1.512 / 1.000 | ~60 nghìn |
 
 Tổng khoảng 525 nghìn token.
 
