@@ -1,0 +1,112 @@
+package com.funnylanguage.app.ui
+
+import android.Manifest
+import android.os.Build
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.material3.Button
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import com.funnylanguage.app.data.study.RunningTimer
+import com.funnylanguage.app.domain.N2Skill
+import com.funnylanguage.app.domain.SkillDay
+import com.funnylanguage.app.domain.StudyLevel
+import com.funnylanguage.app.domain.TimerMinutes
+
+val N2Skill.label: String
+    get() = when (this) {
+        N2Skill.GRAMMAR -> "Ngữ pháp"
+        N2Skill.READING -> "Đọc hiểu"
+        N2Skill.LISTENING -> "Nghe hiểu"
+    }
+
+/** Thẻ kỹ năng N2 của hôm nay và 3 lượt tiếp theo. */
+@Composable
+fun SkillCard(
+    day: SkillDay,
+    running: RunningTimer?,
+    minutes: TimerMinutes,
+    level: StudyLevel,
+    onGrammar: () -> Unit,
+    onStartTimer: (N2Skill, Int) -> Unit,
+    onOpenTimer: () -> Unit,
+    onChange: (N2Skill) -> Unit,
+) {
+    var menu by remember { mutableStateOf(false) }
+    // Chọn sẵn theo mức học; đổi cho hôm nay không đổi lượng từ vựng.
+    var chosen by rememberSaveable(level, minutes.toString()) { mutableStateOf(minutes.preselected(level)) }
+    var pending by remember { mutableStateOf<Pair<N2Skill, Int>?>(null) }
+    // Hết giờ cần thông báo; từ chối thì đồng hồ vẫn chạy và máy vẫn rung.
+    val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) {
+        pending?.let { (skill, time) -> onStartTimer(skill, time) }
+        pending = null
+    }
+
+    SectionCard("Kỹ năng hôm nay") {
+        val skill = running?.skill ?: day.skill
+        Text(skill.label, style = MaterialTheme.typography.headlineSmall)
+        when {
+            running != null -> Button(onOpenTimer, Modifier.fillMaxWidth().heightIn(min = 52.dp)) {
+                Text("Đang đếm giờ — mở đồng hồ")
+            }
+
+            day.done -> Text("✓ Đã học xong hôm nay", color = MaterialTheme.colorScheme.primary)
+
+            skill == N2Skill.GRAMMAR -> Button(onGrammar, Modifier.fillMaxWidth().heightIn(min = 52.dp)) {
+                Text("Bắt đầu buổi ngữ pháp")
+            }
+
+            else -> {
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    listOf("Bận" to minutes.busy, "Thường" to minutes.normal, "Rảnh" to minutes.free)
+                        .forEach { (name, time) ->
+                            FilterChip(chosen == time, { chosen = time }, { Text("$name · $time phút") })
+                        }
+                }
+                Text("Học bằng giáo trình hoặc app nghe của bạn.", style = MaterialTheme.typography.bodySmall)
+                Button(
+                    {
+                        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                            pending = skill to chosen
+                            permission.launch(Manifest.permission.POST_NOTIFICATIONS)
+                        } else {
+                            onStartTimer(skill, chosen)
+                        }
+                    },
+                    Modifier.fillMaxWidth().heightIn(min = 52.dp),
+                ) { Text("Bắt đầu học") }
+            }
+        }
+        Text("Tiếp theo: " + day.upcoming.joinToString(" → ") { it.label })
+        if (!day.done && running == null) {
+            TextButton({ menu = true }) { Text("Đổi kỹ năng hôm nay") }
+            DropdownMenu(menu, { menu = false }) {
+                N2Skill.entries.filter { it != day.skill }.forEach { other ->
+                    DropdownMenuItem(
+                        text = { Text(other.label) },
+                        onClick = {
+                            menu = false
+                            onChange(other)
+                        },
+                    )
+                }
+            }
+        }
+    }
+}

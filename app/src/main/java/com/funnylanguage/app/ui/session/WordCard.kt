@@ -12,11 +12,8 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
@@ -27,7 +24,6 @@ import com.funnylanguage.app.data.study.StudyRepository
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.Word
 import com.funnylanguage.app.ui.RubyText
-import kotlinx.coroutines.launch
 
 /** Đầy đủ chi tiết một từ. */
 @Composable
@@ -95,14 +91,10 @@ fun WordActions(
     onEdit: (meaningVi: String, meaningEn: String) -> Unit,
 ) {
     var editing by rememberSaveable(word.id) { mutableStateOf(false) }
-    var reporting by rememberSaveable(word.id) { mutableStateOf(false) }
-    var note by remember(word.id) { mutableStateOf<String?>(null) }
-    val scope = rememberCoroutineScope()
-    LaunchedEffect(word.id) { note = study.reportNote(word.id) }
 
     FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         if (canEdit) TextButton({ editing = true }) { Text("Sửa nghĩa") }
-        TextButton({ reporting = true }) { Text(if (note == null) "Báo nghi sai" else "✓ Đã báo nghi sai") }
+        ReportButton(word.id, "Báo nghi sai: ${word.headword}", study)
     }
 
     if (editing) {
@@ -125,39 +117,6 @@ fun WordActions(
                 }) { Text("Lưu") }
             },
             dismissButton = { TextButton({ editing = false }) { Text("Hủy") } },
-        )
-    }
-
-    if (reporting) {
-        var text by rememberSaveable(word.id) { mutableStateOf(note.orEmpty()) }
-        AlertDialog(
-            onDismissRequest = { reporting = false },
-            title = { Text("Báo nghi sai: ${word.headword}") },
-            text = {
-                OutlinedTextField(text, { text = it }, label = { Text("Ghi chú (không bắt buộc)") })
-            },
-            confirmButton = {
-                TextButton({
-                    scope.launch {
-                        study.report(word.id, text)
-                        note = text.trim()
-                    }
-                    reporting = false
-                }) { Text("Lưu") }
-            },
-            dismissButton = {
-                if (note != null) {
-                    TextButton({
-                        scope.launch {
-                            study.removeReport(word.id)
-                            note = null
-                        }
-                        reporting = false
-                    }) { Text("Bỏ báo") }
-                } else {
-                    TextButton({ reporting = false }) { Text("Hủy") }
-                }
-            },
         )
     }
 }

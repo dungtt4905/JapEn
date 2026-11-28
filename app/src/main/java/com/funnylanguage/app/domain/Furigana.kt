@@ -72,7 +72,8 @@ object Furigana {
                 continue
             }
             for (char in segment.base) {
-                val ascii = char.code in 0x21..0x7e && char.isLetterOrDigit()
+                // Chữ Latin (kể cả có dấu tiếng Việt) và chữ số nằm dưới khối kana, kanji.
+                val ascii = char.code < 0x3000 && char.isLetterOrDigit()
                 add(RubySegment(char.toString()), (ascii && previousAscii) || char in NO_LINE_START)
                 if (char in NO_LINE_END) joinNext = true
                 previousAscii = ascii

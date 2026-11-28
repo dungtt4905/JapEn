@@ -37,6 +37,7 @@ import androidx.sqlite.driver.AndroidSQLiteDriver
 abstract class AppDatabase : RoomDatabase() {
     abstract fun contentDao(): ContentDao
     abstract fun progressDao(): ProgressDao
+    abstract fun habitDao(): HabitDao
 
     companion object {
         const val NAME = "funnylanguage.db"

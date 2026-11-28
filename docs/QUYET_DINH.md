@@ -37,3 +37,16 @@ Bổ sung cho `spec.md`. Chỗ nào khác đặc tả thì theo file này.
 - Đồng hồ đọc/nghe dùng báo thức chính xác; nhắc học dùng WorkManager (có thể trễ khi máy tiết kiệm pin).
   Nếu app bị "buộc dừng", buổi học được ghi khi mở lại.
 - minSdk 26. Test database chạy trên JVM bằng Robolectric (Android 16).
+
+## Chi tiết tự quyết khi làm giai đoạn 2–3 (chưa hỏi, cần người dùng duyệt)
+
+- Thử thách lấy từ yếu của cả khu (từng sai ít nhất 1 lần), sai nhiều nhất trước.
+- "Từ hay sai" và "mẫu yếu": sai từ 2 lần. "Chủ điểm yếu" TOEIC: có câu sai, tỷ lệ đúng thấp nhất trước.
+- Câu điền từ dùng đáp án ở dạng từ điển, có ghi chú trên màn hình và trong nội dung sao chép.
+- "Sửa nghĩa" ẩn trên câu hỏi chưa trả lời (tránh lộ đáp án); câu TOEIC không có trường nghĩa để sửa.
+- Mục sai trong buổi ngữ pháp cũng được hỏi lại một lượt; mẫu N2 hỏi lại bằng câu khác.
+- Ngày nghỉ bù bị trừ lần lượt theo từng ngày bỏ lỡ; ngày đã bù vẫn hiện trên lịch dù sau đó đứt chuỗi.
+- Mức Tùy chỉnh: đồng hồ chọn sẵn thời lượng "Thường".
+- Khi một nửa thói quen TOEIC không còn gì để học (chỉ tiêu 0 hoặc hết nội dung) thì được ghi tự động
+  lúc hoàn thành nửa còn lại.
+- Thông báo hết giờ và đồng hồ làm ở giai đoạn 3; giờ nhắc học và màn Cài đặt ở giai đoạn 4.

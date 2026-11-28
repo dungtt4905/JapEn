@@ -19,11 +19,15 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.intl.LocaleList
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.LineHeightStyle
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import com.funnylanguage.app.domain.Furigana
+
+/** Dấu câu, kana và kanji bắt đầu từ đây. */
+private const val JAPANESE_START = 0x3000
 
 /**
  * Chữ Nhật kèm furigana. Mỗi cụm là một khối không ngắt, các khối tự xuống dòng trong [FlowRow].
@@ -38,6 +42,14 @@ fun RubyText(
     highlight: String? = null,
     centered: Boolean = false,
 ) {
+    if ('\n' in text) {
+        Column(modifier) {
+            text.split('\n').forEach {
+                RubyText(it, showReading, style = style, highlight = highlight, centered = centered)
+            }
+        }
+        return
+    }
     val plain = remember(text) { Furigana.plain(text) }
     val units = remember(text) { Furigana.units(Furigana.parse(text)) }
     val marked = remember(text, highlight) {
@@ -53,11 +65,24 @@ fun RubyText(
         )
     )
     val readingStyle = japanese.copy(
-        fontSize = japanese.fontSize * 0.55f,
+        fontSize = japanese.fontSize * 0.5f,
         letterSpacing = 0.em,
         color = if (japanese.color == Color.Unspecified) MaterialTheme.colorScheme.onSurfaceVariant else japanese.color,
     )
     val accent = SpanStyle(color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
+
+    if (plain.none { it.code >= JAPANESE_START }) {
+        Text(
+            buildAnnotatedString {
+                append(plain)
+                if (!marked.isEmpty()) addStyle(accent, marked.first, marked.last + 1)
+            },
+            modifier = modifier,
+            style = style,
+            textAlign = if (centered) TextAlign.Center else null,
+        )
+        return
+    }
 
     FlowRow(
         modifier = modifier.clearAndSetSemantics { contentDescription = plain },

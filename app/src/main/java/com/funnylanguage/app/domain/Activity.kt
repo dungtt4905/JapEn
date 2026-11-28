@@ -1,0 +1,18 @@
+package com.funnylanguage.app.domain
+
+enum class ActivityKind(val area: Area) {
+    JA_VOCAB(Area.JA),
+    N2_GRAMMAR(Area.JA),
+    N2_READING(Area.JA),
+    N2_LISTENING(Area.JA),
+    EN_VOCAB(Area.EN),
+    TOEIC_GRAMMAR(Area.EN),
+}
+
+enum class N2Skill(val kind: ActivityKind) {
+    GRAMMAR(ActivityKind.N2_GRAMMAR),
+    READING(ActivityKind.N2_READING),
+    LISTENING(ActivityKind.N2_LISTENING),
+}
+
+enum class Habit { JA_VOCAB, N2_SKILL, TOEIC }

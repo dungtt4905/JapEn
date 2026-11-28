@@ -10,16 +10,23 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.produceState
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import androidx.navigation.NavBackStackEntry
+import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.funnylanguage.app.AppContainer
 import com.funnylanguage.app.data.content.ContentException
 import com.funnylanguage.app.domain.Area
+import com.funnylanguage.app.domain.Habit
+import com.funnylanguage.app.domain.N2Skill
+import com.funnylanguage.app.ui.session.GrammarRoute
 import com.funnylanguage.app.ui.session.SessionRoute
+import kotlinx.coroutines.launch
 
 private sealed interface ContentState {
     data object Loading : ContentState
@@ -48,29 +55,85 @@ fun App(container: AppContainer) {
     }
 }
 
+private object Routes {
+    const val HOME = "home"
+    const val HABITS = "habits"
+    const val TIMER = "timer"
+    fun area(area: Area) = "area/${area.name}"
+    fun vocab(area: Area, extra: Boolean) = "vocab/${area.name}/$extra"
+    fun grammar(area: Area, extra: Boolean) = "grammar/${area.name}/$extra"
+}
+
+private fun NavBackStackEntry.area() = Area.valueOf(arguments!!.getString("area")!!)
+
+private fun NavBackStackEntry.extra() = arguments!!.getString("extra").toBoolean()
+
 @Composable
 private fun Navigation(container: AppContainer) {
     val nav = rememberNavController()
-    NavHost(nav, startDestination = "home") {
-        composable("home") { entry ->
-            HomeScreen(container) { area -> if (entry.isResumed()) nav.navigate("area/${area.name}") }
+    val scope = rememberCoroutineScope()
+
+    NavHost(nav, startDestination = Routes.HOME) {
+        composable(Routes.HOME) { entry ->
+            HomeScreen(
+                container,
+                onOpen = { entry.go(nav, Routes.area(it)) },
+                onHabits = { entry.go(nav, Routes.HABITS) },
+            )
+        }
+        composable(Routes.HABITS) { entry ->
+            HabitsScreen(
+                container,
+                onBack = { entry.back(nav) },
+                onStudy = { habit ->
+                    scope.launch { entry.go(nav, studyRoute(container, habit)) }
+                },
+            )
         }
         composable("area/{area}") { entry ->
-            val area = Area.valueOf(entry.arguments!!.getString("area")!!)
+            val area = entry.area()
             AreaScreen(
                 container = container,
                 area = area,
-                onBack = { if (entry.isResumed()) nav.popBackStack() },
-                onStart = { extra -> if (entry.isResumed()) nav.navigate("session/${area.name}/$extra") },
+                onBack = { entry.back(nav) },
+                onVocab = { entry.go(nav, Routes.vocab(area, it)) },
+                onGrammar = { entry.go(nav, Routes.grammar(area, it)) },
+                onTimer = { entry.go(nav, Routes.TIMER) },
             )
         }
-        composable("session/{area}/{extra}") { entry ->
-            SessionRoute(
-                container = container,
-                area = Area.valueOf(entry.arguments!!.getString("area")!!),
-                extra = entry.arguments!!.getString("extra").toBoolean(),
-                onClose = { if (entry.isResumed()) nav.popBackStack() },
-            )
+        composable("vocab/{area}/{extra}") { entry ->
+            SessionRoute(container, entry.area(), entry.extra()) { entry.back(nav) }
         }
+        composable("grammar/{area}/{extra}") { entry ->
+            GrammarRoute(container, entry.area(), entry.extra()) { entry.back(nav) }
+        }
+        composable(Routes.TIMER) { entry -> TimerScreen(container) { entry.back(nav) } }
+    }
+}
+
+private fun NavBackStackEntry.go(nav: NavHostController, route: String) {
+    if (isResumed()) nav.navigate(route)
+}
+
+private fun NavBackStackEntry.back(nav: NavHostController) {
+    if (isResumed()) nav.popBackStack()
+}
+
+/** Bấm một thói quen là vào học ngay phần còn thiếu; đã xong thì mở trang khu học. */
+private suspend fun studyRoute(container: AppContainer, habit: Habit): String = when (habit) {
+    Habit.JA_VOCAB ->
+        if (container.study.vocabDoneToday(Area.JA)) Routes.area(Area.JA) else Routes.vocab(Area.JA, false)
+    Habit.N2_SKILL -> {
+        val day = container.skills.day()
+        when {
+            container.skills.runningTimer() != null -> Routes.TIMER
+            !day.done && day.skill == N2Skill.GRAMMAR -> Routes.grammar(Area.JA, false)
+            else -> Routes.area(Area.JA)
+        }
+    }
+    Habit.TOEIC -> when {
+        !container.study.vocabDoneToday(Area.EN) -> Routes.vocab(Area.EN, false)
+        !container.grammar.toeicOverview().doneToday -> Routes.grammar(Area.EN, false)
+        else -> Routes.area(Area.EN)
     }
 }

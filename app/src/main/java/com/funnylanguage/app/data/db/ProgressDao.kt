@@ -5,6 +5,7 @@ import androidx.room3.Insert
 import androidx.room3.OnConflictStrategy
 import androidx.room3.Query
 import androidx.room3.Upsert
+import com.funnylanguage.app.domain.ActivityKind
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.ContentType
 
@@ -38,6 +39,12 @@ interface ProgressDao {
 
     @Query("SELECT COUNT(*) FROM review_log WHERE type = :type AND day = :day")
     suspend fun answersOn(type: ContentType, day: Long): Int
+
+    @Query("SELECT COUNT(*) FROM review_log WHERE type = :type AND day = :day AND context = 'SCHEDULED'")
+    suspend fun scheduledAnswersOn(type: ContentType, day: Long): Int
+
+    @Query("SELECT * FROM review_log WHERE type = :type")
+    suspend fun logsOfType(type: ContentType): List<ReviewLogEntity>
 
     /** Trả về -1 nếu buổi này đã được ghi. */
     @Insert(onConflict = OnConflictStrategy.IGNORE)

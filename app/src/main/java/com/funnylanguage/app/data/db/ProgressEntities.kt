@@ -3,9 +3,12 @@ package com.funnylanguage.app.data.db
 import androidx.room3.Entity
 import androidx.room3.Index
 import androidx.room3.PrimaryKey
+import com.funnylanguage.app.domain.ActivityKind
 import com.funnylanguage.app.domain.AnswerContext
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.ContentType
+import com.funnylanguage.app.domain.Habit
+import com.funnylanguage.app.domain.N2Skill
 
 // Bảng tiến độ: tách khỏi nội dung, không khóa ngoại, cập nhật nội dung không bao giờ đụng tới.
 // Ngày lưu dạng epoch day theo giờ địa phương; thời điểm lưu dạng epoch millis.
@@ -55,15 +58,6 @@ data class IssueReportEntity(
     val reportedAt: Long,
 )
 
-enum class ActivityKind(val area: Area) {
-    JA_VOCAB(Area.JA),
-    N2_GRAMMAR(Area.JA),
-    N2_READING(Area.JA),
-    N2_LISTENING(Area.JA),
-    EN_VOCAB(Area.EN),
-    TOEIC_GRAMMAR(Area.EN),
-}
-
 /** Nhật ký hoạt động đã hoàn thành. [sessionKey] duy nhất để một buổi chỉ được ghi một lần. */
 @Entity(tableName = "activity_log", indices = [Index("sessionKey", unique = true), Index("day")])
 data class ActivityLogEntity(
@@ -75,8 +69,6 @@ data class ActivityLogEntity(
     val completedAt: Long,
     val minutes: Int,
 )
-
-enum class N2Skill { GRAMMAR, READING, LISTENING }
 
 /** Một dòng duy nhất: vị trí trong vòng kỹ năng và kỹ năng đổi riêng cho một ngày. */
 @Entity(tableName = "skill_schedule")
@@ -97,8 +89,6 @@ data class RunningTimerEntity(
     val endAtMillis: Long?,
     val pausedRemainingMillis: Long?,
 )
-
-enum class Habit { JA_VOCAB, N2_SKILL, TOEIC }
 
 @Entity(tableName = "weekly_goal")
 data class WeeklyGoalEntity(@PrimaryKey val habit: Habit, val daysPerWeek: Int)

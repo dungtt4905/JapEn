@@ -1,6 +1,6 @@
 package com.funnylanguage.app.data.study
 
-import com.funnylanguage.app.data.db.ActivityKind
+import com.funnylanguage.app.domain.ActivityKind
 import com.funnylanguage.app.data.db.ActivityLogEntity
 import com.funnylanguage.app.data.db.AppDatabase
 import com.funnylanguage.app.data.db.Example
@@ -13,6 +13,7 @@ import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.Challenge
 import com.funnylanguage.app.domain.ContentType
 import com.funnylanguage.app.domain.DailyQuota
+import com.funnylanguage.app.domain.Furigana
 import com.funnylanguage.app.domain.QuotaRules
 import com.funnylanguage.app.domain.SrsRules
 import com.funnylanguage.app.domain.WeakCandidate
@@ -26,7 +27,7 @@ data class SessionPlan(val newIds: List<String>, val reviewIds: List<String>)
 
 data class WrongWord(val word: Word, val wrongCount: Int)
 
-data class ReportedWord(val word: Word, val note: String)
+data class ReportedItem(val itemId: String, val title: String, val note: String)
 
 data class AreaOverview(
     val quota: DailyQuota,
@@ -41,7 +42,7 @@ data class AreaOverview(
     /** Số mục đến hạn của từng ngày, từ ngày mai đến 7 ngày tới. */
     val upcoming: List<Pair<LocalDate, Int>>,
     val frequentWrong: List<WrongWord>,
-    val reported: List<ReportedWord>,
+    val reported: List<ReportedItem>,
     val finishDate: LocalDate?,
 )
 
@@ -170,20 +171,41 @@ class StudyRepository(
                 .sortedByDescending { it.wrongCount }
                 .take(20)
                 .map { WrongWord(byId.getValue(it.itemId), it.wrongCount) },
-            reported = dao.reports(area).mapNotNull { report ->
-                byId[report.itemId]?.let { ReportedWord(it, report.note) }
-            },
+            reported = reportedItems(area, byId),
             finishDate = QuotaRules.finishDate(notStarted, quota.newWords, introduced, today),
         )
     }
 
+    private suspend fun reportedItems(area: Area, words: Map<String, Word>): List<ReportedItem> {
+        val reports = dao.reports(area)
+        if (reports.isEmpty()) return emptyList()
+        val titles = HashMap<String, String>()
+        words.values.forEach { titles[it.id] = "${it.headword} — ${it.meaningVi}" }
+        if (area == Area.JA) {
+            content.patterns().forEach { titles[it.id] = Furigana.plain(it.pattern) }
+            content.grammarQuestions().forEach {
+                titles[it.id] = "Câu hỏi ngữ pháp: ${Furigana.plain(it.prompt)}"
+            }
+        } else {
+            content.toeicQuestions().forEach { titles[it.id] = "Câu TOEIC: ${it.prompt}" }
+        }
+        return reports.mapNotNull { report ->
+            titles[report.itemId]?.let { ReportedItem(report.itemId, it, report.note) }
+        }
+    }
+
+    /** Nghĩa tiếng Việt của mẫu ngữ pháp người dùng đã sửa. */
+    suspend fun patternMeanings(): Map<String, String> =
+        dao.overrides(ContentType.N2_PATTERN.prefix)
+            .mapNotNull { o -> o.meaningVi?.let { o.itemId to it } }.toMap()
+
     /** Nghĩa trùng bản gốc hoặc để trống thì bỏ phần sửa. */
     suspend fun editMeaning(itemId: String, meaningVi: String, meaningEn: String) {
-        val area = ContentType.fromId(itemId).area
-        val original = if (area == Area.JA) {
-            content.jaWords().first { it.id == itemId }.let { it.meaningVi to it.meaningEn }
-        } else {
-            content.enWords().first { it.id == itemId }.let { it.meaningVi to it.meaningEn }
+        val original = when (ContentType.fromId(itemId)) {
+            ContentType.JA_WORD -> content.jaWords().first { it.id == itemId }.let { it.meaningVi to it.meaningEn }
+            ContentType.EN_WORD -> content.enWords().first { it.id == itemId }.let { it.meaningVi to it.meaningEn }
+            ContentType.N2_PATTERN -> content.patterns().first { it.id == itemId }.meaningVi to ""
+            ContentType.TOEIC_QUESTION -> error("Câu TOEIC không có nghĩa để sửa")
         }
         val vi = meaningVi.trim().takeIf { it.isNotEmpty() && it != original.first }
         val en = meaningEn.trim().takeIf { it.isNotEmpty() && it != original.second }

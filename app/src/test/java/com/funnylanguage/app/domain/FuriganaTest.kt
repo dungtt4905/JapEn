@@ -42,6 +42,11 @@ class FuriganaTest {
     }
 
     @Test
+    fun vietnameseWordsAreNotSplit() {
+        assertEquals(listOf("Đứng", " ", "trước", " ", "際。"), units("Đứng trước 際{さい}。"))
+    }
+
+    @Test
     fun unitsKeepAllText() {
         val text = "彼{かれ}は「早口{はやくち}」だ。ずっと、そうだ！"
         assertEquals(Furigana.plain(text), units(text).joinToString(""))

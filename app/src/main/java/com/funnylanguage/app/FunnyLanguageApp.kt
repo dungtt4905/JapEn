@@ -7,10 +7,18 @@ import com.funnylanguage.app.data.content.ContentImporter
 import com.funnylanguage.app.data.db.AppDatabase
 import com.funnylanguage.app.data.progress.ProgressRepository
 import com.funnylanguage.app.data.settings.SettingsRepository
+import com.funnylanguage.app.data.study.GrammarRepository
+import com.funnylanguage.app.data.study.HabitRepository
+import com.funnylanguage.app.data.study.SkillRepository
 import com.funnylanguage.app.data.study.StudyRepository
+import com.funnylanguage.app.platform.AndroidTimerAlarm
+import com.funnylanguage.app.platform.AndroidTimerNotifier
 import java.time.Clock
 import java.time.Instant
 import java.time.ZoneId
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
 
 private val Context.settingsStore by preferencesDataStore(name = "settings")
 
@@ -21,11 +29,16 @@ private object LocalClock : Clock() {
     override fun instant(): Instant = Instant.now()
 }
 
-class AppContainer(context: Context) {
+class AppContainer(private val context: Context) {
     val database by lazy { AppDatabase.open(context) }
     val settings by lazy { SettingsRepository(context.settingsStore) }
     val progress by lazy { ProgressRepository(database, LocalClock) }
     val study by lazy { StudyRepository(database, progress, settings, LocalClock) }
+    val habits by lazy { HabitRepository(database, LocalClock) }
+    val grammar by lazy { GrammarRepository(database, progress, settings, habits, study, LocalClock) }
+    val skills by lazy {
+        SkillRepository(database, habits, AndroidTimerAlarm(context), AndroidTimerNotifier(context), LocalClock)
+    }
     val contentImporter by lazy {
         ContentImporter(database) { path ->
             context.assets.open("content/$path").bufferedReader().use { it.readText() }
@@ -35,4 +48,7 @@ class AppContainer(context: Context) {
 
 class FunnyLanguageApp : Application() {
     val container by lazy { AppContainer(this) }
+
+    /** Cho các tác vụ ngắn sống lâu hơn màn hình (báo thức, mở lại app). */
+    val scope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
 }

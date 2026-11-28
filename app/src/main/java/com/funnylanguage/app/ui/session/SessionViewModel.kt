@@ -54,6 +54,7 @@ class SessionViewModel(
     private val area: Area,
     private val extra: Boolean,
     private val random: Random = Random.Default,
+    private val onComplete: suspend () -> Unit = { study.completeVocabSession(area) },
 ) : ViewModel() {
     var state by mutableStateOf<SessionScreenState>(SessionScreenState.Loading)
         private set
@@ -125,7 +126,7 @@ class SessionViewModel(
 
     private suspend fun finishSession(): SessionScreenState.Summary {
         // Phiên rỗng chỉ tính là hoàn thành nếu hôm nay đã thật sự trả lời (ví dụ app bị đóng lúc làm lại).
-        if (!nothingToStudy || study.answeredToday(area)) study.completeVocabSession(area)
+        if (!nothingToStudy || study.answeredToday(area)) onComplete()
         challenge = if (nothingToStudy) emptyList() else study.challengeWords(area)
         return summary()
     }

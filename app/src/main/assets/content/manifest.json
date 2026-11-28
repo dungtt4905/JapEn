@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 5,
   "files": [
     {
       "type": "ja_word",
@@ -8,6 +8,18 @@
     {
       "type": "en_word",
       "path": "en/words.json"
+    },
+    {
+      "type": "n2_pattern",
+      "path": "ja/grammar.json"
+    },
+    {
+      "type": "toeic_topic",
+      "path": "en/topics.json"
+    },
+    {
+      "type": "toeic_question",
+      "path": "en/questions.json"
     }
   ]
 }

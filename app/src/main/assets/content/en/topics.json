@@ -1,0 +1,10 @@
+{"items":[
+{"id":"g:topic:verb-tense","name":"Thì của động từ","structure":"Dấu hiệu thời gian quyết định thì: since/for → hiện tại hoàn thành; by the time + hiện tại → tương lai hoàn thành."},
+{"id":"g:topic:agreement","name":"Hòa hợp chủ ngữ và động từ","structure":"Xác định danh từ chính của chủ ngữ; cụm giới từ chen giữa không đổi số của động từ."},
+{"id":"g:topic:word-form","name":"Từ loại","structure":"Vị trí trong câu quyết định từ loại: mạo từ/tính từ + danh từ; trạng từ bổ nghĩa động từ, tính từ; sau động từ nối là tính từ."},
+{"id":"g:topic:prep-time","name":"Giới từ thời gian","structure":"at + giờ; on + ngày; in + tháng/năm/khoảng sau; by = hạn chót; until = kéo dài đến; during + danh từ; within + khoảng."},
+{"id":"g:topic:conjunction","name":"Liên từ và giới từ","structure":"Liên từ + mệnh đề (although, because, while); giới từ + danh từ/V-ing (despite, because of, during)."},
+{"id":"g:topic:relative","name":"Đại từ và mệnh đề quan hệ","structure":"who (người, chủ ngữ), whom (người, tân ngữ), which (vật), whose (sở hữu), where (nơi chốn)."},
+{"id":"g:topic:passive","name":"Câu bị động","structure":"be + V3. Chủ ngữ chịu tác động và sau động từ không có tân ngữ trực tiếp → thường là bị động."},
+{"id":"g:topic:pronoun","name":"Đại từ","structure":"Chủ ngữ (they), tân ngữ (them), tính từ sở hữu (their), đại từ sở hữu (theirs), phản thân (themselves)."}
+]}

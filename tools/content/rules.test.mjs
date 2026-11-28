@@ -1,7 +1,9 @@
 // Dữ liệu CHỈ dùng cho test.
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { checkEnWord, checkJaWord, furiganaErrors, parseEnLine, parseJaLine, plain, reading } from './rules.mjs';
+import {
+  checkEnWord, checkJaWord, furiganaErrors, parseEnLine, parseJaLine, plain, reading, validId,
+} from './rules.mjs';
 
 const ja = '積む|つむ|v|TÍCH|chất|to pile|荷物{にもつ}を【積{つ}んだ】。|a|経験{けいけん}を【積{つ}む】。|b';
 const en = 'comply|v|tuân thủ|obey|comply with|conform|compliance (n)|They 【complied】.|a|We 【comply】.|b';
@@ -38,6 +40,13 @@ test('furigana sai cú pháp', () => {
   has(furiganaErrors('部屋{へや}の電気{でんき'), 'sai cú pháp');
   has(furiganaErrors('部屋{heya}'), 'không phải hiragana');
   has(furiganaErrors('あ{あ}'), 'sai cú pháp');
+});
+
+test('ID không được dính furigana', () => {
+  for (const id of ['n:に際して', 'n:に際して#2', 'j:積む:つむ', 'g:topic:tense']) {
+    assert.equal(validId(id), true, id);
+  }
+  assert.equal(validId('n:に際{さい}して'), false);
 });
 
 test('bỏ furigana và lấy cách đọc', () => {

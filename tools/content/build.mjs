@@ -5,7 +5,10 @@ import { createHash } from 'node:crypto';
 import { createReadStream, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createInterface } from 'node:readline';
 import { pathToFileURL } from 'node:url';
-import { checkEnWord, checkJaWord, furiganaPairs, parseEnLine, parseJaLine } from './rules.mjs';
+import {
+  buildPattern, checkEnWord, checkJaWord, checkPattern, checkToeicQuestion, furiganaPairs, parseEnLine, parseJaLine,
+  validId,
+} from './rules.mjs';
 
 const errors = [];
 const warnings = [];
@@ -64,6 +67,44 @@ for (const [name, items] of [['Nhật', ja], ['Anh', en]]) {
   for (const [pos, n] of posCount) if (n < 4) errors.push(`Khu ${name}: từ loại ${pos} chỉ có ${n} từ (cần từ 4)`);
 }
 
+const grammarSources = (dir) => readdirSync(dir).filter((f) => /^grammar-\d+\.json$/.test(f)).sort()
+  .flatMap((f) => JSON.parse(read(`${dir}/${f}`)));
+const patterns = [];
+const topics = [];
+const toeic = [];
+const grammarIds = new Set();
+const unique = (id) => {
+  if (!validId(id)) errors.push(`ID không hợp lệ: ${id}`);
+  if (grammarIds.has(id)) errors.push(`${id}: trùng ID`);
+  grammarIds.add(id);
+};
+for (const source of grammarSources('content-src/ja')) {
+  try {
+    const p = buildPattern(source);
+    unique(p.id);
+    checkPattern(p).forEach((e) => errors.push(`${p.id}: ${e}`));
+    patterns.push(p);
+  } catch (e) {
+    errors.push(`n:${source.key}: ${e.message}`);
+  }
+}
+const toeicPrompts = new Set();
+for (const topic of grammarSources('content-src/en')) {
+  const id = `g:topic:${topic.key}`;
+  unique(id);
+  if (!topic.name || !topic.structure) errors.push(`${id}: thiếu tên hoặc cấu trúc`);
+  topics.push({ id, name: topic.name, structure: topic.structure });
+  for (const { key, ...rest } of topic.questions) {
+    const q = { id: `g:${key}`, topicId: id, ...rest, answerIndex: 0 };
+    unique(q.id);
+    checkToeicQuestion(q).forEach((e) => errors.push(e));
+    const text = `${q.context ?? ''}|${q.prompt}`.toLowerCase();
+    if (toeicPrompts.has(text)) errors.push(`${q.id}: trùng câu hỏi`);
+    toeicPrompts.add(text);
+    toeic.push(q);
+  }
+}
+
 // Đối chiếu cách đọc của cụm từ 2 kanji trở lên với JMdict (chỉ cảnh báo, cần người xem).
 const jmdictFlag = process.argv.indexOf('--jmdict');
 if (jmdictFlag > 0) {
@@ -101,6 +142,7 @@ if (jmdictFlag > 0) {
 }
 
 console.log(`Từ N2: ${ja.length} · Từ TOEIC: ${en.length}`);
+console.log(`Mẫu N2: ${patterns.length} · Chủ điểm TOEIC: ${topics.length} · Câu TOEIC: ${toeic.length}`);
 console.log(`Lỗi: ${errors.length} · Cảnh báo: ${warnings.length}`);
 [...errors.map((e) => `LỖI ${e}`), ...warnings.map((w) => `CẢNH BÁO ${w}`)].forEach((m) => console.log(m));
 if (errors.length) process.exit(1);
@@ -116,9 +158,18 @@ const itemsJson = (items) => `{"items":[\n${items.map((i) => JSON.stringify(i)).
 ja.sort((a, b) => candidateIds.get(a.id) - candidateIds.get(b.id));
 write('ja/words.json', itemsJson(ja));
 write('en/words.json', itemsJson(en));
+write('ja/grammar.json', itemsJson(patterns));
+write('en/topics.json', itemsJson(topics));
+write('en/questions.json', itemsJson(toeic));
 write('manifest.json', `${JSON.stringify({
   version,
-  files: [{ type: 'ja_word', path: 'ja/words.json' }, { type: 'en_word', path: 'en/words.json' }],
+  files: [
+    { type: 'ja_word', path: 'ja/words.json' },
+    { type: 'en_word', path: 'en/words.json' },
+    { type: 'n2_pattern', path: 'ja/grammar.json' },
+    { type: 'toeic_topic', path: 'en/topics.json' },
+    { type: 'toeic_question', path: 'en/questions.json' },
+  ],
 }, null, 2)}\n`);
 
 // Mẫu ngẫu nhiên 5% mỗi loại để người dùng xem.
@@ -136,7 +187,18 @@ const show = (w) => [
   w.wordFamily ? `- Họ từ: ${w.wordFamily.join('; ')}` : null,
   ...w.examples.map((e) => `- ${e.text}\n  - ${e.translation}`),
 ].filter(Boolean).join('\n');
+const showOptions = (q) => q.options.map((o, i) => (i ? o : `**${o}**`)).join(' / ');
+const showPattern = (p) => [
+  `### ${p.pattern} — ${p.meaningVi}`, `- Cách nối: ${p.connection}`, `- Lưu ý: ${p.notes}`,
+  ...p.confusables.map((c) => `- Dễ nhầm ${c.pattern}: ${c.difference}`),
+  ...p.examples.map((e) => `- ${e.text}\n  - ${e.translation}`),
+  ...p.questions.map((q) => `- Câu hỏi: ${q.prompt}\n  - ${showOptions(q)}\n  - ${q.explanation}`),
+].join('\n');
+const showToeic = (q) => [
+  `### ${q.id}`, q.context, q.prompt, `- ${showOptions(q)}`,
+  `- ${q.explanation}`, `- Cấu trúc: ${q.structure}`, `- Lưu ý: ${q.note}`,
+].filter(Boolean).join('\n');
 mkdirSync('docs/mau', { recursive: true });
 writeFileSync(`docs/mau/mau-v${version}.md`,
-  `# Mẫu ngẫu nhiên 5% — nội dung phiên bản ${version}\n\n## Tiếng Nhật\n\n${sample(ja).map(show).join('\n\n')}\n\n## Tiếng Anh\n\n${sample(en).map(show).join('\n\n')}\n`);
+  `# Mẫu ngẫu nhiên 5% — nội dung phiên bản ${version}\n\n## Tiếng Nhật\n\n${sample(ja).map(show).join('\n\n')}\n\n## Tiếng Anh\n\n${sample(en).map(show).join('\n\n')}\n\n## Ngữ pháp N2\n\n${sample(patterns).map(showPattern).join('\n\n')}\n\n## Ngữ pháp TOEIC\n\n${sample(toeic).map(showToeic).join('\n\n')}\n`);
 console.log(`Đã đóng gói phiên bản ${version}; mẫu: docs/mau/mau-v${version}.md`);

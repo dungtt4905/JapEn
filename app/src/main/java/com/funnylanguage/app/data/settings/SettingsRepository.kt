@@ -10,6 +10,7 @@ import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.CustomAmount
 import com.funnylanguage.app.domain.QuotaRules
 import com.funnylanguage.app.domain.StudyLevel
+import com.funnylanguage.app.domain.TimerMinutes
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 
@@ -19,6 +20,7 @@ data class Settings(
     val japanese: AreaSettings = AreaSettings(),
     val english: AreaSettings = AreaSettings(),
     val showFurigana: Boolean = true,
+    val timer: TimerMinutes = TimerMinutes(),
 ) {
     fun area(area: Area) = if (area == Area.JA) japanese else english
 }
@@ -29,6 +31,11 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
             japanese = prefs.area(Area.JA),
             english = prefs.area(Area.EN),
             showFurigana = prefs[FURIGANA] ?: true,
+            timer = TimerMinutes(
+                busy = prefs[TIMER_BUSY] ?: TimerMinutes().busy,
+                normal = prefs[TIMER_NORMAL] ?: TimerMinutes().normal,
+                free = prefs[TIMER_FREE] ?: TimerMinutes().free,
+            ),
         )
     }
 
@@ -40,6 +47,14 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         store.edit {
             it[wordsKey(area)] = custom.newWords.coerceIn(0, QuotaRules.MAX_CUSTOM)
             it[grammarKey(area)] = custom.grammarQuestions.coerceIn(0, QuotaRules.MAX_CUSTOM)
+        }
+    }
+
+    suspend fun setTimerMinutes(minutes: TimerMinutes) {
+        store.edit {
+            it[TIMER_BUSY] = minutes.busy.coerceIn(1, 180)
+            it[TIMER_NORMAL] = minutes.normal.coerceIn(1, 180)
+            it[TIMER_FREE] = minutes.free.coerceIn(1, 180)
         }
     }
 
@@ -64,5 +79,8 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
 
     private companion object {
         val FURIGANA = booleanPreferencesKey("show_furigana")
+        val TIMER_BUSY = intPreferencesKey("timer_busy")
+        val TIMER_NORMAL = intPreferencesKey("timer_normal")
+        val TIMER_FREE = intPreferencesKey("timer_free")
     }
 }

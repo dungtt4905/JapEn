@@ -108,3 +108,63 @@ export function checkEnWord(w) {
   }
   return errors;
 }
+
+const blanks = (text) => (text.match(/_{3,}|＿{3,}/g) ?? []).length;
+
+function checkOptions(q, errors, where) {
+  if (!Array.isArray(q.options) || q.options.length !== 4 || q.options.some((o) => !o?.trim())) {
+    errors.push(`${where}: cần đúng 4 đáp án`);
+  } else if (new Set(q.options.map((o) => plain(o).trim().toLowerCase())).size !== 4) {
+    errors.push(`${where}: đáp án trùng`);
+  }
+  if (!q.explanation?.trim()) errors.push(`${where}: thiếu giải thích`);
+  if (blanks(`${q.context ?? ''} ${q.prompt ?? ''}`) !== 1) errors.push(`${where}: cần đúng một chỗ trống`);
+}
+
+/** Nguồn ghi đáp án đúng ở vị trí đầu tiên; app tự xáo khi hiển thị. */
+export function buildPattern(source) {
+  return {
+    id: `n:${source.key}`,
+    pattern: source.pattern,
+    meaningVi: source.meaningVi,
+    connection: source.connection,
+    notes: source.notes,
+    confusables: source.confusables,
+    examples: source.examples.map(([marked, translation]) => parseExample(marked, translation)),
+    questions: source.questions.map((q, i) => ({ id: `n:${source.key}#${i + 1}`, ...q, answerIndex: 0 })),
+  };
+}
+
+/** ID không được chứa furigana, khoảng trắng hay ký tự phân tách. */
+export const validId = (id) => /^[jeng]:[^{}\s#|]+(#\d+)?$/.test(id);
+
+export function checkPattern(p) {
+  const errors = [];
+  if (!validId(p.id)) errors.push(`ID không hợp lệ: ${p.id}`);
+  for (const key of ['pattern', 'meaningVi', 'connection', 'notes']) if (!p[key]?.trim()) errors.push(`thiếu ${key}`);
+  if (!p.confusables?.length) errors.push('thiếu mẫu dễ nhầm');
+  if (p.examples.length !== 3) errors.push('cần đúng 3 ví dụ');
+  if (p.questions.length !== 4) errors.push('cần đúng 4 câu hỏi');
+  const japanese = [p.pattern, p.connection, p.notes, p.meaningVi];
+  for (const c of p.confusables ?? []) japanese.push(c.pattern, c.difference);
+  for (const e of p.examples) {
+    if (!e.translation || !e.target) errors.push('ví dụ thiếu phần');
+    japanese.push(e.text);
+  }
+  const prompts = new Set();
+  for (const q of p.questions) {
+    checkOptions(q, errors, q.id);
+    if (prompts.has(q.prompt)) errors.push(`${q.id}: trùng câu hỏi`);
+    prompts.add(q.prompt);
+    japanese.push(q.prompt, q.explanation, ...(q.options ?? []), q.context ?? '');
+  }
+  for (const text of japanese) errors.push(...furiganaErrors(text ?? ''));
+  return errors;
+}
+
+export function checkToeicQuestion(q) {
+  const errors = [];
+  checkOptions(q, errors, q.id);
+  for (const key of ['prompt', 'note', 'structure']) if (!q[key]?.trim()) errors.push(`${q.id}: thiếu ${key}`);
+  return errors;
+}

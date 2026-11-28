@@ -1,0 +1,196 @@
+package com.funnylanguage.app.ui.session
+
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import com.funnylanguage.app.data.db.GrammarPatternEntity
+import com.funnylanguage.app.data.db.ToeicQuestionEntity
+import com.funnylanguage.app.data.progress.ProgressRepository
+import com.funnylanguage.app.data.study.GrammarRepository
+import com.funnylanguage.app.data.study.N2Content
+import com.funnylanguage.app.data.study.SkillRepository
+import com.funnylanguage.app.data.study.StudyRepository
+import com.funnylanguage.app.data.study.ToeicContent
+import com.funnylanguage.app.domain.AnswerContext
+import com.funnylanguage.app.domain.Area
+import com.funnylanguage.app.domain.GrammarSession
+import com.funnylanguage.app.domain.GrammarStep
+import com.funnylanguage.app.domain.GrammarTask
+import com.funnylanguage.app.domain.Question
+import com.funnylanguage.app.domain.QuestionKind
+import com.funnylanguage.app.domain.retryQuestionId
+import kotlin.random.Random
+import kotlinx.coroutines.launch
+
+sealed interface GrammarScreenState {
+    data object Loading : GrammarScreenState
+
+    data class Lesson(val pattern: GrammarPatternEntity, val position: Int, val total: Int) : GrammarScreenState
+
+    /** [pattern] là mẫu của câu N2; [toeic] là câu TOEIC (để hiện cấu trúc và lưu ý). */
+    data class Ask(
+        val question: Question,
+        val selected: Int?,
+        val position: Int,
+        val total: Int,
+        val context: AnswerContext,
+        val explanation: String,
+        val pattern: GrammarPatternEntity? = null,
+        val toeic: ToeicQuestionEntity? = null,
+        val topicName: String? = null,
+    ) : GrammarScreenState
+
+    data class Summary(val correct: Int, val wrong: Int, val nothingToStudy: Boolean) : GrammarScreenState
+}
+
+/** Buổi ngữ pháp N2 (khu Nhật) hoặc bộ câu ngữ pháp TOEIC (khu Anh). */
+class GrammarSessionViewModel(
+    private val grammar: GrammarRepository,
+    private val progress: ProgressRepository,
+    private val study: StudyRepository,
+    private val skills: SkillRepository,
+    private val area: Area,
+    private val extra: Boolean,
+    private val random: Random = Random.Default,
+) : ViewModel() {
+    var state by mutableStateOf<GrammarScreenState>(GrammarScreenState.Loading)
+        private set
+
+    private var n2: N2Content? = null
+    private var toeic: ToeicContent? = null
+    private var meanings = emptyMap<String, String>()
+    private lateinit var session: GrammarSession
+    private var empty = false
+    private var planned = emptySet<String>()
+    private var busy = false
+
+    init {
+        launch {
+            val plan = if (area == Area.JA) {
+                n2 = grammar.n2Content()
+                meanings = study.patternMeanings()
+                grammar.n2Plan(random)
+            } else {
+                toeic = grammar.toeicContent()
+                grammar.toeicPlan(extra)
+            }
+            empty = plan.isEmpty
+            planned = plan.tasks.mapTo(HashSet()) { it.questionId }
+            session = GrammarSession(plan, ::retryQuestion)
+            showCurrent()
+        }
+    }
+
+    private fun launch(block: suspend () -> Unit) {
+        if (busy) return
+        busy = true
+        viewModelScope.launch {
+            try {
+                block()
+            } finally {
+                busy = false
+            }
+        }
+    }
+
+    /** Mẫu N2 làm lại bằng câu khác của cùng mẫu; câu TOEIC hỏi lại chính nó. */
+    private fun retryQuestion(task: GrammarTask): String {
+        val content = n2 ?: return task.questionId
+        val ids = content.questions.values.filter { it.patternId == task.itemId }.map { it.id }.sorted()
+        return retryQuestionId(ids, task.questionId, planned)
+    }
+
+    private fun pattern(id: String): GrammarPatternEntity {
+        val pattern = n2!!.patterns.getValue(id)
+        return meanings[id]?.let { pattern.copy(meaningVi = it) } ?: pattern
+    }
+
+    private suspend fun showCurrent() {
+        state = when (val step = session.current()) {
+            is GrammarStep.Lesson -> GrammarScreenState.Lesson(pattern(step.itemId), step.position, step.total)
+            is GrammarStep.Ask -> ask(step)
+            GrammarStep.Done -> finish()
+        }
+    }
+
+    private fun ask(step: GrammarStep.Ask): GrammarScreenState.Ask {
+        val id = step.task.questionId
+        val n2Content = n2
+        if (n2Content != null) {
+            val q = n2Content.questions.getValue(id)
+            return GrammarScreenState.Ask(
+                shuffled(id, QuestionKind.N2_GRAMMAR, q.prompt, q.context, q.options, q.answerIndex),
+                null, step.position, step.total, step.task.context, q.explanation,
+                pattern = pattern(q.patternId),
+            )
+        }
+        val q = toeic!!.questions.getValue(id)
+        return GrammarScreenState.Ask(
+            shuffled(id, QuestionKind.TOEIC_GRAMMAR, q.prompt, q.context, q.options, q.answerIndex),
+            null, step.position, step.total, step.task.context, q.explanation,
+            toeic = q, topicName = toeic!!.topics[q.topicId]?.name,
+        )
+    }
+
+    private fun shuffled(
+        id: String,
+        kind: QuestionKind,
+        prompt: String,
+        context: String?,
+        options: List<String>,
+        answerIndex: Int,
+    ): Question {
+        val order = options.indices.shuffled(random)
+        return Question(id, kind, prompt, order.map { options[it] }, order.indexOf(answerIndex), context = context)
+    }
+
+    private suspend fun finish(): GrammarScreenState.Summary {
+        if (area == Area.JA) {
+            if (!empty) skills.completeGrammar()
+        } else if (!empty || grammar.toeicOverview().answeredToday > 0) {
+            grammar.completeToeic()
+        }
+        return GrammarScreenState.Summary(session.correctCount, session.wrongCount, empty)
+    }
+
+    fun nextLesson() {
+        if (state !is GrammarScreenState.Lesson) return
+        launch {
+            session.nextLesson()
+            showCurrent()
+        }
+    }
+
+    fun choose(index: Int) {
+        val s = state as? GrammarScreenState.Ask ?: return
+        if (s.selected != null) return
+        launch {
+            val correct = index == s.question.answerIndex
+            val task = session.answer(correct)
+            progress.recordAnswer(task.itemId, correct, task.context)
+            state = s.copy(selected = index)
+        }
+    }
+
+    fun next() {
+        val s = state as? GrammarScreenState.Ask ?: return
+        if (s.selected == null) return
+        launch { showCurrent() }
+    }
+
+    fun editMeaning(pattern: GrammarPatternEntity, meaningVi: String) {
+        launch {
+            study.editMeaning(pattern.id, meaningVi, "")
+            meanings = study.patternMeanings()
+            n2 = grammar.n2Content()
+            val updated = pattern(pattern.id)
+            state = when (val s = state) {
+                is GrammarScreenState.Lesson -> s.copy(pattern = updated)
+                is GrammarScreenState.Ask -> s.copy(pattern = updated)
+                else -> s
+            }
+        }
+    }
+}

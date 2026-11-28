@@ -34,6 +34,18 @@ interface ContentDao {
     @Query("SELECT * FROM en_word WHERE retired = 0 ORDER BY sortOrder")
     suspend fun enWords(): List<EnWordEntity>
 
+    @Query("SELECT * FROM grammar_pattern WHERE retired = 0 ORDER BY sortOrder")
+    suspend fun patterns(): List<GrammarPatternEntity>
+
+    @Query("SELECT * FROM grammar_question WHERE retired = 0 ORDER BY id")
+    suspend fun grammarQuestions(): List<GrammarQuestionEntity>
+
+    @Query("SELECT * FROM toeic_topic WHERE retired = 0 ORDER BY sortOrder")
+    suspend fun toeicTopics(): List<ToeicTopicEntity>
+
+    @Query("SELECT * FROM toeic_question WHERE retired = 0 ORDER BY sortOrder")
+    suspend fun toeicQuestions(): List<ToeicQuestionEntity>
+
     @Query("SELECT COUNT(*) FROM ja_word WHERE retired = 0") suspend fun jaWordCount(): Int
     @Query("SELECT COUNT(*) FROM en_word WHERE retired = 0") suspend fun enWordCount(): Int
     @Query("SELECT COUNT(*) FROM grammar_pattern WHERE retired = 0") suspend fun patternCount(): Int
