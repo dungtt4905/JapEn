@@ -18,9 +18,9 @@ Thứ tự ưu tiên phần hết sớm nhất. Số "token" là ước tính th
 
 | Đợt | Soạn thêm | Sau đợt: N2 / TOEIC / câu | Token |
 |---|---|---|---|
-| 4 | 300 câu TOEIC, 100 từ N2 | 527 / 156 / 400 | ~50 nghìn |
-| 5 | 300 từ N2 | 827 / 156 / 400 | ~45 nghìn |
-| 6 | 300 từ TOEIC | 827 / 456 / 400 | ~50 nghìn |
+| 4 ✓ | 300 câu TOEIC, 100 từ N2 | 527 / 156 / 400 | ~50 nghìn |
+| 5 | 300 từ TOEIC (đổi chỗ với đợt 6) | 527 / 456 / 400 | ~50 nghìn |
+| 6 | 300 từ N2 | 827 / 456 / 400 | ~45 nghìn |
 | 7 | 300 từ N2, 150 câu TOEIC | 1.127 / 456 / 550 | ~60 nghìn |
 | 8 | 350 từ TOEIC | 1.127 / 806 / 550 | ~60 nghìn |
 | 9 | 350 từ N2, 200 câu TOEIC | 1.477 / 806 / 750 | ~70 nghìn |
@@ -33,7 +33,7 @@ Tổng khoảng 525 nghìn token.
 ## Quy ước mỗi đợt
 
 - Chủ điểm TOEIC: mở đủ khoảng 40 chủ điểm, mỗi chủ điểm khoảng 25 câu (14 chủ điểm cũ được bổ sung cho đủ).
-- Khoảng 15% câu là dạng Part 6 (đoạn văn có chỗ trống); hiện mới có 1 câu dạng này.
+- Khoảng 15% câu là dạng Part 6 (đoạn văn có chỗ trống); sau đợt 4 mới có 25/400 câu (khoảng 6%), các đợt sau cần tăng.
 - Mỗi đợt: script kiểm tra 0 lỗi, unit test qua, mẫu 5% trong `docs/mau/`.
 - Cách chạy tiếp: xem `SOAN_DU_LIEU.md`.
 - Số thật sau lọc có thể lệch mục tiêu; nếu thiếu sẽ báo con số và lý do.

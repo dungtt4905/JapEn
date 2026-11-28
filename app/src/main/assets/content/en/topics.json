@@ -12,5 +12,17 @@
 {"id":"g:topic:participle","name":"Phân từ","structure":"V-ing mang nghĩa chủ động; V3 mang nghĩa bị động. Rút gọn mệnh đề quan hệ và mệnh đề trạng ngữ."},
 {"id":"g:topic:subjunctive","name":"Thức giả định sau yêu cầu, đề nghị","structure":"recommend / request / require / insist / suggest + that + S + V nguyên mẫu; It is essential / important that + S + V nguyên mẫu."},
 {"id":"g:topic:quantifier","name":"Lượng từ","structure":"many / few / several + danh từ số nhiều; much / little / a great deal of + không đếm được; each / every / another + số ít."},
-{"id":"g:topic:conditional","name":"Câu điều kiện","structure":"Loại 1: If + hiện tại, will + V. Loại 2: If + quá khứ, would + V. Loại 3: If + had V3, would have V3. Đảo ngữ: Should / Were / Had + S."}
+{"id":"g:topic:conditional","name":"Câu điều kiện","structure":"Loại 1: If + hiện tại, will + V. Loại 2: If + quá khứ, would + V. Loại 3: If + had V3, would have V3. Đảo ngữ: Should / Were / Had + S."},
+{"id":"g:topic:prep-place","name":"Giới từ nơi chốn và chuyển động","structure":"at = điểm; in = bên trong, thành phố; on = bề mặt, tầng, đường phố; to/into/through/across = chuyển động."},
+{"id":"g:topic:prep-collocation","name":"Giới từ đi theo từ","structure":"Nhiều động từ, tính từ, danh từ đi với một giới từ cố định, phải học cả cụm."},
+{"id":"g:topic:correlative","name":"Liên từ tương quan","structure":"both A and B; either A or B; neither A nor B; not only A but also B; whether A or B; hai vế phải cùng loại."},
+{"id":"g:topic:noun-clause","name":"Mệnh đề danh ngữ","structure":"that / whether / what / who / how / where + S + V làm chủ ngữ hoặc tân ngữ; what thay cho \\\"điều mà\\\"."},
+{"id":"g:topic:modal","name":"Động từ khuyết thiếu","structure":"can / may / must / should / would + V nguyên mẫu; quá khứ suy đoán: must have / may have / should have + V3."},
+{"id":"g:topic:transition","name":"Trạng từ liên kết","structure":"however (tương phản), therefore (kết quả), moreover (bổ sung), otherwise (nếu không), meanwhile (trong lúc đó); đứng giữa hai câu."},
+{"id":"g:topic:adj-adv","name":"Tính từ và trạng từ","structure":"Tính từ bổ nghĩa danh từ và đứng sau động từ nối; trạng từ bổ nghĩa động từ, tính từ, trạng từ, cả câu."},
+{"id":"g:topic:determiner","name":"Mạo từ và từ hạn định","structure":"a/an + danh từ đếm được số ít; the + đối tượng xác định; this/that + số ít, these/those + số nhiều; no/any/some."},
+{"id":"g:topic:verb-vocab","name":"Chọn động từ theo nghĩa","structure":"Đọc tân ngữ và giới từ đi sau để chọn động từ kết hợp đúng."},
+{"id":"g:topic:noun-vocab","name":"Chọn danh từ theo nghĩa","structure":"Chú ý động từ, giới từ đi kèm và danh từ đếm được hay không."},
+{"id":"g:topic:adverb-vocab","name":"Chọn trạng từ theo nghĩa","structure":"Xét quan hệ thời gian, mức độ và các cụm trạng từ + tính từ/động từ thường gặp."},
+{"id":"g:topic:countable","name":"Danh từ đếm được và không đếm được","structure":"information, equipment, advice, furniture, research, luggage không đếm được; many/few đi với đếm được, much/little đi với không đếm được."}
 ]}

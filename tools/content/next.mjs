@@ -3,13 +3,14 @@
 //       node tools/content/next.mjs ja 100     -> 100 từ N2 tiếp theo theo thứ tự học
 //       node tools/content/next.mjs en 100     -> 100 từ TOEIC tiếp theo
 import { readdirSync, readFileSync } from 'node:fs';
-import { buildPattern, parseEnLine, parseJaLine } from './rules.mjs';
+import { buildPattern, parseEnLine, parseJaLine, parseToeicText } from './rules.mjs';
 
 const read = (path) => readFileSync(path, 'utf8').replace(/^﻿/, '');
 const files = (dir, pattern) => readdirSync(dir).filter((f) => pattern.test(f)).sort().map((f) => `${dir}/${f}`);
 const lines = (dir) => files(dir, /^words-\d+\.txt$/)
   .flatMap((f) => read(f).split(/\r?\n/)).filter((l) => l.trim() && !l.startsWith('#'));
-const grammar = (dir) => files(dir, /^grammar-\d+\.json$/).flatMap((f) => JSON.parse(read(f)));
+const grammar = (dir) => files(dir, /^grammar-\d+\.(json|txt)$/)
+  .flatMap((f) => (f.endsWith('.json') ? JSON.parse(read(f)) : parseToeicText(read(f))));
 const skipped = (path) => new Set(read(path).split(/\r?\n/)
   .filter((l) => l.trim() && !l.startsWith('#')).map((l) => l.split('|')[0]));
 

@@ -1,0 +1,50 @@
+暖める|あたためる|v|NOÃN|làm ấm, sưởi ấm|to warm up|ストーブで部屋{へや}を【暖{あたた}める】。|Sưởi ấm phòng bằng lò sưởi.|冷{ひ}えた手{て}を息{いき}で【暖{あたた}めた】。|Tôi hà hơi làm ấm đôi tay lạnh.
+献立|こんだて|n|HIẾN LẬP|thực đơn, danh sách món|menu|夕食{ゆうしょく}の【献立{こんだて}】を考{かんが}える。|Nghĩ thực đơn bữa tối.|給食{きゅうしょく}の【献立{こんだて}】が配{くば}られた。|Thực đơn bữa trưa ở trường đã được phát.
+分布|ぶんぷ|n|PHÂN BỐ|sự phân bố|distribution|この植物{しょくぶつ}は広{ひろ}く【分布{ぶんぷ}】している。|Loài cây này phân bố rộng.|人口{じんこう}の【分布{ぶんぷ}】を地図{ちず}で示{しめ}す。|Thể hiện phân bố dân cư trên bản đồ.
+人造|じんぞう|n|NHÂN TẠO|nhân tạo|artificial, man-made|このかばんは【人造{じんぞう}】の革{かわ}でできている。|Cái túi này làm bằng da nhân tạo.|ダムの建設{けんせつ}で【人造{じんぞう}】湖{こ}ができた。|Xây đập đã tạo ra hồ nhân tạo.
+素人|しろうと|n|TỐ NHÂN|người nghiệp dư, người không chuyên|amateur, layman|【素人{しろうと}】には修理{しゅうり}は難{むずか}しい。|Người không chuyên khó mà sửa được.|彼{かれ}の歌{うた}は【素人{しろうと}】とは思{おも}えない。|Giọng hát của anh ấy không giống dân nghiệp dư.
+追加|ついか|n|TRUY GIA|sự thêm vào, bổ sung|addition|料理{りょうり}を一品{いっぴん}【追加{ついか}】した。|Tôi gọi thêm một món.|【追加{ついか}】料金{りょうきん}はかかりません。|Không tính thêm phí.
+挟む|はさむ|v|HIỆP|kẹp, chen vào giữa|to hold between, to insert|本{ほん}にしおりを【挟{はさ}む】。|Kẹp thẻ đánh dấu vào sách.|ドアに指{ゆび}を【挟{はさ}んだ】。|Tôi bị kẹt ngón tay vào cửa.
+転々|てんてん|adv|CHUYỂN CHUYỂN|(chuyển) hết nơi này đến nơi khác|moving from place to place|彼{かれ}は仕事{しごと}を【転々{てんてん}】と変{か}えた。|Anh ta đổi hết việc này sang việc khác.|ボールが【転々{てんてん}】と転{ころ}がった。|Quả bóng lăn lông lốc.
+くるむ|くるむ|v||bọc, quấn lại|to wrap up|赤{あか}ん坊{ぼう}を毛布{もうふ}で【くるむ】。|Quấn em bé trong chăn.|割{わ}れ物{もの}を新聞紙{しんぶんし}で【くるんだ】。|Tôi bọc đồ dễ vỡ bằng giấy báo.
+区分|くぶん|n|KHU PHÂN|sự phân chia, phân loại|division, classification|土地{とち}を用途{ようと}で【区分{くぶん}】する。|Phân chia đất theo mục đích sử dụng.|年齢{ねんれい}の【区分{くぶん}】ごとに料金{りょうきん}が違{ちが}う。|Mức phí khác nhau theo từng nhóm tuổi.
+感ずる|かんずる|v|CẢM|cảm thấy|to feel|春{はる}の訪{おとず}れを【感{かん}じる】。|Cảm nhận mùa xuân đang đến.|彼{かれ}は責任{せきにん}を強{つよ}く【感{かん}じて】いる。|Anh ấy cảm thấy trách nhiệm nặng nề.
+心得る|こころえる|v|TÂM ĐẮC|hiểu rõ, nắm được (phép tắc)|to know, to understand|彼女{かのじょ}は接客{せっきゃく}の基本{きほん}を【心得{こころえ}ている】。|Cô ấy nắm vững những điều cơ bản khi tiếp khách.|その点{てん}はよく【心得{こころえ}て】おります。|Điểm đó tôi hiểu rất rõ.
+泊める|とめる|v|BẠC|cho ngủ trọ lại|to give lodging to|友達{ともだち}を家{いえ}に【泊{と}める】。|Cho bạn ngủ lại nhà.|一晩{ひとばん}【泊{と}めて】もらえませんか。|Cho tôi ngủ nhờ một đêm được không?
+バケツ|バケツ|n||cái xô|bucket|【バケツ】に水{みず}を汲{く}む。|Múc nước vào xô.|雨漏{あまも}りの下{した}に【バケツ】を置{お}いた。|Tôi đặt xô dưới chỗ dột.
+冷ます|さます|v|LÃNH|để nguội, làm nguội|to cool|熱{あつ}いお茶{ちゃ}を少{すこ}し【冷{さ}ます】。|Để trà nóng nguội bớt.|興奮{こうふん}を【冷{さ}ます】時間{じかん}が必要{ひつよう}だ。|Cần thời gian để hạ nhiệt cơn kích động.
+日の入り|ひのいり|n|NHẬT NHẬP|lúc mặt trời lặn|sunset|冬{ふゆ}は【日{ひ}の入{い}り】が早{はや}い。|Mùa đông mặt trời lặn sớm.|海{うみ}で【日{ひ}の入{い}り】を眺{なが}めた。|Tôi ngắm hoàng hôn ở biển.
+工員|こういん|n|CÔNG VIÊN|công nhân nhà máy|factory worker|父{ちち}は自動車{じどうしゃ}工場{こうじょう}の【工員{こういん}】だった。|Bố tôi từng là công nhân nhà máy ô tô.|【工員{こういん}】を十人{じゅうにん}募集{ぼしゅう}している。|Đang tuyển mười công nhân.
+直前|ちょくぜん|n|TRỰC TIỀN|ngay trước (lúc, chỗ)|just before|出発{しゅっぱつ}【直前{ちょくぜん}】に忘{わす}れ物{もの}に気{き}づいた。|Ngay trước khi đi tôi phát hiện quên đồ.|試験{しけん}の【直前{ちょくぜん}】は緊張{きんちょう}する。|Sát giờ thi thì căng thẳng.
+おどかす|おどかす|v||dọa, hù dọa|to threaten, to startle|急{きゅう}に大声{おおごえ}を出{だ}して【おどかさ】ないで。|Đừng đột ngột hét lên dọa tôi.|兄{あに}は弟{おとうと}を【おどかした】。|Anh trai dọa em.
+以降|いこう|n|DĨ GIÁNG|từ ... trở đi|on and after|三時{さんじ}【以降{いこう}】は空{あ}いています。|Từ ba giờ trở đi tôi rảnh.|来月{らいげつ}【以降{いこう}】、料金{りょうきん}が変{か}わります。|Từ tháng sau giá sẽ thay đổi.
+巻く|まく|v|QUYỂN|cuộn, quấn|to wind, to roll|首{くび}にマフラーを【巻{ま}く】。|Quàng khăn quanh cổ.|傷{きず}に包帯{ほうたい}を【巻{ま}いた】。|Tôi quấn băng vào vết thương.
+行列|ぎょうれつ|n|HÀNH LIỆT|hàng người, đoàn người; ma trận|line, queue, procession|人気{にんき}の店{みせ}の前{まえ}に【行列{ぎょうれつ}】ができた。|Trước quán đông khách đã thành hàng dài.|祭{まつ}りの【行列{ぎょうれつ}】が通{とお}る。|Đoàn rước lễ hội đi qua.
+睨む|にらむ|v|NGHỄ|trừng mắt nhìn|to glare at|彼{かれ}は私{わたし}を怖{こわ}い顔{かお}で【睨{にら}んだ】。|Anh ta trừng mắt nhìn tôi vẻ dữ tợn.|猫{ねこ}が鳥{とり}をじっと【睨{にら}んでいる】。|Con mèo nhìn chằm chằm con chim.
+スカーフ|スカーフ|n||khăn quàng mỏng|scarf|首{くび}に絹{きぬ}の【スカーフ】を巻{ま}く。|Quàng khăn lụa quanh cổ.|彼女{かのじょ}は花柄{はながら}の【スカーフ】をしている。|Cô ấy quàng khăn hoa.
+くっつく|くっつく|v||dính vào, bám sát|to stick to|靴{くつ}の底{そこ}にガムが【くっついた】。|Kẹo cao su dính vào đế giày.|子供{こども}は母親{ははおや}に【くっついて】離{はな}れない。|Đứa trẻ bám mẹ không rời.
+毎度|まいど|adv|MỖI ĐỘ|mỗi lần; luôn luôn|each time|【毎度{まいど}】ご利用{りよう}ありがとうございます。|Cảm ơn quý khách đã luôn sử dụng dịch vụ.|彼{かれ}の遅刻{ちこく}は【毎度{まいど}】のことだ。|Anh ta đi muộn là chuyện thường.
+敬う|うやまう|v|KÍNH|kính trọng|to respect, to revere|お年寄{としよ}りを【敬{うやま}う】。|Kính trọng người già.|人々{ひとびと}は自然{しぜん}を【敬{うやま}って】暮{く}らしてきた。|Con người đã sống với lòng tôn kính thiên nhiên.
+判子|はんこ|n|PHÁN TỬ|con dấu cá nhân|personal seal|書類{しょるい}に【判子{はんこ}】を押{お}す。|Đóng dấu vào giấy tờ.|【判子{はんこ}】を持{も}ってくるのを忘{わす}れた。|Tôi quên mang con dấu.
+レインコート|レインコート|n||áo mưa|raincoat|雨{あめ}なので【レインコート】を着{き}た。|Trời mưa nên tôi mặc áo mưa.|自転車{じてんしゃ}用{よう}の【レインコート】を買{か}った。|Tôi mua áo mưa đi xe đạp.
+咥える|くわえる|v|ĐIỆT|ngậm, cắp ở miệng|to hold in one's mouth|犬{いぬ}が骨{ほね}を【咥{くわ}えて】走{はし}る。|Con chó ngậm xương chạy.|パンを【咥{くわ}えた】まま家{いえ}を出{で}た。|Tôi ra khỏi nhà, miệng vẫn ngậm miếng bánh.
+さきおととい|さきおととい|n||ba hôm trước, hôm kìa|three days ago|【さきおととい】、彼{かれ}に会{あ}った。|Ba hôm trước tôi gặp anh ấy.|荷物{にもつ}は【さきおととい】届{とど}いた。|Bưu kiện đến từ hôm kìa.
+童話|どうわ|n|ĐỒNG THOẠI|truyện thiếu nhi, truyện cổ tích|children's story, fairy tale|寝{ね}る前{まえ}に子供{こども}に【童話{どうわ}】を読{よ}む。|Đọc truyện thiếu nhi cho con trước khi ngủ.|彼女{かのじょ}は【童話{どうわ}】作家{さっか}になりたい。|Cô ấy muốn thành nhà văn viết truyện thiếu nhi.
+吊す|つるす|v|ĐIẾU|treo lên|to hang|軒下{のきした}に風鈴{ふうりん}を【吊{つる}す】。|Treo chuông gió dưới mái hiên.|洗{あら}った服{ふく}をハンガーに【吊{つる}した】。|Tôi treo quần áo đã giặt lên móc.
+つまずく|つまずく|v||vấp (chân); vấp váp|to trip, to stumble|石{いし}に【つまずいて】転{ころ}んだ。|Tôi vấp hòn đá rồi ngã.|多{おお}くの学生{がくせい}がこの単元{たんげん}で【つまずく】。|Nhiều học sinh vấp ở bài này.
+女房|にょうぼう|n|NỮ PHÒNG|vợ (cách nói về vợ mình)|wife|【女房{にょうぼう}】は料理{りょうり}が得意{とくい}だ。|Bà xã tôi nấu ăn giỏi.|彼{かれ}は【女房{にょうぼう}】に頭{あたま}が上{あ}がらない。|Anh ta nể vợ một phép.
+承る|うけたまわる|v|THỪA|nghe, tiếp nhận (khiêm nhường)|to hear, to receive (humble)|ご注文{ちゅうもん}を【承{うけたまわ}ります】。|Chúng tôi xin nhận đơn của quý khách.|お話{はなし}は部長{ぶちょう}から【承{うけたまわ}って】おります。|Tôi đã được nghe trưởng phòng nói lại.
+高級|こうきゅう|adj-na|CAO CẤP|cao cấp, hạng sang|high-class|駅前{えきまえ}に【高級{こうきゅう}】な料理店{りょうりてん}ができた。|Trước ga mới mở nhà hàng sang trọng.|この生地{きじ}は【高級{こうきゅう}】な絹{きぬ}だ。|Vải này là lụa cao cấp.
+応接|おうせつ|n|ỨNG TIẾP|sự tiếp khách|reception of visitors|お客様{きゃくさま}を【応接{おうせつ}】室{しつ}にご案内{あんない}した。|Tôi đưa khách vào phòng tiếp khách.|朝{あさ}から来客{らいきゃく}の【応接{おうせつ}】に追{お}われた。|Từ sáng tôi bận rộn tiếp khách.
+前後|ぜんご|n|TIỀN HẬU|trước sau; khoảng chừng|front and back, around|道{みち}を渡{わた}る時{とき}は【前後{ぜんご}】に注意{ちゅうい}する。|Khi qua đường hãy chú ý trước sau.|会費{かいひ}は三千円{さんぜんえん}【前後{ぜんご}】だ。|Hội phí khoảng ba nghìn yên.
+ばね|ばね|n||lò xo; sức bật|spring|このペンは中{なか}の【ばね】が壊{こわ}れた。|Lò xo bên trong cây bút bị hỏng.|失敗{しっぱい}を【ばね】にして成長{せいちょう}する。|Lấy thất bại làm đòn bẩy để trưởng thành.
+傾く|かたむく|v|KHUYNH|nghiêng; suy sụp; ngả theo|to lean, to incline|地震{じしん}で柱{はしら}が【傾{かたむ}いた】。|Động đất làm cột bị nghiêng.|日{ひ}が西{にし}に【傾{かたむ}く】。|Mặt trời ngả về tây.
+未満|みまん|n|VỊ MÃN|dưới, chưa đủ|less than, under|十八歳{じゅうはっさい}【未満{みまん}】は入場{にゅうじょう}できない。|Dưới mười tám tuổi không được vào.|千円{せんえん}【未満{みまん}】の端数{はすう}は切{き}り捨{す}てる。|Phần lẻ dưới một nghìn yên được bỏ đi.
+マフラー|マフラー|n||khăn quàng cổ; ống giảm thanh|muffler, scarf|寒{さむ}いので【マフラー】を巻{ま}いた。|Trời lạnh nên tôi quàng khăn.|手編{てあ}みの【マフラー】を贈{おく}った。|Tôi tặng chiếc khăn tự đan.
+締め切る|しめきる|v|ĐẾ THIẾT|đóng kín; hết hạn nhận|to close up, to stop accepting|申{もう}し込{こ}みは今日{きょう}で【締{し}め切{き}る】。|Hôm nay hết hạn nhận đăng ký.|窓{まど}を【締{し}め切{き}った】部屋{へや}は蒸{む}し暑{あつ}い。|Phòng đóng kín cửa sổ rất oi.
+恋しい|こいしい|adj-i|LUYẾN|nhớ nhung|longed for, missed|ふるさとが【恋{こい}しい】。|Tôi nhớ quê.|寒{さむ}い夜{よる}は温{あたた}かいスープが【恋{こい}しく】なる。|Đêm lạnh lại thèm bát súp nóng.
+光線|こうせん|n|QUANG TUYẾN|tia sáng|ray, beam|強{つよ}い太陽{たいよう}【光線{こうせん}】は目{め}に悪{わる}い。|Tia nắng gắt có hại cho mắt.|レーザー【光線{こうせん}】で切断{せつだん}する。|Cắt bằng tia la-de.
+至急|しきゅう|n|CHÍ CẤP|khẩn cấp, ngay lập tức|urgently|【至急{しきゅう}】ご連絡{れんらく}ください。|Xin liên lạc gấp.|【至急{しきゅう}】の用件{ようけん}で来{き}ました。|Tôi đến vì việc khẩn.
+ゴム|ゴム|n||cao su; dây chun|rubber|この手袋{てぶくろ}は【ゴム】でできている。|Đôi găng này làm bằng cao su.|髪{かみ}を【ゴム】で結{むす}ぶ。|Buộc tóc bằng dây chun.
+中途|ちゅうと|n|TRUNG ĐỒ|giữa chừng|halfway, midway|勉強{べんきょう}を【中途{ちゅうと}】でやめてはいけない。|Không nên bỏ dở việc học.|会社{かいしゃ}は【中途{ちゅうと}】採用{さいよう}を行{おこな}っている。|Công ty có tuyển người đã đi làm vào giữa chừng.
+はめる|はめる|v||lắp vào, đeo vào; gài bẫy|to fit in, to put on|指輪{ゆびわ}を【はめる】。|Đeo nhẫn.|窓{まど}にガラスを【はめた】。|Đã lắp kính vào cửa sổ.

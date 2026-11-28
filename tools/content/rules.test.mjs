@@ -2,7 +2,8 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import {
-  checkEnWord, checkJaWord, furiganaErrors, parseEnLine, parseJaLine, plain, reading, validId,
+  checkEnWord, checkJaWord, checkToeicQuestion, furiganaErrors, parseEnLine, parseJaLine, parseToeicText, plain,
+  reading, validId,
 } from './rules.mjs';
 
 const ja = '積む|つむ|v|TÍCH|chất|to pile|荷物{にもつ}を【積{つ}んだ】。|a|経験{けいけん}を【積{つ}む】。|b';
@@ -47,6 +48,19 @@ test('ID không được dính furigana', () => {
     assert.equal(validId(id), true, id);
   }
   assert.equal(validId('n:に際{さい}して'), false);
+});
+
+test('định dạng gọn của câu TOEIC', () => {
+  const [topic] = parseToeicText([
+    '@topic|t|Tên|S + V',
+    '1|He ___ here.|works;work;working;to work|giải thích|l|s',
+    '2|P6:Dear all,\\nPlease ___ now.|come;came;comes;coming|giải thích|l|s',
+  ].join('\n').replaceAll('___', '_____'));
+  assert.deepEqual(topic.questions.map((q) => q.key), ['t-01', 't-02']);
+  assert.equal(topic.questions[1].context, 'Dear all,\nPlease _____ now.');
+  for (const q of topic.questions) assert.deepEqual(checkToeicQuestion({ ...q, id: q.key }), []);
+  assert.throws(() => parseToeicText('1|thiếu chủ điểm|a;b;c;d|g|l|s'));
+  has(checkToeicQuestion({ ...topic.questions[0], id: 'x', explanation: 'work + s.' }), 'tiếng Việt');
 });
 
 test('bỏ furigana và lấy cách đọc', () => {

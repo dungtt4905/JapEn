@@ -162,9 +162,46 @@ export function checkPattern(p) {
   return errors;
 }
 
+const VIETNAMESE = /[àáảãạăằắẳẵặâầấẩẫậèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵđ]/i;
+
 export function checkToeicQuestion(q) {
   const errors = [];
   checkOptions(q, errors, q.id);
+  if (!VIETNAMESE.test((q.explanation ?? '').normalize('NFC'))) errors.push(`${q.id}: giải thích phải bằng tiếng Việt`);
   for (const key of ['prompt', 'note', 'structure']) if (!q[key]?.trim()) errors.push(`${q.id}: thiếu ${key}`);
   return errors;
+}
+
+const PART6_PROMPT = 'Chọn đáp án điền vào chỗ trống trong đoạn văn.';
+
+/**
+ * Định dạng gọn cho câu TOEIC, trả về cùng cấu trúc với file JSON.
+ *   @topic|key|tên|cấu trúc          (chủ điểm đã khai báo ở file trước chỉ cần @topic|key)
+ *   số|câu hỏi|đúng;sai;sai;sai|giải thích|lưu ý|cấu trúc
+ * Câu hỏi bắt đầu bằng "P6:" là đoạn văn Part 6; \n trong đoạn là xuống dòng.
+ */
+export function parseToeicText(text) {
+  const topics = [];
+  for (const [i, line] of text.split(/\r?\n/).entries()) {
+    if (!line.trim() || line.startsWith('#')) continue;
+    const f = line.split('|').map((s) => s.trim());
+    if (f[0] === '@topic') {
+      topics.push({ key: f[1], name: f[2], structure: f[3], questions: [] });
+      continue;
+    }
+    if (f.length !== 6 || !/^\d+$/.test(f[0]) || !topics.length) throw new Error(`dòng ${i + 1} sai định dạng`);
+    const [number, prompt, options, explanation, note, structure] = f;
+    const topic = topics[topics.length - 1];
+    const part6 = prompt.startsWith('P6:');
+    topic.questions.push({
+      key: `${topic.key}-${number.padStart(2, '0')}`,
+      ...(part6 ? { context: prompt.slice(3).trim().replaceAll('\\n', '\n') } : {}),
+      prompt: part6 ? PART6_PROMPT : prompt,
+      options: options.split(';').map((s) => s.trim()),
+      explanation,
+      note,
+      structure,
+    });
+  }
+  return topics;
 }

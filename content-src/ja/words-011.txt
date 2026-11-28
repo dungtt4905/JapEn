@@ -1,0 +1,50 @@
+芸能|げいのう|n|NGHỆ NĂNG|nghệ thuật biểu diễn, giải trí|public entertainment|彼{かれ}は【芸能{げいのう}】界{かい}で活躍{かつやく}している。|Anh ấy đang hoạt động trong giới giải trí.|地域{ちいき}の伝統{でんとう}【芸能{げいのう}】を守{まも}る。|Gìn giữ nghệ thuật biểu diễn truyền thống của vùng.
+動作|どうさ|n|ĐỘNG TÁC|động tác, cử chỉ|movement, action|彼{かれ}は【動作{どうさ}】がゆっくりだ。|Anh ấy cử động chậm rãi.|機械{きかい}の【動作{どうさ}】を確認{かくにん}する。|Kiểm tra hoạt động của máy.
+矛盾|むじゅん|n|MÂU THUẪN|mâu thuẫn|contradiction|彼{かれ}の話{はなし}には【矛盾{むじゅん}】がある。|Lời anh ta có chỗ mâu thuẫn.|言{い}うこととすることが【矛盾{むじゅん}】している。|Nói một đằng làm một nẻo.
+超過|ちょうか|n|SIÊU QUÁ|sự vượt quá|excess|荷物{にもつ}が重量{じゅうりょう}を【超過{ちょうか}】した。|Hành lý vượt quá cân nặng cho phép.|【超過{ちょうか}】勤務{きんむ}の手当{てあて}が出{で}る。|Có phụ cấp làm ngoài giờ.
+本来|ほんらい|adv|BẢN LAI|vốn dĩ, đúng ra|originally, essentially|【本来{ほんらい}】なら、もう着{つ}いている時間{じかん}だ。|Đúng ra giờ này phải đến rồi.|これが祭{まつ}りの【本来{ほんらい}】の姿{すがた}だ。|Đây mới là hình thức vốn có của lễ hội.
+逆さ|さかさ|adj-na|NGHỊCH|ngược, lộn ngược|inverted, upside down|本{ほん}が【逆{さか}さ】になっている。|Cuốn sách bị để ngược.|瓶{びん}を【逆{さか}さ】にして乾{かわ}かす。|Úp ngược chai cho khô.
+御覧|ごらん|n|NGỰ LÃM|(kính ngữ) việc xem, nhìn|looking (honorific)|こちらを【御覧{ごらん}】ください。|Xin mời xem bên này.|番組{ばんぐみ}を【御覧{ごらん}】の皆様{みなさま}、こんばんは。|Xin chào quý vị đang theo dõi chương trình.
+卸す|おろす|v|TÁ|bán sỉ, bán buôn|to sell wholesale|この会社{かいしゃ}は野菜{やさい}をスーパーに【卸{おろ}して】いる。|Công ty này bán buôn rau cho siêu thị.|問屋{とんや}が小売店{こうりてん}に商品{しょうひん}を【卸{おろ}す】。|Nhà buôn sỉ giao hàng cho cửa hàng bán lẻ.
+副詞|ふくし|n|PHÓ TỪ|trạng từ, phó từ|adverb|【副詞{ふくし}】は動詞{どうし}を修飾{しゅうしょく}する。|Phó từ bổ nghĩa cho động từ.|この文{ぶん}の【副詞{ふくし}】を見{み}つけなさい。|Hãy tìm phó từ trong câu này.
+仮定|かてい|n|GIẢ ĐỊNH|giả định|assumption, supposition|雨{あめ}が降{ふ}ると【仮定{かてい}】して計画{けいかく}を立{た}てる。|Lập kế hoạch với giả định trời mưa.|その【仮定{かてい}】は正{ただ}しくない。|Giả định đó không đúng.
+項目|こうもく|n|HẠNG MỤC|hạng mục, đề mục|item, heading|調査{ちょうさ}の【項目{こうもく}】は十{じゅう}ある。|Cuộc khảo sát có mười hạng mục.|該当{がいとう}する【項目{こうもく}】に印{しるし}を付{つ}けてください。|Hãy đánh dấu vào mục tương ứng.
+取り入れる|とりいれる|v|THỦ NHẬP|đưa vào, tiếp thu; thu vào|to take in, to adopt|客{きゃく}の意見{いけん}を【取{と}り入{い}れる】。|Tiếp thu ý kiến khách hàng.|雨{あめ}の前{まえ}に洗濯物{せんたくもの}を【取{と}り入{い}れた】。|Tôi thu quần áo vào trước khi mưa.
+見慣れる|みなれる|v|KIẾN QUÁN|quen mắt|to get used to seeing|【見慣{みな}れた】景色{けしき}が懐{なつ}かしい。|Cảnh quen thuộc khiến lòng bồi hồi.|【見慣{みな}れない】人{ひと}が立{た}っている。|Có người lạ mặt đang đứng.
+ラッシュアワー|ラッシュアワー|n||giờ cao điểm|rush hour|【ラッシュアワー】の電車{でんしゃ}は混{こ}む。|Tàu giờ cao điểm đông nghẹt.|【ラッシュアワー】を避{さ}けて出勤{しゅっきん}する。|Đi làm tránh giờ cao điểm.
+湿る|しめる|v|THẤP|bị ẩm|to become damp|雨{あめ}で洗濯物{せんたくもの}が【湿{しめ}った】。|Mưa làm quần áo phơi bị ẩm.|【湿{しめ}った】布{ぬの}で机{つくえ}を拭{ふ}く。|Lau bàn bằng khăn ẩm.
+払い込む|はらいこむ|v|PHẤT NHẬP|nộp tiền vào (tài khoản)|to pay in, to deposit|授業料{じゅぎょうりょう}を銀行{ぎんこう}に【払{はら}い込{こ}む】。|Nộp học phí qua ngân hàng.|期限{きげん}までに料金{りょうきん}を【払{はら}い込{こ}んだ】。|Tôi đã nộp phí đúng hạn.
+傑作|けっさく|n|KIỆT TÁC|kiệt tác|masterpiece|これは彼{かれ}の最高{さいこう}の【傑作{けっさく}】だ。|Đây là kiệt tác đỉnh nhất của ông ấy.|この映画{えいが}は【傑作{けっさく}】と言{い}われている。|Bộ phim này được coi là kiệt tác.
+並行|へいこう|n|TỊNH HÀNH|sự song song, tiến hành đồng thời|running in parallel|線路{せんろ}と道路{どうろ}が【並行{へいこう}】している。|Đường sắt chạy song song với đường bộ.|仕事{しごと}と【並行{へいこう}】して勉強{べんきょう}を続{つづ}ける。|Vừa làm vừa tiếp tục học.
+回り道|まわりみち|n|HỒI ĐẠO|đường vòng|detour|工事中{こうじちゅう}なので【回{まわ}り道{みち}】をした。|Đang thi công nên tôi đi đường vòng.|その失敗{しっぱい}は無駄{むだ}な【回{まわ}り道{みち}】ではなかった。|Thất bại đó không phải là đường vòng vô ích.
+道順|みちじゅん|n|ĐẠO THUẬN|lộ trình, đường đi|route|駅{えき}までの【道順{みちじゅん}】を教{おし}えてください。|Xin chỉ đường đến ga.|地図{ちず}で【道順{みちじゅん}】を確認{かくにん}した。|Tôi xem lộ trình trên bản đồ.
+全集|ぜんしゅう|n|TOÀN TẬP|toàn tập|complete works|図書館{としょかん}で夏目漱石{なつめそうせき}の【全集{ぜんしゅう}】を借{か}りた。|Tôi mượn toàn tập Natsume Soseki ở thư viện.|文学{ぶんがく}【全集{ぜんしゅう}】が本棚{ほんだな}に並{なら}ぶ。|Bộ toàn tập văn học xếp trên giá.
+附属|ふぞく|n|PHỤ THUỘC|trực thuộc, đi kèm|attached, affiliated|彼女{かのじょ}は大学{だいがく}の【附属{ふぞく}】高校{こうこう}に通{かよ}う。|Cô ấy học trường cấp ba trực thuộc đại học.|この病院{びょういん}は医学部{いがくぶ}に【附属{ふぞく}】している。|Bệnh viện này trực thuộc khoa y.
+一段|いちだん|adv|NHẤT ĐOẠN|hơn hẳn, thêm một bậc|even more|春{はる}らしさが【一段{いちだん}】と増{ま}した。|Không khí mùa xuân đậm thêm hẳn.|彼{かれ}の演技{えんぎ}は【一段{いちだん}】と上達{じょうたつ}した。|Diễn xuất của anh ấy tiến bộ hơn hẳn.
+掘る|ほる|v|QUẬT|đào|to dig|庭{にわ}に穴{あな}を【掘{ほ}る】。|Đào hố trong vườn.|畑{はたけ}でいもを【掘{ほ}った】。|Chúng tôi đào khoai ngoài ruộng.
+捩る|ねじる|v|LIỆT|vặn, xoắn|to twist|蛇口{じゃぐち}を【捩{ねじ}る】と水{みず}が出{で}る。|Vặn vòi thì nước chảy.|体{からだ}を【捩{ねじ}って】後{うし}ろを見{み}た。|Tôi vặn người nhìn ra sau.
+広める|ひろめる|v|QUẢNG|truyền bá, phổ biến rộng|to spread|新{あたら}しい考{かんが}えを世{よ}に【広{ひろ}める】。|Truyền bá tư tưởng mới ra xã hội.|うわさを【広{ひろ}めない】でください。|Xin đừng lan truyền tin đồn.
+襖|ふすま|n|ÁO|cửa kéo bằng giấy dày|sliding screen door|【襖{ふすま}】を開{あ}けると和室{わしつ}がある。|Mở cửa kéo ra là phòng kiểu Nhật.|古{ふる}くなった【襖{ふすま}】を張{は}り替{か}える。|Bồi lại giấy cho cánh cửa kéo cũ.
+待合室|まちあいしつ|n|ĐÃI HỢP THẤT|phòng chờ|waiting room|病院{びょういん}の【待合室{まちあいしつ}】は混{こ}んでいた。|Phòng chờ bệnh viện đông người.|駅{えき}の【待合室{まちあいしつ}】で電車{でんしゃ}を待{ま}つ。|Chờ tàu trong phòng chờ ở ga.
+寮|りょう|n|LIÊU|ký túc xá|dormitory|大学{だいがく}の【寮{りょう}】に住{す}んでいる。|Tôi ở ký túc xá đại học.|会社{かいしゃ}の【寮{りょう}】は家賃{やちん}が安{やす}い。|Ký túc xá công ty tiền thuê rẻ.
+図形|ずけい|n|ĐỒ HÌNH|hình (hình học)|figure, shape|【図形{ずけい}】の面積{めんせき}を求{もと}める。|Tính diện tích hình.|子供{こども}は紙{かみ}に【図形{ずけい}】を描{か}いた。|Đứa trẻ vẽ các hình lên giấy.
+悠々|ゆうゆう|adv|DU DU|ung dung, thong thả; dư dả|leisurely, easily|鳥{とり}が空{そら}を【悠々{ゆうゆう}】と飛{と}んでいる。|Chim bay thong dong trên trời.|走{はし}らなくても【悠々{ゆうゆう}】間{ま}に合{あ}う。|Không cần chạy vẫn thừa sức kịp.
+琴|こと|n|CẦM|đàn koto|koto|祖母{そぼ}は【琴{こと}】を弾{ひ}くことができる。|Bà tôi biết chơi đàn koto.|正月{しょうがつ}には【琴{こと}】の音{おと}が流{なが}れる。|Ngày Tết vang tiếng đàn koto.
+近寄る|ちかよる|v|CẬN KÝ|lại gần|to approach|危{あぶ}ないから【近寄{ちかよ}らない】でください。|Nguy hiểm, xin đừng lại gần.|犬{いぬ}がそっと【近寄{ちかよ}って】きた。|Con chó rón rén tiến lại.
+名字|みょうじ|n|DANH TỰ|họ (tên họ)|surname|日本{にほん}には【名字{みょうじ}】がたくさんある。|Nhật Bản có rất nhiều họ.|結婚{けっこん}して【名字{みょうじ}】が変{か}わった。|Kết hôn xong họ của tôi thay đổi.
+弱点|じゃくてん|n|NHƯỢC ĐIỂM|điểm yếu|weak point|自分{じぶん}の【弱点{じゃくてん}】を知{し}ることは大切{たいせつ}だ。|Biết điểm yếu của mình là quan trọng.|相手{あいて}チームの【弱点{じゃくてん}】をつく。|Đánh vào điểm yếu của đội bạn.
+真似る|まねる|v|CHÂN TỰ|bắt chước|to mimic, to imitate|子供{こども}は親{おや}の話{はな}し方{かた}を【真似{まね}る】。|Trẻ con bắt chước cách nói của cha mẹ.|先生{せんせい}の発音{はつおん}を【真似{まね}て】練習{れんしゅう}した。|Tôi nhại phát âm của thầy để luyện.
+ぴたり|ぴたり|adv||khít, đúng phóc; dừng hẳn|exactly, tightly|予想{よそう}が【ぴたり】と当{あ}たった。|Dự đoán trúng phóc.|話{はな}し声{ごえ}が【ぴたり】とやんだ。|Tiếng nói chuyện im bặt.
+オルガン|オルガン|n||đàn organ|organ|教会{きょうかい}で【オルガン】の音{おと}を聞{き}いた。|Tôi nghe tiếng đàn organ ở nhà thờ.|小学校{しょうがっこう}で【オルガン】を弾{ひ}いた。|Ở tiểu học tôi từng chơi organ.
+氏名|しめい|n|THỊ DANH|họ tên|full name|ここに【氏名{しめい}】と住所{じゅうしょ}を書{か}いてください。|Hãy ghi họ tên và địa chỉ vào đây.|合格者{ごうかくしゃ}の【氏名{しめい}】が発表{はっぴょう}された。|Họ tên người trúng tuyển đã được công bố.
+炊事|すいじ|n|XUY SỰ|việc bếp núc|cooking, kitchen work|【炊事{すいじ}】は交代{こうたい}でしている。|Chúng tôi thay phiên nhau nấu nướng.|キャンプ場{じょう}に【炊事{すいじ}】場{ば}がある。|Khu cắm trại có chỗ nấu ăn.
+茶碗|ちゃわん|n|TRÀ OẢN|bát ăn cơm, chén trà|rice bowl, teacup|【茶碗{ちゃわん}】にご飯{はん}をよそう。|Xới cơm vào bát.|大事{だいじ}な【茶碗{ちゃわん}】を割{わ}ってしまった。|Tôi lỡ làm vỡ cái bát quý.
+そのころ|そのころ|adv||hồi đó, lúc ấy|at that time|【そのころ】私{わたし}はまだ学生{がくせい}だった。|Hồi đó tôi còn là sinh viên.|【そのころ】にはもう帰{かえ}っているだろう。|Đến lúc đó chắc đã về rồi.
+写る|うつる|v|TẢ|được chụp vào ảnh, in hình|to be photographed|この写真{しゃしん}には富士山{ふじさん}が【写{うつ}っている】。|Trong ảnh này có núi Phú Sĩ.|暗{くら}くて顔{かお}がよく【写{うつ}らない】。|Tối quá nên mặt không lên hình rõ.
+活字|かつじ|n|HOẠT TỰ|chữ in|printed type|最近{さいきん}の若者{わかもの}は【活字{かつじ}】を読{よ}まないと言{い}われる。|Người ta bảo giới trẻ dạo này ít đọc sách báo in.|自分{じぶん}の文章{ぶんしょう}が【活字{かつじ}】になった。|Bài viết của tôi đã được in.
+洒落|しゃれ|n|SÁI LẠC|lời chơi chữ, câu đùa dí dỏm|joke, pun|彼{かれ}は【洒落{しゃれ}】がうまい。|Anh ấy chơi chữ rất khéo.|それは【洒落{しゃれ}】にならない。|Chuyện đó không đùa được đâu.
+おやすみ|おやすみ|n||sự nghỉ; giấc ngủ (cách nói lịch sự)|rest, holiday, sleep|明日{あした}は【おやすみ】をいただきます。|Mai tôi xin phép nghỉ.|お客様{きゃくさま}はもう【おやすみ】です。|Khách đã đi nghỉ rồi.
+何々|なになに|n|HÀ HÀ|cái gì, cái nọ cái kia|what, so-and-so|持{も}ち物{もの}は【何々{なになに}】ですか。|Cần mang theo những gì?|「【何々{なになに}】のため」という言{い}い方{かた}は便利{べんり}だ。|Kiểu nói "vì cái này cái nọ" rất tiện.
+山林|さんりん|n|SƠN LÂM|rừng núi|mountain forest|この村{むら}は【山林{さんりん}】に囲{かこ}まれている。|Ngôi làng này được rừng núi bao quanh.|【山林{さんりん}】の火事{かじ}が広{ひろ}がった。|Cháy rừng lan rộng.
+内線|ないせん|n|NỘI TUYẾN|máy nội bộ|phone extension|【内線{ないせん}】の番号{ばんごう}を教{おし}えてください。|Cho tôi biết số máy nội bộ.|総務部{そうむぶ}は【内線{ないせん}】で呼{よ}び出{だ}せる。|Có thể gọi phòng tổng vụ qua máy nội bộ.
+受け持つ|うけもつ|v|THỤ TRÌ|phụ trách, đảm nhận|to take charge of|兄{あに}は一年生{いちねんせい}のクラスを【受{う}け持{も}っている】。|Anh tôi phụ trách lớp một.|私{わたし}はこの地区{ちく}の配達{はいたつ}を【受{う}け持{も}つ】。|Tôi đảm nhận giao hàng khu này.

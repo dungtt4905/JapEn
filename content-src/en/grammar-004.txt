@@ -1,0 +1,104 @@
+@topic|modal|Động từ khuyết thiếu|can / may / must / should / would + V nguyên mẫu; quá khứ suy đoán: must have / may have / should have + V3.
+1|All visitors _____ sign in at the front desk. It is a strict rule.|must;might;would;could have|Quy định bắt buộc dùng must.|must + V.|must + V
+2|You _____ not submit the form today; the deadline is next week.|need;must to;ought;should to|need not = không cần.|need not + V.|need not + V
+3|The package _____ have arrived by now; it was sent a week ago.|should;can to;must to;will to|Suy đoán hợp lý: lẽ ra đã đến.|should have + V3.|should have + V3
+4|_____ you please send me the latest price list?|Could;Must;Might not;Shall to|Yêu cầu lịch sự.|Could/Would you ...?|Could you + V
+5|Employees _____ use the parking lot free of charge.|may;may to;are may;maying|may + V nguyên mẫu: được phép.|Không dùng may to.|may + V
+6|The lights are off, so everyone _____ have gone home.|must;should to;can't to;would to|Suy đoán chắc chắn về quá khứ.|must have + V3.|must have + V3
+7|We _____ rather postpone the launch than release an unfinished product.|would;should;had;could to|"Thà làm A còn hơn B" là "would rather A than B".|had better khác would rather.|would rather V than V
+8|You had _____ back up your data before the update.|better;rather to;best to;well|had better + V = nên.|Không có \"to\".|had better + V
+9|The technician _____ be able to fix the server this afternoon.|will;can to;may to;is|Khả năng trong tương lai diễn đạt bằng "will be able to".|Không ghép can với be able.|will be able to
+10|Applicants _____ to provide two references.|are required;must;should;may|Có \"to\" phía sau nên cần \"are required\".|must không đi với to.|be required to + V
+11|If possible, we _____ like to meet on Thursday.|would;will;can;should to|would like to = muốn (lịch sự).|would like to V.|would like to
+12|Customers _____ not return items without a receipt.|may;may to;are;might to|may not = không được phép.|Văn bản quy định.|may not + V
+13|I _____ have called you earlier, but my phone was dead.|would;will;can;must to|Lẽ ra đã gọi (nhưng không thể).|would have V3, but ...|would have + V3
+14|The meeting room _____ be booked in advance.|has to;have to;must to;should to|Chủ ngữ số ít dùng has to.|has to be V3.|has to + V
+15|You _____ to review the contract before signing it.|ought;should;must;had better|Có \"to\" nên dùng ought.|ought to + V.|ought to + V
+16|_____ I take your coat?|May;Must to;Will to;Am|Đề nghị giúp lịch sự.|May/Shall I ...?|May I + V
+17|Our old system _____ process only 100 orders a day.|could;can to;may to;is able|Khả năng trong quá khứ.|could + V.|could + V
+18|The shipment may _____ delayed because of the storm.|be;been;being;to be|Sau động từ khuyết thiếu "may", dạng bị động là "be" cộng V3.|may be delayed.|may be + V3
+19|She cannot _____ attended the meeting; she was on vacation.|have;has;had;be|cannot have + V3: chắc chắn đã không.|Suy đoán phủ định.|cannot have + V3
+20|We used _____ send invoices by mail.|to;for;in;at|used to + V: trước đây thường.|be used to V-ing khác nghĩa.|used to + V
+21|Members _____ well to check the schedule before visiting.|would do;will make;can be;may have|would do well to V = nên làm thì hơn.|Lời khuyên trang trọng.|would do well to
+22|The manager insisted that he _____ not be disturbed.|should;will to;can to;must to|should + V trong mệnh đề that sau insist.|Có thể lược should.|insist that S should V
+23|There _____ be a mistake; the total does not match the receipt.|must;should to;has;ought|Suy đoán chắc chắn ở hiện tại.|must be.|There must be
+24|P6:To all staff: The elevator will be inspected tomorrow. Employees _____ use the stairs between 8 and 10 A.M.|should;should to;are;having|should + V: lời đề nghị.|Thông báo nội bộ.|should + V
+25|P6:Your order has been received. If any item is out of stock, we _____ notify you by e-mail.|will;would have;had;have been|Điều kiện loại 1: mệnh đề chính dùng will.|If + hiện tại, will V.|will + V
+@topic|transition|Trạng từ liên kết|however (tương phản), therefore (kết quả), moreover (bổ sung), otherwise (nếu không), meanwhile (trong lúc đó); đứng giữa hai câu.
+1|The flight was canceled; _____, we had to reschedule the meeting.|therefore;however;otherwise;for example|Kết quả của việc hủy chuyến.|; therefore, ...|; therefore,
+2|The product is popular. _____, it is expensive to produce.|However;Therefore;Similarly;For instance|Ý tương phản.|However + dấu phẩy.|However,
+3|Please return the form by Friday; _____, your registration will be canceled.|otherwise;moreover;meanwhile;likewise|\"nếu không\" thì bị hủy.|otherwise = if not.|; otherwise,
+4|The new office is larger. _____, it is closer to the station.|Moreover;However;Otherwise;Instead|Thêm một ưu điểm.|furthermore, in addition.|Moreover,
+5|The renovation will take two weeks. _____, staff will work from home.|Meanwhile;Nevertheless;For example;Otherwise|Trong thời gian đó.|in the meantime.|Meanwhile,
+6|Costs have risen sharply. _____, we must raise our prices.|Consequently;Nevertheless;Otherwise;Similarly|Hệ quả.|as a result.|Consequently,
+7|The weather was terrible. _____, the event drew a large crowd.|Nevertheless;Therefore;Furthermore;Accordingly|Dù vậy.|nonetheless.|Nevertheless,
+8|Several departments will move. _____, the legal team will relocate to the fifth floor.|For example;Instead;However;Otherwise|Nêu ví dụ.|for instance.|For example,
+9|We will not close the branch. _____, we will expand it.|Instead;Therefore;Likewise;Meanwhile|Thay vào đó.|instead of + N.|Instead,
+10|Our online sales doubled. _____, store sales declined.|In contrast;As a result;In addition;For this reason|Đối chiếu hai xu hướng.|by contrast.|In contrast,
+11|The hotel offers free breakfast. _____, guests may use the pool at no charge.|In addition;Otherwise;On the contrary;Instead|Bổ sung quyền lợi.|additionally.|In addition,
+12|The contract has expired. _____, the terms no longer apply.|As a result;Even so;For instance;Meanwhile|Kết quả.|thus, hence.|As a result,
+13|Sales were low in January. _____, they recovered strongly in March.|Subsequently;Therefore;Namely;Otherwise|Sau đó.|later, afterward.|Subsequently,
+14|The proposal is interesting; _____, it exceeds our budget.|unfortunately;consequently;moreover;thus|Tiếc là vượt ngân sách.|Trạng từ bình luận.|; unfortunately,
+15|Employees must complete the course. _____, they must pass a short test.|Furthermore;Nevertheless;Otherwise;On the other hand|Thêm một yêu cầu.|moreover.|Furthermore,
+16|The first design was rejected. The second, _____, was approved immediately.|however;therefore;so;because|however chen giữa câu chỉ tương phản.|S, however, V.|, however,
+17|_____ the delay, we were still able to meet the deadline.|Despite;Nevertheless;However;Although|Sau chỗ trống là danh từ nên cần giới từ.|Phân biệt trạng từ liên kết và giới từ.|Despite + N
+18|The museum is closed on Mondays. _____, plan your visit for another day.|Therefore;However;Otherwise;Nevertheless|Vì vậy.|so.|Therefore,
+19|Some customers prefer paper bills. _____, others want electronic ones.|On the other hand;As a result;For this reason;In fact not|Một mặt khác.|On the one hand ... on the other hand.|On the other hand,
+20|The training was not boring at all. _____, it was very engaging.|In fact;Otherwise;Therefore;Meanwhile|Thực ra (nhấn mạnh).|indeed.|In fact,
+21|All seats have been sold. _____, we have opened a waiting list.|Accordingly;Conversely;Nevertheless not;For example|Hành động tương ứng.|accordingly = theo đó.|Accordingly,
+22|The store will be renovated in May. _____ that time, it will remain open.|During;Meanwhile;While;However|\"trong thời gian đó\" cần giới từ trước \"that time\".|during + N.|During that time,
+23|The machine is old but reliable. _____, replacing it is not urgent.|Thus;Yet;Instead;On the contrary|Suy ra kết luận.|thus = do đó.|Thus,
+24|P6:Our office will be closed on Monday for a public holiday. _____, all deliveries scheduled for that day will arrive on Tuesday.|Therefore;However;For example;Otherwise|Nghỉ lễ nên giao hàng dời.|Quan hệ nguyên nhân - kết quả.|Therefore,
+25|P6:We have received your application. We receive many applications each week. _____, it may take up to a month to reply.|As a result;Nevertheless;Instead;Likewise|Nhiều hồ sơ nên phản hồi lâu.|Chọn từ theo quan hệ giữa hai câu.|As a result,
+@topic|adj-adv|Tính từ và trạng từ|Tính từ bổ nghĩa danh từ và đứng sau động từ nối; trạng từ bổ nghĩa động từ, tính từ, trạng từ, cả câu.
+1|The staff responded _____ to the customer's complaint.|promptly;prompt;promptness;prompted|Bổ nghĩa cho \"responded\" cần trạng từ.|V + Adv.|V + Adv
+2|The report was _____ detailed.|extremely;extreme;extremeness;extremity|Bổ nghĩa cho tính từ.|Adv + Adj.|be + Adv + Adj
+3|Our new manager is very _____.|approachable;approach;approachably;approaching to|Sau \"very\" và be cần tính từ.|-able là đuôi tính từ.|be very + Adj
+4|Please handle the equipment _____.|carefully;careful;care;caring of|Trạng từ chỉ cách thức.|handle with care cũng đúng.|V + O + Adv
+5|The company made a _____ profit last year.|substantial;substantially;substance;substantiate|Trước danh từ cần tính từ.|a + Adj + N.|a + Adj + N
+6|The new procedure is _____ simpler than the old one.|noticeably;noticeable;notice;noticing|Bổ nghĩa cho \"simpler\".|Adv + comparative.|Adv + Adj-er
+7|The soup smells _____.|delicious;deliciously;deliciousness;a delicious|smell là động từ nối.|look, feel, taste + Adj.|linking V + Adj
+8|Mr. Tanaka works very _____.|hard;hardly;hardness;harden|\"hard\" vừa là tính từ vừa là trạng từ.|hardly nghĩa là hầu như không.|work hard
+9|The train arrived _____, so we missed the connection.|late;lately;lateness;later than|late (trạng từ) = muộn.|lately = gần đây.|arrive late
+10|The two designs are _____ identical.|nearly;near;nearer of;nearness|nearly = gần như.|near = ở gần.|nearly + Adj
+11|We have received many orders _____.|lately;late;latest;later of|lately = gần đây, đi với hiện tại hoàn thành.|late = muộn.|have V3 + lately
+12|The instructions were _____ written.|clearly;clear;clarity;clearness|Bổ nghĩa cho phân từ \"written\".|be + Adv + V3.|be + Adv + V3
+13|Employees should remain _____ during the drill.|calm;calmly;calmness;calming down of|"remain" là động từ nối nên theo sau là tính từ.|stay, keep, remain + Adj.|remain + Adj
+14|The meeting was _____ short.|surprisingly;surprising;surprise;surprised|Trạng từ bổ nghĩa \"short\".|Adv + Adj.|Adv + Adj
+15|Demand for the product has risen _____.|dramatically;dramatic;drama;dramatize|Bổ nghĩa \"risen\".|rise sharply/steadily.|V + Adv
+16|This is a _____ opportunity for young designers.|wonderful;wonderfully;wonder;wondering|Trước danh từ cần tính từ.|a + Adj + N.|a + Adj + N
+17|The assistant was _____ helpful during the move.|particularly;particular;particularity;particulars|particularly = đặc biệt.|Adv + Adj.|Adv + Adj
+18|The device is _____ available in three colors.|currently;current;currency;currents|Trạng từ chỉ thời điểm.|currently available.|be + Adv + Adj
+19|We found the training very _____.|useful;usefully;use;usefulness|Cấu trúc "find + tân ngữ + tính từ": thấy điều gì thế nào.|find sth + Adj.|find O + Adj
+20|The manager spoke _____ about the team's efforts.|highly;high;height;heighten|speak highly of/about = khen ngợi.|high = ở độ cao.|speak highly
+21|Please make sure the door is _____ closed.|securely;secure;security;securing|Bổ nghĩa \"closed\".|securely fastened.|Adv + V3
+22|The final cost was _____ to our estimate.|close;closely;closeness;closure|close to = gần với.|closely = một cách chặt chẽ.|be close to
+23|_____, no one was injured in the accident.|Fortunately;Fortunate;Fortune;Fortuned|Trạng từ bổ nghĩa cả câu.|Adv, S + V.|Adv,
+24|P6:Dear Ms. Rossi, thank you for your feedback. We take every comment _____ and will review your suggestion this week.|seriously;serious;seriousness;more serious of|Cụm "take something seriously" (coi trọng) cần trạng từ.|Cụm cố định.|take sth seriously
+25|P6:The new cafeteria opens Monday. It offers a _____ selection of hot meals and salads.|wide;widely;width;widen|"Nhiều lựa chọn đa dạng" là "a wide selection of", cần tính từ trước danh từ.|Cụm cố định.|a wide selection of
+@topic|determiner|Mạo từ và từ hạn định|a/an + danh từ đếm được số ít; the + đối tượng xác định; this/that + số ít, these/those + số nhiều; no/any/some.
+1|She is _____ engineer at a software company.|an;a;the one of;some|\"engineer\" bắt đầu bằng nguyên âm.|a/an theo âm đầu.|an + N
+2|Please close _____ door behind you.|the;a lot;any of;an|Cánh cửa xác định.|the khi người nghe biết vật nào.|the + N
+3|_____ documents on the desk need your signature.|These;This;That;Each|\"documents\" số nhiều.|these/those + N(nhiều).|These + N(nhiều)
+4|We do not have _____ information about the delay.|any;some of;many;a|Câu phủ định dùng any.|any + không đếm được.|not ... any
+5|Would you like _____ coffee while you wait?|some;a few;many;an|Lời mời dùng some.|some + không đếm được.|some + N
+6|There is _____ reason to worry.|no;not;none;nothing|no + danh từ.|not cần \"a\" hoặc \"any\".|no + N
+7|He has worked here for _____ hour already.|an;a;the one;any|\"hour\" đọc bắt đầu bằng nguyên âm.|an honest, an hour.|an + N
+8|She holds _____ university degree in economics.|a;an;some of;these|\"university\" đọc bắt đầu bằng âm /j/.|a unique, a European.|a + N
+9|_____ chair in this room is broken; please take another one.|That;Those;These;All|\"chair\" số ít với \"is\".|that + N(ít).|That + N(ít)
+10|Our firm is one of _____ largest suppliers in the region.|the;a;an;some|So sánh nhất đi với the.|one of the + N(nhiều).|one of the + superlative
+11|_____ employees who arrive early may park near the entrance.|Those;That;This;Each|Those employees who = những nhân viên nào.|those who.|Those + N who
+12|We need _____ more volunteers for the event.|a few;a little;much;an|\"volunteers\" đếm được.|a few more + N(nhiều).|a few more
+13|Could you give me _____ more time?|a little;a few;many;several|\"time\" không đếm được.|a little more.|a little more
+14|_____ of the information in this report is outdated.|Some;Several;Many;A few|\"information\" không đếm được, động từ \"is\".|some of the + không đếm được.|Some of the + N
+15|The store is open seven days _____ week.|a;the one;some;any|\"a\" nghĩa là mỗi.|twice a day.|a + khoảng thời gian
+16|Please send the file to _____ other members of the team.|the;an;a;every|Các thành viên còn lại xác định.|the other + N(nhiều).|the other + N
+17|We have two printers. One is new, and _____ is old.|the other;another;others;each other|Cái còn lại trong hai cái.|another = một cái khác bất kỳ.|one ... the other
+18|Some staff prefer tea, while _____ prefer coffee.|others;another;the other one;other|others = những người khác.|other cần danh từ theo sau.|some ... others
+19|_____ one of the rooms has a projector.|Each;All;Most;Both|each one of + N(nhiều) + V số ít.|all đi với V số nhiều.|Each one of
+20|The company has _____ own training center.|its;it's;their of;it|Tính từ sở hữu của \"company\".|it's = it is.|its own + N
+21|We have received _____ of complaints this month.|a number;an amount;much;a great deal|\"complaints\" đếm được → a number of.|an amount of + không đếm được.|a number of
+22|A large _____ of money was invested in the project.|amount;number;many;several|\"money\" không đếm được.|a large amount of.|an amount of
+23|Employees may take _____ day off they wish, with approval.|whichever;however;whenever;wherever|whichever + danh từ = ngày nào tùy ý.|Từ hạn định.|whichever + N
+24|P6:Thank you for staying with us. We hope you enjoyed _____ visit and look forward to seeing you again.|your;you;yours;yourself|Trước danh từ dùng tính từ sở hữu.|your visit.|your + N
+25|P6:Our library has added new online services. _____ services are free to all cardholders.|These;This;That;Each|Chỉ các dịch vụ vừa nhắc, số nhiều.|Part 6: nối câu trước.|These + N(nhiều)

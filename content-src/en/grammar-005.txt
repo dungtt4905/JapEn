@@ -1,0 +1,104 @@
+@topic|verb-vocab|Chọn động từ theo nghĩa|Đọc tân ngữ và giới từ đi sau để chọn động từ kết hợp đúng.
+1|The board will _____ a meeting to discuss the merger.|hold;do;say;rise|hold a meeting = tổ chức họp.|hold a conference.|hold + a meeting
+2|Please _____ the attached invoice and pay by the 30th.|review;arrive;happen;consist|review = xem xét.|Các động từ còn lại không nhận tân ngữ này.|review + document
+3|The new law will _____ into effect on April 1.|come;make;take up;give|come into effect = có hiệu lực.|go into effect.|come into effect
+4|We need to _____ costs without reducing quality.|cut;fall;drop off of;decline to of|cut costs = cắt giảm chi phí.|fall là nội động từ.|cut costs
+5|The company will _____ an offer to the top candidate.|extend;expand;increase;enlarge|extend an offer = đưa ra lời mời.|expand = mở rộng quy mô.|extend an offer
+6|Ms. Park will _____ responsibility for the marketing budget.|assume;resume;consume;presume|assume responsibility = nhận trách nhiệm.|resume = tiếp tục lại.|assume responsibility
+7|Please _____ your seat belts during takeoff.|fasten;attach to;connect;join|"Thắt dây an toàn" là "fasten a seat belt".|Cụm cố định.|fasten + seat belt
+8|The factory can _____ up to 5,000 units a day.|produce;grow up;raise;arise|produce units = sản xuất.|raise = nâng, nuôi.|produce + units
+9|We would like to _____ our appreciation for your support.|express;explain to;speak;talk|express appreciation = bày tỏ cảm kích.|explain + to sb.|express appreciation
+10|The two firms agreed to _____ their resources.|combine;compete;comply;compare to|combine resources = gộp nguồn lực.|pool resources.|combine resources
+11|The airline will _____ passengers for the delay.|compensate;pay off;refund to;reward to|compensate sb for = bồi thường.|refund + tiền.|compensate sb for
+12|Please _____ that all fields are completed before submitting.|ensure;assure to;insure of;secure to|ensure that + mệnh đề.|assure + người.|ensure that
+13|The manager will _____ the team of the new deadline.|inform;announce;say;explain|"Thông báo cho ai về việc gì" là "inform + người + of"; "announce" và "explain" không đi thẳng với người.|announce sth to sb.|inform sb of
+14|Visitors must _____ permission before taking photographs.|obtain;remain;contain;sustain|obtain permission = xin được phép.|get permission.|obtain permission
+15|The warranty does not _____ damage caused by water.|cover;involve in;close;wrap up|cover damage = bảo hành hư hỏng.|Thuật ngữ bảo hiểm, bảo hành.|cover damage
+16|We plan to _____ a new branch in Busan next year.|open;start up at;begin to;raise|"Mở chi nhánh" là "open a branch".|launch a product.|open a branch
+17|The survey was designed to _____ customer opinions.|gather;grow;gain on;get up|gather opinions = thu thập ý kiến.|collect data.|gather information
+18|Management hopes to _____ an agreement by Friday.|reach;arrive;come;achieve to|"Đạt được thỏa thuận" là "reach an agreement"; "arrive" phải đi với "at".|arrive at an agreement cần \"at\".|reach an agreement
+19|The supplier could not _____ our delivery requirements.|meet;match up to of;face to;greet|meet requirements = đáp ứng yêu cầu.|meet a deadline.|meet requirements
+20|Employees may _____ vacation days until the end of March.|carry over;carry on to;bring up;take after|carry over = chuyển sang kỳ sau.|carry out = thực hiện.|carry over
+21|The research team will _____ a study on commuter habits.|conduct;behave;direct to;lead on|"Tiến hành nghiên cứu" là "conduct a study".|carry out research.|conduct a study
+22|Rising fuel prices will _____ our shipping costs.|affect;effect on;impact to;influence to|affect + tân ngữ.|effect là danh từ.|affect + O
+23|Please _____ your application by e-mail.|submit;permit;commit;admit|"Nộp hồ sơ" là "submit an application".|send in.|submit + document
+24|P6:Your gym membership expires soon. To _____ it, simply visit the front desk before May 31.|renew;repeat;return to;recover|renew a membership = gia hạn.|renew a contract.|renew + membership
+25|P6:Due to high demand, we cannot _____ same-day delivery this week. Orders will arrive within three days.|guarantee;warn;insist;promise to us|guarantee delivery = bảo đảm giao hàng.|guarantee + N.|guarantee + service
+@topic|noun-vocab|Chọn danh từ theo nghĩa|Chú ý động từ, giới từ đi kèm và danh từ đếm được hay không.
+1|Please keep your _____ as proof of purchase.|receipt;recipe;reception;recipient|receipt = biên lai.|recipe = công thức nấu ăn.|keep a receipt
+2|The _____ for the position closes on Friday.|application period;applicant of;appliance;apply|application period = thời gian nhận hồ sơ.|applicant = người nộp đơn.|application period
+3|We are looking for ways to improve employee _____.|satisfaction;satisfactory;satisfying of;satisfied|employee satisfaction = sự hài lòng của nhân viên.|Sau danh từ ghép cần danh từ.|N + N
+4|The museum charges no _____ fee on Sundays.|admission;permission;mission;submission|admission fee = phí vào cửa.|permission = sự cho phép.|admission fee
+5|All _____ must wear name tags at the seminar.|participants;participation;participate;participatory|Người tham gia, số nhiều.|-ant chỉ người.|All + N(người)
+6|The contract is up for _____ next month.|renewal;renewable;renewed;renew|up for renewal = đến kỳ gia hạn.|-al là đuôi danh từ.|up for renewal
+7|Our office is open during regular business _____.|hours;times of;periods of;durations|business hours = giờ làm việc.|Cụm cố định.|business hours
+8|The company offers a generous benefits _____.|package;parcel;baggage;bundle of|benefits package = gói phúc lợi.|parcel = bưu kiện.|benefits package
+9|Please accept our _____ for the inconvenience.|apologies;excuses;pardons of;forgivings|"Xin hãy nhận lời xin lỗi" là cụm trang trọng "accept our apologies".|Cụm trang trọng.|accept apologies
+10|The factory has a strict quality _____ process.|control;command;manage;handle|quality control = kiểm soát chất lượng.|quality assurance.|quality control
+11|We received a price _____ from the printing company.|quote;quota;quiz;quarter|quote = bản báo giá.|quota = hạn ngạch.|price quote
+12|Mr. Ali gave a _____ of the new software.|demonstration;demonstrator;demonstrative;demonstrate|a demonstration of = buổi trình diễn.|demo.|a demonstration of
+13|Enrollment is limited, so early _____ is advised.|registration;register of;registrar;registered|early registration = đăng ký sớm.|registrar = người quản lý hồ sơ.|early registration
+14|The landlord requires a security _____ of one month's rent.|deposit;deposition;disposal;depot|security deposit = tiền đặt cọc.|Cụm cố định.|security deposit
+15|Our flight has a two-hour _____ in Singapore.|layover;lookout;layout;leftover|layover = thời gian quá cảnh.|layout = bố cục.|a layover in
+16|The _____ of the new library took eighteen months.|construction;constructive;construct to;constructor|Việc xây dựng.|-tion chỉ quá trình.|the construction of
+17|Please check the _____ date on the milk.|expiration;exploration;expansion;expression|expiration date = hạn sử dụng.|expiry date.|expiration date
+18|The manager praised the team for its _____ to detail.|attention;intention;attendance;attraction|attention to detail = chú ý tiểu tiết.|Cụm cố định.|attention to detail
+19|Customers can pay in monthly _____.|installments;installations;instances;institutes|installment = khoản trả góp.|installation = việc lắp đặt.|in installments
+20|Ms. Wu was promoted in _____ of her excellent work.|recognition;reorganization;resignation;reservation|in recognition of = ghi nhận.|Cụm cố định.|in recognition of
+21|The hotel has no _____ for the weekend.|vacancies;vacations;vacancy of;vacates|vacancy = phòng trống.|vacation = kỳ nghỉ.|no vacancies
+22|We conducted a market _____ before launching the product.|survey;surveillance;surface;survival|market survey = khảo sát thị trường.|surveillance = giám sát.|market survey
+23|Visitors need a parking _____ to use this lot.|permit;permission of;permissive;permitting|a parking permit = thẻ đỗ xe (đếm được).|permission không đếm được.|a parking permit
+24|P6:We regret to inform you that your flight has been canceled. You may request a full _____ at the ticket counter.|refund;fund;finance;remainder|full refund = hoàn tiền toàn bộ.|request a refund.|a full refund
+25|P6:The annual charity run takes place Saturday. All _____ from ticket sales will go to the local hospital.|proceeds;processes;procedures;progresses|proceeds = tiền thu được.|Luôn ở số nhiều.|proceeds from
+@topic|adverb-vocab|Chọn trạng từ theo nghĩa|Xét quan hệ thời gian, mức độ và các cụm trạng từ + tính từ/động từ thường gặp.
+1|The new manager has _____ started, so she is still learning the system.|just;ever;yet;still not|just = vừa mới.|has just V3.|have just V3
+2|We have not received the payment _____.|yet;already;ever since;still|yet dùng ở cuối câu phủ định.|already dùng trong câu khẳng định.|not ... yet
+3|The report is _____ finished; only the summary remains.|almost;most;mostly of;at most|almost finished = gần xong.|most không đứng trước phân từ kiểu này.|almost + V3
+4|Our staff are _____ trained to handle emergencies.|thoroughly;through;thorough;throughout|thoroughly trained = được đào tạo kỹ.|throughout là giới từ.|thoroughly + V3
+5|The store is _____ closed on national holidays.|usually;recently;ever;yet|Thói quen thường lệ.|recently đi với quá khứ.|be + usually
+6|Prices have risen _____ over the past decade.|steadily;immediately;exactly;nearly never|rise steadily = tăng đều.|Xu hướng dài hạn.|rise steadily
+7|The tickets sold out _____ after going on sale.|shortly;briefly of;hardly;shortage|"shortly after" nghĩa là ngay sau đó, không lâu sau khi.|soon after.|shortly after
+8|Mr. Brown _____ completed the task before the deadline.|successfully;successively;succeeding;success|successfully = thành công.|successively = liên tiếp.|successfully + V
+9|The two reports were released _____.|simultaneously;similarly of;singly one;seldom of|simultaneously = đồng thời.|at the same time.|V + simultaneously
+10|The software is updated _____, on the first day of each month.|regularly;rarely;lately;hardly|Định kỳ hằng tháng.|on a regular basis.|updated regularly
+11|Our budget is _____ limited this year.|rather;rarely to;quite a;too much to|rather + tính từ = khá.|quite limited cũng đúng.|rather + Adj
+12|The conference room is _____ large enough for 50 people.|definitely;definite;define;definition|definitely = chắc chắn.|Trạng từ.|definitely + Adj
+13|Please arrive _____ on time for the interview.|precisely;precise;precision;preciseness|Bổ nghĩa cho cụm \"on time\".|exactly on time.|precisely on time
+14|The product is sold _____ through our website.|exclusively;exclusive;excluding;exclusion|exclusively = chỉ riêng.|only.|sold exclusively
+15|Sales have _____ doubled since the campaign began.|nearly;near;nearby;neared|nearly doubled = gần gấp đôi.|nearby = gần đó.|nearly + V3
+16|I will _____ forward your message to the director.|gladly;glad;gladness;gladden|gladly = sẵn lòng.|will gladly V.|gladly + V
+17|The meeting has been _____ rescheduled for Friday.|tentatively;tentative;tent;tempting|tentatively = tạm thời, dự kiến.|tentatively scheduled.|tentatively + V3
+18|The elevator is _____ out of order, so please use the stairs.|temporarily;temporary;temper;tempo|temporarily = tạm thời.|Bổ nghĩa cụm \"out of order\".|temporarily + trạng thái
+19|The figures were _____ checked before publication.|carefully;careless;care;caring|Trạng từ "carefully" bổ nghĩa cho phân từ "checked".|Adv + V3.|carefully + V3
+20|_____ half of the employees commute by train.|Approximately;Approximate;Approximation;Approximated|Approximately + số lượng.|about, roughly.|Approximately + số
+21|The new system works much more _____ than expected.|efficiently;efficient;efficiency;effort|more + trạng từ bổ nghĩa \"works\".|work efficiently.|more + Adv + than
+22|Our competitors _____ never offer free repairs.|almost;most;at most;mostly|almost never = hầu như không bao giờ.|Cụm cố định.|almost never
+23|The director was _____ pleased with the results.|obviously;obvious;obviousness;obviate|Trạng từ bổ nghĩa \"pleased\".|obviously + Adj.|Adv + Adj
+24|P6:Thank you for your order. Your items have _____ been shipped and should arrive within two days.|already;yet;still not;ever|already trong câu khẳng định hiện tại hoàn thành.|have already V3.|have already V3
+25|P6:Our website will be unavailable tonight for maintenance. We expect service to resume _____ after midnight.|shortly;short;shorten;shortness|shortly after = không lâu sau.|Trạng từ.|shortly after
+@topic|countable|Danh từ đếm được và không đếm được|information, equipment, advice, furniture, research, luggage không đếm được; many/few đi với đếm được, much/little đi với không đếm được.
+1|The consultant gave us some useful _____.|advice;advices;an advice;advise|advice không đếm được; advise là động từ.|a piece of advice.|some + N không đếm được
+2|All laboratory _____ must be cleaned daily.|equipment;equipments;equip;equipping of|equipment không có số nhiều.|pieces of equipment.|equipment
+3|We need more _____ before making a decision.|information;informations;informative;informer of|information không đếm được.|more information.|more + N không đếm được
+4|The store sells modern office _____.|furniture;furnitures;a furniture;furnish|furniture không đếm được.|a piece of furniture.|furniture
+5|How _____ luggage may I bring on board?|much;many;few;several|luggage không đếm được.|How many bags.|How much + N
+6|How _____ employees work at this branch?|many;much;little;a deal of|employees đếm được.|How many + N(nhiều).|How many + N(nhiều)
+7|The team has made great _____ on the project.|progress;progresses;a progress;progressing of|progress không đếm được.|make progress.|make progress
+8|There are several job _____ in the sales department.|openings;opening;open;opens|several + danh từ số nhiều.|job opening đếm được.|several + N(nhiều)
+9|She has ten years of work _____.|experience;experiences of;an experience;experienced|experience (kinh nghiệm) không đếm được.|an experience = một trải nghiệm.|work experience
+10|The road _____ will cause delays this week.|work;works of the;a work;working of|road work không đếm được.|Cụm cố định.|road work
+11|Each of the _____ was inspected before shipping.|machines;machine;machinery;machining|each of the + N(nhiều) đếm được.|machinery không đếm được.|Each of the + N(nhiều)
+12|The company invests heavily in new _____.|machinery;machineries;a machinery;machine of|machinery không đếm được.|a machine đếm được.|machinery
+13|We received positive _____ from our clients.|feedback;feedbacks;a feedback;feeding back of|feedback không đếm được.|a piece of feedback.|feedback
+14|Please provide two _____ of identification.|forms;form;formed;format of|two + số nhiều.|forms of identification.|two forms of
+15|The recent _____ shows that demand is growing.|research;researches of;a research;researcher of|research không đếm được.|a study đếm được.|research
+16|There is very _____ space left in the storeroom.|little;few;a few;many|space không đếm được.|very little = rất ít.|very little + N
+17|Only _____ applicants met all the requirements.|a few;a little;much;little|applicants đếm được.|only a few.|a few + N(nhiều)
+18|The hotel provides _____ for guests with early flights.|transportation;a transportation;transportations;transport of the|transportation không đếm được.|Không dùng mạo từ a.|provide transportation
+19|We have a limited number of _____ for the show.|tickets;ticket;ticketing;ticket's|a number of + N(nhiều).|a limited number of.|a number of + N(nhiều)
+20|The new policy requires additional _____.|paperwork;paperworks;a paperwork;paper works of|paperwork không đếm được.|some paperwork.|paperwork
+21|Could you give me _____ about the schedule?|an update;update;updating;updates of one|update đếm được số ít cần mạo từ.|an update on/about.|an update
+22|The traffic _____ heavy this morning.|was;were;have been;are|traffic không đếm được, động từ số ít.|heavy traffic.|N không đếm được + V(ít)
+23|These _____ must be returned by Friday.|materials;material;materialize;material's|These + số nhiều.|reading materials.|These + N(nhiều)
+24|P6:Thank you for your interest in our catering services. Please find below _____ about our menus and prices.|information;informations;an information;informing|information không đếm được.|Không thêm -s.|information
+25|P6:Our warehouse will count all stock this weekend. Several _____ are needed to help with the task.|volunteers;volunteer;voluntary;volunteering of|Several + danh từ số nhiều.|volunteer đếm được.|Several + N(nhiều)

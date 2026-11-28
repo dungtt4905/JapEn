@@ -1,0 +1,104 @@
+@topic|prep-place|Giới từ nơi chốn và chuyển động|at = điểm; in = bên trong, thành phố; on = bề mặt, tầng, đường phố; to/into/through/across = chuyển động.
+1|The accounting department is located _____ the third floor.|on;in;at;to|Tầng nhà đi với \"on\".|on the first floor, on the top floor.|on + tầng
+2|Please wait _____ the reception desk until your name is called.|at;on;into;of|Một điểm cụ thể dùng \"at\".|at the desk, at the entrance.|at + điểm
+3|Our new distribution center is _____ Osaka.|in;at;on;into|Thành phố dùng \"in\".|in + thành phố, quốc gia.|in + thành phố
+4|The delivery truck drove _____ the tunnel without stopping.|through;among;between;at|Đi xuyên qua đường hầm.|through: xuyên qua bên trong.|through + không gian
+5|There is a convenience store directly _____ the street from our office.|across;through;along of;between|\"across the street from\" là bên kia đường so với.|across from = đối diện.|across the street from
+6|The brochures are stored _____ the cabinet next to the copier.|in;on to;at of;into of|Ở bên trong tủ.|in + vật chứa.|in the cabinet
+7|Visitors walked _____ the lobby into the conference hall.|from;at;on;among|Cặp \"from ... into\" chỉ điểm đi và đến.|from A to/into B.|from A into B
+8|The parking lot is situated _____ the library and the post office.|between;among;through;within of|Giữa hai địa điểm dùng \"between\".|between A and B.|between A and B
+9|Please place the completed form _____ the tray on my desk.|in;at;to;from|Đặt vào trong khay.|in the tray.|place sth in
+10|The company plans to move its headquarters _____ a larger building next year.|to;at;in to the;on|\"move to\" chỉ đích đến.|relocate to.|move + to
+11|A large banner was hung _____ the main entrance.|above;among;into;through|Treo phía trên lối vào.|above: ở phía trên.|above + vật
+12|Trees were planted _____ both sides of the road.|on;at;in to;between|\"on both sides\" là cụm cố định.|on the left side.|on both sides of
+13|The meeting will take place _____ Room 402.|in;on;to;onto|Trong một căn phòng dùng \"in\".|in Room 402; on the fourth floor.|in + phòng
+14|Passengers are asked not to leave bags _____ the aisle.|in;into of;to;from|Trong lối đi.|in the aisle.|leave sth in
+15|The restroom is _____ the end of the hallway.|at;on to;into;with|\"at the end of\" chỉ vị trí cuối.|in the end nghĩa là cuối cùng thì.|at the end of
+16|The sales representative traveled _____ the country to meet clients.|around;among of;at;onto|Đi khắp nơi trong nước.|around/across the country.|travel around
+17|Our store is conveniently located _____ walking distance of the station.|within;among;along;through|\"within walking distance\" là đi bộ tới được.|within + khoảng cách.|within walking distance of
+18|The café is _____ to the main gate, so you cannot miss it.|next;near of;beside of;close at|\"next to\" là ngay cạnh.|beside không cần \"of\".|next to
+19|Security cameras were installed _____ the building.|throughout;between;amongst of;onto of|Khắp toàn bộ tòa nhà.|throughout = ở mọi nơi trong.|throughout + nơi chốn
+20|The files must not be taken _____ of the office.|out;off;away from of;outside to|\"take ... out of\" là mang ra khỏi.|out of + nơi.|take sth out of
+21|A new bus stop has been set up _____ front of the hospital.|in;at;on;by|\"in front of\" là phía trước.|in front of.|in front of
+22|The workers carried the equipment _____ the stairs to the fifth floor.|up;over of;onto;above of|Mang lên cầu thang.|up/down the stairs.|up the stairs
+23|The hikers followed a path that runs _____ the river.|along;among;within to;into|Chạy dọc theo sông.|along the coast, along the road.|run along
+24|P6:Dear guests, the fitness room will be closed for repairs this week. In the meantime, you may use the facility _____ our partner hotel next door.|at;to;into;onto|Cơ sở nằm tại khách sạn đối tác.|at + tổ chức, địa điểm.|at + địa điểm
+25|P6:Notice: Starting Monday, all deliveries should be brought _____ the rear entrance. The front doors will be reserved for customers.|to;on;of;with|Mang hàng đến cửa sau.|bring sth to + nơi.|bring to
+@topic|prep-collocation|Giới từ đi theo từ|Nhiều động từ, tính từ, danh từ đi với một giới từ cố định, phải học cả cụm.
+1|The manager is responsible _____ training new employees.|for;of;to;with|"Chịu trách nhiệm về việc gì" là "responsible for".|responsible to + người mà mình báo cáo.|be responsible for
+2|Our prices are subject _____ change without notice.|to;for;with;of|subject to nghĩa là có thể bị.|subject to approval.|be subject to
+3|Customers were satisfied _____ the speed of delivery.|with;of;to;at|"Hài lòng với" là "satisfied with".|pleased with.|be satisfied with
+4|The firm specializes _____ commercial real estate.|in;on;at;for|"Chuyên về lĩnh vực nào" là "specialize in".|an expert in.|specialize in
+5|We are interested _____ expanding our partnership.|in;on;to;of|"Quan tâm đến" là "interested in", sau đó dùng V-ing.|interest in.|be interested in
+6|The success of the event depends _____ careful planning.|on;of;from;at|"Phụ thuộc vào" là "depend on".|rely on.|depend on
+7|All employees must comply _____ the new regulations.|with;to;for;on|"Tuân thủ quy định" là "comply with".|conform to dùng \"to\".|comply with
+8|There has been a sharp increase _____ online orders.|in;of to;for;at|increase in + lĩnh vực tăng.|increase of + con số.|an increase in
+9|The committee approved of the proposal, but several members objected _____ the timeline.|to;with;for;at|"Phản đối điều gì" là "object to".|\"to\" ở đây là giới từ.|object to
+10|Please refer _____ the manual for further instructions.|to;at;on;about|"Tham khảo tài liệu" là "refer to".|refer to the attached file.|refer to
+11|The new policy applies _____ all full-time staff.|to;with;on;at|apply to + đối tượng áp dụng.|apply for + thứ muốn xin.|apply to
+12|Ms. Lopez applied _____ the position of regional director.|for;to;on;at|apply for + vị trí.|apply to + công ty.|apply for
+13|We are committed _____ providing excellent service.|to;for;with;on|"Cam kết làm gì" là "be committed to", trong đó "to" là giới từ nên theo sau là V-ing.|dedicated to.|be committed to
+14|Residents are concerned _____ the noise from the construction site.|about;to;at to;for to|concerned about = lo ngại về.|concerned with = liên quan đến.|be concerned about
+15|The author is well known _____ his clear writing style.|for;as to;with;at|known for + lý do nổi tiếng.|known as + danh xưng.|be known for
+16|The hotel is capable _____ hosting up to 500 guests.|of;to;for;with|"Có khả năng làm gì" là "capable of" cộng V-ing.|able to + V.|be capable of
+17|Our department collaborates closely _____ the design team.|with;to;at;of|"Hợp tác với ai" là "collaborate with".|cooperate with.|collaborate with
+18|The report provides investors _____ detailed financial data.|with;to;for to;of|"Cung cấp cho ai cái gì" là "provide + người + with + vật".|provide something to someone.|provide sb with sth
+19|Participants are eligible _____ a discount if they register early.|for;to a;with;of|eligible for + danh từ.|eligible to + V.|be eligible for
+20|The company is aware _____ the problem and is working on a solution.|of;for;to;with|"Biết, nhận thức được" là "aware of".|unaware of.|be aware of
+21|Sales this quarter are consistent _____ our forecast.|with;to;for;on|consistent with = phù hợp với.|in line with.|be consistent with
+22|The director congratulated the team _____ meeting its target.|on;for to;at;of|"Chúc mừng ai về việc gì" là "congratulate + người + on".|thank someone for.|congratulate sb on
+23|Access to the database is restricted _____ authorized personnel.|to;for;with;at|restricted to = chỉ dành cho.|limited to.|be restricted to
+24|P6:Thank you for your recent purchase. If you are not completely happy _____ your order, you may return it within 14 days.|with;of;to;at|happy with = hài lòng với.|satisfied with.|be happy with
+25|P6:We are pleased to announce a new training program. Staff who would like to participate _____ it should contact Human Resources.|in;on;to;at|"Tham gia vào" là "participate in".|take part in.|participate in
+@topic|correlative|Liên từ tương quan|both A and B; either A or B; neither A nor B; not only A but also B; whether A or B; hai vế phải cùng loại.
+1|Both the manager _____ her assistant will attend the workshop.|and;or;nor;but|both đi với and.|Động từ số nhiều.|both A and B
+2|You may pay either by credit card _____ by bank transfer.|or;and;nor;but|either đi với or.|either A or B.|either A or B
+3|Neither the printer _____ the scanner is working today.|nor;or;and;but|neither đi với nor.|Động từ theo chủ ngữ gần nhất.|neither A nor B
+4|The new model is not only lighter _____ more energy efficient.|but also;and also not;or else;as well|Câu mở bằng "not only" nên vế sau dùng "but also".|Hai vế cùng là tính từ.|not only A but also B
+5|_____ the economy improves or not, we will continue to invest.|Whether;Either;Both;Unless|whether ... or not là dù ... hay không.|either không đứng đầu mệnh đề kiểu này.|whether S + V or not
+6|The position requires _____ technical knowledge and communication skills.|both;either;neither;whether|Có \"and\" nên dùng both.|both A and B.|both A and B
+7|Applicants can submit documents _____ online or in person.|either;both;neither;not|Có \"or\" và nghĩa lựa chọn.|either ... or.|either A or B
+8|_____ the sales team nor the marketing team was informed of the change.|Neither;Either;Both;Not only|Có \"nor\" nên dùng neither.|neither ... nor.|Neither A nor B
+9|The seminar was _____ informative and enjoyable.|both;either;neither;nor|Hai tính từ được nối bằng "and" nên dùng cặp "both ... and".|both + Adj and Adj.|both A and B
+10|We have not yet decided _____ to renovate or to relocate.|whether;either;if or;both|"Chưa quyết định nên làm gì" với hai lựa chọn nối bằng "or" dùng "whether to ... or to ...".|if không đi trực tiếp với to V.|whether to V or to V
+11|Not only _____ the firm cut costs, but it also increased revenue.|did;does it;has been;was|Not only đứng đầu câu thì đảo trợ động từ.|Thì quá khứ theo \"increased\".|Not only did S + V
+12|The discount applies not to new members _____ to existing ones.|but;nor;or;and also not|not A but B: không phải A mà là B.|Khác với not only ... but also.|not A but B
+13|The apartment is _____ spacious nor conveniently located.|neither;either;both;not only|Có \"nor\" nên dùng neither.|neither + Adj nor + Adj.|neither A nor B
+14|Employees may choose to work either at home _____ at the office.|or;nor;and;but|Câu mở bằng "either" nên nối lựa chọn thứ hai bằng "or".|either at home or at the office.|either A or B
+15|The new schedule benefits workers as _____ as customers.|well;much more;good;also|as well as = cũng như.|Động từ theo chủ ngữ đầu.|A as well as B
+16|He accepted the offer, _____ because of the salary but because of the location.|not;neither;either;nor|"Không phải vì ... mà vì ..." là "not because ... but because".|Hai vế song song.|not because A but because B
+17|Either the director or the supervisors _____ to approve the request.|have;has;is having;having|Động từ theo chủ ngữ gần nhất \"supervisors\".|either A or B + V(theo B).|either A or B + V
+18|Both of the candidates _____ highly qualified.|are;is;was being;has been|both đi với động từ số nhiều.|Both of the + N(nhiều).|Both + V(nhiều)
+19|The software is easy to install _____ simple to use.|and;nor;either;whether|Nối hai cụm tính từ cùng chiều.|and nối hai ý cộng thêm.|A and B
+20|Whether by train _____ by car, the trip takes about two hours.|or;nor;and;but|Câu mở bằng "Whether" nên nối hai khả năng bằng "or".|Rút gọn mệnh đề.|whether A or B
+21|The restaurant offers not only lunch _____ catering services.|but also;as well;and neither;nor also|Câu mở bằng "not only" nên vế sau dùng "but also".|Hai vế là danh từ.|not only A but also B
+22|Mr. Singh can neither confirm _____ deny the report.|nor;or;and;but|Câu mở bằng "neither" nên nối vế thứ hai bằng "nor".|Hai vế là động từ.|neither V nor V
+23|The conference is open to members and nonmembers _____.|alike;likely;same;similar|\"A and B alike\" là cả A lẫn B.|young and old alike.|A and B alike
+24|P6:To our tenants: Water service will be interrupted on Friday. Neither the kitchen sinks _____ the showers will be usable from 9 A.M. to noon.|nor;or;and;but|Câu mở đầu bằng neither.|neither ... nor.|neither A nor B
+25|P6:We value your opinion. You can share your comments either on our website _____ at any of our service counters.|or;and;nor;but|Câu mở bằng "either" nên nối lựa chọn thứ hai bằng "or".|Hai cụm giới từ song song.|either A or B
+@topic|noun-clause|Mệnh đề danh ngữ|that / whether / what / who / how / where + S + V làm chủ ngữ hoặc tân ngữ; what thay cho \"điều mà\".
+1|_____ the company needs most is an experienced accountant.|What;That;Which;Whether|\"What the company needs\" = điều công ty cần.|that cần mệnh đề đầy đủ.|What + S + V
+2|The report confirms _____ sales rose in the second quarter.|that;what;which;whom|Mệnh đề phía sau đầy đủ nên dùng that.|confirm that.|V + that + S + V
+3|We have not decided _____ we will hire additional staff.|whether;what;which of;whom|\"chưa quyết định liệu có\".|decide whether.|decide whether + S + V
+4|Please tell me _____ the meeting room is.|where;what of;which;that|Hỏi vị trí.|Trật tự S + V trong câu gián tiếp.|tell sb where + S + V
+5|_____ the new system will save money is still unclear.|Whether;If;What;Which|Mệnh đề làm chủ ngữ chỉ sự chưa chắc dùng Whether.|If không đứng đầu câu làm chủ ngữ.|Whether + S + V + is unclear
+6|The survey shows _____ customers value fast delivery.|that;what;which;whose|Sau đó là mệnh đề đầy đủ.|show that.|show that + S + V
+7|Ms. Chen explained _____ the software works.|how;what;which;whom|Giải thích cách hoạt động.|how + S + V.|explain how
+8|We are not sure _____ will lead the project.|who;whom;whose;what of|Cần đại từ chỉ người làm chủ ngữ của \"will lead\".|who + V.|who + V
+9|The fact _____ the factory reopened pleased local residents.|that;what;which of;whether|The fact that + mệnh đề giải thích nội dung.|the news that, the idea that.|the fact that + S + V
+10|_____ attends the seminar will receive a certificate.|Whoever;Whomever;Anyone;Someone|Whoever = bất cứ ai, làm chủ ngữ.|Anyone cần thêm who.|Whoever + V
+11|Our decision will depend on _____ the supplier can offer.|what;that;which of;whether if|\"điều mà nhà cung cấp có thể đưa ra\".|offer thiếu tân ngữ → what.|depend on what + S + V
+12|The manager asked _____ the shipment had arrived.|whether;that if;what;which|Hỏi có/không dùng whether.|ask whether/if.|ask whether + S + V
+13|It is clear _____ the market is changing rapidly.|that;what;whether of;which|Cấu trúc "It is clear that" đi với một mệnh đề đầy đủ.|It giả làm chủ ngữ.|It is clear that
+14|Nobody knows _____ the director resigned.|why;what;which;whose|Nguyên nhân từ chức.|why + mệnh đề đầy đủ.|know why
+15|The brochure describes _____ services are included in the package.|which;whom;whoever;where of|which + danh từ = những ... nào.|which services.|which + N + V
+16|_____ surprised everyone was the speed of the recovery.|What;That;Which;It|\"Điều khiến mọi người ngạc nhiên\".|What + V + be + N.|What + V
+17|The consultant suggested _____ we revise the budget.|that;what;whether;which|suggest that + S + V nguyên mẫu.|Thức giả định.|suggest that
+18|Please indicate _____ time is most convenient for you.|which;whom;whoever;where|Cần từ đứng trước danh từ "time" để hỏi "thời gian nào" nên dùng "which".|Hoặc what time.|which + N
+19|We were surprised at _____ quickly the team finished the work.|how;what;that;which|how + trạng từ.|what không đi trước trạng từ.|how + Adv + S + V
+20|The question is _____ we can afford the upgrade.|whether;what;which;whose|Câu hỏi là liệu có đủ khả năng.|The question is whether.|be whether + S + V
+21|You may invite _____ you like to the reception.|whomever;whoever is;whichever one who;someone of|\"mời ai tùy bạn\": tân ngữ của like.|whoever cũng gặp trong văn nói.|whomever + S + V
+22|The memo states _____ all staff must wear badges.|that;what;whether of;which|Động từ "state" (nêu rõ) đi với mệnh đề "that".|Mệnh đề đầy đủ.|state that
+23|_____ of the two plans is better remains to be seen.|Which;That;Whether;What if|Chọn giữa hai: which.|which of the two.|Which of + N + V
+24|P6:Our records indicate _____ your membership will expire at the end of this month. Please renew online to avoid interruption.|that;what;whether of;which|indicate that + mệnh đề.|Thư thông báo thường dùng.|indicate that
+25|P6:Thank you for attending our open house. We would like to know _____ you thought about the tour.|what;that;which of;whether of|think about thiếu tân ngữ → what.|what you thought about.|know what + S + V

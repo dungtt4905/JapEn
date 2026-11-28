@@ -7,7 +7,7 @@ import { createInterface } from 'node:readline';
 import { pathToFileURL } from 'node:url';
 import {
   buildPattern, checkEnWord, checkJaWord, checkPattern, checkToeicQuestion, furiganaPairs, parseEnLine, parseJaLine,
-  validId,
+  parseToeicText, validId,
 } from './rules.mjs';
 
 const errors = [];
@@ -67,8 +67,16 @@ for (const [name, items] of [['Nhật', ja], ['Anh', en]]) {
   for (const [pos, n] of posCount) if (n < 4) errors.push(`Khu ${name}: từ loại ${pos} chỉ có ${n} từ (cần từ 4)`);
 }
 
-const grammarSources = (dir) => readdirSync(dir).filter((f) => /^grammar-\d+\.json$/.test(f)).sort()
-  .flatMap((f) => JSON.parse(read(`${dir}/${f}`)));
+const grammarSources = (dir) => readdirSync(dir).filter((f) => /^grammar-\d+\.(json|txt)$/.test(f)).sort()
+  .flatMap((f) => {
+    try {
+      const text = read(`${dir}/${f}`);
+      return f.endsWith('.json') ? JSON.parse(text) : parseToeicText(text);
+    } catch (e) {
+      errors.push(`${f}: ${e.message}`);
+      return [];
+    }
+  });
 const patterns = [];
 const topics = [];
 const toeic = [];

@@ -8,6 +8,7 @@
    - Từ N2: `content-src/ja/words-NNN.txt` (định dạng ở dòng đầu `words-001.txt`, khoảng 50 từ mỗi file)
    - Từ TOEIC: `content-src/en/words-NNN.txt`
    - Ngữ pháp: `content-src/ja/grammar-NNN.json`, `content-src/en/grammar-NNN.json` (đáp án đúng ghi đầu tiên)
+   - Câu TOEIC nên viết dạng gọn `content-src/en/grammar-NNN.txt` (xem `parseToeicText` trong `rules.mjs`)
    - Từ bỏ qua: thêm vào `skipped.txt` kèm lý do
 4. Tăng `content-src/version.txt`, rồi chạy `node tools/content/build.mjs --jmdict <JMdict_e>`.
    Phải 0 lỗi; đọc các cảnh báo.
