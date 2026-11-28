@@ -1,18 +1,14 @@
 package com.funnylanguage.app.ui
 
-import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.layout.size
 import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Button
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -26,13 +22,16 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
 import com.funnylanguage.app.AppContainer
 import com.funnylanguage.app.data.study.RunningTimer
+import com.funnylanguage.app.domain.Area
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
@@ -68,39 +67,62 @@ fun TimerScreen(container: AppContainer, onBack: () -> Unit) {
         }
     }
 
-    Scaffold { padding ->
-        Column(
-            Modifier.padding(padding).fillMaxSize().verticalScroll(rememberScrollState()).padding(24.dp),
-            verticalArrangement = Arrangement.spacedBy(20.dp),
-            horizontalAlignment = Alignment.CenterHorizontally,
-        ) {
-            BackButton(onClick = onBack)
-            val timer = running
-            if (timer == null) {
-                if (loaded) {
-                    Text(
-                        if (completed) "✓ Hết giờ — đã ghi nhận buổi học" else "Không còn đồng hồ nào đang chạy.",
-                        style = MaterialTheme.typography.titleMedium,
-                    )
-                    Button(onBack, Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Xong") }
+    val accent = Area.JA.accent
+
+    AppScreen(title = running?.skill?.label ?: "Đồng hồ", onBack = onBack) {
+        val center = Modifier.align(Alignment.CenterHorizontally)
+        val timer = running
+        if (timer == null) {
+            if (loaded) {
+                if (completed) {
+                    DoneBanner("Hết giờ — đã ghi nhận buổi học")
+                } else {
+                    Text("Không còn đồng hồ nào đang chạy.", style = MaterialTheme.typography.titleMedium)
                 }
-                return@Column
+                BigButton("Xong", onBack)
             }
-            Text(timer.skill.label, style = MaterialTheme.typography.headlineMedium)
-            // Làm tròn lên để đồng hồ chỉ về 00:00 khi thật sự hết giờ.
-            val seconds = (timer.countdown.remaining(now) + 999) / 1000
-            Text("%02d:%02d".format(seconds / 60, seconds % 60), fontSize = 72.sp)
-            if (timer.countdown.paused) Text("Đang tạm dừng")
-            Button(
-                { act { if (timer.countdown.paused) container.skills.resumeTimer() else container.skills.pauseTimer() } },
-                Modifier.fillMaxWidth().heightIn(min = 52.dp),
-            ) { Text(if (timer.countdown.paused) "Tiếp tục" else "Tạm dừng") }
-            OutlinedButton({ confirmCancel = true }, Modifier.fillMaxWidth()) { Text("Hủy buổi học") }
-            Text(
-                "Có thể tắt màn hình hoặc chuyển app. Hết giờ máy sẽ rung và báo.",
-                style = MaterialTheme.typography.bodySmall,
-            )
+            return@AppScreen
         }
+        val remaining = timer.countdown.remaining(now)
+        // Làm tròn lên để đồng hồ chỉ về 00:00 khi thật sự hết giờ.
+        val seconds = (remaining + 999) / 1000
+        Box(center.padding(vertical = 24.dp), contentAlignment = Alignment.Center) {
+            CircularProgressIndicator(
+                progress = { remaining.toFloat() / timer.countdown.durationMillis },
+                modifier = Modifier.size(280.dp),
+                color = accent.strong,
+                trackColor = accent.soft,
+                strokeWidth = 14.dp,
+                strokeCap = StrokeCap.Round,
+                gapSize = 0.dp,
+            )
+            androidx.compose.foundation.layout.Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                Text("%02d:%02d".format(seconds / 60, seconds % 60), fontSize = 64.sp)
+                Text(
+                    if (timer.countdown.paused) "Đang tạm dừng" else "còn lại",
+                    style = MaterialTheme.typography.titleMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        }
+        BigButton(
+            if (timer.countdown.paused) "Tiếp tục" else "Tạm dừng",
+            { act { if (timer.countdown.paused) container.skills.resumeTimer() else container.skills.pauseTimer() } },
+            icon = if (timer.countdown.paused) AppIcons.Play else AppIcons.Pause,
+            accent = accent,
+        )
+        OutlinedButton(
+            { confirmCancel = true },
+            Modifier.fillMaxWidth().heightIn(min = 52.dp),
+            shape = MaterialTheme.shapes.medium,
+        ) { Text("Hủy buổi học") }
+        Text(
+            "Có thể tắt màn hình hoặc chuyển app. Hết giờ máy sẽ rung và báo.",
+            center,
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            textAlign = TextAlign.Center,
+        )
     }
 
     if (confirmCancel) {

@@ -2,17 +2,10 @@ package com.funnylanguage.app.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.selection.SelectionContainer
-import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.Alignment
-import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 
 private data class Source(val title: String, val body: String)
@@ -66,19 +59,12 @@ private val SOURCES = listOf(
 
 @Composable
 fun SourcesScreen(onBack: () -> Unit) {
-    Scaffold { padding ->
-        Column(
-            Modifier.padding(padding).verticalScroll(rememberScrollState()).padding(16.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp),
-        ) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                BackButton(onClick = onBack)
-                Text("Nguồn và giấy phép", style = MaterialTheme.typography.headlineSmall)
-            }
-            // App không có quyền mạng nên địa chỉ để người dùng sao chép.
-            SelectionContainer {
-                Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                    SOURCES.forEach { source -> SectionCard(source.title) { Text(source.body) } }
+    AppScreen(title = "Nguồn và giấy phép", onBack = onBack) {
+        // App không có quyền mạng nên địa chỉ để người dùng sao chép.
+        SelectionContainer {
+            Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                SOURCES.forEach { source ->
+                    SectionCard(source.title) { Text(source.body, style = MaterialTheme.typography.bodyMedium) }
                 }
             }
         }

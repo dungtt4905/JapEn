@@ -4,13 +4,14 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Card
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -31,7 +32,9 @@ import com.funnylanguage.app.data.settings.Settings
 import com.funnylanguage.app.domain.AnswerContext
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.Furigana
+import com.funnylanguage.app.ui.AppCard
 import com.funnylanguage.app.ui.FuriganaToggle
+import com.funnylanguage.app.ui.accent
 import com.funnylanguage.app.ui.RubyText
 import kotlinx.coroutines.launch
 
@@ -66,6 +69,17 @@ fun GrammarRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
                 FuriganaToggle(furigana) { scope.launch { container.settings.setShowFurigana(it) } }
             }
         },
+        bottom = when {
+            state is GrammarScreenState.Lesson -> {
+                { Primary("Tiếp theo", model::nextLesson) }
+            }
+
+            state is GrammarScreenState.Ask && state.selected != null -> {
+                { Primary("Tiếp theo", model::next) }
+            }
+
+            else -> null
+        },
     ) { copy ->
         when (state) {
             GrammarScreenState.Loading -> CircularProgressIndicator()
@@ -74,7 +88,6 @@ fun GrammarRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
                 Header("Mẫu mới", state.position, state.total)
                 PatternCard(state.pattern, furigana)
                 PatternActions(container, state.pattern) { model.editMeaning(state.pattern, it) }
-                Primary("Tiếp theo", model::nextLesson)
             }
 
             is GrammarScreenState.Ask -> {
@@ -85,25 +98,22 @@ fun GrammarRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
                 }
                 Header(title, state.position, state.total)
                 QuestionBody(state.question, state.selected, furigana, model::choose)
-                CopyButton { copy(state.question, state.selected) }
                 val selected = state.selected
+                if (selected != null) Verdict(selected == state.question.answerIndex)
+                CopyButton { copy(state.question, state.selected) }
                 if (selected != null) {
-                    Verdict(selected == state.question.answerIndex)
-                    Primary("Tiếp theo", model::next)
-                    Card(Modifier.fillMaxWidth()) {
-                        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                            Label("Giải thích")
-                            RubyText(state.explanation, furigana, style = MaterialTheme.typography.bodyLarge)
-                            state.toeic?.let { q ->
-                                state.topicName?.let {
-                                    Label("Chủ điểm")
-                                    Text(it)
-                                }
-                                Label("Cấu trúc")
-                                Text(q.structure)
-                                Label("Lưu ý")
-                                Text(q.note)
+                    AppCard {
+                        Label("Giải thích")
+                        RubyText(state.explanation, furigana, style = MaterialTheme.typography.bodyLarge)
+                        state.toeic?.let { q ->
+                            state.topicName?.let {
+                                Label("Chủ điểm")
+                                Text(it)
                             }
+                            Label("Cấu trúc")
+                            Text(q.structure, style = MaterialTheme.typography.titleMedium)
+                            Label("Lưu ý")
+                            Text(q.note)
                         }
                     }
                     state.pattern?.let { pattern ->
@@ -115,12 +125,16 @@ fun GrammarRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
             }
 
             is GrammarScreenState.Summary -> {
-                Text(
+                SummaryCard(
                     if (state.nothingToStudy) "Không còn câu nào cho buổi này" else "Hoàn thành",
-                    style = MaterialTheme.typography.headlineSmall,
+                    if (state.nothingToStudy) null else state.correct,
+                    state.wrong,
                 )
-                if (!state.nothingToStudy) Text("Đúng ${state.correct} · Sai ${state.wrong}")
-                OutlinedButton(onClose, Modifier.fillMaxWidth()) { Text("Xong") }
+                OutlinedButton(
+                    onClose,
+                    Modifier.fillMaxWidth().heightIn(min = 52.dp),
+                    shape = MaterialTheme.shapes.medium,
+                ) { Text("Xong") }
             }
         }
     }
@@ -128,39 +142,50 @@ fun GrammarRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
 
 @Composable
 private fun Label(text: String) {
-    Text(text, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)
+    Text(
+        text,
+        Modifier.padding(top = 4.dp),
+        style = MaterialTheme.typography.labelLarge,
+        color = MaterialTheme.colorScheme.primary,
+    )
 }
 
 /** Bài học một mẫu ngữ pháp. */
 @Composable
 fun PatternCard(pattern: GrammarPatternEntity, showFurigana: Boolean) {
     val body = MaterialTheme.typography.bodyLarge
-    Card(Modifier.fillMaxWidth()) {
-        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            RubyText(pattern.pattern, showFurigana, style = MaterialTheme.typography.headlineMedium)
-            Label("Nghĩa")
-            RubyText(pattern.meaningVi, showFurigana, style = body)
-            Label("Cách nối")
-            RubyText(pattern.connection, showFurigana, style = body)
-            Label("Lưu ý")
-            RubyText(pattern.notes, showFurigana, style = body)
-            Label("Mẫu dễ nhầm")
-            pattern.confusables.forEach {
-                Column {
-                    RubyText(it.pattern, showFurigana, style = MaterialTheme.typography.titleMedium)
-                    RubyText(it.difference, showFurigana, style = body)
-                }
-            }
-            Label("Ví dụ")
-            pattern.examples.forEach {
-                Column {
-                    RubyText(it.text, showFurigana, style = body, highlight = it.target)
-                    Text(
-                        it.translation,
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
-                }
+    val accent = Area.JA.accent
+    Surface(
+        Modifier.fillMaxWidth(),
+        shape = MaterialTheme.shapes.large,
+        color = accent.soft,
+        contentColor = accent.onSoft,
+    ) {
+        Column(Modifier.padding(18.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            RubyText(
+                pattern.pattern,
+                showFurigana,
+                style = MaterialTheme.typography.headlineMedium.copy(color = accent.onSoft),
+            )
+            RubyText(pattern.meaningVi, showFurigana, style = body.copy(color = accent.onSoft))
+        }
+    }
+    AppCard {
+        Label("Cách nối")
+        RubyText(pattern.connection, showFurigana, style = body)
+        Label("Lưu ý")
+        RubyText(pattern.notes, showFurigana, style = body)
+    }
+    AppCard {
+        Label("Ví dụ")
+        pattern.examples.forEach { ExampleBlock(it.text, it.target, it.translation, showFurigana) }
+    }
+    AppCard {
+        Label("Mẫu dễ nhầm")
+        pattern.confusables.forEach {
+            Column {
+                RubyText(it.pattern, showFurigana, style = MaterialTheme.typography.titleMedium)
+                RubyText(it.difference, showFurigana, style = body)
             }
         }
     }

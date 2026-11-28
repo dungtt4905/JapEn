@@ -1,17 +1,26 @@
 package com.funnylanguage.app.ui
 
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -20,7 +29,9 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.unit.dp
 import com.funnylanguage.app.AppContainer
 import com.funnylanguage.app.data.study.AreaOverview
@@ -28,12 +39,16 @@ import com.funnylanguage.app.data.study.Milestone
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.Habit
 import com.funnylanguage.app.domain.Streak
+import java.time.LocalDate
+
+private data class Task(val done: Boolean, val text: String)
 
 private data class HomeData(
+    val today: LocalDate,
     val areas: Map<Area, AreaOverview>,
     val streaks: Map<Area, Streak>,
     val studied: Set<Area>,
-    val tasks: Map<Area, List<String>>,
+    val tasks: Map<Area, List<Task>>,
     val missedYesterday: Boolean,
 )
 
@@ -43,24 +58,29 @@ private suspend fun load(container: AppContainer): HomeData {
     val areas = Area.entries.associateWith { container.study.overview(it) }
     val skill = container.skills.day()
     val toeic = container.grammar.toeicOverview()
-    fun mark(done: Boolean, text: String) = (if (done) "✓ " else "○ ") + text
     val todayActivities = habits.calendar.firstOrNull { it.date == habits.today }?.activities.orEmpty()
     return HomeData(
+        today = habits.today,
         areas = areas,
         streaks = habits.streaks,
         studied = todayActivities.mapTo(HashSet()) { it.area },
         tasks = mapOf(
             Area.JA to listOf(
-                mark(Habit.JA_VOCAB in habits.doneToday, "Từ vựng"),
-                mark(skill.done, "Kỹ năng: ${skill.skill.label}"),
+                Task(Habit.JA_VOCAB in habits.doneToday, "Từ vựng"),
+                Task(skill.done, "Kỹ năng: ${skill.skill.label}"),
             ),
             Area.EN to listOf(
-                mark(areas.getValue(Area.EN).doneToday, "Từ vựng"),
-                mark(toeic.doneToday, "Ngữ pháp: ${toeic.quota} câu"),
+                Task(areas.getValue(Area.EN).doneToday, "Từ vựng"),
+                Task(toeic.doneToday, "Ngữ pháp: ${toeic.quota} câu"),
             ),
         ),
         missedYesterday = habits.missedYesterday,
     )
+}
+
+private fun LocalDate.longLabel(): String {
+    val weekday = if (dayOfWeek.value == 7) "Chủ nhật" else "Thứ ${dayOfWeek.value + 1}"
+    return "$weekday, $dayOfMonth tháng $monthValue"
 }
 
 @Composable
@@ -79,22 +99,35 @@ fun HomeScreen(
 
     Scaffold { padding ->
         Column(
-            Modifier.padding(padding).verticalScroll(rememberScrollState()).padding(16.dp),
+            Modifier.padding(padding).fillMaxSize().verticalScroll(rememberScrollState())
+                .padding(horizontal = 16.dp, vertical = 12.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
-            Text("FunnyLanguage", style = MaterialTheme.typography.headlineMedium)
+            Column {
+                Text("FunnyLanguage", style = MaterialTheme.typography.headlineMedium)
+                Text(
+                    data?.today?.longLabel().orEmpty(),
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
             if (data?.missedYesterday == true) {
-                Text("Chào bạn quay lại. Hôm nay làm một phiên ngắn ở mức Bận là đủ.")
+                AppCard(color = MaterialTheme.colorScheme.tertiaryContainer) {
+                    Text("Chào bạn quay lại. Hôm nay làm một phiên ngắn ở mức Bận là đủ.")
+                }
             }
             Area.entries.forEach { area -> AreaCard(area, data) { onOpen(area) } }
-            OutlinedButton(onHabits, Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Thói quen") }
-            OutlinedButton(onSettings, Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Cài đặt") }
+            Row(horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                MenuTile("Thói quen", AppIcons.Calendar, onHabits, Modifier.weight(1f))
+                MenuTile("Cài đặt", AppIcons.Settings, onSettings, Modifier.weight(1f))
+            }
         }
     }
 
     milestones.firstOrNull()?.let { milestone ->
         AlertDialog(
             onDismissRequest = { milestones = milestones.drop(1) },
+            icon = { Icon(AppIcons.Flame, null, tint = LocalExtraColors.current.flame) },
             title = { Text("Chúc mừng!") },
             text = { Text("${milestone.area.title}: bạn đã giữ chuỗi ${milestone.days} ngày.") },
             confirmButton = { TextButton({ milestones = milestones.drop(1) }) { Text("Tuyệt") } },
@@ -104,17 +137,88 @@ fun HomeScreen(
 
 @Composable
 private fun AreaCard(area: Area, data: HomeData?, onClick: () -> Unit) {
-    Card(onClick, Modifier.fillMaxWidth()) {
-        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            Text(area.title, style = MaterialTheme.typography.titleLarge)
-            if (data == null) return@Column
-            val overview = data.areas.getValue(area)
-            LabeledValue("Chuỗi ngày", "${data.streaks.getValue(area).current}")
-            LabeledValue("Cần ôn", "${overview.dueNow}")
-            LabeledValue("Từ mới hôm nay", "${overview.newToday}")
-            Text("Việc hôm nay", style = MaterialTheme.typography.titleSmall)
-            data.tasks.getValue(area).forEach { Text(it) }
-            if (area in data.studied) Text("✓ Đã học hôm nay", color = MaterialTheme.colorScheme.primary)
+    val accent = area.accent
+    Card(
+        onClick,
+        Modifier.fillMaxWidth(),
+        shape = MaterialTheme.shapes.extraLarge,
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
+        elevation = CardDefaults.cardElevation(defaultElevation = 2.dp),
+    ) {
+        Surface(color = accent.soft, contentColor = accent.onSoft) {
+            Row(
+                Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 10.dp),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+            ) {
+                Surface(Modifier.size(42.dp), shape = CircleShape, color = accent.strong, contentColor = accent.onStrong) {
+                    Box(contentAlignment = Alignment.Center) {
+                        Text(area.glyph, style = MaterialTheme.typography.titleLarge)
+                    }
+                }
+                Column(Modifier.weight(1f)) {
+                    Text(area.title, style = MaterialTheme.typography.titleLarge)
+                    if (data != null && area in data.studied) {
+                        Text("✓ Đã học hôm nay", style = MaterialTheme.typography.labelMedium)
+                    }
+                }
+                if (data != null) StreakPill(data.streaks.getValue(area).current)
+                Icon(AppIcons.ChevronRight, "Mở khu ${area.title}")
+            }
+        }
+        if (data == null) return@Card
+        val overview = data.areas.getValue(area)
+        Column(Modifier.padding(horizontal = 16.dp, vertical = 12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                StatTile("Cần ôn", "${overview.dueNow}", Modifier.weight(1f))
+                StatTile("Từ mới hôm nay", "${overview.newToday}", Modifier.weight(1f))
+            }
+            val tasks = data.tasks.getValue(area)
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text("Việc hôm nay", Modifier.weight(1f), style = MaterialTheme.typography.titleSmall)
+                Text("${tasks.count { it.done }}/${tasks.size}", style = MaterialTheme.typography.labelLarge)
+            }
+            RoundedProgress(tasks.count { it.done }.toFloat() / tasks.size, color = accent.strong)
+            tasks.forEach { TaskRow(it.done, it.text) }
+        }
+    }
+}
+
+@Composable
+private fun StreakPill(days: Int) {
+    Surface(shape = CircleShape, color = MaterialTheme.colorScheme.surfaceContainerLow) {
+        Row(Modifier.padding(horizontal = 10.dp, vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+            Icon(
+                AppIcons.Flame,
+                null,
+                Modifier.size(18.dp),
+                tint = if (days > 0) LocalExtraColors.current.flame else MaterialTheme.colorScheme.outline,
+            )
+            Spacer(Modifier.width(4.dp))
+            Text(
+                "$days ngày",
+                style = MaterialTheme.typography.labelLarge,
+                color = MaterialTheme.colorScheme.onSurface,
+            )
+        }
+    }
+}
+
+@Composable
+private fun MenuTile(label: String, icon: ImageVector, onClick: () -> Unit, modifier: Modifier = Modifier) {
+    Card(
+        onClick,
+        modifier.heightIn(min = 56.dp),
+        shape = MaterialTheme.shapes.large,
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer),
+    ) {
+        Row(
+            Modifier.fillMaxWidth().heightIn(min = 56.dp).padding(horizontal = 16.dp),
+            horizontalArrangement = Arrangement.spacedBy(10.dp, Alignment.CenterHorizontally),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Icon(icon, null)
+            Text(label, style = MaterialTheme.typography.titleSmall)
         }
     }
 }

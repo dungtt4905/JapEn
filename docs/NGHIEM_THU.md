@@ -1,6 +1,6 @@
-# Nghiệm thu bản 1.1 (ngày 28/11/2026)
+# Nghiệm thu bản 1.2 (ngày 28/11/2026)
 
-File cài: `dist/FunnyLanguage-1.1.apk` (không đưa vào git). Nội dung phiên bản 31. Ký bằng khóa riêng ngoài dự án.
+File cài: `dist/FunnyLanguage-1.2.apk` (không đưa vào git). Nội dung phiên bản 31. Ký bằng khóa riêng ngoài dự án.
 
 ## Dữ liệu
 
@@ -16,17 +16,17 @@ File cài: `dist/FunnyLanguage-1.1.apk` (không đưa vào git). Nội dung phi�
 
 | Tiêu chí | Trạng thái |
 |---|---|
-| Chế độ máy bay | **Chưa thử trên máy.** APK không xin quyền INTERNET |
+| Chế độ máy bay | Đạt trên Redmi Note 14: từ vựng, ngữ pháp TOEIC, ngữ pháp N2, đồng hồ đọc. Nghe hiểu chưa thử riêng. APK không xin quyền INTERNET |
 | Dữ liệu đạt mục tiêu, script không lỗi | Đạt về số lượng; script 0 lỗi |
 | Unit test (ôn, giới hạn ôn, lịch kỹ năng, đếm ngược, chuỗi ngày) | Đạt, 125/125 |
-| Cập nhật nội dung, cài đè không mất tiến độ | Có unit test cho nạp nội dung; đã cài đè nhiều lần trên máy nhưng chưa đối chiếu tiến độ thật |
-| Xuất sao lưu, xóa app, cài lại, nhập | Có unit test; **chưa thử trên máy** |
+| Cập nhật nội dung, cài đè không mất tiến độ | Có unit test cho nạp nội dung; đã cài đè nhiều lần trên máy nhưng chưa đối chiếu tiến độ qua một lần cài đè |
+| Xuất sao lưu, xóa app, cài lại, nhập | Đạt trên máy: xuất, gỡ app, cài lại, nhập; ba màn thống kê giống hệt (8 mục tiến độ, 12 lượt ôn, 3 buổi) |
 | Furigana trên màn hình nhỏ và khi tăng cỡ chữ | Tăng cỡ chữ: **người dùng bỏ qua** |
 | Hai khu học không trộn dữ liệu | Thiết kế theo ID riêng từng khu, có unit test |
 | Màn hình nguồn và giấy phép | Có |
 | Nút sao chép | Có unit test; người dùng đã kiểm tra |
-| Lịch thói quen khớp nhật ký, qua nửa đêm, sau nhập sao lưu | Có unit test; chưa thử trên máy |
-| Đếm ngược khi tắt màn hình hoặc đóng app | Đã thử một lần (đang cắm USB), có rung. **Chưa thử khởi động lại máy** |
+| Lịch thói quen khớp nhật ký, qua nửa đêm, sau nhập sao lưu | Có unit test; trên máy khớp sau khi học và sau khi nhập sao lưu. Qua nửa đêm chưa thử trên máy |
+| Đếm ngược khi tắt màn hình hoặc đóng app | Đạt: chế độ máy bay, khởi động lại máy, không mở app; thông báo lúc 21:06:19 (hạn 21:06:10), ghi đúng 10 phút đọc |
 
 ## Chưa làm so với đặc tả
 
@@ -34,12 +34,7 @@ File cài: `dist/FunnyLanguage-1.1.apk` (không đưa vào git). Nội dung phi�
   Mỗi đợt chỉ tự soát chọn lọc, nên dữ liệu có thể còn lỗi. Dùng nút "Báo nghi sai" khi gặp.
 - Part 6 mỗi đoạn chỉ có một chỗ trống.
 
-## Cách thử các mục còn lại trên điện thoại
+## Kết quả thử trên máy ngày 28/11/2026
 
-1. **Máy bay:** bật chế độ máy bay, mở app, học một phiên từ vựng, làm câu ngữ pháp, chạy đồng hồ.
-2. **Sao lưu:** học vài mục. Cài đặt → xuất sao lưu, lưu file vào Tải xuống. Ghi lại số "Đang học" và chuỗi ngày.
-   Gỡ app, cài lại APK (MIUI sẽ hỏi xác nhận), nhập sao lưu, so lại các số.
-3. **Nhắc học:** đặt giờ nhắc cách hiện tại 2–3 phút cho một thói quen chưa xong, thoát app, chờ thông báo.
-4. **Khởi động lại:** chạy đồng hồ 10 phút, khởi động lại máy, đợi hết giờ; kiểm tra có thông báo và chỉ ghi một buổi.
-
-Trên MIUI, nếu thông báo không đến: bật "Tự khởi chạy" và đặt tiết kiệm pin "Không hạn chế" cho app.
+Bốn mục (chế độ máy bay, sao lưu và cài lại, nhắc học, khởi động lại) đã đạt. Nhắc học đến đúng giờ đặt (20:55:03) khi app đã thoát về màn hình chính.
+Các lần thử đều cắm USB. Chưa thử khi rút cáp lâu và máy tiết kiệm pin, chưa thử vuốt đóng app rồi chờ nhắc học.

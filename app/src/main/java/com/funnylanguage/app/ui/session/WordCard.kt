@@ -6,7 +6,7 @@ import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Card
+import androidx.compose.material3.Surface
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
@@ -23,45 +23,64 @@ import androidx.compose.ui.unit.dp
 import com.funnylanguage.app.data.study.StudyRepository
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.Word
+import com.funnylanguage.app.ui.AppCard
 import com.funnylanguage.app.ui.RubyText
+import com.funnylanguage.app.ui.accent
 
 /** Đầy đủ chi tiết một từ. */
 @Composable
 fun WordDetail(word: Word, showFurigana: Boolean) {
-    Card(Modifier.fillMaxWidth()) {
-        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+    val accent = word.area.accent
+    Surface(
+        Modifier.fillMaxWidth(),
+        shape = MaterialTheme.shapes.large,
+        color = accent.soft,
+        contentColor = accent.onSoft,
+    ) {
+        Column(Modifier.padding(18.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            val headline = MaterialTheme.typography.headlineLarge.copy(color = accent.onSoft)
             if (word.area == Area.JA) {
-                RubyText(word.ruby, showFurigana, style = MaterialTheme.typography.headlineMedium)
-                Field("Kana", word.kana.orEmpty(), japanese = true)
-                word.hanViet?.let { Field("Hán Việt", it) }
-                Field("Từ loại", word.posLabel)
+                RubyText(word.ruby, showFurigana, style = headline)
             } else {
-                Text(word.headword, style = MaterialTheme.typography.headlineMedium)
-                Field("Từ loại", word.posLabel)
+                Text(word.headword, style = headline)
             }
-            Field("Nghĩa Việt", word.meaningVi)
-            Field("Nghĩa Anh", word.meaningEn)
-            if (word.area == Area.EN) {
-                Field("Từ đi kèm", word.collocations.joinToString(", "))
-                Field("Đồng nghĩa", word.synonyms.joinToString(", "))
-                Field("Họ từ", word.family.joinToString(", "))
-            }
-            Text("Ví dụ", style = MaterialTheme.typography.labelLarge)
-            word.examples.forEach { example ->
-                Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                    RubyText(
-                        example.text,
-                        showFurigana,
-                        style = MaterialTheme.typography.bodyLarge,
-                        highlight = example.target,
-                    )
-                    Text(
-                        example.translation,
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
-                }
-            }
+            Text(word.meaningVi, style = MaterialTheme.typography.titleLarge)
+            Text(word.meaningEn, style = MaterialTheme.typography.bodyLarge)
+        }
+    }
+    AppCard {
+        if (word.area == Area.JA) {
+            Field("Kana", word.kana.orEmpty(), japanese = true)
+            word.hanViet?.let { Field("Hán Việt", it) }
+        }
+        Field("Từ loại", word.posLabel)
+        if (word.area == Area.EN) {
+            Field("Từ đi kèm", word.collocations.joinToString(", "))
+            Field("Đồng nghĩa", word.synonyms.joinToString(", "))
+            Field("Họ từ", word.family.joinToString(", "))
+        }
+    }
+    AppCard {
+        Text("Ví dụ", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+        word.examples.forEach { ExampleBlock(it.text, it.target, it.translation, showFurigana) }
+    }
+}
+
+/** Một câu ví dụ kèm bản dịch, đặt trong khung riêng. */
+@Composable
+fun ExampleBlock(text: String, target: String, translation: String, showFurigana: Boolean) {
+    Surface(
+        Modifier.fillMaxWidth(),
+        shape = MaterialTheme.shapes.small,
+        color = MaterialTheme.colorScheme.surfaceContainer,
+    ) {
+        Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+            RubyText(text, showFurigana, style = MaterialTheme.typography.bodyLarge, highlight = target)
+            Text(
+                translation,
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
         }
     }
 }

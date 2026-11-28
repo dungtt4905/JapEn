@@ -11,13 +11,11 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.FilledTonalIconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -144,78 +142,68 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
         }
     }
 
-    Scaffold { padding ->
-        Column(
-            Modifier.padding(padding).verticalScroll(rememberScrollState()).padding(16.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp),
-        ) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                BackButton(onClick = onBack)
-                Text("Cài đặt", style = MaterialTheme.typography.headlineSmall)
-            }
-
-            SectionCard("Nhắc học") {
-                Habit.entries.forEach { habit ->
-                    val reminder = settings.reminder(habit)
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        Text(habit.label, Modifier.weight(1f))
-                        TextButton({ picking = habit }) { Text(reminder.time.format(clockTime)) }
-                        Switch(
-                            reminder.enabled,
-                            { enabled ->
-                                saveReminder(habit, reminder.copy(enabled = enabled))
-                                if (enabled && Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-                                    permission.launch(Manifest.permission.POST_NOTIFICATIONS)
-                                }
-                            },
-                            Modifier.semantics { contentDescription = "Nhắc ${habit.label}" },
-                        )
-                    }
-                }
-                Text(
-                    "Đã học xong thì không nhắc. Máy tiết kiệm pin có thể làm lời nhắc đến trễ.",
-                    style = MaterialTheme.typography.bodySmall,
-                )
-                if (!notificationsAllowed) {
-                    Text(
-                        "Thông báo của app đang bị tắt. Bật lại trong Cài đặt của Android để nhận lời nhắc.",
-                        color = MaterialTheme.colorScheme.error,
+    AppScreen(title = "Cài đặt", onBack = onBack) {
+        SectionCard("Nhắc học") {
+            Habit.entries.forEach { habit ->
+                val reminder = settings.reminder(habit)
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(habit.label, Modifier.weight(1f))
+                    TextButton({ picking = habit }) { Text(reminder.time.format(clockTime)) }
+                    Switch(
+                        reminder.enabled,
+                        { enabled ->
+                            saveReminder(habit, reminder.copy(enabled = enabled))
+                            if (enabled && Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                                permission.launch(Manifest.permission.POST_NOTIFICATIONS)
+                            }
+                        },
+                        Modifier.semantics { contentDescription = "Nhắc ${habit.label}" },
                     )
                 }
             }
-
-            SectionCard("Hiển thị") {
-                FuriganaToggle(settings.showFurigana) { scope.launch { container.settings.setShowFurigana(it) } }
+            Text(
+                "Đã học xong thì không nhắc. Máy tiết kiệm pin có thể làm lời nhắc đến trễ.",
+                style = MaterialTheme.typography.bodySmall,
+            )
+            if (!notificationsAllowed) {
+                Text(
+                    "Thông báo của app đang bị tắt. Bật lại trong Cài đặt của Android để nhận lời nhắc.",
+                    color = MaterialTheme.colorScheme.error,
+                )
             }
+        }
 
-            SectionCard("Thời lượng đọc và nghe") {
-                fun save(minutes: TimerMinutes) {
-                    scope.launch { container.settings.setTimerMinutes(minutes) }
-                }
-                val timer = settings.timer
-                Minutes("Bận", timer.busy) { save(timer.copy(busy = it)) }
-                Minutes("Thường", timer.normal) { save(timer.copy(normal = it)) }
-                Minutes("Rảnh", timer.free) { save(timer.copy(free = it)) }
-            }
+        SectionCard("Hiển thị") {
+            FuriganaToggle(settings.showFurigana) { scope.launch { container.settings.setShowFurigana(it) } }
+        }
 
-            SectionCard("Sao lưu") {
-                Text("File chứa toàn bộ tiến độ và cài đặt. Hãy xuất trước khi xóa app hoặc đổi máy.")
-                OutlinedButton(
-                    { exportBackup.launch("funnylanguage-${LocalDate.now()}.json") },
-                    Modifier.fillMaxWidth(),
-                ) { Text("Xuất file sao lưu") }
-                OutlinedButton({ importBackup.launch(arrayOf("*/*")) }, Modifier.fillMaxWidth()) {
-                    Text("Nhập file sao lưu")
-                }
+        SectionCard("Thời lượng đọc và nghe") {
+            fun save(minutes: TimerMinutes) {
+                scope.launch { container.settings.setTimerMinutes(minutes) }
             }
+            val timer = settings.timer
+            Minutes("Bận", timer.busy) { save(timer.copy(busy = it)) }
+            Minutes("Thường", timer.normal) { save(timer.copy(normal = it)) }
+            Minutes("Rảnh", timer.free) { save(timer.copy(free = it)) }
+        }
 
-            SectionCard("Dữ liệu") {
-                OutlinedButton(
-                    { exportReports.launch("muc-bao-loi-${LocalDate.now()}.csv") },
-                    Modifier.fillMaxWidth(),
-                ) { Text("Xuất danh sách mục báo lỗi") }
-                OutlinedButton(onSources, Modifier.fillMaxWidth()) { Text("Nguồn dữ liệu và giấy phép") }
+        SectionCard("Sao lưu") {
+            Text("File chứa toàn bộ tiến độ và cài đặt. Hãy xuất trước khi xóa app hoặc đổi máy.")
+            OutlinedButton(
+                { exportBackup.launch("funnylanguage-${LocalDate.now()}.json") },
+                Modifier.fillMaxWidth(),
+            ) { Text("Xuất file sao lưu") }
+            OutlinedButton({ importBackup.launch(arrayOf("*/*")) }, Modifier.fillMaxWidth()) {
+                Text("Nhập file sao lưu")
             }
+        }
+
+        SectionCard("Dữ liệu") {
+            OutlinedButton(
+                { exportReports.launch("muc-bao-loi-${LocalDate.now()}.csv") },
+                Modifier.fillMaxWidth(),
+            ) { Text("Xuất danh sách mục báo lỗi") }
+            OutlinedButton(onSources, Modifier.fillMaxWidth()) { Text("Nguồn dữ liệu và giấy phép") }
         }
     }
 
@@ -272,9 +260,13 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
 private fun Minutes(label: String, value: Int, onChange: (Int) -> Unit) {
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         Text(label, Modifier.weight(1f))
-        OutlinedButton({ onChange(value - STEP) }, enabled = value > STEP) { Text("−") }
-        Text("$value phút")
-        OutlinedButton({ onChange(value + STEP) }, enabled = value + STEP <= 180) { Text("+") }
+        FilledTonalIconButton({ onChange(value - STEP) }, enabled = value > STEP) {
+            Text("−", style = MaterialTheme.typography.titleLarge)
+        }
+        Text("$value phút", style = MaterialTheme.typography.titleSmall)
+        FilledTonalIconButton({ onChange(value + STEP) }, enabled = value + STEP <= 180) {
+            Text("+", style = MaterialTheme.typography.titleLarge)
+        }
     }
 }
 

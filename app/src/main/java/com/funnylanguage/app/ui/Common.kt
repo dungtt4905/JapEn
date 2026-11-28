@@ -1,16 +1,39 @@
 package com.funnylanguage.app.ui
 
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.RowScope
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Switch
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
+import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
@@ -19,16 +42,23 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.navigation.NavBackStackEntry
-import androidx.lifecycle.Lifecycle
 import com.funnylanguage.app.domain.Area
 
 /** Chặn bấm đúp khi màn hình đang chuyển. */
 fun NavBackStackEntry.isResumed() = lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)
 
 val Area.title: String get() = if (this == Area.JA) "Tiếng Nhật" else "Tiếng Anh"
+
+/** Chữ ngắn làm biểu tượng của khu học. */
+val Area.glyph: String get() = if (this == Area.JA) "あ" else "En"
 
 /** Tải lại [load] mỗi khi màn hình hiện lại (sau phiên học, qua ngày mới) hoặc khi [key] đổi. */
 @Composable
@@ -42,37 +72,202 @@ fun <T> rememberOnResume(vararg key: Any?, load: suspend () -> T): T? {
     return value
 }
 
+/** Khung chung của các màn hình phụ: thanh tiêu đề có nút quay lại và nội dung cuộn được. */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun AppScreen(
+    title: String,
+    onBack: () -> Unit,
+    actions: @Composable RowScope.() -> Unit = {},
+    content: @Composable ColumnScope.() -> Unit,
+) {
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { Text(title, style = MaterialTheme.typography.titleLarge) },
+                navigationIcon = { BackButton(onClick = onBack) },
+                actions = {
+                    actions()
+                    Spacer(Modifier.width(12.dp))
+                },
+                colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.surface),
+            )
+        },
+    ) { padding ->
+        Column(
+            Modifier.padding(padding).fillMaxSize().verticalScroll(rememberScrollState())
+                .padding(start = 16.dp, end = 16.dp, top = 4.dp, bottom = 24.dp),
+            verticalArrangement = Arrangement.spacedBy(14.dp),
+            content = content,
+        )
+    }
+}
+
 @Composable
 fun SectionCard(
     title: String,
     modifier: Modifier = Modifier,
     content: @Composable ColumnScope.() -> Unit,
 ) {
-    Card(modifier.fillMaxWidth()) {
-        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            Text(title, style = MaterialTheme.typography.titleMedium)
-            content()
-        }
+    AppCard(modifier) {
+        Text(title, style = MaterialTheme.typography.titleMedium)
+        content()
+    }
+}
+
+/** Thẻ nền phẳng dùng cho mọi khối nội dung. */
+@Composable
+fun AppCard(
+    modifier: Modifier = Modifier,
+    color: Color = MaterialTheme.colorScheme.surfaceContainerLow,
+    content: @Composable ColumnScope.() -> Unit,
+) {
+    Card(
+        modifier.fillMaxWidth(),
+        shape = MaterialTheme.shapes.large,
+        colors = CardDefaults.cardColors(containerColor = color),
+        elevation = CardDefaults.cardElevation(defaultElevation = 1.dp),
+    ) {
+        Column(Modifier.padding(18.dp), verticalArrangement = Arrangement.spacedBy(10.dp), content = content)
     }
 }
 
 @Composable
 fun LabeledValue(label: String, value: String) {
     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-        Text(label, Modifier.weight(1f))
+        Text(
+            label,
+            Modifier.weight(1f),
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
         Text(value, style = MaterialTheme.typography.titleSmall)
+    }
+}
+
+/** Một con số lớn kèm nhãn. */
+@Composable
+fun StatTile(
+    label: String,
+    value: String,
+    modifier: Modifier = Modifier,
+    color: Color = MaterialTheme.colorScheme.surfaceContainer,
+    contentColor: Color = MaterialTheme.colorScheme.onSurface,
+) {
+    Surface(modifier, shape = MaterialTheme.shapes.medium, color = color, contentColor = contentColor) {
+        Column(
+            Modifier.padding(vertical = 8.dp, horizontal = 8.dp),
+            horizontalAlignment = Alignment.CenterHorizontally,
+        ) {
+            Text(value, style = MaterialTheme.typography.titleLarge)
+            Text(label, style = MaterialTheme.typography.labelMedium, textAlign = TextAlign.Center)
+        }
+    }
+}
+
+/** Nút chính, cao và rộng hết thẻ. */
+@Composable
+fun BigButton(
+    label: String,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    icon: ImageVector? = null,
+    enabled: Boolean = true,
+    accent: Accent? = null,
+) {
+    Button(
+        onClick,
+        modifier.fillMaxWidth().heightIn(min = 54.dp),
+        enabled = enabled,
+        shape = MaterialTheme.shapes.medium,
+        colors = if (accent == null) {
+            ButtonDefaults.buttonColors()
+        } else {
+            ButtonDefaults.buttonColors(containerColor = accent.strong, contentColor = accent.onStrong)
+        },
+    ) {
+        if (icon != null) {
+            Icon(icon, null, Modifier.size(20.dp))
+            Spacer(Modifier.width(8.dp))
+        }
+        Text(label, style = MaterialTheme.typography.titleSmall)
+    }
+}
+
+/** Dòng việc có dấu tròn đã xong / chưa xong. */
+@Composable
+fun TaskRow(done: Boolean, text: String, modifier: Modifier = Modifier) {
+    Row(modifier, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+        CheckDot(done)
+        Text(
+            text,
+            style = MaterialTheme.typography.bodyLarge,
+            color = if (done) MaterialTheme.colorScheme.onSurfaceVariant else MaterialTheme.colorScheme.onSurface,
+        )
+    }
+}
+
+@Composable
+fun CheckDot(done: Boolean) {
+    val success = LocalExtraColors.current.success
+    Surface(
+        Modifier.size(22.dp),
+        shape = CircleShape,
+        color = if (done) success.strong else Color.Transparent,
+        contentColor = success.onStrong,
+        border = if (done) null else androidx.compose.foundation.BorderStroke(2.dp, MaterialTheme.colorScheme.outline),
+    ) {
+        if (done) Icon(AppIcons.Check, "Đã xong", Modifier.padding(3.dp))
+    }
+}
+
+/** Thông báo "đã xong" màu xanh. */
+@Composable
+fun DoneBanner(text: String) {
+    val success = LocalExtraColors.current.success
+    Surface(Modifier.fillMaxWidth(), shape = MaterialTheme.shapes.medium, color = success.soft, contentColor = success.onSoft) {
+        Row(
+            Modifier.padding(horizontal = 14.dp, vertical = 12.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(10.dp),
+        ) {
+            Icon(AppIcons.Check, null, Modifier.size(20.dp))
+            Text(text, style = MaterialTheme.typography.titleSmall)
+        }
+    }
+}
+
+/** Thanh tiến độ bo tròn, [fraction] từ 0 đến 1. */
+@Composable
+fun RoundedProgress(
+    fraction: Float,
+    modifier: Modifier = Modifier,
+    color: Color = MaterialTheme.colorScheme.primary,
+) {
+    val shown by animateFloatAsState(fraction.coerceIn(0f, 1f), label = "progress")
+    Box(
+        modifier.fillMaxWidth().height(8.dp).clip(CircleShape)
+            .background(MaterialTheme.colorScheme.surfaceContainerHighest),
+    ) {
+        Box(Modifier.fillMaxWidth(shown).fillMaxHeight().clip(CircleShape).background(color))
     }
 }
 
 @Composable
 fun FuriganaToggle(checked: Boolean, onChange: (Boolean) -> Unit) {
-    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        Text("Furigana", style = MaterialTheme.typography.labelLarge)
-        Switch(checked, onChange)
-    }
+    FilterChip(
+        selected = checked,
+        onClick = { onChange(!checked) },
+        label = { Text("Furigana") },
+        leadingIcon = if (checked) {
+            { Icon(AppIcons.Check, null, Modifier.size(16.dp)) }
+        } else {
+            null
+        },
+    )
 }
 
 @Composable
-fun BackButton(label: String = "‹ Quay lại", onClick: () -> Unit) {
-    TextButton(onClick) { Text(label) }
+fun BackButton(onClick: () -> Unit) {
+    IconButton(onClick) { Icon(AppIcons.Back, "Quay lại") }
 }

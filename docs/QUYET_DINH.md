@@ -66,3 +66,11 @@ Bổ sung cho `spec.md`. Chỗ nào khác đặc tả thì theo file này.
 - Danh sách mục báo lỗi xuất ra CSV.
 - WorkManager tự thêm quyền WAKE_LOCK, ACCESS_NETWORK_STATE, FOREGROUND_SERVICE.
   Không có quyền INTERNET nên app không truy cập mạng được.
+
+## Giao diện (bản 1.2, ngày 28/11/2026)
+
+- Bảng màu riêng cố định cho chế độ sáng và tối, không còn lấy màu theo hình nền máy.
+- Khu Nhật dùng màu hồng đậm, khu Anh dùng xanh ngọc; kết quả đúng dùng xanh lá, sai dùng đỏ, luôn kèm ký hiệu ✓ ✗.
+- Biểu tượng khai báo trong `ui/Icons.kt` (đường vẽ Material, Apache 2.0), không thêm thư viện.
+- Nút thao tác của phiên học ghim ở đáy màn hình.
+- Chưa kiểm tra giao diện mới khi tăng cỡ chữ.

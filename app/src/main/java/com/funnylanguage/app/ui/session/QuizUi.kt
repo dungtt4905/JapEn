@@ -5,17 +5,24 @@ import android.content.ClipboardManager
 import android.content.Context
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Button
-import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
@@ -25,6 +32,8 @@ import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
+import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
@@ -42,19 +51,28 @@ import androidx.compose.ui.unit.dp
 import com.funnylanguage.app.domain.CopyText
 import com.funnylanguage.app.domain.Question
 import com.funnylanguage.app.domain.QuestionKind
+import com.funnylanguage.app.ui.AppCard
+import com.funnylanguage.app.ui.AppIcons
+import com.funnylanguage.app.ui.BigButton
+import com.funnylanguage.app.ui.LocalExtraColors
+import com.funnylanguage.app.ui.RoundedProgress
 import com.funnylanguage.app.ui.RubyText
+import com.funnylanguage.app.ui.StatTile
 import kotlinx.coroutines.launch
 
 /**
  * Khung chung của các phiên học: nút đóng (hỏi lại nếu chưa [finished]) và chỗ báo "Đã sao chép".
- * [step] đổi thì trang cuộn về đầu. [content] nhận hàm sao chép câu hỏi.
+ * [step] đổi thì trang cuộn về đầu. [bottom] là các nút thao tác luôn hiện ở đáy màn hình.
+ * [content] nhận hàm sao chép câu hỏi.
  */
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun SessionScaffold(
     step: Any,
     finished: Boolean,
     onClose: () -> Unit,
     topEnd: @Composable () -> Unit,
+    bottom: (@Composable () -> Unit)? = null,
     content: @Composable (copy: (Question, Int?) -> Unit) -> Unit,
 ) {
     val scope = rememberCoroutineScope()
@@ -73,16 +91,35 @@ fun SessionScaffold(
         }
     }
 
-    Scaffold(snackbarHost = { SnackbarHost(snackbar) }) { padding ->
+    Scaffold(
+        snackbarHost = { SnackbarHost(snackbar) },
+        bottomBar = {
+            if (bottom != null) {
+                Surface(color = MaterialTheme.colorScheme.surfaceContainer) {
+                    Box(Modifier.fillMaxWidth().navigationBarsPadding().padding(horizontal = 16.dp, vertical = 12.dp)) {
+                        bottom()
+                    }
+                }
+            }
+        },
+        topBar = {
+            TopAppBar(
+                title = {},
+                navigationIcon = { IconButton(leave) { Icon(AppIcons.Close, "Đóng") } },
+                actions = {
+                    topEnd()
+                    Spacer(Modifier.width(12.dp))
+                },
+                colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.surface),
+            )
+        },
+    ) { padding ->
         key(step) {
             Column(
-                Modifier.padding(padding).verticalScroll(rememberScrollState()).padding(16.dp),
-                verticalArrangement = Arrangement.spacedBy(12.dp),
+                Modifier.padding(padding).fillMaxSize().verticalScroll(rememberScrollState())
+                    .padding(start = 16.dp, end = 16.dp, bottom = 16.dp),
+                verticalArrangement = Arrangement.spacedBy(14.dp),
             ) {
-                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                    TextButton(leave) { Text("✕ Đóng") }
-                    Row(Modifier.weight(1f), horizontalArrangement = Arrangement.End) { topEnd() }
-                }
                 content(copy)
             }
         }
@@ -106,29 +143,71 @@ fun SessionScaffold(
 
 @Composable
 fun Header(title: String, position: Int, total: Int) {
-    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-        Text("$title · $position/$total", style = MaterialTheme.typography.labelLarge)
-        LinearProgressIndicator({ position.toFloat() / total }, Modifier.fillMaxWidth())
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(
+                title,
+                Modifier.weight(1f),
+                style = MaterialTheme.typography.titleSmall,
+                color = MaterialTheme.colorScheme.primary,
+            )
+            Text("$position/$total", style = MaterialTheme.typography.labelLarge)
+        }
+        RoundedProgress(position.toFloat() / total)
     }
 }
 
 @Composable
 fun Primary(label: String, onClick: () -> Unit) {
-    Button(onClick, Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text(label) }
+    BigButton(label, onClick)
 }
 
 @Composable
 fun CopyButton(onClick: () -> Unit) {
-    OutlinedButton(onClick, Modifier.fillMaxWidth()) { Text("Sao chép hỏi AI") }
+    OutlinedButton(onClick, Modifier.fillMaxWidth().heightIn(min = 48.dp), shape = MaterialTheme.shapes.medium) {
+        Icon(AppIcons.Copy, null, Modifier.size(18.dp))
+        Spacer(Modifier.width(8.dp))
+        Text("Sao chép hỏi AI")
+    }
 }
 
 @Composable
 fun Verdict(correct: Boolean) {
-    Text(
-        if (correct) "✓ Đúng" else "✗ Sai",
-        style = MaterialTheme.typography.titleLarge,
-        color = if (correct) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.error,
-    )
+    val success = LocalExtraColors.current.success
+    val colors = MaterialTheme.colorScheme
+    Surface(
+        Modifier.fillMaxWidth(),
+        shape = MaterialTheme.shapes.medium,
+        color = if (correct) success.soft else colors.errorContainer,
+        contentColor = if (correct) success.onSoft else colors.onErrorContainer,
+    ) {
+        Text(
+            if (correct) "✓ Đúng" else "✗ Sai",
+            Modifier.padding(horizontal = 16.dp, vertical = 12.dp),
+            style = MaterialTheme.typography.titleLarge,
+        )
+    }
+}
+
+/** Màn tổng kết cuối phiên; [correct] null khi phiên không có mục nào. */
+@Composable
+fun SummaryCard(title: String, correct: Int?, wrong: Int) {
+    val success = LocalExtraColors.current.success
+    AppCard {
+        Text(title, style = MaterialTheme.typography.headlineSmall)
+        if (correct != null) {
+            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                StatTile("Đúng", "$correct", Modifier.weight(1f), success.soft, success.onSoft)
+                StatTile(
+                    "Sai",
+                    "$wrong",
+                    Modifier.weight(1f),
+                    MaterialTheme.colorScheme.errorContainer,
+                    MaterialTheme.colorScheme.onErrorContainer,
+                )
+            }
+        }
+    }
 }
 
 @Composable
@@ -143,41 +222,80 @@ fun QuestionBody(question: Question, selected: Int?, showFurigana: Boolean, onCh
         QuestionKind.SYNONYM -> "Chọn từ đồng nghĩa"
         QuestionKind.N2_GRAMMAR, QuestionKind.TOEIC_GRAMMAR -> "Chọn đáp án đúng"
     }
-    Text(request, style = MaterialTheme.typography.titleMedium)
-    question.context?.let { RubyText(it, ruby, style = MaterialTheme.typography.bodyLarge) }
     val promptStyle = if (question.kind == QuestionKind.TOEIC_GRAMMAR) {
         MaterialTheme.typography.titleLarge
     } else {
         MaterialTheme.typography.headlineSmall
     }
-    RubyText(question.prompt, ruby, style = promptStyle)
-    question.hint?.let { Text("Gợi ý: $it", style = MaterialTheme.typography.bodyMedium) }
-    question.note?.let { Text(it, style = MaterialTheme.typography.bodySmall) }
+    AppCard {
+        Text(
+            request,
+            style = MaterialTheme.typography.labelLarge,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        question.context?.let { RubyText(it, ruby, style = MaterialTheme.typography.bodyLarge) }
+        RubyText(question.prompt, ruby, style = promptStyle)
+        question.hint?.let { Text("Gợi ý: $it", style = MaterialTheme.typography.bodyMedium) }
+        question.note?.let { Text(it, style = MaterialTheme.typography.bodySmall) }
+    }
 
     val colors = MaterialTheme.colorScheme
-    question.options.forEachIndexed { index, option ->
-        val answered = selected != null
-        val isAnswer = answered && index == question.answerIndex
-        val isWrongPick = answered && index == selected && !isAnswer
-        Surface(
-            onClick = { onChoose(index) },
-            enabled = !answered,
-            shape = RoundedCornerShape(12.dp),
-            color = when {
-                isAnswer -> colors.primaryContainer
-                isWrongPick -> colors.errorContainer
-                else -> colors.surface
-            },
-            border = BorderStroke(1.dp, colors.outline),
-            modifier = Modifier.fillMaxWidth().semantics { role = Role.Button },
-        ) {
-            Row(
-                Modifier.heightIn(min = 52.dp).padding(horizontal = 16.dp, vertical = 8.dp),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(12.dp),
+    val success = LocalExtraColors.current.success
+    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        question.options.forEachIndexed { index, option ->
+            val answered = selected != null
+            val isAnswer = answered && index == question.answerIndex
+            val isWrongPick = answered && index == selected && !isAnswer
+            val edge = when {
+                isAnswer -> success.strong
+                isWrongPick -> colors.error
+                else -> colors.outlineVariant
+            }
+            Surface(
+                onClick = { onChoose(index) },
+                enabled = !answered,
+                shape = MaterialTheme.shapes.medium,
+                color = when {
+                    isAnswer -> success.soft
+                    isWrongPick -> colors.errorContainer
+                    else -> colors.surfaceContainerLow
+                },
+                contentColor = when {
+                    isAnswer -> success.onSoft
+                    isWrongPick -> colors.onErrorContainer
+                    else -> colors.onSurface
+                },
+                border = BorderStroke(if (isAnswer || isWrongPick) 2.dp else 1.dp, edge),
+                modifier = Modifier.fillMaxWidth().semantics { role = Role.Button },
             ) {
-                Text(if (isAnswer) "✓" else if (isWrongPick) "✗" else "${index + 1}")
-                RubyText(option, ruby, Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
+                Row(
+                    Modifier.heightIn(min = 56.dp).padding(horizontal = 14.dp, vertical = 10.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(14.dp),
+                ) {
+                    Surface(
+                        Modifier.size(30.dp),
+                        shape = CircleShape,
+                        color = when {
+                            isAnswer -> success.strong
+                            isWrongPick -> colors.error
+                            else -> colors.secondaryContainer
+                        },
+                        contentColor = when {
+                            isAnswer -> success.onStrong
+                            isWrongPick -> colors.onError
+                            else -> colors.onSecondaryContainer
+                        },
+                    ) {
+                        Box(contentAlignment = Alignment.Center) {
+                            Text(
+                                if (isAnswer) "✓" else if (isWrongPick) "✗" else "${index + 1}",
+                                style = MaterialTheme.typography.labelLarge,
+                            )
+                        }
+                    }
+                    RubyText(option, ruby, Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
+                }
             }
         }
     }
