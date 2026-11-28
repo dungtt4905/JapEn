@@ -24,7 +24,7 @@ Thứ tự ưu tiên phần hết sớm nhất. Số "token" là ước tính th
 | 7 ✓ | 300 từ N2, 150 câu TOEIC | 1.127 / 468 / 550 | ~60 nghìn |
 | 8 ✓ | 350 từ TOEIC | 1.127 / 818 / 550 | ~60 nghìn |
 | 9 ✓ | 350 từ N2, 240 câu TOEIC | 1.477 / 818 / 790 | ~70 nghìn |
-| 10 | 350 từ TOEIC | 1.477 / 1.168 / 790 | ~60 nghìn |
+| 10 ✓ | 350 từ TOEIC | 1.477 / 1.168 / 790 | ~60 nghìn |
 | 11 | 300 từ N2, 210 câu TOEIC | 1.777 / 1.168 / 1.000 | ~70 nghìn |
 | 12 | 332 từ TOEIC, kiểm tra tổng, đóng gói APK | 1.777 / 1.500 / 1.000 | ~60 nghìn |
 

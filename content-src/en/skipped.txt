@@ -146,3 +146,29 @@ info|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
 taker|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
 reflexive|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
 skateboard|quá cơ bản, quá hẹp hoặc là tiền tố, không cần cho TOEIC
+basketball|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+bomber|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+kilometer|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+peacekeeping|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+snowy|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+clone|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+riot|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+baker|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+e-book|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+tranche|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+sticker|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+brutal|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+trash|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+dip|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+capita|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+tobacco|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+skate|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+yen|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+delta|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+unauthorize|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+vest|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+bye|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+cheeseburger|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+popcorn|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+volleyball|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
+baseball|quá cơ bản, quá hẹp hoặc ít gắn với TOEIC
