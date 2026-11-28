@@ -1,0 +1,156 @@
+@topic|adj-vocab|Chọn tính từ theo nghĩa|Đọc danh từ được bổ nghĩa và giới từ đi sau để chọn tính từ hợp nghĩa.
+1|Applicants must have a _____ driver's license.|valid;vivid;vague;vacant|valid = còn hiệu lực.|vacant = trống, bỏ không.|a valid license
+2|The hotel is _____ located near the airport, so guests can walk to the terminal.|conveniently;convenient;convenience;conveniences|Bổ nghĩa cho "located" cần trạng từ.|Trạng từ đứng trước V3.|be conveniently located
+3|Please keep all customer information strictly _____.|confidential;confident;confiding;confidence|confidential = bảo mật.|confident = tự tin.|keep + O + confidential
+4|We offer _____ prices on all office furniture.|competitive;competent;competing against;competition|competitive prices = giá cạnh tranh.|competent = có năng lực.|competitive price
+5|The manager was _____ with the results of the campaign.|satisfied;satisfying;satisfactory;satisfaction|Người cảm thấy hài lòng dùng đuôi -ed + with.|satisfactory = đạt yêu cầu.|be satisfied with
+6|Employees are _____ for a bonus after one year of service.|eligible;capable;possible;available to|"Đủ điều kiện nhận" là "eligible for".|capable đi với "of".|be eligible for
+7|The new model is far more energy-_____ than the old one.|efficient;effective of;sufficient of;proficient|energy-efficient = tiết kiệm năng lượng.|proficient = thành thạo.|energy-efficient
+8|Due to the storm, all flights are _____ to delays.|subject;object;related;exposed with|subject to = có thể bị.|exposed đi với "to".|be subject to
+9|Mr. Tan is a highly _____ accountant with fifteen years in the field.|experienced;experiencing;experiential;experimental|experienced = giàu kinh nghiệm.|experimental = thử nghiệm.|an experienced + N
+10|The report provides a _____ analysis of market trends.|comprehensive;comprehensible of;compulsory;compatible|comprehensive = toàn diện.|compatible = tương thích.|comprehensive analysis
+11|This software is not _____ with older operating systems.|compatible;comparable;competent;compliant of|compatible with = tương thích với.|comparable = so sánh được.|be compatible with
+12|Sales have shown a _____ increase of 20 percent this quarter.|considerable;considerate;considering;considered|considerable = đáng kể.|considerate = chu đáo.|a considerable increase
+13|It was very _____ of you to send flowers.|considerate;considerable;consideration;considering|considerate = chu đáo, biết nghĩ cho người khác.|considerable = đáng kể.|It is considerate of sb to V
+14|Safety training is _____ for all new factory workers.|mandatory;voluntary of;momentary;monetary|mandatory = bắt buộc.|monetary = thuộc tiền tệ.|mandatory for sb
+15|The museum is _____ closed for renovations and will reopen in June.|temporarily;temporary;temporal of;temporariness|Bổ nghĩa cho "closed" cần trạng từ.|temporary là tính từ.|be temporarily closed
+16|We are looking for a _____ supplier who always delivers on time.|reliable;reliant;relying;relieved|reliable = đáng tin cậy.|reliant = phụ thuộc vào.|a reliable supplier
+17|The conference room is large enough to be _____ for 100 people.|suitable;suited with;suiting;suit|"Phù hợp cho ai" là "suitable for".|suited đi với "to" hoặc "for", không đi với "with".|be suitable for
+18|Our staff are fully _____ of the new regulations.|aware;known;noticed;familiar|"Biết rõ về" là "aware of".|familiar đi với "with".|be aware of
+19|The company made a _____ decision to postpone the launch after reviewing the test data.|sensible;sensitive;sensory;sensational|sensible = hợp lý, sáng suốt.|sensitive = nhạy cảm.|a sensible decision
+20|Seats are limited, and tickets are _____ on a first-come, first-served basis.|available;availability;avail;availably|Sau "are" cần tính từ.|availability là danh từ.|be available
+21|P6:Thank you for your interest in the sales position. We received many _____ applications this year, so the selection process was difficult.|impressive;impressed;impression;impressively|Đứng trước danh từ, nói hồ sơ gây ấn tượng, dùng đuôi -ive.|impressed tả người bị gây ấn tượng.|impressive + N
+22|P6:The elevator in the east wing is out of order. Please use the west elevator until _____ notice.|further;farther of;future of;furthest of|until further notice = cho đến khi có thông báo mới.|Cụm cố định.|until further notice
+23|P6:Our new loyalty program is simple. Members earn points on every purchase, and the points are _____ for one year.|valid;value;validate;validity|"Có hiệu lực" dùng tính từ "valid" sau "are".|validity là danh từ.|be valid for + thời gian
+24|P6:The clinic has extended its hours. Evening appointments are especially _____, so we suggest booking early.|popular;popularity;popularly;popularize|Sau "are especially" cần tính từ.|popularity là danh từ.|be + trạng từ + adj
+25|P6:We regret that the item you ordered is _____ out of stock. We expect new supplies next week.|currently;current;currency;currents|Bổ nghĩa cho cụm "out of stock" cần trạng từ.|currency = tiền tệ.|currently out of stock
+@topic|phrasal-verb|Cụm động từ thường gặp|Nghĩa của cụm phụ thuộc vào tiểu từ đi sau, cần học cả cụm.
+1|The meeting has been _____ off until next Monday.|put;taken;given;made|put off = hoãn lại.|put off = postpone.|put off + N
+2|Please _____ out this form and return it to the front desk.|fill;write up of;make;do|fill out a form = điền vào biểu mẫu.|fill in cũng dùng được.|fill out a form
+3|Our printer has run _____ of ink.|out;off;over;up|run out of = hết sạch.|run over = quá giờ, tràn.|run out of
+4|We are looking _____ to meeting you next week.|forward;ahead of;onward;up|look forward to = mong chờ.|Sau "to" dùng V-ing.|look forward to + V-ing
+5|The company decided to _____ down the offer because the price was too low.|turn;put out;get;take over|turn down = từ chối.|take over = tiếp quản.|turn down an offer
+6|Ms. Rossi will _____ over the project while Mr. Lee is on leave.|take;come;fall;sit|take over = tiếp quản.|Người thay phụ trách dùng "take over".|take over + N
+7|Could you _____ over these figures before I send the report?|look;take after;run out;give|look over = xem lại, kiểm tra qua.|go over cũng cùng nghĩa.|look over + N
+8|The airline had to _____ off the flight because of heavy snow.|call;put up;turn;set|call off = hủy bỏ.|set off = khởi hành.|call off a flight
+9|The technician is trying to _____ out why the system crashed.|figure;count on;make up;stand|figure out = tìm hiểu ra.|count on = trông cậy vào.|figure out + wh-clause
+10|I am in a meeting now, but I will call you _____ this afternoon.|back;return;behind;reply|call someone back = gọi lại cho ai.|"return" đi trực tiếp: return your call.|call sb back
+11|The firm plans to _____ up a new office in Hanoi.|set;put off;take;bring about of|set up = thành lập.|put off = hoãn.|set up an office
+12|Sales are expected to _____ up during the holiday season.|pick;make;look into;carry|pick up = khởi sắc, tăng trở lại.|look into = điều tra.|sales pick up
+13|The committee will _____ into the customer's complaint.|look;take;watch over to;see off|look into = điều tra, xem xét.|see off = tiễn.|look into + N
+14|We can no longer _____ up with the constant noise from the construction site.|put;keep away;come;hold|put up with = chịu đựng.|come up with = nghĩ ra.|put up with
+15|The marketing team came _____ with a creative slogan.|up;over;down;along of|come up with = nghĩ ra.|come down with = mắc bệnh.|come up with an idea
+16|Please _____ in your expense report by Friday.|hand;hold;put on;give up of|hand in = nộp.|hand in = submit.|hand in a report
+17|The store will _____ out free samples this weekend.|give;make;take up;set about of|give out = phát cho mọi người.|take up = bắt đầu một thú vui.|give out samples
+18|Employees must _____ with the new dress code.|comply;obey;follow up;agree to|"Tuân thủ" đi với "with" là "comply with".|obey không đi với "with".|comply with
+19|The old equipment will be phased _____ over the next two years.|out;up;on;into of|phase out = loại bỏ dần.|phase in = đưa vào dần.|phase out
+20|If you cannot attend, please let someone _____ in for you.|fill;do;make;keep|fill in for = làm thay.|stand in for cũng cùng nghĩa.|fill in for sb
+21|P6:Our annual picnic was scheduled for Saturday. Because heavy rain is forecast, we have decided to _____ it off until June 12.|put;take;show;pay|put off = hoãn lại, có ngày mới đi kèm.|pay off = trả hết nợ.|put + it + off
+22|P6:The new phone system will be installed on Friday. Please do not worry if your line is _____ off for a few minutes.|cut;broken;taken up;run|cut off = bị ngắt đường dây.|break off = bẻ rời, chấm dứt.|be cut off
+23|P6:Thank you for joining our team. On your first day, a colleague will _____ you around the office.|show;look;see to;watch|show sb around = dẫn đi tham quan.|look around không nhận người theo nghĩa này.|show sb around
+24|P6:We have received your request for a refund. It usually takes five days to carry _____ the necessary checks.|out;away;on with of;over|carry out checks = tiến hành kiểm tra.|carry over = chuyển sang kỳ sau.|carry out
+25|P6:Our supplier raised its prices again. To keep costs under control, we may need to cut _____ on packaging.|back;off with;up of;out of|cut back on = cắt giảm.|cut off = cắt đứt.|cut back on
+@topic|confusing-words|Cặp từ dễ nhầm|Phân biệt từ gần âm, gần nghĩa bằng từ loại và tân ngữ đi sau.
+1|The new tax will _____ small businesses the most.|affect;effect;affection;effective|Cần động từ "ảnh hưởng đến" là "affect".|effect thường là danh từ.|affect + O
+2|The policy had a positive _____ on morale.|effect;affect;effort;infect|Sau "a positive" cần danh từ "effect" (tác động).|effort = nỗ lực.|have an effect on
+3|The bank will _____ you money at a low rate.|lend;borrow;rent;hire|"Cho vay" là "lend + người + tiền".|borrow = đi vay.|lend sb sth
+4|May I _____ your stapler for a moment?|borrow;lend;loan;owe|"Mượn" của người khác là "borrow".|lend = cho mượn.|borrow sth
+5|Prices have _____ sharply since January.|risen;raised;arisen from;aroused|"rise" là nội động từ, không có tân ngữ.|raise cần tân ngữ.|S + rise
+6|The landlord plans to _____ the rent next year.|raise;rise;arise;arouse|Có tân ngữ "the rent" nên dùng ngoại động từ "raise".|rise không nhận tân ngữ.|raise + O
+7|Please _____ me to send the invoice tomorrow.|remind;remember;recall;memorize|"Nhắc ai làm gì" là "remind sb to V".|remember = tự nhớ.|remind sb to V
+8|The consultant gave us useful _____ on hiring.|advice;advise;advices;advising of|Cần danh từ không đếm được "advice".|advise là động từ.|give advice on
+9|We strongly _____ you to back up your files.|advise;advice;advisor;advisory|Cần động từ "advise".|advice là danh từ.|advise sb to V
+10|The meeting room can _____ twelve people.|accommodate;adjust;accompany;accomplish|accommodate = chứa được.|accompany = đi cùng.|accommodate + số người
+11|All visitors must be _____ by a staff member.|accompanied;accommodated;accomplished;accustomed|"Được ai đi cùng" là "be accompanied by".|accomplished = hoàn thành.|be accompanied by
+12|The _____ reason for the delay was a shortage of parts.|principal;principle;principally;principles|principal = chính, chủ yếu (tính từ).|principle = nguyên tắc (danh từ).|the principal + N
+13|We ran out of printer paper and _____ supplies.|stationery;stationary;station;stationing|stationery = văn phòng phẩm.|stationary = đứng yên.|stationery supplies
+14|Please remain _____ until the vehicle stops completely.|seated;sitting down of;seating;seat|remain seated = ngồi yên tại chỗ.|seating = sự sắp chỗ.|remain seated
+15|The workshop is _____ to all employees, free of charge.|open;opened up;opening;openly|"Dành cho mọi người" là "be open to".|opened chỉ hành động mở.|be open to
+16|Your payment is _____ on the first of each month.|due;owing to;debt;ought|due = đến hạn.|owing to = bởi vì.|be due on + ngày
+17|We will keep you _____ of any changes.|informed;informative;informing;information|keep sb informed = giữ cho ai nắm tin.|informative = nhiều thông tin.|keep sb informed of
+18|The seminar was very _____, and I learned a lot about tax law.|informative;informed;informal of;informant|informative = bổ ích, nhiều thông tin.|informed = am hiểu.|an informative seminar
+19|Only authorized _____ may enter the laboratory.|personnel;personal;personally;person|personnel = nhân viên.|personal = cá nhân.|authorized personnel
+20|We cannot _____ your application without a signature.|process;proceed;precede;possess|process an application = xử lý hồ sơ.|proceed không nhận tân ngữ.|process + O
+21|P6:Thank you for your order. Your parcel will be shipped today. Please keep this e-mail for your _____.|records;recordings;recorder;record to|for your records = để bạn lưu.|recordings = bản ghi âm, ghi hình.|for your records
+22|P6:The renovation of the cafeteria begins Monday. During this time, hot meals will not be served. We apologize for any _____ this may cause.|inconvenience;inconvenient;convenience of;inconveniently|Sau "any" cần danh từ "inconvenience".|inconvenient là tính từ.|cause inconvenience
+23|P6:Our records show that your subscription has expired. If you wish to _____ receiving the magazine, please renew online.|continue;contain;consist;contact|continue + V-ing = tiếp tục.|contain = chứa.|continue + V-ing
+24|P6:The workshop has reached its maximum number of participants. We are therefore unable to _____ any further registrations.|accept;except;expect;excerpt|accept = nhận.|except = ngoại trừ.|accept registrations
+25|P6:Ms. Cho has worked here for ten years. Her knowledge of our products is _____, and new staff often ask for her help.|extensive;expensive;extended to;extent|extensive = sâu rộng.|expensive = đắt.|extensive knowledge
+@topic|causative|Cấu trúc sai khiến|Xác định động từ chính (make, have, let, get, help) để chọn dạng động từ theo sau.
+1|The manager made everyone _____ late on Friday.|stay;to stay;staying;stayed|make + O + V nguyên mẫu không "to".|Dạng bị động mới dùng "be made to V".|make sb V
+2|We had a technician _____ the network.|check;to check;checked;checks|have + người + V nguyên mẫu.|have + vật + V3.|have sb V
+3|I need to have my car _____ before the trip.|serviced;service;servicing;to service|have + vật + V3: thuê người khác làm.|Tân ngữ là vật chịu tác động.|have sth V3
+4|The company lets employees _____ from home on Fridays.|work;to work;working;worked|let + O + V nguyên mẫu.|allow + O + to V.|let sb V
+5|The new policy allows staff _____ flexible hours.|to choose;choose;choosing;chosen|Mẫu cần nhớ: allow + O + to V.|let mới dùng V nguyên mẫu.|allow sb to V
+6|We got the supplier _____ the price.|to lower;lower;lowered;lowers|get + người + to V.|have + người + V.|get sb to V
+7|Ms. Diaz got the report _____ ahead of schedule.|finished;finish;to finish;finishes|get + vật + V3.|Báo cáo được hoàn thành.|get sth V3
+8|The loud music made it hard _____ on the call.|to concentrate;concentrate;concentrated;concentrates|Mẫu cần nhớ: make it + adj + to V.|"it" là tân ngữ giả.|make it hard to V
+9|The security guard would not let the visitor _____ without a pass.|enter;to enter;entering;entered|let + O + V nguyên mẫu.|permit + O + to V.|let sb V
+10|Bad weather forced the organizers _____ the event.|to cancel;cancel;cancelling;cancelled|Mẫu cần nhớ: force + O + to V.|make + O + V.|force sb to V
+11|The software enables users _____ files securely.|to share;share;sharing;shared|Mẫu cần nhớ: enable + O + to V.|help có thể bỏ "to".|enable sb to V
+12|The director had the contract _____ by a lawyer.|reviewed;review;to review;reviews|have + vật + V3 + by.|Hợp đồng được xem xét.|have sth V3 by sb
+13|Employees were made _____ the safety course again.|to take;take;taking;took|Bị động của make dùng "to V".|Chủ động: make sb take.|be made to V
+14|The discount encouraged customers _____ in bulk.|to buy;buy;buying of;bought|Mẫu cần nhớ: encourage + O + to V.|suggest không theo mẫu này.|encourage sb to V
+15|The rule requires drivers _____ a daily log.|to keep;keep;keeping;kept|Mẫu cần nhớ: require + O + to V.|require that + S + V nguyên mẫu.|require sb to V
+16|We should have the office windows _____ at least twice a year.|cleaned;clean;to clean;cleans|have + vật + V3.|Cửa sổ được lau.|have sth V3
+17|The manager asked the intern _____ the visitors a tour.|to give;give;giving;gave|Mẫu cần nhớ: ask + O + to V.|let + O + V.|ask sb to V
+18|Our trainer will have each participant _____ a short presentation.|deliver;to deliver;delivered;delivers|have + người + V nguyên mẫu.|get + người + to V.|have sb V
+19|The high cost caused the board _____ the plan.|to reconsider;reconsider;reconsidering;reconsidered|Mẫu cần nhớ: cause + O + to V.|make + O + V.|cause sb to V
+20|You can have the documents _____ to your office for a small fee.|delivered;deliver;delivering;to deliver|have + vật + V3.|Tài liệu được giao.|have sth V3
+21|P6:Our photocopier has broken down again. We will have it _____ this afternoon. In the meantime, please use the machine on the second floor.|repaired;repair;repairing;repairs|have + it (vật) + V3.|Máy được sửa.|have sth V3
+22|P6:The museum now offers audio guides. They allow visitors _____ the exhibits at their own pace.|to explore;explore;exploring;explored|Mẫu cần nhớ: allow + O + to V.|let mới bỏ "to".|allow sb to V
+23|P6:We value your opinion. The short survey should not make you _____ more than three minutes.|spend;to spend;spending;spent|make + O + V nguyên mẫu.|Không thêm "to".|make sb V
+24|P6:Your new badge is ready. Please get your manager _____ the request form before collecting it.|to sign;sign;signed;signing of|get + người + to V.|have + người + V.|get sb to V
+25|P6:The heating system will be checked tomorrow. If your room is still cold afterward, let us _____ so that we can send someone.|know;to know;knowing;known|let + O + V nguyên mẫu.|let us know là cụm cố định.|let sb V
+@topic|parallel|Cấu trúc song song|Các thành phần nối bằng and, or, but, as well as trong một danh sách phải cùng dạng.
+1|The job involves answering calls, scheduling meetings, and _____ reports.|preparing;prepare;to prepare;prepared|Danh sách sau "involves" đều là V-ing.|Giữ cùng dạng trong cả chuỗi.|V-ing, V-ing, and V-ing
+2|Our goal is to increase sales and _____ costs.|reduce;reducing;reduced;reduction|Nối với "increase" sau "to" nên dùng V nguyên mẫu.|Có thể lược "to" ở vế sau.|to V and V
+3|The ideal candidate is punctual, organized, and _____.|reliable;reliability;rely;reliably|Chuỗi tính từ sau "is".|reliability là danh từ.|adj, adj, and adj
+4|Please read the instructions carefully and _____ them exactly.|follow;following;followed;to following|Hai mệnh lệnh nối bằng "and".|Cả hai là V nguyên mẫu.|V and V
+5|The new system works quickly, quietly, and _____.|efficiently;efficient;efficiency;more efficient of|Chuỗi trạng từ bổ nghĩa cho "works".|efficient là tính từ.|adv, adv, and adv
+6|We are hiring for positions in sales, marketing, and _____.|finance;financial;financially;financed|Chuỗi danh từ chỉ bộ phận.|financial là tính từ.|N, N, and N
+7|Employees may submit forms by e-mail or _____ them to the office.|bring;bringing;brought;brings|Nối với "submit" sau "may".|Hai động từ cùng sau modal.|may V or V
+8|The workshop teaches participants how to plan budgets and _____ expenses.|track;tracking;tracked;tracks|Nối với "plan" sau "how to".|Cùng dạng nguyên mẫu.|how to V and V
+9|Ms. Ito enjoys leading projects as well as _____ new staff.|training;train;trained;to training|Hai vế của "as well as" cùng dạng V-ing.|enjoy + V-ing.|V-ing as well as V-ing
+10|The package includes free delivery, installation, and technical _____.|support;supportive;supportively;supported|Chuỗi danh từ sau "includes".|supportive là tính từ.|N, N, and N
+11|Our staff treat every client politely and _____.|professionally;professional;profession;professionalism|Nối với trạng từ "politely".|professional là tính từ.|adv and adv
+12|The auditor will visit the factory, interview managers, and _____ the records.|inspect;inspecting;inspected;inspects|Chuỗi động từ sau "will".|Cả ba là V nguyên mẫu.|will V, V, and V
+13|The office is spacious but _____.|noisy;noise;noisily;noises|"but" nối hai tính từ.|noisily là trạng từ.|adj but adj
+14|Last year the firm opened two branches and _____ forty employees.|hired;hires;hiring;hire|Cùng thì quá khứ với "opened".|Giữ thì nhất quán.|V2 and V2
+15|The manual explains how the device operates and how it _____ be maintained.|should;is;has;being|Hai mệnh đề "how ..." song song, cần động từ khuyết thiếu.|Cấu trúc modal + be + V3.|how S + V and how S + V
+16|Traveling by train is often cheaper than _____ by plane.|traveling;travel to;traveled;travels|So sánh hai hành động cùng dạng V-ing.|So sánh phải cân hai vế.|V-ing is cheaper than V-ing
+17|We would rather postpone the launch than _____ an unfinished product.|release;releasing;released;to releasing|Mẫu cần nhớ: would rather V than V.|Hai vế đều là V nguyên mẫu.|would rather V than V
+18|The course is designed for beginners and for _____ who want a review.|those;them;these of;their|Nối cụm "for beginners" với "for those who".|those who = những người mà.|for N and for those who
+19|Customers praised the quality of the food and the _____ of the service.|speed;speedy;speedily;speeding up to|Song song hai cụm "the + danh từ + of".|speedy là tính từ.|the N of ... and the N of ...
+20|To apply, complete the form, attach a résumé, and _____ both to HR.|send;sending;sent;sends|Chuỗi mệnh lệnh.|Cùng dạng V nguyên mẫu.|V, V, and V
+21|P6:Our volunteers help in many ways. They greet visitors, answer questions, and _____ tours of the garden.|lead;leading;to leading;leader|Chuỗi động từ chung chủ ngữ "They" ở hiện tại.|Cùng dạng với greet, answer.|S + V, V, and V
+22|P6:The updated app is easier to use. Users can now check balances, pay bills, and _____ money in seconds.|transfer;transferring;transferred;transfers|Chuỗi động từ sau "can".|Cùng là V nguyên mẫu.|can V, V, and V
+23|P6:We are proud of our new facility. It is modern, comfortable, and environmentally _____.|friendly;friend;friendship;befriend|Chuỗi tính từ; "environmentally friendly" = thân thiện môi trường.|friendly là tính từ dù có đuôi -ly.|adj, adj, and adj
+24|P6:This position requires strong writing skills, attention to detail, and the _____ to meet deadlines.|ability;able;ably;enable|Chuỗi danh từ sau "requires".|able là tính từ.|the ability to V
+25|P6:Before you leave, please switch off your computer, lock your drawer, and _____ the windows.|close;closing;closed;to closing|Chuỗi mệnh lệnh sau "please".|Cùng dạng V nguyên mẫu.|please V, V, and V
+@topic|complex-prep|Cụm giới từ|Sau cụm giới từ là danh từ hoặc V-ing; chọn theo quan hệ nghĩa giữa hai vế.
+1|_____ the heavy rain, the game continued.|Despite;Although;Because of;Even|"Mặc dù" đứng trước cụm danh từ là "Despite".|Although đi với mệnh đề.|Despite + N
+2|The road was closed _____ flooding.|due to;despite;in order to;except for|Nguyên nhân + danh từ dùng "due to".|despite chỉ sự nhượng bộ.|due to + N
+3|_____ to our records, your payment was received on May 3.|According;Accordingly;Accordance;Accorded|Mẫu cần nhớ: according to = theo.|accordingly là trạng từ, không đi trong cụm này.|according to + N
+4|_____ addition to a salary, the job offers a housing allowance.|In;On;At;By|in addition to = ngoài ra còn.|Cụm cố định.|in addition to + N
+5|Please use the stairs _____ of the elevator during the drill.|instead;rather;place;spite|instead of = thay vì.|rather phải đi với "than".|instead of + N
+6|All staff attended the meeting _____ for Mr. Wu, who was ill.|except;without;besides to;beyond to|except for = ngoại trừ.|Cụm cố định.|except for + N
+7|The event will be held indoors in _____ of rain.|case;spite;terms;favor|in case of = trong trường hợp.|in spite of = mặc dù.|in case of + N
+8|In _____ of the delay, we are offering a 10 percent discount.|light;case to;order;addition|in light of = xét đến.|in order phải đi với "to V".|in light of + N
+9|_____ behalf of the company, I would like to thank you.|On;In;At;For|on behalf of = thay mặt.|Cụm cố định.|on behalf of
+10|The offer is valid only in _____ with a store membership card.|conjunction;connection of;combine;contact of|in conjunction with = kết hợp với.|Cụm trang trọng.|in conjunction with
+11|The project was completed ahead _____ schedule.|of;to;from;than|ahead of schedule = trước tiến độ.|behind schedule = chậm tiến độ.|ahead of schedule
+12|_____ regard to your question about fees, there is no extra charge.|With;For;To;By|with regard to = về việc.|in regard to cũng đúng.|with regard to
+13|Salaries are determined _____ on experience.|based;basis;basing of;base|based on = dựa trên.|on the basis of là cụm khác.|based on + N
+14|The office will be painted _____ the course of next week.|over;above;across to;upon|over the course of = trong suốt.|in the course of cũng dùng được.|over the course of
+15|Thanks _____ your support, we reached our fundraising goal.|to;for;of;with|thanks to = nhờ có.|"Thanks for" dùng để cảm ơn, không chỉ nguyên nhân.|thanks to + N
+16|Prices will increase in _____ with inflation.|line;row;way;order|in line with = phù hợp với.|Cụm cố định.|in line with
+17|The company chose Da Nang _____ of its modern port.|because;since;due;owing|"because of" là cụm giới từ chỉ nguyên nhân.|due và owing phải đi với "to".|because of + N
+18|_____ the exception of Sunday, the gym is open daily.|With;In;On;By|with the exception of = ngoại trừ.|Cụm cố định.|with the exception of
+19|The manager spoke in _____ of the new proposal, saying it would save money.|favor;spite;place;case|in favor of = ủng hộ.|in spite of = mặc dù.|in favor of
+20|All applications will be considered _____ of the candidate's age.|regardless;regarding;regard;regarded|regardless of = bất kể.|regarding = về việc, không đi với "of".|regardless of + N
+21|P6:The north parking lot will be closed next week _____ to resurfacing work. Please use the south lot instead.|due;because;thanks of;owed|"due to" chỉ nguyên nhân; "because" phải đi với "of".|owing to cũng dùng được.|due to + N
+22|P6:Our branch on Park Street will move in July. _____ of this change, our phone number will stay the same.|Regardless;Because;Instead;Ahead|"Số điện thoại vẫn giữ nguyên bất kể thay đổi" là "regardless of".|"Because of" tạo quan hệ nhân quả, trái nghĩa câu.|regardless of + N
+23|P6:The training day includes talks by two guest speakers. _____ addition, there will be a hands-on session after lunch.|In;On;At;By|"In addition," = ngoài ra, mở đầu câu.|Cụm cố định.|In addition,
+24|P6:We cannot ship your order yet. According _____ our system, the delivery address is incomplete.|to;with;by;on|Mẫu cần nhớ: according to = theo.|Cụm cố định.|according to + N
+25|P6:The company dinner has been moved to a larger restaurant. This is _____ of the high number of guests who signed up.|because;due;despite;thanks|"This is because of + danh từ" nêu lý do.|due phải đi với "to".|because of + N

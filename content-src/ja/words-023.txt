@@ -1,0 +1,47 @@
+登場|とうじょう|n|ĐĂNG TRƯỜNG|sự xuất hiện, ra sân|appearance, entrance|主役{しゅやく}が舞台{ぶたい}に【登場{とうじょう}】した。|Vai chính bước ra sân khấu.|新{あたら}しい技術{ぎじゅつ}が次々{つぎつぎ}と【登場{とうじょう}】する。|Công nghệ mới liên tiếp xuất hiện.
+捜す|さがす|v|SƯU|tìm kiếm (người, vật mất)|to search for|警察{けいさつ}が行方不明者{ゆくえふめいしゃ}を【捜{さが}して】いる。|Cảnh sát đang tìm người mất tích.|なくした財布{さいふ}を【捜{さが}した】。|Tôi tìm cái ví bị mất.
+ショップ|ショップ|n||cửa hàng|shop|駅前{えきまえ}に花{はな}の【ショップ】ができた。|Trước ga mở tiệm hoa.|インターネットの【ショップ】で注文{ちゅうもん}する。|Đặt hàng ở cửa hàng trên mạng.
+しょうがない|しょうがない|adj-i||đành chịu, hết cách|it cannot be helped|雨{あめ}だから中止{ちゅうし}でも【しょうがない】。|Mưa thì hủy cũng đành.|今{いま}さら悔{く}やんでも【しょうがない】。|Giờ tiếc cũng vô ích.
+塵紙|ちりがみ|n|TRẦN CHỈ|giấy vệ sinh, giấy lau|tissue paper|昔{むかし}は【塵紙{ちりがみ}】を持{も}ち歩{ある}いた。|Ngày xưa người ta mang theo giấy lau.|古新聞{ふるしんぶん}を【塵紙{ちりがみ}】と交換{こうかん}する。|Đổi báo cũ lấy giấy vệ sinh.
+御馳走|ごちそう|n|NGỰ TRÌ TẨU|món ngon; chiêu đãi|feast, treat|今夜{こんや}は【御馳走{ごちそう}】だ。|Tối nay có món ngon.|先輩{せんぱい}に夕食{ゆうしょく}を【御馳走{ごちそう}】になった。|Được đàn anh đãi bữa tối.
+森林|しんりん|n|SÂM LÂM|rừng rậm|forest|【森林{しんりん}】の保護{ほご}が必要{ひつよう}だ。|Cần bảo vệ rừng.|国土{こくど}の大半{たいはん}は【森林{しんりん}】だ。|Phần lớn lãnh thổ là rừng.
+取り消す|とりけす|v|THỦ TIÊU|hủy bỏ, rút lại|to cancel, to retract|予約{よやく}を【取{と}り消{け}す】。|Hủy đặt chỗ.|彼{かれ}は発言{はつげん}を【取{と}り消{け}した】。|Ông ấy rút lại phát ngôn.
+関東|かんとう|n|QUAN ĐÔNG|vùng Kanto|Kanto region|【関東{かんとう}】地方{ちほう}は晴{は}れでしょう。|Vùng Kanto dự báo trời nắng.|【関東{かんとう}】と関西{かんさい}では味{あじ}が違{ちが}う。|Kanto và Kansai khẩu vị khác nhau.
+命ずる|めいずる|v|MỆNH|ra lệnh; bổ nhiệm|to order, to appoint|上司{じょうし}は出張{しゅっちょう}を【命{めい}じた】。|Cấp trên lệnh đi công tác.|社長{しゃちょう}が彼{かれ}に調査{ちょうさ}を【命{めい}じる】。|Giám đốc giao cho anh ấy điều tra.
+噴火|ふんか|n|PHÚN HỎA|núi lửa phun trào|volcanic eruption|火山{かざん}が【噴火{ふんか}】した。|Núi lửa phun trào.|【噴火{ふんか}】の影響{えいきょう}で灰{はい}が降{ふ}った。|Tro rơi do núi lửa phun.
+乱暴|らんぼう|adj-na|LOẠN BẠO|thô bạo, bừa|violent, rough|【乱暴{らんぼう}】な運転{うんてん}は危険{きけん}だ。|Lái xe ẩu rất nguy hiểm.|荷物{にもつ}を【乱暴{らんぼう}】に扱{あつか}わないでください。|Đừng quăng quật hành lý.
+論ずる|ろんずる|v|LUẬN|bàn luận|to discuss|教育{きょういく}の問題{もんだい}を【論{ろん}じる】。|Bàn về vấn đề giáo dục.|筆者{ひっしゃ}はこの点{てん}を詳{くわ}しく【論{ろん}じて】いる。|Tác giả bàn kỹ điểm này.
+産地|さんち|n|SẢN ĐỊA|nơi sản xuất, vùng nguyên liệu|producing area|ここはお茶{ちゃ}の【産地{さんち}】だ。|Đây là vùng trồng trà.|野菜{やさい}の【産地{さんち}】を確{たし}かめる。|Kiểm tra xuất xứ rau.
+公務|こうむ|n|CÔNG VỤ|công vụ|official duty|大臣{だいじん}は【公務{こうむ}】で海外{かいがい}へ行{い}った。|Bộ trưởng đi công vụ nước ngoài.|彼{かれ}は【公務{こうむ}】員{いん}試験{しけん}を受{う}けた。|Anh ấy thi công chức.
+下水|げすい|n|HẠ THỦY|nước thải, cống|sewage, drain|大雨{おおあめ}で【下水{げすい}】があふれた。|Mưa lớn làm cống tràn.|【下水{げすい}】道{どう}の工事{こうじ}が始{はじ}まる。|Bắt đầu thi công cống thoát nước.
+目印|めじるし|n|MỤC ẤN|dấu hiệu nhận biết, mốc|landmark, mark|赤{あか}い屋根{やね}を【目印{めじるし}】に来{き}てください。|Cứ nhìn mái đỏ làm mốc mà đến.|かばんに【目印{めじるし}】を付{つ}ける。|Đánh dấu vào túi.
+摩擦|まさつ|n|MA SÁT|ma sát; xích mích|friction|【摩擦{まさつ}】で熱{ねつ}が生{しょう}じる。|Ma sát sinh nhiệt.|両国{りょうこく}の間{あいだ}に貿易{ぼうえき}【摩擦{まさつ}】がある。|Hai nước có va chạm thương mại.
+器械|きかい|n|KHÍ GIỚI|dụng cụ, máy móc đơn giản|instrument, apparatus|【器械{きかい}】体操{たいそう}の選手{せんしゅ}になった。|Trở thành vận động viên thể dục dụng cụ.|医療{いりょう}の【器械{きかい}】を消毒{しょうどく}する。|Khử trùng dụng cụ y tế.
+名詞|めいし|n|DANH TỪ|danh từ|noun|この言葉{ことば}は【名詞{めいし}】として使{つか}う。|Từ này dùng như danh từ.|【名詞{めいし}】の前{まえ}に形容詞{けいようし}を置{お}く。|Đặt tính từ trước danh từ.
+詰まる|つまる|v|CẬT|bị tắc; chật kín|to be clogged, to be packed|排水管{はいすいかん}が【詰{つ}まった】。|Ống thoát nước bị tắc.|今週{こんしゅう}は予定{よてい}が【詰{つ}まって】いる。|Tuần này lịch kín.
+すくなくとも|すくなくとも|adv||ít nhất|at least|完成{かんせい}には【すくなくとも】三日{みっか}かかる。|Hoàn thành mất ít nhất ba ngày.|【すくなくとも】私{わたし}は反対{はんたい}だ。|Ít ra thì tôi phản đối.
+平野|へいや|n|BÌNH DÃ|đồng bằng|plain|広{ひろ}い【平野{へいや}】に田{た}んぼが続{つづ}く。|Ruộng lúa trải dài trên đồng bằng.|大{おお}きな川{かわ}が【平野{へいや}】を流{なが}れる。|Con sông lớn chảy qua đồng bằng.
+納める|おさめる|v|NẠP|nộp (thuế, tiền); cất vào|to pay, to deliver|税金{ぜいきん}を期限{きげん}までに【納{おさ}める】。|Nộp thuế đúng hạn.|注文{ちゅうもん}の品{しな}を会社{かいしゃ}に【納{おさ}めた】。|Giao hàng đặt cho công ty.
+記号|きごう|n|KÝ HIỆU|ký hiệu|symbol, sign|地図{ちず}の【記号{きごう}】を覚{おぼ}える。|Nhớ ký hiệu bản đồ.|正{ただ}しい答{こた}えの【記号{きごう}】を選{えら}びなさい。|Chọn ký hiệu của đáp án đúng.
+正味|しょうみ|n|CHÍNH VỊ|(khối lượng, thời gian) tịnh, thực|net amount|中身{なかみ}の【正味{しょうみ}】は二百{にひゃく}グラムだ。|Khối lượng tịnh là hai trăm gam.|【正味{しょうみ}】八時間{はちじかん}働{はたら}いた。|Làm việc đúng tám tiếng thực.
+薬局|やっきょく|n|DƯỢC CỤC|hiệu thuốc|pharmacy|【薬局{やっきょく}】で薬{くすり}をもらう。|Nhận thuốc ở hiệu thuốc.|この【薬局{やっきょく}】は夜{よる}九時{くじ}まで開{あ}いている。|Hiệu thuốc này mở đến chín giờ tối.
+ストッキング|ストッキング|n||tất da chân|stockings|【ストッキング】が破{やぶ}れてしまった。|Tất da chân bị rách.|黒{くろ}い【ストッキング】をはく。|Đi tất đen.
+あてはめる|あてはめる|v||áp dụng, đối chiếu vào|to apply|この法則{ほうそく}を他{ほか}の例{れい}に【あてはめる】。|Áp quy luật này vào ví dụ khác.|自分{じぶん}に【あてはめて】考{かんが}えてみる。|Thử đặt vào mình mà nghĩ.
+足袋|たび|n|TÚC ĐẠI|tất xỏ ngón kiểu Nhật|tabi socks|着物{きもの}には白{しろ}い【足袋{たび}】をはく。|Mặc kimono đi tất tabi trắng.|新{あたら}しい【足袋{たび}】を用意{ようい}した。|Chuẩn bị đôi tabi mới.
+太鼓|たいこ|n|THÁI CỔ|cái trống|drum|祭{まつ}りで【太鼓{たいこ}】をたたく。|Đánh trống trong lễ hội.|遠{とお}くから【太鼓{たいこ}】の音{おと}が聞{き}こえる。|Nghe tiếng trống từ xa.
+崩す|くずす|v|BĂNG|phá đổ, làm rối; đổi tiền lẻ|to demolish, to break|無理{むり}をして体調{たいちょう}を【崩{くず}した】。|Gắng quá nên đổ bệnh.|一万円札{いちまんえんさつ}を【崩{くず}す】。|Đổi tờ mười nghìn yên ra tiền lẻ.
+アクセント|アクセント|n||trọng âm, giọng nhấn|accent, stress|この単語{たんご}の【アクセント】は前{まえ}にある。|Trọng âm từ này ở đầu.|赤{あか}いベルトが服{ふく}の【アクセント】になる。|Thắt lưng đỏ làm điểm nhấn.
+酔っ払い|よっぱらい|n|TÚY PHẤT|người say rượu|drunk person|駅{えき}で【酔{よ}っ払{ぱら}い】に絡{から}まれた。|Bị người say quấy ở ga.|【酔{よ}っ払{ぱら}い】運転{うんてん}は犯罪{はんざい}だ。|Lái xe khi say là phạm tội.
+売上|うりあげ|n|MẠI THƯỢNG|doanh thu|sales, proceeds|今月{こんげつ}の【売上{うりあげ}】は好調{こうちょう}だ。|Doanh thu tháng này tốt.|【売上{うりあげ}】の目標{もくひょう}を達成{たっせい}した。|Đạt mục tiêu doanh số.
+税関|ぜいかん|n|THUẾ QUAN|hải quan|customs|空港{くうこう}の【税関{ぜいかん}】で荷物{にもつ}を調{しら}べられた。|Bị kiểm hành lý ở hải quan sân bay.|【税関{ぜいかん}】の申告書{しんこくしょ}を書{か}く。|Điền tờ khai hải quan.
+仮名|かな|n|GIẢ DANH|chữ kana|kana|難{むずか}しい漢字{かんじ}には【仮名{かな}】を振{ふ}る。|Chú kana cho chữ Hán khó.|まず【仮名{かな}】の読{よ}み方{かた}を習{なら}う。|Trước hết học đọc kana.
+寝間着|ねまき|n|TẨM GIAN TRƯỚC|quần áo ngủ|nightclothes|【寝間着{ねまき}】に着替{きが}えて寝{ね}る。|Thay đồ ngủ rồi đi ngủ.|旅館{りょかん}には【寝間着{ねまき}】が用意{ようい}されている。|Lữ quán chuẩn bị sẵn đồ ngủ.
+看病|かんびょう|n|KHÁN BỆNH|chăm sóc người bệnh|nursing a patient|母{はは}は一晩中{ひとばんじゅう}子供{こども}を【看病{かんびょう}】した。|Mẹ thức cả đêm chăm con ốm.|家族{かぞく}の【看病{かんびょう}】で会社{かいしゃ}を休{やす}んだ。|Nghỉ làm để chăm người nhà.
+探る|さぐる|v|THÁM|dò tìm, thăm dò|to probe, to feel for|ポケットを【探{さぐ}って】鍵{かぎ}を出{だ}した。|Lục túi lấy chìa khóa.|相手{あいて}の本心{ほんしん}を【探{さぐ}る】。|Thăm dò ý thật của đối phương.
+中味|なかみ|n|TRUNG VỊ|bên trong, nội dung|contents|箱{はこ}の【中味{なかみ}】は何{なん}ですか。|Trong hộp là gì vậy?|【中味{なかみ}】のある話{はなし}をしたい。|Muốn nói chuyện có nội dung.
+頭脳|ずのう|n|ĐẦU NÃO|trí óc, đầu não|brains, intellect|彼{かれ}は優{すぐ}れた【頭脳{ずのう}】の持{も}ち主{ぬし}だ。|Anh ấy có bộ óc xuất chúng.|会社{かいしゃ}の【頭脳{ずのう}】と呼{よ}ばれる部門{ぶもん}だ。|Bộ phận được gọi là đầu não công ty.
+寄せる|よせる|v|KÝ|dồn lại gần; gửi đến|to draw near, to send|机{つくえ}を壁{かべ}に【寄{よ}せる】。|Kê bàn sát tường.|読者{どくしゃ}が多{おお}くの意見{いけん}を【寄{よ}せた】。|Độc giả gửi đến nhiều ý kiến.
+文芸|ぶんげい|n|VĂN NGHỆ|văn nghệ, văn chương|literature and arts|大学{だいがく}で【文芸{ぶんげい}】部{ぶ}に入{はい}った。|Vào câu lạc bộ văn chương ở đại học.|雑誌{ざっし}に【文芸{ぶんげい}】作品{さくひん}を投稿{とうこう}する。|Gửi tác phẩm văn học cho tạp chí.
+じゃんけん|じゃんけん|n||oẳn tù tì|rock-paper-scissors|【じゃんけん】で順番{じゅんばん}を決{き}める。|Oẳn tù tì chọn thứ tự.|【じゃんけん】に負{ま}けて掃除{そうじ}をした。|Thua oẳn tù tì nên phải dọn.
+風船|ふうせん|n|PHONG THUYỀN|bóng bay|balloon|子供{こども}が【風船{ふうせん}】を膨{ふく}らませる。|Trẻ thổi bóng bay.|赤{あか}い【風船{ふうせん}】が空{そら}へ飛{と}んでいった。|Quả bóng đỏ bay lên trời.
+楕円|だえん|n|THỎA VIÊN|hình bầu dục|ellipse, oval|地球{ちきゅう}は【楕円{だえん}】の軌道{きどう}を回{まわ}る。|Trái Đất quay theo quỹ đạo elip.|【楕円{だえん}】形{けい}のテーブルを買{か}った。|Mua bàn hình bầu dục.

@@ -1,0 +1,49 @@
+預かる|あずかる|v|DỰ|giữ hộ, trông nom|to look after, to keep|荷物{にもつ}をフロントで【預{あず}かって】もらう。|Nhờ lễ tân giữ hành lý.|隣{となり}の子{こ}を一時間{いちじかん}【預{あず}かる】。|Trông con hàng xóm một tiếng.
+剃る|そる|v|THẾ|cạo (râu, tóc)|to shave|毎朝{まいあさ}ひげを【剃{そ}る】。|Sáng nào cũng cạo râu.|彼{かれ}は頭{あたま}を【剃{そ}った】。|Anh ấy cạo trọc đầu.
+薬品|やくひん|n|DƯỢC PHẨM|thuốc, hóa chất|chemicals, medicine|この【薬品{やくひん}】は取{と}り扱{あつか}いに注意{ちゅうい}が必要{ひつよう}だ。|Hóa chất này cần cẩn thận khi dùng.|【薬品{やくひん}】を冷{つめ}たい場所{ばしょ}に保管{ほかん}する。|Bảo quản thuốc nơi mát.
+からかう|からかう|v||trêu chọc|to tease|弟{おとうと}を【からかって】泣{な}かせた。|Tôi trêu em đến phát khóc.|大人{おとな}を【からかう】ものではない。|Không được trêu người lớn.
+レベル|レベル|n||trình độ, cấp độ|level|この授業{じゅぎょう}は【レベル】が高{たか}い。|Lớp này trình độ cao.|自分{じぶん}の【レベル】に合{あ}う教材{きょうざい}を選{えら}ぶ。|Chọn tài liệu hợp trình độ.
+ピンク|ピンク|n||màu hồng|pink|【ピンク】の傘{かさ}を差{さ}している。|Đang che ô hồng.|寒{さむ}さでほおが【ピンク】になった。|Má ửng hồng vì lạnh.
+呑気|のんき|adj-na|THÔN KHÍ|vô tư, ung dung|easygoing, carefree|彼{かれ}は【呑気{のんき}】な性格{せいかく}だ。|Anh ấy tính vô tư.|試験前{しけんまえ}なのに【呑気{のんき}】に遊{あそ}んでいる。|Sắp thi mà còn ung dung đi chơi.
+展開|てんかい|n|TRIỂN KHAI|sự diễn tiến; triển khai|development, deployment|物語{ものがたり}は意外{いがい}な【展開{てんかい}】を見{み}せた。|Câu chuyện diễn biến bất ngờ.|全国{ぜんこく}に店舗{てんぽ}を【展開{てんかい}】する。|Mở rộng chuỗi cửa hàng cả nước.
+へる|へる|v||trải qua, đi qua (経る)|to pass through, to go by|長{なが}い年月{ねんげつ}を【へて】橋{はし}は完成{かんせい}した。|Trải qua năm tháng dài, cây cầu hoàn thành.|審査{しんさ}を【へて】採用{さいよう}が決{き}まる。|Qua xét duyệt mới quyết định tuyển.
+御辞儀|おじぎ|n|NGỰ TỪ NGHI|cúi chào|bow|客{きゃく}に丁寧{ていねい}に【御辞儀{おじぎ}】をする。|Cúi chào khách lịch sự.|子供{こども}が先生{せんせい}に【御辞儀{おじぎ}】した。|Đứa bé cúi chào thầy.
+おかず|おかず|n||món ăn kèm cơm|side dish|今晩{こんばん}の【おかず】は何{なに}にしよう。|Tối nay ăn món gì với cơm đây?|母{はは}は【おかず】をたくさん作{つく}った。|Mẹ nấu nhiều món.
+海水浴|かいすいよく|n|HẢI THỦY DỤC|tắm biển|sea bathing|夏休{なつやす}みに【海水浴{かいすいよく}】へ行{い}った。|Nghỉ hè đi tắm biển.|この浜{はま}は【海水浴{かいすいよく}】の客{きゃく}でにぎわう。|Bãi này đông khách tắm biển.
+改めて|あらためて|adv|CẢI|một lần nữa, vào dịp khác|again, anew|後日{ごじつ}【改{あらた}めて】ご連絡{れんらく}します。|Hôm khác tôi sẽ liên lạc lại.|健康{けんこう}の大切{たいせつ}さを【改{あらた}めて】感{かん}じた。|Một lần nữa thấy sức khỏe quý giá.
+主語|しゅご|n|CHỦ NGỮ|chủ ngữ|subject of a sentence|日本語{にほんご}では【主語{しゅご}】がよく省略{しょうりゃく}される。|Tiếng Nhật hay lược chủ ngữ.|この文{ぶん}の【主語{しゅご}】は誰{だれ}ですか。|Chủ ngữ câu này là ai?
+商業|しょうぎょう|n|THƯƠNG NGHIỆP|thương mại|commerce|この町{まち}は【商業{しょうぎょう}】が盛{さか}んだ。|Thị trấn này buôn bán sầm uất.|【商業{しょうぎょう}】施設{しせつ}が建{た}てられた。|Khu thương mại được xây lên.
+残らず|のこらず|adv|TÀN|không sót, toàn bộ|all, without exception|料理{りょうり}を【残{のこ}らず】食{た}べた。|Ăn hết sạch món.|知{し}っていることは【残{のこ}らず】話{はな}した。|Biết gì tôi kể hết.
+針路|しんろ|n|CHÂM LỘ|hướng đi (tàu, máy bay)|course, direction|船{ふね}は【針路{しんろ}】を北{きた}に変{か}えた。|Tàu đổi hướng lên bắc.|台風{たいふう}の【針路{しんろ}】はまだ分{わ}からない。|Chưa rõ hướng đi của bão.
+栓|せん|n|XUYÊN|nút, nắp; van|stopper, plug|瓶{びん}の【栓{せん}】を抜{ぬ}く。|Mở nút chai.|ガスの【栓{せん}】を閉{し}め忘{わす}れた。|Tôi quên khóa van ga.
+潰す|つぶす|v|HỘI|nghiền nát; giết (thời gian)|to crush, to kill time|じゃがいもを【潰{つぶ}す】。|Nghiền khoai tây.|喫茶店{きっさてん}で時間{じかん}を【潰{つぶ}した】。|Giết thời gian ở quán cà phê.
+概論|がいろん|n|KHÁI LUẬN|đại cương|introduction, outline|経済学{けいざいがく}【概論{がいろん}】を受講{じゅこう}する。|Học môn kinh tế học đại cương.|まず【概論{がいろん}】を述{の}べてから詳{くわ}しく説明{せつめい}する。|Nêu khái quát trước rồi giải thích chi tiết.
+ブラウス|ブラウス|n||áo sơ mi nữ|blouse|白{しろ}い【ブラウス】を着{き}ている。|Mặc áo sơ mi nữ trắng.|【ブラウス】にアイロンをかける。|Là áo sơ mi.
+跳ねる|はねる|v|KHIÊU|nhảy lên; bắn tung tóe|to leap, to splash|魚{さかな}が水面{すいめん}で【跳{は}ねる】。|Cá quẫy trên mặt nước.|油{あぶら}が【跳{は}ねて】やけどした。|Dầu bắn làm tôi bỏng.
+日日|ひにち|n|NHẬT NHẬT|ngày (đã định); số ngày|date, number of days|旅行{りょこう}の【日日{ひにち}】を決{き}めよう。|Hãy chọn ngày đi du lịch.|完成{かんせい}まで【日日{ひにち}】がかかる。|Còn mất nhiều ngày mới xong.
+判事|はんじ|n|PHÁN SỰ|thẩm phán|judge|彼女{かのじょ}は【判事{はんじ}】を目指{めざ}している。|Cô ấy muốn làm thẩm phán.|【判事{はんじ}】が判決{はんけつ}を読{よ}み上{あ}げた。|Thẩm phán đọc bản án.
+担ぐ|かつぐ|v|ĐẢM|vác, khiêng|to carry on the shoulder|重{おも}い荷物{にもつ}を肩{かた}に【担{かつ}ぐ】。|Vác kiện nặng lên vai.|祭{まつ}りで神輿{みこし}を【担{かつ}いだ】。|Khiêng kiệu trong lễ hội.
+蛇口|じゃぐち|n|XÀ KHẨU|vòi nước|tap, faucet|【蛇口{じゃぐち}】をひねって水{みず}を出{だ}す。|Vặn vòi cho nước chảy.|【蛇口{じゃぐち}】から水{みず}が漏{も}れている。|Vòi nước bị rỉ.
+売り切れ|うりきれ|n|MẠI THIẾT|hết hàng|sold out|その商品{しょうひん}は【売{う}り切{き}れ】です。|Món hàng đó đã bán hết.|【売{う}り切{き}れ】の札{ふだ}が出{で}ている。|Treo biển hết hàng.
+ナイロン|ナイロン|n||ni-lông|nylon|このかばんは【ナイロン】製{せい}だ。|Túi này làm bằng ni-lông.|【ナイロン】の糸{いと}は丈夫{じょうぶ}だ。|Sợi ni-lông bền.
+合理|ごうり|n|HỢP LÝ|sự hợp lý|rationality|【合理{ごうり}】的{てき}な方法{ほうほう}を考{かんが}える。|Nghĩ cách làm hợp lý.|作業{さぎょう}の【合理{ごうり}】化{か}を進{すす}める。|Đẩy mạnh hợp lý hóa công việc.
+こぼす|こぼす|v||làm đổ; than phiền|to spill, to grumble|コーヒーを服{ふく}に【こぼした】。|Tôi làm đổ cà phê ra áo.|彼{かれ}はいつも仕事{しごと}の愚痴{ぐち}を【こぼす】。|Anh ta cứ than vãn công việc.
+熟語|じゅくご|n|THỤC NGỮ|từ ghép Hán; thành ngữ|compound word, idiom|漢字{かんじ}の【熟語{じゅくご}】を覚{おぼ}える。|Học thuộc từ ghép Hán.|英語{えいご}の【熟語{じゅくご}】は意味{いみ}が推測{すいそく}しにくい。|Thành ngữ tiếng Anh khó đoán nghĩa.
+絵の具|えのぐ|n|HỘI CỤ|màu vẽ|paints|【絵{え}の具{ぐ}】で空{そら}を青{あお}く塗{ぬ}る。|Tô trời xanh bằng màu vẽ.|服{ふく}に【絵{え}の具{ぐ}】が付{つ}いた。|Màu vẽ dính vào áo.
+客席|きゃくせき|n|KHÁCH TỊCH|ghế khán giả, chỗ ngồi của khách|audience seats|【客席{きゃくせき}】は満員{まんいん}だった。|Khán phòng chật kín.|歌手{かしゅ}が【客席{きゃくせき}】に手{て}を振{ふ}った。|Ca sĩ vẫy tay về phía khán giả.
+超す|こす|v|SIÊU|vượt quá|to exceed|気温{きおん}が三十度{さんじゅうど}を【超{こ}した】。|Nhiệt độ vượt ba mươi độ.|参加者{さんかしゃ}は千人{せんにん}を【超{こ}す】。|Người tham gia hơn một nghìn.
+殻|から|n|XÁC|vỏ cứng|shell, husk|卵{たまご}の【殻{から}】を割{わ}る。|Đập vỏ trứng.|自分{じぶん}の【殻{から}】に閉{と}じこもる。|Thu mình trong vỏ ốc.
+先々週|せんせんしゅう|n|TIÊN TIÊN CHU|tuần trước nữa|week before last|【先々週{せんせんしゅう}】から風邪{かぜ}が治{なお}らない。|Cảm từ tuần trước nữa chưa khỏi.|【先々週{せんせんしゅう}】の会議{かいぎ}で決{き}まった。|Đã quyết ở cuộc họp tuần trước nữa.
+真っ白|まっしろ|adj-na|CHÂN BẠCH|trắng tinh|pure white|雪{ゆき}で山{やま}が【真{ま}っ白{しろ}】だ。|Tuyết làm núi trắng xóa.|緊張{きんちょう}して頭{あたま}が【真{ま}っ白{しろ}】になった。|Căng thẳng đến đầu óc trống rỗng.
+貸し出し|かしだし|n|THẢI XUẤT|cho mượn, cho thuê|lending|図書{としょ}の【貸{か}し出{だ}し】は二週間{にしゅうかん}です。|Thời hạn mượn sách là hai tuần.|傘{かさ}の無料{むりょう}【貸{か}し出{だ}し】を行{おこな}う。|Cho mượn ô miễn phí.
+冷める|さめる|v|LÃNH|nguội đi; nguội lạnh (tình cảm)|to cool down|スープが【冷{さ}めない】うちに飲{の}んでください。|Uống súp khi chưa nguội.|彼{かれ}の熱{ねつ}はすぐに【冷{さ}めた】。|Sự hăng hái của anh ta nhanh chóng nguội.
+意義|いぎ|n|Ý NGHĨA|ý nghĩa, giá trị|significance|この活動{かつどう}には大{おお}きな【意義{いぎ}】がある。|Hoạt động này có ý nghĩa lớn.|【意義{いぎ}】のある一年{いちねん}を過{す}ごした。|Tôi trải qua một năm ý nghĩa.
+煮る|にる|v|CHỬ|ninh, kho, nấu|to boil, to simmer|野菜{やさい}を柔{やわ}らかく【煮{に}る】。|Ninh rau cho mềm.|弱火{よわび}で豆{まめ}を【煮{に}た】。|Ninh đậu lửa nhỏ.
+日用品|にちようひん|n|NHẬT DỤNG PHẨM|đồ dùng hằng ngày|daily necessities|【日用品{にちようひん}】を近{ちか}くの店{みせ}で買{か}う。|Mua đồ dùng hằng ngày ở tiệm gần.|この階{かい}は【日用品{にちようひん}】売{う}り場{ば}です。|Tầng này bán đồ gia dụng.
+水滴|すいてき|n|THỦY TRÍCH|giọt nước|water drop|窓{まど}に【水滴{すいてき}】がついている。|Cửa kính đọng giọt nước.|葉{は}から【水滴{すいてき}】が落{お}ちた。|Giọt nước rơi từ lá.
+新幹線|しんかんせん|n|TÂN CÁN TUYẾN|tàu cao tốc Shinkansen|bullet train|京都{きょうと}まで【新幹線{しんかんせん}】で行{い}く。|Đi Kyoto bằng Shinkansen.|【新幹線{しんかんせん}】の指定席{していせき}を予約{よやく}した。|Tôi đặt ghế chỉ định trên Shinkansen.
+形容詞|けいようし|n|HÌNH DUNG TỪ|tính từ|adjective|この言葉{ことば}は【形容詞{けいようし}】だ。|Từ này là tính từ.|【形容詞{けいようし}】の活用{かつよう}を練習{れんしゅう}する。|Luyện chia tính từ.
+牧場|ぼくじょう|n|MỤC TRƯỜNG|trang trại chăn nuôi|ranch, pasture|【牧場{ぼくじょう}】で牛{うし}が草{くさ}を食{た}べている。|Bò gặm cỏ ở trang trại.|【牧場{ぼくじょう}】でしぼりたての牛乳{ぎゅうにゅう}を飲{の}んだ。|Uống sữa tươi vắt tại trại.
+加速度|かそくど|n|GIA TỐC ĐỘ|gia tốc|acceleration|物体{ぶったい}の【加速度{かそくど}】を計算{けいさん}する。|Tính gia tốc của vật.|人口{じんこう}は【加速度{かそくど}】的{てき}に増{ふ}えた。|Dân số tăng ngày càng nhanh.
+引算|ひきざん|n|DẪN TOÁN|phép trừ|subtraction|子供{こども}が【引算{ひきざん}】を習{なら}っている。|Trẻ đang học phép trừ.|この問題{もんだい}は【引算{ひきざん}】で解{と}ける。|Bài này giải bằng phép trừ.
+海洋|かいよう|n|HẢI DƯƠNG|đại dương|ocean|【海洋{かいよう}】の汚染{おせん}が深刻{しんこく}だ。|Ô nhiễm đại dương nghiêm trọng.|大学{だいがく}で【海洋{かいよう}】生物{せいぶつ}を研究{けんきゅう}する。|Nghiên cứu sinh vật biển ở đại học.

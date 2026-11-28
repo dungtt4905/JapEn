@@ -1,0 +1,52 @@
+重役|じゅうやく|n|TRỌNG DỊCH|ủy viên ban giám đốc, lãnh đạo công ty|company director, executive|彼{かれ}は会社{かいしゃ}の【重役{じゅうやく}】だ。|Ông ấy là lãnh đạo cấp cao của công ty.|【重役{じゅうやく}】会議{かいぎ}で方針{ほうしん}が決{き}まった。|Phương châm được quyết tại cuộc họp ban giám đốc.
+仮名遣い|かなづかい|n|GIẢ DANH KHIỂN|quy tắc viết chữ kana|kana spelling rules|現代{げんだい}【仮名遣{かなづか}い】を学{まな}ぶ。|Học quy tắc viết kana hiện đại.|古{ふる}い本{ほん}は【仮名遣{かなづか}い】が今{いま}と違{ちが}う。|Sách cũ viết kana khác bây giờ.
+制作|せいさく|n|CHẾ TÁC|sự sáng tác, sản xuất (phim, tác phẩm)|production of a creative work|映画{えいが}の【制作{せいさく}】には一年{いちねん}かかった。|Làm bộ phim mất một năm.|学生{がくせい}が卒業{そつぎょう}作品{さくひん}を【制作{せいさく}】している。|Sinh viên đang sáng tác đồ án tốt nghiệp.
+工夫|くふう|n|CÔNG PHU|sự tìm tòi cách làm, sáng kiến|device, contrivance|少{すこ}し【工夫{くふう}】すれば部屋{へや}が広{ひろ}く使{つか}える。|Khéo sắp xếp một chút là phòng rộng ra.|この料理{りょうり}には様々{さまざま}な【工夫{くふう}】がある。|Món này có nhiều sáng tạo.
+絶えず|たえず|adv|TUYỆT|không ngừng, liên tục|constantly|川{かわ}は【絶{た}えず】流{なが}れている。|Dòng sông chảy không ngừng.|彼{かれ}は【絶{た}えず】努力{どりょく}している。|Anh ấy luôn luôn nỗ lực.
+立ち止まる|たちどまる|v|LẬP CHỈ|dừng chân|to stop walking|声{こえ}をかけられて【立{た}ち止{ど}まった】。|Nghe gọi tôi dừng chân.|店{みせ}の前{まえ}で【立{た}ち止{ど}まる】人{ひと}が多{おお}い。|Nhiều người dừng lại trước quán.
+便所|べんじょ|n|TIỆN SỞ|nhà xí, nhà vệ sinh (cách nói cũ)|toilet, lavatory|古{ふる}い家{いえ}の【便所{べんじょ}】は外{そと}にあった。|Nhà cũ có nhà vệ sinh ở ngoài.|公園{こうえん}の【便所{べんじょ}】を掃除{そうじ}する。|Dọn nhà vệ sinh công viên.
+重体|じゅうたい|n|TRỌNG THỂ|tình trạng nguy kịch|critical condition|事故{じこ}で一人{ひとり}が【重体{じゅうたい}】だ。|Một người nguy kịch do tai nạn.|彼{かれ}は【重体{じゅうたい}】のまま病院{びょういん}に運{はこ}ばれた。|Anh ấy được đưa vào viện trong tình trạng nguy kịch.
+研修|けんしゅう|n|NGHIÊN TU|đào tạo, tu nghiệp|training course|新入社員{しんにゅうしゃいん}は一{いっ}か月{げつ}の【研修{けんしゅう}】を受{う}ける。|Nhân viên mới được đào tạo một tháng.|海外{かいがい}で【研修{けんしゅう}】する機会{きかい}がある。|Có cơ hội tu nghiệp ở nước ngoài.
+裏口|うらぐち|n|LÝ KHẨU|cửa sau|back door|【裏口{うらぐち}】から店{みせ}に入{はい}る。|Vào quán bằng cửa sau.|彼{かれ}は【裏口{うらぐち}】入学{にゅうがく}を疑{うたが}われた。|Anh ta bị nghi đi cửa sau vào trường.
+ギャング|ギャング|n||băng cướp, găng-tơ|gang, gangster|映画{えいが}に【ギャング】が登場{とうじょう}する。|Trong phim có găng-tơ xuất hiện.|警察{けいさつ}は【ギャング】の一味{いちみ}を逮捕{たいほ}した。|Cảnh sát bắt giữ cả băng cướp.
+楽器|がっき|n|NHẠC KHÍ|nhạc cụ|musical instrument|何{なに}か【楽器{がっき}】が弾{ひ}けますか。|Bạn chơi được nhạc cụ nào không?|この店{みせ}は【楽器{がっき}】を修理{しゅうり}してくれる。|Tiệm này nhận sửa nhạc cụ.
+もたれる|もたれる|v||dựa vào; (thức ăn) đầy bụng|to lean on, to lie heavy|壁{かべ}に【もたれて】立{た}つ。|Đứng dựa vào tường.|油{あぶら}っこい料理{りょうり}は胃{い}に【もたれる】。|Món nhiều dầu mỡ làm đầy bụng.
+船便|ふなびん|n|THUYỀN TIỆN|gửi đường biển|sea mail|荷物{にもつ}を【船便{ふなびん}】で送{おく}った。|Tôi gửi hàng bằng đường biển.|【船便{ふなびん}】は安{やす}いが時間{じかん}がかかる。|Đường biển rẻ nhưng lâu.
+バランス|バランス|n||sự cân bằng|balance|食事{しょくじ}は【バランス】が大切{たいせつ}だ。|Ăn uống cần cân đối.|彼{かれ}は【バランス】を崩{くず}して転{ころ}んだ。|Anh ấy mất thăng bằng rồi ngã.
+電波|でんぱ|n|ĐIỆN BA|sóng điện từ, sóng (điện thoại)|radio wave, signal|山{やま}の中{なか}は【電波{でんぱ}】が弱{よわ}い。|Trong núi sóng yếu.|放送局{ほうそうきょく}が【電波{でんぱ}】を送{おく}る。|Đài phát thanh phát sóng.
+カーブ|カーブ|n||khúc cua, đường cong|curve|この先{さき}に急{きゅう}な【カーブ】がある。|Phía trước có khúc cua gấp.|道{みち}は右{みぎ}へ大{おお}きく【カーブ】している。|Đường uốn mạnh sang phải.
+軟らかい|やわらかい|adj-i|NHUYỄN|mềm, nhũn|soft, tender|ご飯{はん}を【軟{やわ}らかい】状態{じょうたい}に炊{た}く。|Nấu cơm cho mềm.|この肉{にく}はとても【軟{やわ}らかい】。|Thịt này rất mềm.
+整数|せいすう|n|CHỈNH SỐ|số nguyên|integer|答{こた}えは【整数{せいすう}】になる。|Đáp số là số nguyên.|次{つぎ}の式{しき}を満{み}たす【整数{せいすう}】を求{もと}めよ。|Tìm số nguyên thỏa biểu thức sau.
+引返す|ひきかえす|v|DẪN PHẢN|quay trở lại|to turn back|忘{わす}れ物{もの}に気{き}づいて【引返{ひきかえ}した】。|Nhận ra để quên đồ, tôi quay lại.|大雪{おおゆき}で登山隊{とざんたい}は【引返{ひきかえ}す】ことにした。|Tuyết lớn nên đoàn leo núi quyết định quay về.
+郡|ぐん|n|QUẬN|quận, huyện|district, county|祖父{そふ}はこの【郡{ぐん}】の生{う}まれだ。|Ông tôi sinh ở huyện này.|【郡{ぐん}】の役所{やくしょ}は町{まち}の中心{ちゅうしん}にあった。|Cơ quan huyện từng nằm giữa thị trấn.
+紫|むらさき|n|TỬ|màu tím|purple|【紫{むらさき}】の花{はな}が咲{さ}いた。|Hoa tím đã nở.|寒{さむ}さで唇{くちびる}が【紫{むらさき}】になった。|Môi tím lại vì lạnh.
+散らかす|ちらかす|v|TÁN|bày bừa|to leave in a mess|子供{こども}が部屋{へや}を【散{ち}らかした】。|Bọn trẻ bày bừa phòng.|ごみを【散{ち}らかさない】でください。|Xin đừng xả rác bừa bãi.
+適確|てきかく|adj-na|THÍCH XÁC|chính xác, xác đáng|accurate, precise|彼{かれ}は【適確{てきかく}】な判断{はんだん}を下{くだ}した。|Anh ấy đưa ra phán đoán chính xác.|質問{しつもん}に【適確{てきかく}】に答{こた}える。|Trả lời câu hỏi đúng trọng tâm.
+学科|がっか|n|HỌC KHOA|khoa, bộ môn|department, subject|私{わたし}は英文{えいぶん}【学科{がっか}】の学生{がくせい}だ。|Tôi là sinh viên khoa Anh văn.|【学科{がっか}】試験{しけん}と実技{じつぎ}試験{しけん}がある。|Có thi lý thuyết và thi thực hành.
+中性|ちゅうせい|n|TRUNG TÍNH|trung tính|neutrality, neutral|水{みず}は【中性{ちゅうせい}】だ。|Nước có tính trung hòa.|【中性{ちゅうせい}】洗剤{せんざい}で洗{あら}ってください。|Hãy giặt bằng chất tẩy trung tính.
+消毒|しょうどく|n|TIÊU ĐỘC|sự khử trùng|disinfection|傷口{きずぐち}を【消毒{しょうどく}】する。|Sát trùng vết thương.|入口{いりぐち}で手{て}の【消毒{しょうどく}】をお願{ねが}いします。|Xin khử trùng tay ở cửa vào.
+県庁|けんちょう|n|HUYỆN SẢNH|trụ sở chính quyền tỉnh|prefectural office|【県庁{けんちょう}】は市{し}の中心{ちゅうしん}にある。|Trụ sở tỉnh nằm ở trung tâm thành phố.|姉{あね}は【県庁{けんちょう}】に勤{つと}めている。|Chị tôi làm ở ủy ban tỉnh.
+拝む|おがむ|v|BÁI|vái lạy; (khiêm) được chiêm ngưỡng|to pray to, to worship|仏像{ぶつぞう}に手{て}を合{あ}わせて【拝{おが}む】。|Chắp tay vái tượng Phật.|山頂{さんちょう}で初日{はつひ}の出{で}を【拝{おが}んだ】。|Trên đỉnh núi chiêm ngưỡng bình minh đầu năm.
+改札|かいさつ|n|CẢI TRÁT|cửa soát vé|ticket gate|駅{えき}の【改札{かいさつ}】で待{ま}っています。|Tôi đợi ở cửa soát vé.|【改札{かいさつ}】を出{で}て左{ひだり}に曲{ま}がる。|Ra khỏi cửa soát vé rồi rẽ trái.
+零点|れいてん|n|LINH ĐIỂM|điểm không|zero points|テストで【零点{れいてん}】を取{と}ってしまった。|Tôi bị điểm không bài kiểm tra.|親{おや}としては【零点{れいてん}】だと反省{はんせい}した。|Tôi tự kiểm điểm mình làm cha mẹ quá tệ.
+火山|かざん|n|HỎA SƠN|núi lửa|volcano|日本{にほん}には【火山{かざん}】が多{おお}い。|Nhật Bản nhiều núi lửa.|【火山{かざん}】の噴火{ふんか}に注意{ちゅうい}する。|Đề phòng núi lửa phun trào.
+農村|のうそん|n|NÔNG THÔN|làng quê, nông thôn|farming village|彼{かれ}は【農村{のうそん}】で育{そだ}った。|Anh ấy lớn lên ở nông thôn.|【農村{のうそん}】の人口{じんこう}が減{へ}っている。|Dân số nông thôn đang giảm.
+卒直|そっちょく|adj-na|SUẤT TRỰC|thẳng thắn|frank, candid|【卒直{そっちょく}】な意見{いけん}を聞{き}かせてください。|Xin cho nghe ý kiến thẳng thắn.|彼女{かのじょ}は【卒直{そっちょく}】に間違{まちが}いを認{みと}めた。|Cô ấy thẳng thắn nhận lỗi.
+蒸す|むす|v|CHƯNG|hấp; oi bức|to steam, to be muggy|野菜{やさい}を【蒸{む}す】と甘{あま}くなる。|Rau hấp lên thì ngọt.|今夜{こんや}はひどく【蒸{む}す】ね。|Tối nay oi quá nhỉ.
+資料|しりょう|n|TƯ LIỆU|tài liệu|materials, data|会議{かいぎ}の【資料{しりょう}】を配{くば}る。|Phát tài liệu họp.|図書館{としょかん}で【資料{しりょう}】を集{あつ}めた。|Tôi thu thập tư liệu ở thư viện.
+儀式|ぎしき|n|NGHI THỨC|nghi lễ|ceremony, ritual|神社{じんじゃ}で【儀式{ぎしき}】が行{おこな}われた。|Nghi lễ được cử hành ở đền.|成人{せいじん}の【儀式{ぎしき}】は国{くに}によって違{ちが}う。|Lễ trưởng thành mỗi nước mỗi khác.
+車輪|しゃりん|n|XA LUÂN|bánh xe|wheel|自転車{じてんしゃ}の【車輪{しゃりん}】が曲{ま}がった。|Bánh xe đạp bị cong.|雪{ゆき}で【車輪{しゃりん}】が空回{からまわ}りする。|Bánh xe quay trượt vì tuyết.
+夜間|やかん|n|DẠ GIAN|ban đêm|night time|【夜間{やかん}】の外出{がいしゅつ}は控{ひか}える。|Hạn chế ra ngoài ban đêm.|この病院{びょういん}は【夜間{やかん}】も診察{しんさつ}する。|Bệnh viện này khám cả ban đêm.
+引受る|ひきうける|v|DẪN THỤ|đảm nhận, nhận lời|to undertake, to accept|彼{かれ}は幹事{かんじ}を【引受{ひきう}けた】。|Anh ấy nhận làm người tổ chức.|急{きゅう}な仕事{しごと}を快{こころよ}く【引受{ひきう}ける】。|Vui vẻ nhận việc gấp.
+郵送|ゆうそう|n|BƯU TỐNG|gửi qua bưu điện|mailing|書類{しょるい}を【郵送{ゆうそう}】してください。|Xin gửi hồ sơ qua bưu điện.|【郵送{ゆうそう}】料{りょう}は当社{とうしゃ}が負担{ふたん}します。|Công ty chúng tôi chịu cước bưu điện.
+謙遜|けんそん|n|KHIÊM TỐN|sự khiêm tốn|modesty|彼女{かのじょ}は【謙遜{けんそん}】して多{おお}くを語{かた}らない。|Cô ấy khiêm tốn không nói nhiều.|それはご【謙遜{けんそん}】でしょう。|Anh khiêm tốn quá rồi.
+しぼむ|しぼむ|v||héo, xẹp|to wither, to deflate|花{はな}が【しぼんで】しまった。|Hoa héo mất rồi.|風船{ふうせん}が少{すこ}しずつ【しぼむ】。|Bóng bay xẹp dần.
+災難|さいなん|n|TAI NẠN|tai họa, vận rủi|calamity, misfortune|旅先{たびさき}で【災難{さいなん}】に遭{あ}った。|Đi xa gặp tai họa.|雨{あめ}に降{ふ}られて【災難{さいなん}】だったね。|Dính mưa, đen thật nhỉ.
+器具|きぐ|n|KHÍ CỤ|dụng cụ, thiết bị|utensil, appliance|実験{じっけん}の【器具{きぐ}】を洗{あら}う。|Rửa dụng cụ thí nghiệm.|電気{でんき}【器具{きぐ}】の使{つか}い方{かた}に注意{ちゅうい}する。|Chú ý cách dùng đồ điện.
+賞品|しょうひん|n|THƯỞNG PHẨM|phần thưởng, giải thưởng bằng hiện vật|prize|優勝者{ゆうしょうしゃ}には【賞品{しょうひん}】が出{で}る。|Người vô địch có phần thưởng.|くじで【賞品{しょうひん}】が当{あ}たった。|Tôi bốc thăm trúng quà.
+あぶる|あぶる|v||hơ lửa, nướng sơ|to toast, to warm over a fire|のりを軽{かる}く【あぶる】。|Hơ sơ lá rong biển.|火{ひ}で手{て}を【あぶって】暖{あたた}まった。|Hơ tay bên lửa cho ấm.
+のろのろ|のろのろ|adv||chậm rì rì|slowly, sluggishly|車{くるま}が【のろのろ】進{すす}んでいる。|Xe nhích chậm rì.|【のろのろ】していると遅刻{ちこく}する。|Lề mề là trễ đấy.
+サラリーマン|サラリーマン|n||nhân viên công ty làm công ăn lương|salaried office worker|父{ちち}は普通{ふつう}の【サラリーマン】だ。|Bố tôi là nhân viên bình thường.|昼{ひる}の食堂{しょくどう}は【サラリーマン】で混{こ}む。|Quán trưa đông dân văn phòng.
+対照|たいしょう|n|ĐỐI CHIẾU|sự tương phản; sự đối chiếu|contrast, comparison|兄弟{きょうだい}の性格{せいかく}は【対照{たいしょう}】的{てき}だ。|Tính hai anh em trái ngược nhau.|原文{げんぶん}と訳文{やくぶん}を【対照{たいしょう}】する。|Đối chiếu nguyên bản và bản dịch.
+すっきり|すっきり|adv||sảng khoái, nhẹ nhõm; gọn gàng|refreshed, neat|よく寝{ね}て頭{あたま}が【すっきり】した。|Ngủ đủ nên đầu óc tỉnh táo.|机{つくえ}の上{うえ}を【すっきり】片付{かたづ}けた。|Tôi dọn mặt bàn gọn gàng.
+大凡|おおよそ|adv|ĐẠI PHÀM|đại khái, khoảng|roughly, approximately|費用{ひよう}は【大凡{おおよそ}】十万円{じゅうまんえん}だ。|Chi phí khoảng một trăm nghìn yên.|話{はなし}の内容{ないよう}は【大凡{おおよそ}】分{わ}かった。|Tôi hiểu đại khái nội dung.

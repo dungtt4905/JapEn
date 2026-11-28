@@ -21,7 +21,7 @@ Thứ tự ưu tiên phần hết sớm nhất. Số "token" là ước tính th
 | 4 ✓ | 300 câu TOEIC, 100 từ N2 | 527 / 156 / 400 | ~50 nghìn |
 | 5 ✓ | 312 từ TOEIC (đổi chỗ với đợt 6) | 527 / 468 / 400 | ~50 nghìn |
 | 6 ✓ | 300 từ N2 | 827 / 468 / 400 | ~45 nghìn |
-| 7 | 300 từ N2, 150 câu TOEIC | 1.127 / 468 / 550 | ~60 nghìn |
+| 7 ✓ | 300 từ N2, 150 câu TOEIC | 1.127 / 468 / 550 | ~60 nghìn |
 | 8 | 350 từ TOEIC | 1.127 / 818 / 550 | ~60 nghìn |
 | 9 | 350 từ N2, 200 câu TOEIC | 1.477 / 818 / 750 | ~70 nghìn |
 | 10 | 350 từ TOEIC | 1.477 / 1.168 / 750 | ~60 nghìn |

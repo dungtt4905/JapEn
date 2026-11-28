@@ -24,5 +24,11 @@
 {"id":"g:topic:verb-vocab","name":"Chọn động từ theo nghĩa","structure":"Đọc tân ngữ và giới từ đi sau để chọn động từ kết hợp đúng."},
 {"id":"g:topic:noun-vocab","name":"Chọn danh từ theo nghĩa","structure":"Chú ý động từ, giới từ đi kèm và danh từ đếm được hay không."},
 {"id":"g:topic:adverb-vocab","name":"Chọn trạng từ theo nghĩa","structure":"Xét quan hệ thời gian, mức độ và các cụm trạng từ + tính từ/động từ thường gặp."},
-{"id":"g:topic:countable","name":"Danh từ đếm được và không đếm được","structure":"information, equipment, advice, furniture, research, luggage không đếm được; many/few đi với đếm được, much/little đi với không đếm được."}
+{"id":"g:topic:countable","name":"Danh từ đếm được và không đếm được","structure":"information, equipment, advice, furniture, research, luggage không đếm được; many/few đi với đếm được, much/little đi với không đếm được."},
+{"id":"g:topic:adj-vocab","name":"Chọn tính từ theo nghĩa","structure":"Đọc danh từ được bổ nghĩa và giới từ đi sau để chọn tính từ hợp nghĩa."},
+{"id":"g:topic:phrasal-verb","name":"Cụm động từ thường gặp","structure":"Nghĩa của cụm phụ thuộc vào tiểu từ đi sau, cần học cả cụm."},
+{"id":"g:topic:confusing-words","name":"Cặp từ dễ nhầm","structure":"Phân biệt từ gần âm, gần nghĩa bằng từ loại và tân ngữ đi sau."},
+{"id":"g:topic:causative","name":"Cấu trúc sai khiến","structure":"Xác định động từ chính (make, have, let, get, help) để chọn dạng động từ theo sau."},
+{"id":"g:topic:parallel","name":"Cấu trúc song song","structure":"Các thành phần nối bằng and, or, but, as well as trong một danh sách phải cùng dạng."},
+{"id":"g:topic:complex-prep","name":"Cụm giới từ","structure":"Sau cụm giới từ là danh từ hoặc V-ing; chọn theo quan hệ nghĩa giữa hai vế."}
 ]}

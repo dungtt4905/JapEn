@@ -1,0 +1,51 @@
+口紅|くちべに|n|KHẨU HỒNG|son môi|lipstick|母{はは}は赤{あか}い【口紅{くちべに}】をつける。|Mẹ tô son đỏ.|新{あたら}しい【口紅{くちべに}】を買{か}った。|Tôi mua thỏi son mới.
+煉瓦|れんが|n|LUYỆN NGÕA|gạch nung|brick|【煉瓦{れんが}】造{づく}りの建物{たてもの}が残{のこ}っている。|Tòa nhà xây gạch vẫn còn.|【煉瓦{れんが}】を積{つ}んで壁{かべ}を作{つく}る。|Xếp gạch làm tường.
+凸凹|でこぼこ|n|ĐỘT AO|lồi lõm, gồ ghề|unevenness|【凸凹{でこぼこ}】の道{みち}を走{はし}る。|Chạy trên đường gồ ghề.|地面{じめん}が【凸凹{でこぼこ}】していて歩{ある}きにくい。|Mặt đất lồi lõm khó đi.
+社説|しゃせつ|n|XÃ THUYẾT|xã luận|editorial|毎朝{まいあさ}新聞{しんぶん}の【社説{しゃせつ}】を読{よ}む。|Sáng nào cũng đọc xã luận.|各紙{かくし}の【社説{しゃせつ}】を比{くら}べる。|So sánh xã luận các báo.
+同格|どうかく|n|ĐỒNG CÁCH|ngang cấp; đồng vị ngữ|equal rank, apposition|二人{ふたり}の地位{ちい}は【同格{どうかく}】だ。|Chức vị hai người ngang nhau.|彼{かれ}は部長{ぶちょう}と【同格{どうかく}】に扱{あつか}われる。|Anh ấy được đối xử ngang trưởng phòng.
+因る|よる|v|NHÂN|là do, bắt nguồn từ|to be due to|成功{せいこう}は努力{どりょく}に【因{よ}る】。|Thành công là nhờ nỗ lực.|火災{かさい}は不注意{ふちゅうい}に【因{よ}る】ものだった。|Vụ cháy là do bất cẩn.
+あわてる|あわてる|v||cuống lên, hấp tấp|to panic, to be flustered|寝坊{ねぼう}して【あわてて】家{いえ}を出{で}た。|Ngủ dậy muộn, tôi cuống cuồng ra khỏi nhà.|地震{じしん}の時{とき}は【あわてない】ことが大切{たいせつ}だ。|Khi động đất, quan trọng là không hoảng.
+寒帯|かんたい|n|HÀN ĐỚI|vùng hàn đới|frigid zone|【寒帯{かんたい}】では木{き}がほとんど育{そだ}たない。|Ở hàn đới cây hầu như không mọc.|この動物{どうぶつ}は【寒帯{かんたい}】にすむ。|Loài này sống ở vùng hàn đới.
+かわいがる|かわいがる|v||cưng chiều, yêu thương|to dote on|祖母{そぼ}は孫{まご}を【かわいがって】いる。|Bà cưng cháu.|子犬{こいぬ}を【かわいがる】。|Cưng nựng chó con.
+陽射|ひざし|n|DƯƠNG XẠ|ánh nắng|sunlight|夏{なつ}の【陽射{ひざし}】は強{つよ}い。|Nắng hè gắt.|窓{まど}から暖{あたた}かい【陽射{ひざし}】が入{はい}る。|Nắng ấm rọi qua cửa sổ.
+只|ただ|n|CHỈ|miễn phí; bình thường|free of charge, ordinary|会員{かいいん}は【只{ただ}】で利用{りよう}できる。|Hội viên được dùng miễn phí.|彼{かれ}は【只{ただ}】者{もの}ではない。|Anh ta không phải người tầm thường.
+基盤|きばん|n|CƠ BÀN|nền tảng|foundation, base|生活{せいかつ}の【基盤{きばん}】を築{きず}く。|Xây dựng nền tảng cuộc sống.|経営{けいえい}の【基盤{きばん}】が弱{よわ}い。|Nền tảng kinh doanh yếu.
+貯蔵|ちょぞう|n|TRỮ TÀNG|sự tích trữ, cất trữ|storage|米{こめ}を倉庫{そうこ}に【貯蔵{ちょぞう}】する。|Trữ gạo trong kho.|地下{ちか}にワインの【貯蔵{ちょぞう}】室{しつ}がある。|Dưới hầm có phòng trữ rượu vang.
+懐かしい|なつかしい|adj-i|HOÀI|nhớ nhung, gợi nhớ|nostalgic, dear|この歌{うた}は【懐{なつ}かしい】。|Bài hát này gợi nhớ quá.|【懐{なつ}かしい】友達{ともだち}に再会{さいかい}した。|Tôi gặp lại người bạn cũ thân thương.
+拭く|ふく|v|THỨC|lau, chùi|to wipe|タオルで汗{あせ}を【拭{ふ}く】。|Lau mồ hôi bằng khăn.|食事{しょくじ}の後{あと}でテーブルを【拭{ふ}いた】。|Ăn xong tôi lau bàn.
+妥当|だとう|adj-na|THỎA ĐƯƠNG|thỏa đáng, hợp lý|appropriate, valid|それは【妥当{だとう}】な判断{はんだん}だ。|Đó là phán đoán thỏa đáng.|この値段{ねだん}は【妥当{だとう}】だと思{おも}う。|Tôi nghĩ giá này hợp lý.
+包帯|ほうたい|n|BAO ĐỚI|băng gạc|bandage|腕{うで}に【包帯{ほうたい}】を巻{ま}く。|Quấn băng vào tay.|毎日{まいにち}【包帯{ほうたい}】を取{と}り替{か}える。|Ngày nào cũng thay băng.
+人命|じんめい|n|NHÂN MỆNH|sinh mạng con người|human life|【人命{じんめい}】は何{なに}より大切{たいせつ}だ。|Mạng người quý hơn hết.|【人命{じんめい}】救助{きゅうじょ}で表彰{ひょうしょう}された。|Được khen thưởng vì cứu người.
+測定|そくてい|n|TRẮC ĐỊNH|sự đo đạc|measurement|体力{たいりょく}を【測定{そくてい}】する。|Đo thể lực.|【測定{そくてい}】の結果{けっか}を記録{きろく}した。|Tôi ghi lại kết quả đo.
+テーマ|テーマ|n||chủ đề, đề tài|theme, topic|研究{けんきゅう}の【テーマ】を決{き}める。|Chọn đề tài nghiên cứu.|この映画{えいが}の【テーマ】は友情{ゆうじょう}だ。|Chủ đề phim này là tình bạn.
+期限|きげん|n|KỲ HẠN|thời hạn|time limit, deadline|提出{ていしゅつ}の【期限{きげん}】は金曜日{きんようび}だ。|Hạn nộp là thứ sáu.|パスポートの【期限{きげん}】が切{き}れた。|Hộ chiếu hết hạn.
+屑|くず|n|TIẾT|vụn, rác; đồ bỏ đi|scrap, waste|パンの【屑{くず}】が床{ゆか}に落{お}ちた。|Vụn bánh mì rơi xuống sàn.|紙{かみ}【屑{くず}】を拾{ひろ}う。|Nhặt giấy vụn.
+看板|かんばん|n|KHÁN BẢN|biển hiệu|signboard|店{みせ}の【看板{かんばん}】を出{だ}す。|Treo biển hiệu quán.|【看板{かんばん}】の字{じ}が消{き}えかけている。|Chữ trên biển sắp mờ hết.
+爪|つめ|n|TRẢO|móng (tay, chân), vuốt|nail, claw|【爪{つめ}】を短{みじか}く切{き}る。|Cắt móng ngắn.|猫{ねこ}が【爪{つめ}】でソファを傷{きず}つけた。|Mèo cào hỏng ghế sô-pha.
+貨物|かもつ|n|HÓA VẬT|hàng hóa vận chuyển|freight, cargo|【貨物{かもつ}】列車{れっしゃ}が通{とお}った。|Tàu hàng chạy qua.|港{みなと}で【貨物{かもつ}】を積{つ}み下{お}ろす。|Bốc dỡ hàng ở cảng.
+休講|きゅうこう|n|HƯU GIẢNG|nghỉ dạy, hủy buổi học|cancellation of a lecture|今日{きょう}の授業{じゅぎょう}は【休講{きゅうこう}】だ。|Tiết hôm nay được nghỉ.|先生{せんせい}の出張{しゅっちょう}で【休講{きゅうこう}】になった。|Thầy đi công tác nên nghỉ dạy.
+思いっ切り|おもいっきり|adv|TƯ THIẾT|hết mình, thỏa thích|to the fullest|試験{しけん}の後{あと}は【思{おも}いっ切{き}り】遊{あそ}びたい。|Thi xong muốn chơi cho thỏa.|ボールを【思{おも}いっ切{き}り】投{な}げた。|Tôi ném bóng hết sức.
+引力|いんりょく|n|DẪN LỰC|lực hấp dẫn|gravity, attraction|月{つき}の【引力{いんりょく}】で潮{しお}が満{み}ち引{ひ}きする。|Lực hút của Mặt Trăng làm thủy triều lên xuống.|磁石{じしゃく}の間{あいだ}には【引力{いんりょく}】が働{はたら}く。|Giữa nam châm có lực hút.
+雨戸|あまど|n|VŨ HỘ|cửa chớp chắn mưa|storm shutter|台風{たいふう}の前{まえ}に【雨戸{あまど}】を閉{し}める。|Đóng cửa chắn mưa trước bão.|朝{あさ}起{お}きて【雨戸{あまど}】を開{あ}けた。|Sáng dậy tôi mở cửa chớp.
+刷る|する|v|LOÁT|in ấn|to print|案内状{あんないじょう}を百枚{ひゃくまい}【刷{す}る】。|In một trăm tờ thư mời.|この本{ほん}は一万部{いちまんぶ}【刷{す}られた】。|Sách này in mười nghìn bản.
+恨む|うらむ|v|HẬN|oán hận|to resent, to bear a grudge|彼{かれ}は誰{だれ}も【恨{うら}んで】いない。|Anh ấy không oán ai.|人{ひと}に【恨{うら}まれる】ようなことはしていない。|Tôi không làm gì để người ta oán.
+お参り|おまいり|n|THAM|đi lễ (đền, chùa, mộ)|visit to a shrine or grave|正月{しょうがつ}に神社{じんじゃ}へ【お参{まい}り】する。|Ngày Tết đi lễ đền.|お盆{ぼん}は【お参{まい}り】の人{ひと}が多{おお}い。|Dịp Obon nhiều người đi viếng.
+著す|あらわす|v|TRỨ|viết (sách), trước tác|to write, to publish|博士{はくし}は多{おお}くの本{ほん}を【著{あらわ}した】。|Tiến sĩ đã viết nhiều sách.|自分{じぶん}の体験{たいけん}を一冊{いっさつ}に【著{あらわ}す】。|Viết trải nghiệm của mình thành một cuốn.
+余所|よそ|n|DƯ SỞ|nơi khác; người ngoài|another place, elsewhere|今日{きょう}は【余所{よそ}】で食事{しょくじ}する。|Hôm nay ăn ở nơi khác.|【余所{よそ}】の家{いえ}の子{こ}を叱{しか}る。|Mắng con nhà người ta.
+生け花|いけばな|n|SINH HOA|nghệ thuật cắm hoa|flower arrangement|母{はは}は【生{い}け花{ばな}】を習{なら}っている。|Mẹ đang học cắm hoa.|玄関{げんかん}に【生{い}け花{ばな}】を飾{かざ}る。|Trưng bình hoa cắm ở cửa.
+モダン|モダン|adj-na||hiện đại|modern|【モダン】な建物{たてもの}が並{なら}んでいる。|Các tòa nhà hiện đại san sát.|この部屋{へや}は【モダン】な雰囲気{ふんいき}だ。|Phòng này có không khí hiện đại.
+着々|ちゃくちゃく|adv|TRƯỚC TRƯỚC|đều đặn, vững chắc tiến triển|steadily|工事{こうじ}は【着々{ちゃくちゃく}】と進{すす}んでいる。|Công trình đang tiến triển đều.|準備{じゅんび}が【着々{ちゃくちゃく}】と整{ととの}う。|Việc chuẩn bị dần hoàn tất.
+生える|はえる|v|SINH|mọc (cỏ, răng)|to grow, to sprout|庭{にわ}に雑草{ざっそう}が【生{は}えた】。|Cỏ dại mọc trong vườn.|赤{あか}ん坊{ぼう}に歯{は}が【生{は}える】。|Em bé mọc răng.
+包装|ほうそう|n|BAO TRANG|sự đóng gói, bao bì|wrapping, packaging|プレゼント用{よう}に【包装{ほうそう}】してください。|Xin gói làm quà.|過剰{かじょう}な【包装{ほうそう}】を減{へ}らす。|Giảm bao bì thừa.
+そのほか|そのほか|n||ngoài ra, những cái khác|the others, besides|【そのほか】に質問{しつもん}はありますか。|Ngoài ra còn câu hỏi nào không?|米{こめ}と【そのほか】の食料{しょくりょう}を送{おく}った。|Đã gửi gạo và các thực phẩm khác.
+迫る|せまる|v|BÁCH|đến gần, áp sát; thúc ép|to approach, to press|締{し}め切{き}りが【迫{せま}って】いる。|Hạn chót đang đến gần.|彼{かれ}は返事{へんじ}を【迫{せま}った】。|Anh ta ép phải trả lời.
+センチ|センチ|n||xen-ti-mét|centimeter|身長{しんちょう}が三{さん}【センチ】伸{の}びた。|Tôi cao thêm ba xen-ti-mét.|紙{かみ}を十{じゅっ}【センチ】の幅{はば}に切{き}る。|Cắt giấy rộng mười xen-ti-mét.
+腰掛け|こしかけ|n|YÊU QUẢI|ghế ngồi; việc làm tạm|seat, stopgap job|庭{にわ}に木{き}の【腰掛{こしか}け】を置{お}く。|Đặt ghế gỗ trong vườn.|彼{かれ}は今{いま}の仕事{しごと}を【腰掛{こしか}け】だと思{おも}っている。|Anh ta coi công việc hiện tại là chỗ tạm.
+竹|たけ|n|TRÚC|cây tre|bamboo|【竹{たけ}】でかごを編{あ}む。|Đan giỏ bằng tre.|裏山{うらやま}に【竹{たけ}】の林{はやし}がある。|Đồi sau nhà có rừng tre.
+血液|けつえき|n|HUYẾT DỊCH|máu|blood|病院{びょういん}で【血液{けつえき}】を検査{けんさ}した。|Tôi xét nghiệm máu ở viện.|あなたの【血液{けつえき}】型{がた}は何{なん}ですか。|Nhóm máu của bạn là gì?
+跳ぶ|とぶ|v|KHIÊU|nhảy|to jump, to leap|川{かわ}を【跳{と}んで】渡{わた}る。|Nhảy qua suối.|彼{かれ}は二{に}メートル【跳{と}んだ】。|Anh ấy nhảy được hai mét.
+威張る|いばる|v|UY TRƯƠNG|vênh váo, ra oai|to act big, to boast|彼{かれ}は部下{ぶか}に【威張{いば}る】。|Hắn ra oai với cấp dưới.|少{すこ}し勝{か}ったくらいで【威張{いば}らない】でほしい。|Thắng chút xíu thì đừng vênh váo.
+縞|しま|n|CẢO|kẻ sọc|stripes|青{あお}い【縞{しま}】のシャツを着{き}る。|Mặc áo sơ mi sọc xanh.|虎{とら}には【縞{しま}】の模様{もよう}がある。|Hổ có vằn sọc.
+一昨日|いっさくじつ|n|NHẤT TẠC NHẬT|hôm kia (trang trọng)|day before yesterday|【一昨日{いっさくじつ}】はお電話{でんわ}をありがとうございました。|Cảm ơn quý vị đã gọi hôm kia.|【一昨日{いっさくじつ}】到着{とうちゃく}いたしました。|Chúng tôi đã đến từ hôm kia.
+係わる|かかわる|v|HỆ|liên quan, dính líu|to be involved in|これは命{いのち}に【係{かか}わる】問題{もんだい}だ。|Đây là vấn đề liên quan tính mạng.|彼{かれ}は計画{けいかく}に深{ふか}く【係{かか}わって】いる。|Anh ấy tham gia sâu vào kế hoạch.
+大通り|おおどおり|n|ĐẠI THÔNG|đại lộ|main street|【大通{おおどお}り】をまっすぐ行{い}く。|Đi thẳng theo đại lộ.|店{みせ}は【大通{おおどお}り】に面{めん}している。|Cửa hàng nhìn ra phố lớn.
