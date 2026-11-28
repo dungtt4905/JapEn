@@ -1,9 +1,17 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.kotlin.serialization)
     alias(libs.plugins.ksp)
     alias(libs.plugins.room3)
+}
+
+// Khóa ký nằm ngoài dự án (tạo bằng tools/signing/create-key.sh). Không có thì bản release không được ký.
+val signingFile = file("${System.getProperty("user.home")}/FunnyLanguage-keys/signing.properties")
+val signing = signingFile.takeIf { it.isFile }?.let { source ->
+    Properties().apply { source.inputStream().use(::load) }
 }
 
 android {
@@ -18,12 +26,23 @@ android {
         applicationId = "com.funnylanguage.app"
         minSdk = 26
         targetSdk = 37
-        versionCode = 4
-        versionName = "0.4"
+        versionCode = 5
+        versionName = "0.5"
     }
 
+    signingConfigs {
+        if (signing != null) {
+            create("release") {
+                storeFile = file(signing.getProperty("storeFile"))
+                storePassword = signing.getProperty("storePassword")
+                keyAlias = signing.getProperty("keyAlias")
+                keyPassword = signing.getProperty("keyPassword")
+            }
+        }
+    }
     buildTypes {
         release {
+            signingConfig = signingConfigs.findByName("release")
             optimization {
                 enable = false
             }

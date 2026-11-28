@@ -1,0 +1,40 @@
+# Kế hoạch bổ sung dữ liệu (lập ngày 28/11/2026)
+
+## Hiện trạng
+
+| Loại | Hiện có | Mục tiêu | Còn thiếu | Đủ dùng ở mức Bận |
+|---|---|---|---|---|
+| Từ N2 | 427 | 1.700–1.800 | khoảng 1.350 | khoảng 140 ngày |
+| Từ TOEIC | 156 | khoảng 1.500 | khoảng 1.340 | khoảng 75 ngày |
+| Câu ngữ pháp TOEIC | 100 | khoảng 1.000 | 900 | khoảng 33 ngày |
+| Chủ điểm TOEIC | 14 | khoảng 40 | 26 | |
+| Mẫu ngữ pháp N2 | 104 | 180–200 | tạm dừng theo yêu cầu người dùng | khoảng 52 buổi |
+
+Ứng viên còn lại: N2 1.396 từ, TOEIC 1.873 từ, đủ cho mục tiêu.
+
+## Các đợt
+
+Thứ tự ưu tiên phần hết sớm nhất. Số "token" là ước tính thô phần đầu ra.
+
+| Đợt | Soạn thêm | Sau đợt: N2 / TOEIC / câu | Token |
+|---|---|---|---|
+| 4 | 300 câu TOEIC, 100 từ N2 | 527 / 156 / 400 | ~50 nghìn |
+| 5 | 300 từ N2 | 827 / 156 / 400 | ~45 nghìn |
+| 6 | 300 từ TOEIC | 827 / 456 / 400 | ~50 nghìn |
+| 7 | 300 từ N2, 150 câu TOEIC | 1.127 / 456 / 550 | ~60 nghìn |
+| 8 | 350 từ TOEIC | 1.127 / 806 / 550 | ~60 nghìn |
+| 9 | 350 từ N2, 200 câu TOEIC | 1.477 / 806 / 750 | ~70 nghìn |
+| 10 | 350 từ TOEIC | 1.477 / 1.156 / 750 | ~60 nghìn |
+| 11 | 300 từ N2, 250 câu TOEIC | 1.777 / 1.156 / 1.000 | ~70 nghìn |
+| 12 | 344 từ TOEIC, kiểm tra tổng, đóng gói APK | 1.777 / 1.500 / 1.000 | ~60 nghìn |
+
+Tổng khoảng 525 nghìn token.
+
+## Quy ước mỗi đợt
+
+- Chủ điểm TOEIC: mở đủ khoảng 40 chủ điểm, mỗi chủ điểm khoảng 25 câu (14 chủ điểm cũ được bổ sung cho đủ).
+- Khoảng 15% câu là dạng Part 6 (đoạn văn có chỗ trống); hiện mới có 1 câu dạng này.
+- Mỗi đợt: script kiểm tra 0 lỗi, unit test qua, mẫu 5% trong `docs/mau/`.
+- Cách chạy tiếp: xem `SOAN_DU_LIEU.md`.
+- Số thật sau lọc có thể lệch mục tiêu; nếu thiếu sẽ báo con số và lý do.
+- Không có lượt rà độc lập (đã chốt), nên vẫn có thể còn lỗi nghĩa, Hán Việt hoặc câu nhiều đáp án.

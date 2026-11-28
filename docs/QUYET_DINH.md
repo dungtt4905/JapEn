@@ -51,6 +51,12 @@ Bổ sung cho `spec.md`. Chỗ nào khác đặc tả thì theo file này.
   lúc hoàn thành nửa còn lại.
 - Thông báo hết giờ và đồng hồ làm ở giai đoạn 3; giờ nhắc học và màn Cài đặt ở giai đoạn 4.
 
+## Chốt trong giai đoạn 5
+
+- Ngữ pháp N2 tạm dừng ở 104 mẫu (thấp hơn mục tiêu 180–200 của đặc tả), theo yêu cầu người dùng.
+- Ký bản phát hành bằng khóa riêng ở `%USERPROFILE%\FunnyLanguage-keys` (ngoài dự án).
+  Cài đặt hằng ngày dùng bản release.
+
 ## Chi tiết giai đoạn 4
 
 - Nhắc học mặc định tắt; giờ gợi ý: từ vựng N2 07:30, kỹ năng N2 20:00, TOEIC 12:30.
