@@ -1,10 +1,12 @@
 package com.funnylanguage.app.domain
 
 import java.time.LocalDate
+import kotlinx.serialization.Serializable
 
 enum class StudyLevel { BUSY, NORMAL, FREE, CUSTOM }
 
 /** Lượng người dùng tự đặt ở mức Tùy chỉnh. Khu Nhật bỏ qua [grammarQuestions]. */
+@Serializable
 data class CustomAmount(val newWords: Int = 3, val grammarQuestions: Int = 3)
 
 data class DailyQuota(val newWords: Int, val grammarQuestions: Int, val reviewLimit: Int)

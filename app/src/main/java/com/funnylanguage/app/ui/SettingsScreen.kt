@@ -1,0 +1,294 @@
+package com.funnylanguage.app.ui
+
+import android.Manifest
+import android.app.NotificationManager
+import android.net.Uri
+import android.os.Build
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Switch
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.material3.TimePicker
+import androidx.compose.material3.rememberTimePickerState
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.LifecycleResumeEffect
+import androidx.work.ExistingWorkPolicy
+import com.funnylanguage.app.AppContainer
+import com.funnylanguage.app.data.backup.BackupData
+import com.funnylanguage.app.data.backup.BackupException
+import com.funnylanguage.app.data.backup.ReportExport
+import com.funnylanguage.app.data.settings.Settings
+import com.funnylanguage.app.domain.Area
+import com.funnylanguage.app.domain.Habit
+import com.funnylanguage.app.domain.Reminder
+import com.funnylanguage.app.domain.TimerMinutes
+import java.io.IOException
+import java.time.Instant
+import java.time.LocalDate
+import java.time.ZoneId
+import java.time.format.DateTimeFormatter
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+private val clockTime = DateTimeFormatter.ofPattern("HH:mm")
+private val stamp = DateTimeFormatter.ofPattern("dd/MM/yyyy HH:mm")
+
+@Composable
+fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () -> Unit) {
+    val settings by container.settings.settings.collectAsState(Settings())
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    var message by remember { mutableStateOf<String?>(null) }
+    var picking by remember { mutableStateOf<Habit?>(null) }
+    var pendingImport by remember { mutableStateOf<BackupData?>(null) }
+    var notificationsAllowed by remember { mutableStateOf(true) }
+
+    fun checkNotifications() {
+        notificationsAllowed =
+            context.getSystemService(NotificationManager::class.java).areNotificationsEnabled()
+    }
+    LifecycleResumeEffect(Unit) {
+        checkNotifications()
+        onPauseOrDispose { }
+    }
+    val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) {
+        checkNotifications()
+    }
+
+    fun saveReminder(habit: Habit, reminder: Reminder) {
+        scope.launch {
+            container.settings.setReminder(habit, reminder)
+            container.reminders.apply(habit, reminder, ExistingWorkPolicy.REPLACE)
+        }
+    }
+
+    /** Chạy một thao tác đọc/ghi file và báo kết quả. */
+    fun fileAction(success: String, block: suspend () -> Unit) {
+        scope.launch {
+            message = try {
+                block()
+                success
+            } catch (e: BackupException) {
+                e.message
+            } catch (e: IOException) {
+                "Không đọc hoặc ghi được file: ${e.message}"
+            } catch (e: SecurityException) {
+                "Không có quyền truy cập file này."
+            }
+        }
+    }
+
+    suspend fun write(uri: Uri, text: String) = withContext(Dispatchers.IO) {
+        val stream = context.contentResolver.openOutputStream(uri, "wt")
+            ?: throw IOException("không mở được file")
+        stream.bufferedWriter().use { it.write(text) }
+    }
+
+    val exportBackup = rememberLauncherForActivityResult(
+        ActivityResultContracts.CreateDocument("application/json")
+    ) { uri ->
+        if (uri != null) fileAction("Đã xuất file sao lưu.") { write(uri, container.backup.export()) }
+    }
+    val importBackup = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+        if (uri == null) return@rememberLauncherForActivityResult
+        scope.launch {
+            try {
+                val text = withContext(Dispatchers.IO) {
+                    val stream = context.contentResolver.openInputStream(uri)
+                        ?: throw IOException("không mở được file")
+                    stream.bufferedReader().use { it.readText() }
+                }
+                pendingImport = container.backup.parse(text)
+            } catch (e: BackupException) {
+                message = e.message
+            } catch (e: IOException) {
+                message = "Không đọc được file: ${e.message}"
+            } catch (e: SecurityException) {
+                message = "Không có quyền truy cập file này."
+            }
+        }
+    }
+    val exportReports = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("text/csv")) { uri ->
+        if (uri != null) {
+            fileAction("Đã xuất danh sách mục báo lỗi.") {
+                val items = Area.entries.flatMap { container.study.overview(it).reported }
+                write(uri, ReportExport.csv(items, ZoneId.systemDefault()))
+            }
+        }
+    }
+
+    Scaffold { padding ->
+        Column(
+            Modifier.padding(padding).verticalScroll(rememberScrollState()).padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                BackButton(onClick = onBack)
+                Text("Cài đặt", style = MaterialTheme.typography.headlineSmall)
+            }
+
+            SectionCard("Nhắc học") {
+                Habit.entries.forEach { habit ->
+                    val reminder = settings.reminder(habit)
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text(habit.label, Modifier.weight(1f))
+                        TextButton({ picking = habit }) { Text(reminder.time.format(clockTime)) }
+                        Switch(
+                            reminder.enabled,
+                            { enabled ->
+                                saveReminder(habit, reminder.copy(enabled = enabled))
+                                if (enabled && Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                                    permission.launch(Manifest.permission.POST_NOTIFICATIONS)
+                                }
+                            },
+                            Modifier.semantics { contentDescription = "Nhắc ${habit.label}" },
+                        )
+                    }
+                }
+                Text(
+                    "Đã học xong thì không nhắc. Máy tiết kiệm pin có thể làm lời nhắc đến trễ.",
+                    style = MaterialTheme.typography.bodySmall,
+                )
+                if (!notificationsAllowed) {
+                    Text(
+                        "Thông báo của app đang bị tắt. Bật lại trong Cài đặt của Android để nhận lời nhắc.",
+                        color = MaterialTheme.colorScheme.error,
+                    )
+                }
+            }
+
+            SectionCard("Hiển thị") {
+                FuriganaToggle(settings.showFurigana) { scope.launch { container.settings.setShowFurigana(it) } }
+            }
+
+            SectionCard("Thời lượng đọc và nghe") {
+                fun save(minutes: TimerMinutes) {
+                    scope.launch { container.settings.setTimerMinutes(minutes) }
+                }
+                val timer = settings.timer
+                Minutes("Bận", timer.busy) { save(timer.copy(busy = it)) }
+                Minutes("Thường", timer.normal) { save(timer.copy(normal = it)) }
+                Minutes("Rảnh", timer.free) { save(timer.copy(free = it)) }
+            }
+
+            SectionCard("Sao lưu") {
+                Text("File chứa toàn bộ tiến độ và cài đặt. Hãy xuất trước khi xóa app hoặc đổi máy.")
+                OutlinedButton(
+                    { exportBackup.launch("funnylanguage-${LocalDate.now()}.json") },
+                    Modifier.fillMaxWidth(),
+                ) { Text("Xuất file sao lưu") }
+                OutlinedButton({ importBackup.launch(arrayOf("*/*")) }, Modifier.fillMaxWidth()) {
+                    Text("Nhập file sao lưu")
+                }
+            }
+
+            SectionCard("Dữ liệu") {
+                OutlinedButton(
+                    { exportReports.launch("muc-bao-loi-${LocalDate.now()}.csv") },
+                    Modifier.fillMaxWidth(),
+                ) { Text("Xuất danh sách mục báo lỗi") }
+                OutlinedButton(onSources, Modifier.fillMaxWidth()) { Text("Nguồn dữ liệu và giấy phép") }
+            }
+        }
+    }
+
+    picking?.let { habit ->
+        TimeDialog(
+            settings.reminder(habit),
+            onDismiss = { picking = null },
+            onPick = {
+                saveReminder(habit, settings.reminder(habit).copy(minuteOfDay = it))
+                picking = null
+            },
+        )
+    }
+
+    pendingImport?.let { data ->
+        val exported = Instant.ofEpochMilli(data.exportedAt).atZone(ZoneId.systemDefault()).format(stamp)
+        AlertDialog(
+            onDismissRequest = { pendingImport = null },
+            title = { Text("Thay toàn bộ tiến độ?") },
+            text = {
+                Text(
+                    "File xuất lúc $exported: ${data.progress.size} mục đã học, " +
+                        "${data.activities.size} buổi đã hoàn thành.\n\n" +
+                        "Tiến độ và cài đặt hiện tại sẽ bị thay bằng nội dung file."
+                )
+            },
+            confirmButton = {
+                TextButton({
+                    pendingImport = null
+                    fileAction("Đã khôi phục tiến độ.") {
+                        container.backup.restore(data)
+                        container.skills.resetAlarm()
+                        container.reminders.applyAll(
+                            container.settings.settings.first().allReminders(),
+                            ExistingWorkPolicy.REPLACE,
+                        )
+                    }
+                }) { Text("Thay thế") }
+            },
+            dismissButton = { TextButton({ pendingImport = null }) { Text("Hủy") } },
+        )
+    }
+
+    message?.let {
+        AlertDialog(
+            onDismissRequest = { message = null },
+            text = { Text(it) },
+            confirmButton = { TextButton({ message = null }) { Text("Đóng") } },
+        )
+    }
+}
+
+@Composable
+private fun Minutes(label: String, value: Int, onChange: (Int) -> Unit) {
+    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        Text(label, Modifier.weight(1f))
+        OutlinedButton({ onChange(value - STEP) }, enabled = value > STEP) { Text("−") }
+        Text("$value phút")
+        OutlinedButton({ onChange(value + STEP) }, enabled = value + STEP <= 180) { Text("+") }
+    }
+}
+
+private const val STEP = 5
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun TimeDialog(reminder: Reminder, onDismiss: () -> Unit, onPick: (minuteOfDay: Int) -> Unit) {
+    val state = rememberTimePickerState(reminder.minuteOfDay / 60, reminder.minuteOfDay % 60, is24Hour = true)
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text("Giờ nhắc") },
+        text = { TimePicker(state) },
+        confirmButton = { TextButton({ onPick(state.hour * 60 + state.minute) }) { Text("Lưu") } },
+        dismissButton = { TextButton(onDismiss) { Text("Hủy") } },
+    )
+}

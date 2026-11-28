@@ -50,3 +50,13 @@ Bổ sung cho `spec.md`. Chỗ nào khác đặc tả thì theo file này.
 - Khi một nửa thói quen TOEIC không còn gì để học (chỉ tiêu 0 hoặc hết nội dung) thì được ghi tự động
   lúc hoàn thành nửa còn lại.
 - Thông báo hết giờ và đồng hồ làm ở giai đoạn 3; giờ nhắc học và màn Cài đặt ở giai đoạn 4.
+
+## Chi tiết giai đoạn 4
+
+- Nhắc học mặc định tắt; giờ gợi ý: từ vựng N2 07:30, kỹ năng N2 20:00, TOEIC 12:30.
+- Đang đếm giờ đọc/nghe thì không nhắc kỹ năng. Lời nhắc bị trễ sang ngày khác thì bỏ qua.
+- File sao lưu (JSON) gồm toàn bộ bảng tiến độ và cài đặt, không gồm nội dung học.
+- Khi nhập: đồng hồ đã quá giờ kết thúc không được khôi phục (không biết buổi đó có học hết không).
+- Danh sách mục báo lỗi xuất ra CSV.
+- WorkManager tự thêm quyền WAKE_LOCK, ACCESS_NETWORK_STATE, FOREGROUND_SERVICE.
+  Không có quyền INTERNET nên app không truy cập mạng được.

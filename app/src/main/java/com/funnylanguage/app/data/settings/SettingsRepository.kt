@@ -8,21 +8,33 @@ import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.CustomAmount
+import com.funnylanguage.app.domain.Habit
 import com.funnylanguage.app.domain.QuotaRules
+import com.funnylanguage.app.domain.Reminder
+import com.funnylanguage.app.domain.ReminderRules
 import com.funnylanguage.app.domain.StudyLevel
 import com.funnylanguage.app.domain.TimerMinutes
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
+import kotlinx.serialization.Serializable
 
+@Serializable
 data class AreaSettings(val level: StudyLevel = StudyLevel.BUSY, val custom: CustomAmount = CustomAmount())
 
+@Serializable
 data class Settings(
     val japanese: AreaSettings = AreaSettings(),
     val english: AreaSettings = AreaSettings(),
     val showFurigana: Boolean = true,
     val timer: TimerMinutes = TimerMinutes(),
+    val reminders: Map<Habit, Reminder> = emptyMap(),
 ) {
     fun area(area: Area) = if (area == Area.JA) japanese else english
+
+    /** Giờ nhắc đã đặt, hoặc mặc định (đang tắt). */
+    fun reminder(habit: Habit): Reminder = reminders[habit] ?: ReminderRules.DEFAULTS.getValue(habit)
+
+    fun allReminders(): Map<Habit, Reminder> = Habit.entries.associateWith(::reminder)
 }
 
 class SettingsRepository(private val store: DataStore<Preferences>) {
@@ -36,6 +48,11 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
                 normal = prefs[TIMER_NORMAL] ?: TimerMinutes().normal,
                 free = prefs[TIMER_FREE] ?: TimerMinutes().free,
             ),
+            reminders = Habit.entries.mapNotNull { habit ->
+                val enabled = prefs[reminderEnabledKey(habit)]
+                val minute = prefs[reminderMinuteKey(habit)]
+                if (enabled == null || minute == null) null else habit to Reminder(enabled, minute)
+            }.toMap(),
         )
     }
 
@@ -61,6 +78,28 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
     suspend fun setShowFurigana(show: Boolean) {
         store.edit { it[FURIGANA] = show }
     }
+
+    suspend fun setReminder(habit: Habit, reminder: Reminder) {
+        store.edit {
+            it[reminderEnabledKey(habit)] = reminder.enabled
+            it[reminderMinuteKey(habit)] = reminder.minuteOfDay
+        }
+    }
+
+    /** Thay toàn bộ cài đặt (khôi phục sao lưu). */
+    suspend fun restore(settings: Settings) {
+        store.edit { it.clear() }
+        Area.entries.forEach {
+            setLevel(it, settings.area(it).level)
+            setCustom(it, settings.area(it).custom)
+        }
+        setShowFurigana(settings.showFurigana)
+        setTimerMinutes(settings.timer)
+        settings.reminders.forEach { (habit, reminder) -> setReminder(habit, reminder) }
+    }
+
+    private fun reminderEnabledKey(habit: Habit) = booleanPreferencesKey("reminder_on_${habit.name}")
+    private fun reminderMinuteKey(habit: Habit) = intPreferencesKey("reminder_at_${habit.name}")
 
     private fun Preferences.area(area: Area): AreaSettings {
         val default = CustomAmount()

@@ -3,6 +3,8 @@ package com.funnylanguage.app
 import android.app.Application
 import android.content.Context
 import androidx.datastore.preferences.preferencesDataStore
+import androidx.work.ExistingWorkPolicy
+import com.funnylanguage.app.data.backup.BackupRepository
 import com.funnylanguage.app.data.content.ContentImporter
 import com.funnylanguage.app.data.db.AppDatabase
 import com.funnylanguage.app.data.progress.ProgressRepository
@@ -13,12 +15,15 @@ import com.funnylanguage.app.data.study.SkillRepository
 import com.funnylanguage.app.data.study.StudyRepository
 import com.funnylanguage.app.platform.AndroidTimerAlarm
 import com.funnylanguage.app.platform.AndroidTimerNotifier
+import com.funnylanguage.app.platform.ReminderScheduler
 import java.time.Clock
 import java.time.Instant
 import java.time.ZoneId
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
 
 private val Context.settingsStore by preferencesDataStore(name = "settings")
 
@@ -39,6 +44,9 @@ class AppContainer(private val context: Context) {
     val skills by lazy {
         SkillRepository(database, habits, AndroidTimerAlarm(context), AndroidTimerNotifier(context), LocalClock)
     }
+    val clock: Clock = LocalClock
+    val backup by lazy { BackupRepository(database, settings, LocalClock) }
+    val reminders by lazy { ReminderScheduler(context, LocalClock) }
     val contentImporter by lazy {
         ContentImporter(database) { path ->
             context.assets.open("content/$path").bufferedReader().use { it.readText() }
@@ -51,4 +59,11 @@ class FunnyLanguageApp : Application() {
 
     /** Cho các tác vụ ngắn sống lâu hơn màn hình (báo thức, mở lại app). */
     val scope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
+
+    override fun onCreate() {
+        super.onCreate()
+        scope.launch {
+            container.reminders.applyAll(container.settings.settings.first().allReminders(), ExistingWorkPolicy.KEEP)
+        }
+    }
 }

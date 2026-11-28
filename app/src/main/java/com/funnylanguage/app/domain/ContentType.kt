@@ -11,9 +11,9 @@ enum class ContentType(val prefix: String, val area: Area) {
     TOEIC_QUESTION("g:", Area.EN);
 
     companion object {
-        fun fromId(id: String): ContentType =
-            requireNotNull(entries.firstOrNull { id.startsWith(it.prefix) && id.length > it.prefix.length }) {
-                "ID không hợp lệ: $id"
-            }
+        fun fromIdOrNull(id: String): ContentType? =
+            entries.firstOrNull { id.startsWith(it.prefix) && id.length > it.prefix.length }
+
+        fun fromId(id: String): ContentType = requireNotNull(fromIdOrNull(id)) { "ID không hợp lệ: $id" }
     }
 }

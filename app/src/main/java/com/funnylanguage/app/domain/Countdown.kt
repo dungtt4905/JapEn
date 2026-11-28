@@ -23,6 +23,7 @@ data class Countdown(val durationMillis: Long, val endAtMillis: Long?, val pause
     }
 }
 
+@kotlinx.serialization.Serializable
 data class TimerMinutes(val busy: Int = 10, val normal: Int = 20, val free: Int = 30) {
     /** Thời lượng chọn sẵn theo mức học của khu Nhật; mức Tùy chỉnh dùng thời lượng Thường. */
     fun preselected(level: StudyLevel): Int = when (level) {

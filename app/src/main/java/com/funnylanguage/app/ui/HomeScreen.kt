@@ -64,7 +64,12 @@ private suspend fun load(container: AppContainer): HomeData {
 }
 
 @Composable
-fun HomeScreen(container: AppContainer, onOpen: (Area) -> Unit, onHabits: () -> Unit) {
+fun HomeScreen(
+    container: AppContainer,
+    onOpen: (Area) -> Unit,
+    onHabits: () -> Unit,
+    onSettings: () -> Unit,
+) {
     val data = rememberOnResume { load(container) }
     var milestones by remember { mutableStateOf(emptyList<Milestone>()) }
     // Chỉ kiểm tra sau khi dữ liệu đã tải (đồng hồ hết giờ đã được ghi).
@@ -83,6 +88,7 @@ fun HomeScreen(container: AppContainer, onOpen: (Area) -> Unit, onHabits: () -> 
             }
             Area.entries.forEach { area -> AreaCard(area, data) { onOpen(area) } }
             OutlinedButton(onHabits, Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Thói quen") }
+            OutlinedButton(onSettings, Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Cài đặt") }
         }
     }
 

@@ -9,6 +9,7 @@ import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.ContentType
 import com.funnylanguage.app.domain.Habit
 import com.funnylanguage.app.domain.N2Skill
+import kotlinx.serialization.Serializable
 
 // Bảng tiến độ: tách khỏi nội dung, không khóa ngoại, cập nhật nội dung không bao giờ đụng tới.
 // Ngày lưu dạng epoch day theo giờ địa phương; thời điểm lưu dạng epoch millis.
@@ -17,6 +18,7 @@ import com.funnylanguage.app.domain.N2Skill
 enum class ItemStatus { LEARNING, KNOWN }
 
 /** Không có dòng nào nghĩa là mục chưa học. */
+@Serializable
 @Entity(tableName = "item_progress", indices = [Index("type", "status", "dueDay")])
 data class ItemProgressEntity(
     @PrimaryKey val itemId: String,
@@ -30,6 +32,7 @@ data class ItemProgressEntity(
     val lastAnsweredDay: Long,
 )
 
+@Serializable
 @Entity(tableName = "review_log", indices = [Index("area", "day"), Index("itemId")])
 data class ReviewLogEntity(
     @PrimaryKey(autoGenerate = true) val id: Long = 0,
@@ -42,6 +45,7 @@ data class ReviewLogEntity(
     val answeredAt: Long,
 )
 
+@Serializable
 @Entity(tableName = "meaning_override")
 data class MeaningOverrideEntity(
     @PrimaryKey val itemId: String,
@@ -50,6 +54,7 @@ data class MeaningOverrideEntity(
     val updatedAt: Long,
 )
 
+@Serializable
 @Entity(tableName = "issue_report")
 data class IssueReportEntity(
     @PrimaryKey val itemId: String,
@@ -59,6 +64,7 @@ data class IssueReportEntity(
 )
 
 /** Nhật ký hoạt động đã hoàn thành. [sessionKey] duy nhất để một buổi chỉ được ghi một lần. */
+@Serializable
 @Entity(tableName = "activity_log", indices = [Index("sessionKey", unique = true), Index("day")])
 data class ActivityLogEntity(
     @PrimaryKey(autoGenerate = true) val id: Long = 0,
@@ -71,6 +77,7 @@ data class ActivityLogEntity(
 )
 
 /** Một dòng duy nhất: vị trí trong vòng kỹ năng và kỹ năng đổi riêng cho một ngày. */
+@Serializable
 @Entity(tableName = "skill_schedule")
 data class SkillScheduleEntity(
     @PrimaryKey val id: Int = 0,
@@ -80,6 +87,7 @@ data class SkillScheduleEntity(
 )
 
 /** Đồng hồ đang chạy (tối đa một). Lưu thời điểm kết thúc; khi tạm dừng lưu thời gian còn lại. */
+@Serializable
 @Entity(tableName = "running_timer")
 data class RunningTimerEntity(
     @PrimaryKey val id: Int = 0,
@@ -90,9 +98,11 @@ data class RunningTimerEntity(
     val pausedRemainingMillis: Long?,
 )
 
+@Serializable
 @Entity(tableName = "weekly_goal")
 data class WeeklyGoalEntity(@PrimaryKey val habit: Habit, val daysPerWeek: Int)
 
 /** Cột mốc đã chúc mừng. */
+@Serializable
 @Entity(tableName = "milestone_shown", primaryKeys = ["area", "days"])
 data class MilestoneShownEntity(val area: Area, val days: Int, val shownDay: Long)

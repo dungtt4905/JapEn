@@ -12,12 +12,14 @@ import android.content.pm.PackageManager
 import android.os.Build
 import android.os.VibrationEffect
 import android.os.Vibrator
+import androidx.work.ExistingWorkPolicy
 import com.funnylanguage.app.FunnyLanguageApp
 import com.funnylanguage.app.MainActivity
 import com.funnylanguage.app.R
 import com.funnylanguage.app.data.study.TimerAlarm
 import com.funnylanguage.app.data.study.TimerNotifier
 import com.funnylanguage.app.domain.N2Skill
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 
 private fun openApp(context: Context): PendingIntent = PendingIntent.getActivity(
@@ -107,9 +109,21 @@ class TimerReceiver : BroadcastReceiver() {
     }
 }
 
+/** Sau khởi động máy, cập nhật app, hoặc đổi giờ/múi giờ: đặt lại báo thức và giờ nhắc. */
 class RestoreReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
-        if (intent.action != Intent.ACTION_BOOT_COMPLETED && intent.action != Intent.ACTION_MY_PACKAGE_REPLACED) return
-        runShort(context) { container.skills.restoreAlarm() }
+        val timeChanged = intent.action == Intent.ACTION_TIMEZONE_CHANGED || intent.action == Intent.ACTION_TIME_CHANGED
+        val restarted =
+            intent.action == Intent.ACTION_BOOT_COMPLETED || intent.action == Intent.ACTION_MY_PACKAGE_REPLACED
+        if (!timeChanged && !restarted) return
+        runShort(context) {
+            container.skills.restoreAlarm()
+            if (timeChanged) {
+                container.reminders.applyAll(
+                    container.settings.settings.first().allReminders(),
+                    ExistingWorkPolicy.REPLACE,
+                )
+            }
+        }
     }
 }

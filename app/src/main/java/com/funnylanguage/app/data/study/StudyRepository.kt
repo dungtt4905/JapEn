@@ -27,7 +27,7 @@ data class SessionPlan(val newIds: List<String>, val reviewIds: List<String>)
 
 data class WrongWord(val word: Word, val wrongCount: Int)
 
-data class ReportedItem(val itemId: String, val title: String, val note: String)
+data class ReportedItem(val itemId: String, val title: String, val note: String, val reportedAt: Long)
 
 data class AreaOverview(
     val quota: DailyQuota,
@@ -190,7 +190,7 @@ class StudyRepository(
             content.toeicQuestions().forEach { titles[it.id] = "Câu TOEIC: ${it.prompt}" }
         }
         return reports.mapNotNull { report ->
-            titles[report.itemId]?.let { ReportedItem(report.itemId, it, report.note) }
+            titles[report.itemId]?.let { ReportedItem(report.itemId, it, report.note, report.reportedAt) }
         }
     }
 

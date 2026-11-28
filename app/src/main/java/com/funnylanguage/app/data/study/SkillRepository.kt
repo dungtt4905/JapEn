@@ -148,6 +148,12 @@ class SkillRepository(
         return finished
     }
 
+    /** Đặt lại báo thức theo dữ liệu hiện tại (sau khi khôi phục sao lưu). */
+    suspend fun resetAlarm() {
+        alarm.cancel()
+        restoreAlarm()
+    }
+
     /** Sau khi khởi động lại máy hoặc cập nhật app, hệ thống đã mất báo thức. */
     suspend fun restoreAlarm() {
         if (finishIfDue() != null) return

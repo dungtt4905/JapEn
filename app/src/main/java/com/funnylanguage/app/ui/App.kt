@@ -59,6 +59,8 @@ private object Routes {
     const val HOME = "home"
     const val HABITS = "habits"
     const val TIMER = "timer"
+    const val SETTINGS = "settings"
+    const val SOURCES = "sources"
     fun area(area: Area) = "area/${area.name}"
     fun vocab(area: Area, extra: Boolean) = "vocab/${area.name}/$extra"
     fun grammar(area: Area, extra: Boolean) = "grammar/${area.name}/$extra"
@@ -79,6 +81,7 @@ private fun Navigation(container: AppContainer) {
                 container,
                 onOpen = { entry.go(nav, Routes.area(it)) },
                 onHabits = { entry.go(nav, Routes.HABITS) },
+                onSettings = { entry.go(nav, Routes.SETTINGS) },
             )
         }
         composable(Routes.HABITS) { entry ->
@@ -108,6 +111,10 @@ private fun Navigation(container: AppContainer) {
             GrammarRoute(container, entry.area(), entry.extra()) { entry.back(nav) }
         }
         composable(Routes.TIMER) { entry -> TimerScreen(container) { entry.back(nav) } }
+        composable(Routes.SETTINGS) { entry ->
+            SettingsScreen(container, onBack = { entry.back(nav) }, onSources = { entry.go(nav, Routes.SOURCES) })
+        }
+        composable(Routes.SOURCES) { entry -> SourcesScreen { entry.back(nav) } }
     }
 }
 

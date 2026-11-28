@@ -38,6 +38,7 @@ abstract class AppDatabase : RoomDatabase() {
     abstract fun contentDao(): ContentDao
     abstract fun progressDao(): ProgressDao
     abstract fun habitDao(): HabitDao
+    abstract fun backupDao(): BackupDao
 
     companion object {
         const val NAME = "funnylanguage.db"
