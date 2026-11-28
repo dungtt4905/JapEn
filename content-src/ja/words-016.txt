@@ -1,0 +1,50 @@
+索引|さくいん|n|SÁCH DẪN|mục tra cứu, bảng chỉ mục|index|巻末{かんまつ}の【索引{さくいん}】で用語{ようご}を探{さが}す。|Tìm thuật ngữ ở bảng chỉ mục cuối sách.|この本{ほん}には【索引{さくいん}】がない。|Sách này không có mục tra cứu.
+合流|ごうりゅう|n|HỢP LƯU|sự hợp lại, nhập dòng|confluence, joining|二{ふた}つの川{かわ}がここで【合流{ごうりゅう}】する。|Hai con sông hợp lại ở đây.|後{あと}で皆{みな}と【合流{ごうりゅう}】します。|Lát nữa tôi sẽ nhập hội với mọi người.
+直角|ちょっかく|n|TRỰC GIÁC|góc vuông|right angle|二本{にほん}の線{せん}が【直角{ちょっかく}】に交{まじ}わる。|Hai đường cắt nhau vuông góc.|紙{かみ}の角{かど}は【直角{ちょっかく}】だ。|Góc tờ giấy là góc vuông.
+売り切れる|うりきれる|v|MẠI THIẾT|bán hết|to be sold out|切符{きっぷ}はもう【売{う}り切{き}れた】。|Vé đã bán hết.|人気{にんき}のパンは昼{ひる}には【売{う}り切{き}れる】。|Loại bánh được ưa chuộng đến trưa là hết.
+破く|やぶく|v|PHÁ|xé rách|to tear|子供{こども}が本{ほん}を【破{やぶ}いて】しまった。|Đứa trẻ xé rách mất sách.|釘{くぎ}に引{ひ}っ掛{か}けて服{ふく}を【破{やぶ}いた】。|Mắc vào đinh, tôi làm rách áo.
+気を付ける|きをつける|v|KHÍ PHÓ|chú ý, cẩn thận|to be careful|車{くるま}に【気{き}を付{つ}けて】ください。|Hãy cẩn thận xe cộ.|食{た}べすぎないように【気{き}を付{つ}ける】。|Chú ý để không ăn quá.
+遭う|あう|v|TAO|gặp phải (chuyện xấu)|to encounter, to suffer|帰{かえ}り道{みち}で事故{じこ}に【遭{あ}った】。|Trên đường về tôi gặp tai nạn.|旅先{たびさき}でひどい目{め}に【遭{あ}う】こともある。|Đi xa đôi khi gặp chuyện tệ hại.
+蒸気|じょうき|n|CHƯNG KHÍ|hơi, hơi bốc lên|steam, vapour|やかんから【蒸気{じょうき}】が上{あ}がる。|Hơi nước bốc lên từ ấm.|昔{むかし}の列車{れっしゃ}は【蒸気{じょうき}】で走{はし}った。|Tàu hỏa xưa chạy bằng hơi nước.
+艶|つや|n|DIỄM|độ bóng, vẻ óng ả|gloss, luster|彼女{かのじょ}の髪{かみ}には【艶{つや}】がある。|Tóc cô ấy óng mượt.|磨{みが}くと床{ゆか}に【艶{つや}】が出{で}る。|Đánh bóng thì sàn sáng lên.
+倉庫|そうこ|n|THƯƠNG KHỐ|nhà kho|warehouse|荷物{にもつ}を【倉庫{そうこ}】に運{はこ}ぶ。|Chuyển hàng vào kho.|【倉庫{そうこ}】には在庫{ざいこ}がたくさんある。|Trong kho còn nhiều hàng tồn.
+算盤|そろばん|n|TOÁN BÀN|bàn tính; sự tính toán|abacus|子供{こども}の頃{ころ}、【算盤{そろばん}】を習{なら}った。|Hồi nhỏ tôi học bàn tính.|彼{かれ}は【算盤{そろばん}】を使{つか}って計算{けいさん}する。|Ông ấy tính bằng bàn tính.
+後輩|こうはい|n|HẬU BỐI|đàn em (trường, công ty)|junior|【後輩{こうはい}】に仕事{しごと}を教{おし}える。|Dạy việc cho đàn em.|大学{だいがく}の【後輩{こうはい}】と食事{しょくじ}した。|Tôi đi ăn với đàn em đại học.
+偶数|ぐうすう|n|NGẪU SỐ|số chẵn|even number|二{に}や四{よん}は【偶数{ぐうすう}】だ。|Hai và bốn là số chẵn.|【偶数{ぐうすう}】の番号{ばんごう}の人{ひと}は右{みぎ}へ進{すす}む。|Người mang số chẵn đi sang phải.
+厳重|げんじゅう|adj-na|NGHIÊM TRỌNG|nghiêm ngặt, chặt chẽ|strict, stringent|空港{くうこう}では【厳重{げんじゅう}】な検査{けんさ}が行{おこな}われる。|Sân bay kiểm tra nghiêm ngặt.|書類{しょるい}は【厳重{げんじゅう}】に保管{ほかん}されている。|Tài liệu được cất giữ cẩn mật.
+せっせと|せっせと|adv||cần mẫn, chăm chỉ|diligently|母{はは}は【せっせと】庭{にわ}の手入{てい}れをする。|Mẹ cần mẫn chăm vườn.|彼{かれ}は【せっせと】手紙{てがみ}を書{か}いた。|Anh ấy miệt mài viết thư.
+通用|つうよう|n|THÔNG DỤNG|sự được chấp nhận, dùng được|being accepted or valid|その言{い}い訳{わけ}は【通用{つうよう}】しない。|Lời biện bạch đó không ăn thua.|彼{かれ}の技術{ぎじゅつ}は世界{せかい}で【通用{つうよう}】する。|Tay nghề của anh ấy được công nhận trên thế giới.
+飾り|かざり|n|SỨC|đồ trang trí|decoration|正月{しょうがつ}の【飾{かざ}り】を玄関{げんかん}に付{つ}ける。|Treo đồ trang trí Tết ở cửa.|このボタンはただの【飾{かざ}り】だ。|Cái cúc này chỉ để trang trí.
+交流|こうりゅう|n|GIAO LƯU|sự giao lưu|exchange|地域{ちいき}の人{ひと}との【交流{こうりゅう}】を深{ふか}める。|Thắt chặt giao lưu với người địa phương.|両校{りょうこう}は毎年{まいとし}【交流{こうりゅう}】している。|Hai trường giao lưu hằng năm.
+もったいない|もったいない|adj-i||phí phạm, đáng tiếc|wasteful|まだ使{つか}えるのに捨{す}てるのは【もったいない】。|Còn dùng được mà vứt thì phí.|時間{じかん}が【もったいない】から急{いそ}ごう。|Phí thời gian lắm, nhanh lên.
+国王|こくおう|n|QUỐC VƯƠNG|quốc vương|king, monarch|【国王{こくおう}】が国民{こくみん}に演説{えんぜつ}した。|Quốc vương phát biểu trước dân chúng.|その国{くに}の【国王{こくおう}】はまだ若{わか}い。|Quốc vương nước đó còn trẻ.
+かるた|かるた|n||bộ bài lá chơi dịp Tết|karuta cards|正月{しょうがつ}は家族{かぞく}で【かるた】をする。|Ngày Tết cả nhà chơi bài karuta.|【かるた】で平仮名{ひらがな}を覚{おぼ}えた。|Tôi nhớ chữ hiragana nhờ chơi karuta.
+総理大臣|そうりだいじん|n|TỔNG LÝ ĐẠI THẦN|thủ tướng|prime minister|【総理大臣{そうりだいじん}】が記者会見{きしゃかいけん}を開{ひら}いた。|Thủ tướng mở họp báo.|新{あたら}しい【総理大臣{そうりだいじん}】が選{えら}ばれた。|Thủ tướng mới đã được bầu.
+まぶた|まぶた|n||mí mắt|eyelid|眠{ねむ}くて【まぶた】が重{おも}い。|Buồn ngủ nên mí mắt nặng trĩu.|泣{な}いて【まぶた】が腫{は}れた。|Khóc nên mí mắt sưng.
+出来上がる|できあがる|v|XUẤT LAI THƯỢNG|được làm xong|to be completed|料理{りょうり}がもうすぐ【出来上{できあ}がる】。|Món ăn sắp xong.|新{あたら}しい橋{はし}が【出来上{できあ}がった】。|Cây cầu mới đã hoàn thành.
+部首|ぶしゅ|n|BỘ THỦ|bộ thủ chữ Hán|kanji radical|漢字{かんじ}を【部首{ぶしゅ}】で調{しら}べる。|Tra chữ Hán theo bộ thủ.|この字{じ}の【部首{ぶしゅ}】は「さんずい」だ。|Bộ thủ của chữ này là bộ thủy.
+線路|せんろ|n|TUYẾN LỘ|đường ray|railway track|【線路{せんろ}】に入{はい}ってはいけない。|Không được đi vào đường ray.|大雪{おおゆき}で【線路{せんろ}】が埋{う}まった。|Tuyết lớn vùi lấp đường ray.
+ペンチ|ペンチ|n||kìm cắt|cutting pliers|【ペンチ】で針金{はりがね}を切{き}る。|Cắt dây kẽm bằng kìm.|工具箱{こうぐばこ}に【ペンチ】が入{はい}っている。|Trong hộp đồ nghề có cái kìm.
+膨らます|ふくらます|v|BÀNH|thổi phồng, làm phồng|to inflate|風船{ふうせん}を【膨{ふく}らます】。|Thổi bóng bay.|彼{かれ}は期待{きたい}に胸{むね}を【膨{ふく}らませた】。|Lòng anh ấy tràn đầy kỳ vọng.
+無沙汰|ぶさた|n|VÔ SA THÁI|việc lâu không liên lạc|long silence, not keeping in touch|長{なが}らくご【無沙汰{ぶさた}】しております。|Đã lâu không gửi lời thăm hỏi.|ご【無沙汰{ぶさた}】をお詫{わ}びします。|Xin lỗi vì lâu nay bặt tin.
+回数|かいすう|n|HỒI SỐ|số lần|number of times|練習{れんしゅう}の【回数{かいすう}】を増{ふ}やす。|Tăng số lần luyện tập.|欠席{けっせき}の【回数{かいすう}】を数{かぞ}える。|Đếm số lần vắng mặt.
+ステージ|ステージ|n||sân khấu; giai đoạn|stage|歌手{かしゅ}が【ステージ】に立{た}った。|Ca sĩ bước lên sân khấu.|計画{けいかく}は次{つぎ}の【ステージ】に進{すす}んだ。|Kế hoạch chuyển sang giai đoạn tiếp theo.
+温帯|おんたい|n|ÔN ĐỚI|vùng ôn đới|temperate zone|日本{にほん}の大部分{だいぶぶん}は【温帯{おんたい}】に属{ぞく}する。|Phần lớn Nhật Bản thuộc ôn đới.|【温帯{おんたい}】には四季{しき}がある。|Vùng ôn đới có bốn mùa.
+生長|せいちょう|n|SINH TRƯỞNG|sự sinh trưởng (cây cỏ)|plant growth|日光{にっこう}は植物{しょくぶつ}の【生長{せいちょう}】に欠{か}かせない。|Ánh nắng không thể thiếu cho cây sinh trưởng.|稲{いね}の【生長{せいちょう}】を観察{かんさつ}する。|Quan sát sự lớn lên của lúa.
+墨|すみ|n|MẶC|mực tàu|Chinese ink|筆{ふで}に【墨{すみ}】を付{つ}けて字{じ}を書{か}く。|Chấm mực vào bút lông viết chữ.|服{ふく}に【墨{すみ}】が付{つ}いてしまった。|Mực dính vào áo mất rồi.
+空っぽ|からっぽ|adj-na|KHÔNG|trống rỗng|empty|財布{さいふ}が【空{から}っぽ】だ。|Ví rỗng không.|頭{あたま}の中{なか}が【空{から}っぽ】になった。|Đầu óc tôi trống rỗng.
+月日|つきひ|n|NGUYỆT NHẬT|tháng ngày, thời gian|time, days and months|【月日{つきひ}】がたつのは早{はや}い。|Tháng ngày trôi nhanh.|長{なが}い【月日{つきひ}】をかけて完成{かんせい}した。|Mất thời gian dài mới hoàn thành.
+ぴかぴか|ぴかぴか|adv||sáng bóng, lấp lánh|shiny, glittering|靴{くつ}を【ぴかぴか】に磨{みが}いた。|Tôi đánh giày bóng loáng.|星{ほし}が【ぴかぴか】光{ひか}っている。|Sao lấp lánh.
+粗い|あらい|adj-i|THÔ|thô, không mịn|coarse, rough|この布{ぬの}は目{め}が【粗{あら}い】。|Vải này dệt thưa thô.|【粗{あら}い】砂{すな}と細{こま}かい砂{すな}を分{わ}ける。|Tách cát thô và cát mịn.
+存ずる|ぞんずる|v|TỒN|(khiêm nhường) nghĩ, biết|to think or know (humble)|ご健康{けんこう}のことと【存{ぞん}じます】。|Tôi tin rằng anh chị vẫn mạnh khỏe.|その件{けん}はよく【存{ぞん}じて】おります。|Việc đó tôi biết rõ ạ.
+ウール|ウール|n||len|wool|この上着{うわぎ}は【ウール】でできている。|Áo khoác này làm bằng len.|【ウール】は洗{あら}うと縮{ちぢ}みやすい。|Đồ len giặt dễ bị co.
+書籍|しょせき|n|THƯ TỊCH|sách, ấn phẩm|book, publication|この店{みせ}は専門{せんもん}【書籍{しょせき}】が多{おお}い。|Tiệm này nhiều sách chuyên ngành.|電子{でんし}【書籍{しょせき}】を利用{りよう}する人{ひと}が増{ふ}えた。|Người dùng sách điện tử tăng lên.
+順々|じゅんじゅん|adv|THUẬN THUẬN|lần lượt|in order, in turn|【順々{じゅんじゅん}】に名前{なまえ}を呼{よ}びます。|Tôi sẽ lần lượt gọi tên.|【順々{じゅんじゅん}】と部屋{へや}に入{はい}った。|Mọi người lần lượt vào phòng.
+レンズ|レンズ|n||thấu kính, ống kính|lens|眼鏡{めがね}の【レンズ】を拭{ふ}く。|Lau tròng kính.|このカメラは【レンズ】を交換{こうかん}できる。|Máy ảnh này thay được ống kính.
+銘々|めいめい|adv|MINH MINH|mỗi người (riêng)|each, individually|【銘々{めいめい}】が好{す}きな料理{りょうり}を取{と}った。|Mỗi người tự lấy món mình thích.|費用{ひよう}は【銘々{めいめい}】で払{はら}う。|Chi phí mỗi người tự trả.
+彫る|ほる|v|ĐIÊU|chạm khắc|to carve, to engrave|木{き}に仏像{ぶつぞう}を【彫{ほ}る】。|Tạc tượng Phật trên gỗ.|石{いし}に名前{なまえ}が【彫{ほ}られて】いる。|Tên được khắc trên đá.
+地帯|ちたい|n|ĐỊA ĐỚI|vùng, dải đất|zone, belt|この辺{へん}は工業{こうぎょう}【地帯{ちたい}】だ。|Quanh đây là vùng công nghiệp.|安全{あんぜん}な【地帯{ちたい}】へ避難{ひなん}する。|Sơ tán đến khu vực an toàn.
+等分|とうぶん|n|ĐẲNG PHÂN|sự chia đều|equal division|ケーキを六{ろく}【等分{とうぶん}】する。|Chia bánh thành sáu phần bằng nhau.|利益{りえき}は二人{ふたり}で【等分{とうぶん}】した。|Hai người chia đều lợi nhuận.
+縮む|ちぢむ|v|SÚC|co lại, ngắn lại|to shrink|洗濯{せんたく}したらセーターが【縮{ちぢ}んだ】。|Giặt xong áo len bị co.|強{つよ}い緊張{きんちょう}で身{み}が【縮{ちぢ}む】思{おも}いだった。|Căng thẳng đến mức người như co rúm lại.
+上下|じょうげ|n|THƯỢNG HẠ|trên dưới; sự lên xuống|top and bottom, up and down|地震{じしん}で家{いえ}が【上下{じょうげ}】に揺{ゆ}れた。|Động đất làm nhà rung lên xuống.|【上下{じょうげ}】そろいの服{ふく}を買{か}った。|Tôi mua bộ quần áo đủ áo và quần.
+葬式|そうしき|n|TÁNG THỨC|đám tang|funeral|祖父{そふ}の【葬式{そうしき}】に出席{しゅっせき}した。|Tôi dự đám tang của ông.|【葬式{そうしき}】には黒{くろ}い服{ふく}を着{き}る。|Dự đám tang thì mặc đồ đen.

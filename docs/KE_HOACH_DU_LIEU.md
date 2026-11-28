@@ -20,13 +20,13 @@ Thứ tự ưu tiên phần hết sớm nhất. Số "token" là ước tính th
 |---|---|---|---|
 | 4 ✓ | 300 câu TOEIC, 100 từ N2 | 527 / 156 / 400 | ~50 nghìn |
 | 5 ✓ | 312 từ TOEIC (đổi chỗ với đợt 6) | 527 / 468 / 400 | ~50 nghìn |
-| 6 | 300 từ N2 | 827 / 456 / 400 | ~45 nghìn |
-| 7 | 300 từ N2, 150 câu TOEIC | 1.127 / 456 / 550 | ~60 nghìn |
-| 8 | 350 từ TOEIC | 1.127 / 806 / 550 | ~60 nghìn |
-| 9 | 350 từ N2, 200 câu TOEIC | 1.477 / 806 / 750 | ~70 nghìn |
-| 10 | 350 từ TOEIC | 1.477 / 1.156 / 750 | ~60 nghìn |
-| 11 | 300 từ N2, 250 câu TOEIC | 1.777 / 1.156 / 1.000 | ~70 nghìn |
-| 12 | 344 từ TOEIC, kiểm tra tổng, đóng gói APK | 1.777 / 1.500 / 1.000 | ~60 nghìn |
+| 6 ✓ | 300 từ N2 | 827 / 468 / 400 | ~45 nghìn |
+| 7 | 300 từ N2, 150 câu TOEIC | 1.127 / 468 / 550 | ~60 nghìn |
+| 8 | 350 từ TOEIC | 1.127 / 818 / 550 | ~60 nghìn |
+| 9 | 350 từ N2, 200 câu TOEIC | 1.477 / 818 / 750 | ~70 nghìn |
+| 10 | 350 từ TOEIC | 1.477 / 1.168 / 750 | ~60 nghìn |
+| 11 | 300 từ N2, 250 câu TOEIC | 1.777 / 1.168 / 1.000 | ~70 nghìn |
+| 12 | 332 từ TOEIC, kiểm tra tổng, đóng gói APK | 1.777 / 1.500 / 1.000 | ~60 nghìn |
 
 Tổng khoảng 525 nghìn token.
 

@@ -4,3 +4,12 @@ j:おじゃまします:おじゃまします|câu chào cố định, quá cơ 
 j:ごめんください:ごめんください|câu chào cố định, quá cơ bản
 j:ディア:ディア|mảnh vỡ trong danh sách nguồn, không phải từ cần học
 j:反る:かえる|cách đọc hiếm, dễ nhầm với そる
+j:こんばんは:こんばんは|quá cơ bản (câu chào, từ N5)
+j:こちらこそ:こちらこそ|quá cơ bản (câu chào, từ N5)
+j:どうぞよろしく:どうぞよろしく|quá cơ bản (câu chào, từ N5)
+j:おかけください:おかけください|quá cơ bản (câu chào, từ N5)
+j:おかげさまで:おかげさまで|quá cơ bản (câu chào, từ N5)
+j:水曜:すいよう|quá cơ bản (câu chào, từ N5)
+j:女の人:おんなのひと|quá cơ bản (câu chào, từ N5)
+j:オートメーション:オートメーション|ít dùng, cách nói cũ
+j:佚:いつ|chữ hiếm, không phù hợp với N2

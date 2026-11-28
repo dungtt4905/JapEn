@@ -1,0 +1,49 @@
+人文科学|じんぶんかがく|n|NHÂN VĂN KHOA HỌC|khoa học nhân văn|humanities|大学{だいがく}で【人文科学{じんぶんかがく}】を学{まな}ぶ。|Học khoa học nhân văn ở đại học.|哲学{てつがく}は【人文科学{じんぶんかがく}】の一{ひと}つだ。|Triết học là một ngành khoa học nhân văn.
+なんとなく|なんとなく|adv||không hiểu sao; vu vơ|somehow, for no particular reason|【なんとなく】不安{ふあん}な気{き}がする。|Không hiểu sao tôi thấy bất an.|【なんとなく】テレビをつけた。|Tôi bật tivi một cách vu vơ.
+免税|めんぜい|n|MIỄN THUẾ|miễn thuế|tax exemption, duty free|空港{くうこう}の【免税{めんぜい}】店{てん}で香水{こうすい}を買{か}った。|Tôi mua nước hoa ở cửa hàng miễn thuế sân bay.|この品物{しなもの}は【免税{めんぜい}】になります。|Món hàng này được miễn thuế.
+強引|ごういん|adj-na|CƯỜNG DẪN|ép buộc, cưỡng ép|overbearing, forceful|【強引{ごういん}】な勧誘{かんゆう}は断{ことわ}るべきだ。|Nên từ chối sự mời chào ép buộc.|彼{かれ}は【強引{ごういん}】に話{はなし}を進{すす}めた。|Anh ta cưỡng ép thúc câu chuyện đi tiếp.
+どきどき|どきどき|adv||(tim đập) thình thịch, hồi hộp|thumping, nervously|発表{はっぴょう}の前{まえ}は胸{むね}が【どきどき】した。|Trước khi trình bày tim tôi đập thình thịch.|【どきどき】しながら結果{けっか}を待{ま}った。|Tôi hồi hộp chờ kết quả.
+鐘|かね|n|CHUNG|cái chuông|bell|寺{てら}の【鐘{かね}】が鳴{な}っている。|Chuông chùa đang ngân.|大晦日{おおみそか}に【鐘{かね}】をつく。|Đêm giao thừa đánh chuông.
+区切る|くぎる|v|KHU THIẾT|chia ngăn, ngắt thành đoạn|to divide, to partition|部屋{へや}をカーテンで【区切{くぎ}る】。|Ngăn phòng bằng rèm.|文{ぶん}を短{みじか}く【区切{くぎ}って】読{よ}む。|Ngắt câu ngắn để đọc.
+述語|じゅつご|n|THUẬT NGỮ|vị ngữ|predicate|この文{ぶん}の【述語{じゅつご}】はどれですか。|Vị ngữ của câu này là gì?|主語{しゅご}と【述語{じゅつご}】を対応{たいおう}させる。|Cho chủ ngữ và vị ngữ khớp nhau.
+薄暗い|うすぐらい|adj-i|BẠC ÁM|hơi tối, lờ mờ|dim, gloomy|【薄暗{うすぐら}い】部屋{へや}で本{ほん}を読{よ}むと目{め}が疲{つか}れる。|Đọc sách trong phòng tối mờ thì mỏi mắt.|夕方{ゆうがた}になって道{みち}は【薄暗{うすぐら}く】なった。|Chiều xuống đường phố nhá nhem.
+甘やかす|あまやかす|v|CAM|nuông chiều|to spoil, to pamper|子供{こども}を【甘{あま}やかす】のはよくない。|Nuông chiều con là không tốt.|祖父母{そふぼ}は孫{まご}を【甘{あま}やかして】いる。|Ông bà đang nuông chiều cháu.
+開会|かいかい|n|KHAI HỘI|sự khai mạc|opening of a meeting|大会{たいかい}の【開会{かいかい}】式{しき}に出席{しゅっせき}した。|Tôi dự lễ khai mạc đại hội.|議長{ぎちょう}が【開会{かいかい}】を宣言{せんげん}した。|Chủ tọa tuyên bố khai mạc.
+低下|ていか|n|ĐÊ HẠ|sự giảm sút|fall, decline|学力{がくりょく}の【低下{ていか}】が心配{しんぱい}されている。|Người ta lo học lực giảm sút.|気温{きおん}が急{きゅう}に【低下{ていか}】した。|Nhiệt độ đột ngột giảm.
+圧縮|あっしゅく|n|ÁP SÚC|sự nén|compression|データを【圧縮{あっしゅく}】して送{おく}る。|Nén dữ liệu rồi gửi.|空気{くうき}を【圧縮{あっしゅく}】すると熱{ねつ}が出{で}る。|Nén không khí thì sinh nhiệt.
+でたらめ|でたらめ|adj-na||bừa bãi, bịa đặt|nonsense, random|彼{かれ}の話{はなし}は【でたらめ】だ。|Chuyện anh ta kể toàn bịa.|【でたらめ】な番号{ばんごう}を書{か}いた。|Hắn viết một con số bừa.
+下旬|げじゅん|n|HẠ TUẦN|hạ tuần (cuối tháng)|last third of a month|三月{さんがつ}の【下旬{げじゅん}】に卒業式{そつぎょうしき}がある。|Cuối tháng ba có lễ tốt nghiệp.|工事{こうじ}は今月{こんげつ}【下旬{げじゅん}】に終{お}わる。|Công trình xong vào cuối tháng này.
+ごみ|ごみ|n||rác|rubbish, trash|【ごみ】は分別{ぶんべつ}して出{だ}してください。|Xin phân loại rác trước khi đổ.|道{みち}に【ごみ】を捨{す}ててはいけない。|Không được vứt rác ra đường.
+但し|ただし|adv|ĐÃN|tuy nhiên, với điều kiện là|however, provided that|入場{にゅうじょう}は無料{むりょう}です。【但{ただ}し】、予約{よやく}が必要{ひつよう}です。|Vào cửa miễn phí. Tuy nhiên cần đặt trước.|外出{がいしゅつ}してもよい。【但{ただ}し】十時{じゅうじ}までに帰{かえ}ること。|Được ra ngoài, nhưng phải về trước mười giờ.
+もしかすると|もしかすると|adv||không chừng|possibly|【もしかすると】雪{ゆき}になるかもしれない。|Không chừng trời sẽ có tuyết.|【もしかすると】彼{かれ}はもう知{し}っているのではないか。|Không chừng anh ấy đã biết rồi.
+四角|しかく|n|TỨ GIÁC|hình tứ giác, hình vuông|square, quadrilateral|紙{かみ}を【四角{しかく}】に折{お}る。|Gấp giấy thành hình vuông.|地図{ちず}の【四角{しかく}】の印{しるし}は学校{がっこう}だ。|Ký hiệu ô vuông trên bản đồ là trường học.
+ベテラン|ベテラン|n||người kỳ cựu|veteran|【ベテラン】の運転手{うんてんしゅ}に任{まか}せよう。|Giao cho tài xế lâu năm đi.|彼{かれ}は営業{えいぎょう}の【ベテラン】だ。|Anh ấy là dân kỳ cựu về bán hàng.
+調味料|ちょうみりょう|n|ĐIỀU VỊ LIỆU|gia vị|seasoning|この店{みせ}は様々{さまざま}な【調味料{ちょうみりょう}】を売{う}っている。|Cửa hàng này bán nhiều loại gia vị.|【調味料{ちょうみりょう}】を入{い}れすぎないようにする。|Chú ý đừng nêm quá nhiều gia vị.
+指定|してい|n|CHỈ ĐỊNH|sự chỉ định|designation, specification|【指定{してい}】の時間{じかん}に来{き}てください。|Xin đến đúng giờ đã định.|【指定{してい}】席{せき}の切符{きっぷ}を買{か}った。|Tôi mua vé ghế chỉ định.
+延びる|のびる|v|DUYÊN|kéo dài, bị hoãn lại|to be extended, to be postponed|会議{かいぎ}が一時間{いちじかん}【延{の}びた】。|Cuộc họp kéo dài thêm một tiếng.|出発{しゅっぱつ}は来週{らいしゅう}に【延{の}びる】そうだ。|Nghe nói chuyến đi lùi sang tuần sau.
+売店|ばいてん|n|MẠI ĐIẾM|quầy bán hàng|stall, kiosk|駅{えき}の【売店{ばいてん}】で新聞{しんぶん}を買{か}う。|Mua báo ở quầy trong ga.|病院{びょういん}の一階{いっかい}に【売店{ばいてん}】がある。|Tầng một bệnh viện có quầy hàng.
+推定|すいてい|n|SUY ĐỊNH|sự ước tính, suy đoán|presumption, estimate|被害{ひがい}は一億円{いちおくえん}と【推定{すいてい}】される。|Thiệt hại ước tính một trăm triệu yên.|化石{かせき}の年代{ねんだい}を【推定{すいてい}】する。|Ước đoán niên đại hóa thạch.
+片寄る|かたよる|v|PHIẾN KÝ|lệch về một phía, thiên lệch|to lean to one side|栄養{えいよう}が【片寄{かたよ}らない】ようにする。|Chú ý để dinh dưỡng không lệch.|荷物{にもつ}が右側{みぎがわ}に【片寄{かたよ}った】。|Hàng hóa dồn lệch sang phải.
+臨時|りんじ|n|LÂM THỜI|tạm thời, đột xuất|temporary, special|大雪{おおゆき}で【臨時{りんじ}】休校{きゅうこう}になった。|Tuyết lớn nên trường nghỉ đột xuất.|祭{まつ}りの日{ひ}は【臨時{りんじ}】バスが出{で}る。|Ngày lễ hội có xe buýt tăng cường.
+確率|かくりつ|n|XÁC SUẤT|xác suất|probability|雨{あめ}の【確率{かくりつ}】は六十{ろくじゅう}パーセントだ。|Xác suất mưa là sáu mươi phần trăm.|成功{せいこう}する【確率{かくりつ}】は低{ひく}い。|Xác suất thành công thấp.
+顕微鏡|けんびきょう|n|HIỂN VI KÍNH|kính hiển vi|microscope|【顕微鏡{けんびきょう}】で細胞{さいぼう}を観察{かんさつ}する。|Quan sát tế bào bằng kính hiển vi.|理科室{りかしつ}に【顕微鏡{けんびきょう}】が並{なら}んでいる。|Phòng thí nghiệm bày nhiều kính hiển vi.
+縛る|しばる|v|PHỌC|buộc, trói; ràng buộc|to tie, to bind|古新聞{ふるしんぶん}をひもで【縛{しば}る】。|Buộc báo cũ bằng dây.|規則{きそく}に【縛{しば}られた】生活{せいかつ}はいやだ。|Tôi không thích sống bị quy tắc trói buộc.
+突き当たる|つきあたる|v|ĐỘT ĐƯƠNG|đụng cuối đường; vấp phải|to run into|道{みち}を進{すす}むと川{かわ}に【突{つ}き当{あ}たる】。|Đi thẳng đường sẽ gặp sông chắn.|研究{けんきゅう}は難問{なんもん}に【突{つ}き当{あ}たった】。|Nghiên cứu vấp phải bài toán khó.
+水平線|すいへいせん|n|THỦY BÌNH TUYẾN|đường chân trời trên biển|horizon over the sea|【水平線{すいへいせん}】から太陽{たいよう}が昇{のぼ}る。|Mặt trời mọc từ chân trời biển.|【水平線{すいへいせん}】の上{うえ}に船{ふね}が見{み}える。|Thấy con tàu trên đường chân trời.
+パターン|パターン|n||mẫu, kiểu lặp lại|pattern|彼{かれ}の行動{こうどう}には【パターン】がある。|Hành động của anh ta có quy luật.|いくつかの【パターン】を用意{ようい}した。|Tôi đã chuẩn bị vài kiểu mẫu.
+一流|いちりゅう|n|NHẤT LƯU|hạng nhất|first-class|彼{かれ}は【一流{いちりゅう}】の料理人{りょうりにん}だ。|Ông ấy là đầu bếp hạng nhất.|【一流{いちりゅう}】企業{きぎょう}に就職{しゅうしょく}した。|Tôi vào làm ở doanh nghiệp hàng đầu.
+送料|そうりょう|n|TỐNG LIỆU|phí vận chuyển|shipping charge|五千円{ごせんえん}以上{いじょう}は【送料{そうりょう}】無料{むりょう}です。|Mua từ năm nghìn yên được miễn phí vận chuyển.|【送料{そうりょう}】は購入者{こうにゅうしゃ}の負担{ふたん}だ。|Người mua chịu phí gửi.
+錆|さび|n|THƯƠNG|gỉ sét|rust|自転車{じてんしゃ}のチェーンに【錆{さび}】が出{で}た。|Xích xe đạp bị gỉ.|【錆{さび}】を落{お}としてから塗{ぬ}る。|Cạo sạch gỉ rồi mới sơn.
+漁業|ぎょぎょう|n|NGƯ NGHIỆP|ngư nghiệp|fishing industry|この港町{みなとまち}は【漁業{ぎょぎょう}】が中心{ちゅうしん}だ。|Thị trấn cảng này lấy ngư nghiệp làm chính.|【漁業{ぎょぎょう}】の後継者{こうけいしゃ}が減{へ}っている。|Người nối nghiệp đánh cá đang giảm.
+在る|ある|v|TẠI|tồn tại, nằm ở|to exist, to be located|責任{せきにん}は私{わたし}に【在{あ}る】。|Trách nhiệm thuộc về tôi.|本社{ほんしゃ}は大阪{おおさか}に【在{あ}る】。|Trụ sở chính ở Osaka.
+床屋|とこや|n|SÀNG ỐC|tiệm cắt tóc nam|barbershop|月{つき}に一度{いちど}【床屋{とこや}】へ行{い}く。|Mỗi tháng tôi đi cắt tóc một lần.|駅前{えきまえ}の【床屋{とこや}】は安{やす}い。|Tiệm cắt tóc trước ga rẻ.
+差し支え|さしつかえ|n|SAI CHI|điều trở ngại, bất tiện|hindrance|【差{さ}し支{つか}え】がなければ、お名前{なまえ}を教{おし}えてください。|Nếu không phiền, xin cho biết tên.|仕事{しごと}に【差{さ}し支{つか}え】が出{で}る。|Sẽ gây trở ngại cho công việc.
+静まる|しずまる|v|TĨNH|lắng xuống, yên tĩnh lại|to quiet down|先生{せんせい}が来{く}ると教室{きょうしつ}が【静{しず}まった】。|Thầy vào, lớp học im hẳn.|風{かぜ}が【静{しず}まる】まで待{ま}つ。|Đợi đến khi gió lặng.
+五十音|ごじゅうおん|n|NGŨ THẬP ÂM|bảng âm tiếng Nhật|Japanese syllabary|名簿{めいぼ}は【五十音{ごじゅうおん}】順{じゅん}に並{なら}んでいる。|Danh sách xếp theo thứ tự bảng âm.|まず【五十音{ごじゅうおん}】を覚{おぼ}える。|Trước hết học thuộc bảng âm.
+馴れる|なれる|v|TUẦN|(thú) quen người, thuần|to become tame|この猫{ねこ}は人{ひと}に【馴{な}れて】いる。|Con mèo này quen người.|野生{やせい}の鳥{とり}はなかなか【馴{な}れない】。|Chim hoang khó thuần.
+扇ぐ|あおぐ|v|PHIẾN|quạt (bằng quạt tay)|to fan|うちわで顔{かお}を【扇{あお}ぐ】。|Quạt mặt bằng quạt giấy.|火{ひ}を【扇{あお}いで】強{つよ}くする。|Quạt cho lửa cháy to.
+緯度|いど|n|VĨ ĐỘ|vĩ độ|latitude|この町{まち}はパリと同{おな}じくらいの【緯度{いど}】にある。|Thị trấn này nằm ở vĩ độ gần bằng Paris.|地図{ちず}で【緯度{いど}】と経度{けいど}を調{しら}べる。|Tra vĩ độ và kinh độ trên bản đồ.
+執筆|しっぴつ|n|CHẤP BÚT|việc viết (sách, bài)|writing|彼{かれ}は新{あたら}しい小説{しょうせつ}を【執筆{しっぴつ}】中{ちゅう}だ。|Ông ấy đang viết tiểu thuyết mới.|原稿{げんこう}の【執筆{しっぴつ}】を依頼{いらい}された。|Tôi được nhờ chấp bút bản thảo.
+脱線|だっせん|n|THOÁT TUYẾN|trật bánh; lạc đề|derailment, digression|地震{じしん}で列車{れっしゃ}が【脱線{だっせん}】した。|Động đất làm tàu trật bánh.|先生{せんせい}の話{はなし}はよく【脱線{だっせん}】する。|Thầy giảng hay lạc đề.
+着せる|きせる|v|TRƯỚC|mặc (quần áo) cho|to dress someone|母親{ははおや}が子供{こども}にコートを【着{き}せる】。|Mẹ mặc áo khoác cho con.|祖母{そぼ}が私{わたし}に浴衣{ゆかた}を【着{き}せて】くれた。|Bà mặc yukata cho tôi.
+英和|えいわ|n|ANH HÒA|Anh – Nhật; từ điển Anh – Nhật|English-Japanese|【英和{えいわ}】辞典{じてん}で意味{いみ}を調{しら}べる。|Tra nghĩa bằng từ điển Anh – Nhật.|この辞書{じしょ}は【英和{えいわ}】と和英{わえい}が一冊{いっさつ}になっている。|Cuốn này gộp cả Anh – Nhật và Nhật – Anh.

@@ -1,0 +1,52 @@
+停電|ていでん|n|ĐÌNH ĐIỆN|mất điện|power outage|台風{たいふう}で一晩中{ひとばんじゅう}【停電{ていでん}】した。|Bão làm mất điện suốt đêm.|【停電{ていでん}】に備{そな}えて懐中電灯{かいちゅうでんとう}を置{お}く。|Để sẵn đèn pin phòng khi mất điện.
+ブラシ|ブラシ|n||bàn chải|brush|【ブラシ】で靴{くつ}を磨{みが}く。|Đánh giày bằng bàn chải.|髪{かみ}を【ブラシ】でとかす。|Chải tóc bằng lược bàn chải.
+算数|さんすう|n|TOÁN SỐ|môn toán tiểu học|arithmetic|娘{むすめ}は【算数{さんすう}】が得意{とくい}だ。|Con gái tôi giỏi toán.|一時間目{いちじかんめ}は【算数{さんすう}】の授業{じゅぎょう}だ。|Tiết đầu là giờ toán.
+祖先|そせん|n|TỔ TIÊN|tổ tiên|ancestor|人類{じんるい}の【祖先{そせん}】はアフリカで生{う}まれた。|Tổ tiên loài người ra đời ở châu Phi.|【祖先{そせん}】の墓{はか}にお参{まい}りする。|Đi viếng mộ tổ tiên.
+集金|しゅうきん|n|TẬP KIM|việc thu tiền|money collection|新聞{しんぶん}の【集金{しゅうきん}】に来{き}ました。|Tôi đến thu tiền báo.|会費{かいひ}の【集金{しゅうきん}】は月末{げつまつ}に行{おこな}う。|Việc thu hội phí làm vào cuối tháng.
+回数券|かいすうけん|n|HỒI SỐ KHOÁN|tập vé dùng nhiều lần|book of coupon tickets|バスの【回数券{かいすうけん}】を買{か}うと得{とく}だ。|Mua tập vé xe buýt thì lợi.|【回数券{かいすうけん}】が一枚{いちまい}残{のこ}っている。|Còn lại một vé trong tập.
+発射|はっしゃ|n|PHÁT XẠ|sự phóng, bắn|firing, launching|ロケットの【発射{はっしゃ}】は成功{せいこう}した。|Vụ phóng tên lửa đã thành công.|ボタンを押{お}すと弾{たま}が【発射{はっしゃ}】される。|Ấn nút thì đạn được bắn ra.
+やっつける|やっつける|v||hạ gục, đánh bại|to beat, to defeat|主人公{しゅじんこう}が悪者{わるもの}を【やっつけた】。|Nhân vật chính đã hạ gục kẻ xấu.|宿題{しゅくだい}を一気{いっき}に【やっつける】。|Giải quyết bài tập một mạch.
+妨げる|さまたげる|v|PHƯƠNG|cản trở|to disturb, to prevent|騒音{そうおん}が睡眠{すいみん}を【妨{さまた}げる】。|Tiếng ồn cản trở giấc ngủ.|違法{いほう}駐車{ちゅうしゃ}が交通{こうつう}を【妨{さまた}げて】いる。|Đỗ xe trái phép đang cản trở giao thông.
+す|す|n||mành tre, tấm trải bằng tre|bamboo screen or mat|夏{なつ}は窓{まど}に【す】を下{お}ろす。|Mùa hè buông mành tre ở cửa sổ.|巻{ま}き寿司{ずし}は【す】を使{つか}って作{つく}る。|Cơm cuộn được làm bằng mành tre.
+もしかしたら|もしかしたら|adv||biết đâu, có lẽ|perhaps, maybe|【もしかしたら】彼{かれ}は来{こ}ないかもしれない。|Biết đâu anh ấy không đến.|【もしかしたら】前{まえ}に会{あ}ったことがありますか。|Có lẽ nào trước đây chúng ta đã gặp?
+めっきり|めっきり|adv||(thay đổi) rõ rệt|remarkably, noticeably|最近{さいきん}【めっきり】寒{さむ}くなった。|Dạo này trời lạnh đi rõ rệt.|父{ちち}は【めっきり】白髪{しらが}が増{ふ}えた。|Tóc bố tôi bạc đi thấy rõ.
+なだらか|なだらか|adj-na||thoai thoải; suôn sẻ|gently sloping, smooth|【なだらか】な坂道{さかみち}が続{つづ}く。|Con dốc thoai thoải kéo dài.|この町{まち}は【なだらか】な丘{おか}に囲{かこ}まれている。|Thị trấn này được những ngọn đồi thoai thoải bao quanh.
+別々|べつべつ|adj-na|BIỆT BIỆT|riêng rẽ, tách biệt|separate, respective|会計{かいけい}は【別々{べつべつ}】にお願{ねが}いします。|Xin tính tiền riêng.|兄弟{きょうだい}は【別々{べつべつ}】の道{みち}を選{えら}んだ。|Hai anh em chọn những con đường riêng.
+そうして|そうして|adv||và rồi, cứ như thế|and, like that|朝食{ちょうしょく}を食{た}べ、【そうして】出{で}かけた。|Ăn sáng, rồi ra ngoài.|【そうして】長{なが}い一日{いちにち}が終{お}わった。|Cứ thế một ngày dài kết thúc.
+耕地|こうち|n|CANH ĐỊA|đất canh tác|arable land|この村{むら}は【耕地{こうち}】が少{すく}ない。|Làng này ít đất canh tác.|洪水{こうずい}で【耕地{こうち}】が水{みず}につかった。|Lũ làm ruộng đất ngập nước.
+受話器|じゅわき|n|THỤ THOẠI KHÍ|ống nghe điện thoại|telephone receiver|電話{でんわ}が鳴{な}ったので【受話器{じゅわき}】を取{と}った。|Chuông reo nên tôi nhấc ống nghe.|彼{かれ}は怒{おこ}って【受話器{じゅわき}】を置{お}いた。|Anh ta giận dữ đặt ống nghe xuống.
+肘|ひじ|n|TRỬU|khuỷu tay|elbow|机{つくえ}に【肘{ひじ}】をついてはいけない。|Không được chống khuỷu tay lên bàn.|転{ころ}んで【肘{ひじ}】をすりむいた。|Tôi ngã trầy khuỷu tay.
+鉱物|こうぶつ|n|KHOÁNG VẬT|khoáng vật|mineral|この山{やま}は【鉱物{こうぶつ}】資源{しげん}が豊富{ほうふ}だ。|Núi này giàu tài nguyên khoáng sản.|博物館{はくぶつかん}で珍{めずら}しい【鉱物{こうぶつ}】を見{み}た。|Tôi đã xem khoáng vật hiếm ở bảo tàng.
+短編|たんぺん|n|ĐOẢN BIÊN|truyện ngắn, phim ngắn|short piece|寝{ね}る前{まえ}に【短編{たんぺん}】を一{ひと}つ読{よ}む。|Trước khi ngủ đọc một truyện ngắn.|彼{かれ}は【短編{たんぺん}】映画{えいが}で賞{しょう}を取{と}った。|Anh ấy đoạt giải với một phim ngắn.
+強気|つよき|adj-na|CƯỜNG KHÍ|cứng rắn, tự tin lấn tới|confident, assertive|彼{かれ}は交渉{こうしょう}で【強気{つよき}】な態度{たいど}を見{み}せた。|Anh ta tỏ thái độ cứng rắn khi đàm phán.|会社{かいしゃ}は【強気{つよき}】の計画{けいかく}を立{た}てた。|Công ty lập kế hoạch đầy tự tin.
+激増|げきぞう|n|KÍCH TĂNG|sự tăng vọt|sharp increase|観光客{かんこうきゃく}が【激増{げきぞう}】している。|Du khách đang tăng vọt.|注文{ちゅうもん}の【激増{げきぞう}】に対応{たいおう}できない。|Không đáp ứng nổi lượng đơn tăng đột biến.
+なにしろ|なにしろ|adv||dù sao thì; vì quả là|anyway, after all|【なにしろ】初{はじ}めてなので分{わ}かりません。|Dù sao cũng là lần đầu nên tôi không rõ.|【なにしろ】この暑{あつ}さでは外{そと}に出{で}られない。|Quả là nóng thế này thì không ra ngoài nổi.
+モノレール|モノレール|n||tàu một ray|monorail|空港{くうこう}まで【モノレール】で行{い}く。|Đi ra sân bay bằng tàu một ray.|【モノレール】の窓{まど}から海{うみ}が見{み}えた。|Từ cửa sổ tàu một ray nhìn thấy biển.
+透き通る|すきとおる|v|THẤU THÔNG|trong suốt, trong vắt|to be transparent|川{かわ}の水{みず}は底{そこ}まで【透{す}き通{とお}って】いる。|Nước sông trong thấy tận đáy.|彼女{かのじょ}は【透{す}き通{とお}る】ような声{こえ}をしている。|Cô ấy có giọng trong trẻo.
+胡椒|こしょう|n|HỒ TIÊU|hạt tiêu|pepper|スープに【胡椒{こしょう}】を少{すこ}し振{ふ}る。|Rắc chút tiêu vào súp.|塩{しお}と【胡椒{こしょう}】で味{あじ}を付{つ}ける。|Nêm bằng muối và tiêu.
+順序|じゅんじょ|n|THUẬN TỰ|thứ tự, trình tự|order, sequence|【順序{じゅんじょ}】よく説明{せつめい}する。|Giải thích theo trình tự rõ ràng.|作業{さぎょう}の【順序{じゅんじょ}】を間違{まちが}えた。|Tôi làm sai thứ tự công việc.
+下品|げひん|adj-na|HẠ PHẨM|thô tục, kém tao nhã|vulgar, coarse|【下品{げひん}】な言葉{ことば}を使{つか}ってはいけない。|Không được dùng lời thô tục.|大声{おおごえ}で笑{わら}うのは【下品{げひん}】だと言{い}われた。|Tôi bị bảo cười to là kém lịch sự.
+幼児|ようじ|n|ẤU NHI|trẻ nhỏ, trẻ mẫu giáo|young child|この遊具{ゆうぐ}は【幼児{ようじ}】向{む}けだ。|Đồ chơi này dành cho trẻ nhỏ.|【幼児{ようじ}】の料金{りょうきん}は無料{むりょう}です。|Trẻ nhỏ được miễn phí.
+それなのに|それなのに|adv||thế mà|and yet|雨{あめ}が降{ふ}っている。【それなのに】彼{かれ}は傘{かさ}を持{も}たない。|Trời đang mưa. Thế mà anh ấy không mang ô.|何度{なんど}も注意{ちゅうい}した。【それなのに】直{なお}らない。|Tôi nhắc bao lần. Thế mà vẫn không sửa.
+井戸|いど|n|TỈNH HỘ|giếng nước|water well|庭{にわ}に古{ふる}い【井戸{いど}】がある。|Trong vườn có cái giếng cũ.|村人{むらびと}は【井戸{いど}】の水{みず}を使{つか}っていた。|Dân làng từng dùng nước giếng.
+重ねる|かさねる|v|TRỌNG|chồng lên; lặp lại nhiều lần|to pile up, to repeat|皿{さら}を【重{かさ}ねて】棚{たな}にしまう。|Xếp chồng đĩa rồi cất lên giá.|彼{かれ}は努力{どりょく}を【重{かさ}ねた】。|Anh ấy đã không ngừng nỗ lực.
+飢饉|ききん|n|CƠ CẬN|nạn đói, mất mùa|famine|その年{とし}は【飢饉{ききん}】で多{おお}くの人{ひと}が苦{くる}しんだ。|Năm đó nhiều người khổ vì nạn đói.|【飢饉{ききん}】に備{そな}えて米{こめ}を蓄{たくわ}える。|Trữ gạo phòng mất mùa.
+催し|もよおし|n|THÔI|sự kiện, buổi tổ chức|event, function|駅前{えきまえ}で春{はる}の【催{もよお}し】がある。|Trước ga có sự kiện mùa xuân.|この会場{かいじょう}は様々{さまざま}な【催{もよお}し】に使{つか}われる。|Hội trường này dùng cho nhiều sự kiện.
+吐き気|はきけ|n|THỔ KHÍ|cảm giác buồn nôn|nausea|船{ふね}に酔{よ}って【吐{は}き気{け}】がする。|Say sóng nên tôi buồn nôn.|強{つよ}いにおいで【吐{は}き気{け}】を感{かん}じた。|Mùi nồng làm tôi buồn nôn.
+特定|とくてい|n|ĐẶC ĐỊNH|sự xác định cụ thể; nhất định|specific, particular|犯人{はんにん}の【特定{とくてい}】には時間{じかん}がかかる。|Xác định thủ phạm mất thời gian.|【特定{とくてい}】の人{ひと}だけが利用{りよう}できる。|Chỉ những người nhất định mới được dùng.
+目下|めした|n|MỤC HẠ|người dưới, cấp dưới|subordinate, inferior|【目下{めした}】の人{ひと}にも丁寧{ていねい}に接{せっ}する。|Đối xử lịch sự cả với người dưới.|「ご苦労様{くろうさま}」は【目下{めした}】に使{つか}う言葉{ことば}だ。|"Gokurosama" là lời dùng với người dưới.
+儲かる|もうかる|v|TRỮ|có lãi, sinh lời|to be profitable|この商売{しょうばい}はあまり【儲{もう}からない】。|Nghề buôn này không lời mấy.|株{かぶ}で【儲{もう}かった】話{はなし}を聞{き}いた。|Tôi nghe chuyện lãi nhờ cổ phiếu.
+そうっと|そうっと|adv||nhẹ nhàng, rón rén|softly, gently|【そうっと】ドアを閉{し}めた。|Tôi khẽ đóng cửa.|赤{あか}ん坊{ぼう}を【そうっと】寝{ね}かせる。|Nhẹ nhàng đặt em bé ngủ.
+申請|しんせい|n|THÂN THỈNH|việc nộp đơn xin|application, request|ビザを【申請{しんせい}】する。|Nộp đơn xin thị thực.|補助金{ほじょきん}の【申請{しんせい}】は今月{こんげつ}末{まつ}までだ。|Hạn xin trợ cấp là cuối tháng này.
+恩恵|おんけい|n|ÂN HUỆ|ân huệ, lợi ích được hưởng|benefit, favor|私{わたし}たちは自然{しぜん}の【恩恵{おんけい}】を受{う}けている。|Chúng ta được hưởng ân huệ của thiên nhiên.|新制度{しんせいど}の【恩恵{おんけい}】は大{おお}きい。|Lợi ích từ chế độ mới rất lớn.
+ジャーナリスト|ジャーナリスト|n||nhà báo|journalist|彼女{かのじょ}は戦場{せんじょう}の【ジャーナリスト】だ。|Cô ấy là phóng viên chiến trường.|【ジャーナリスト】が事件{じけん}を調{しら}べている。|Nhà báo đang điều tra vụ việc.
+付合う|つきあう|v|PHÓ HỢP|giao thiệp, hẹn hò; đi cùng|to associate with, to keep company|彼{かれ}とは長{なが}く【付合{つきあ}って】いる。|Tôi giao du với anh ấy đã lâu.|買{か}い物{もの}に【付合{つきあ}って】くれない？|Đi mua sắm cùng tớ được không?
+突き当たり|つきあたり|n|ĐỘT ĐƯƠNG|cuối đường, chỗ cụt|end of a street or hall|廊下{ろうか}の【突{つ}き当{あ}たり】がトイレです。|Nhà vệ sinh ở cuối hành lang.|この道{みち}の【突{つ}き当{あ}たり】を左{ひだり}に曲{ま}がる。|Đi đến cuối đường này rồi rẽ trái.
+あれこれ|あれこれ|adv||này nọ, đủ thứ|this and that|【あれこれ】考{かんが}えて眠{ねむ}れなかった。|Nghĩ đủ thứ nên không ngủ được.|母{はは}は【あれこれ】と世話{せわ}を焼{や}く。|Mẹ chăm lo đủ điều.
+挿す|さす|v|SÁP|cắm, cài vào|to insert|花瓶{かびん}に花{はな}を【挿{さ}す】。|Cắm hoa vào bình.|髪{かみ}にくしを【挿{さ}した】。|Cài lược lên tóc.
+当日|とうじつ|n|ĐƯƠNG NHẬT|đúng ngày đó|the day in question|試験{しけん}【当日{とうじつ}】は早{はや}めに家{いえ}を出{で}る。|Ngày thi hãy ra khỏi nhà sớm.|【当日{とうじつ}】券{けん}は窓口{まどぐち}で販売{はんばい}します。|Vé trong ngày bán tại quầy.
+定員|ていいん|n|ĐỊNH VIÊN|số người quy định, sức chứa|capacity, fixed number|このバスの【定員{ていいん}】は五十人{ごじゅうにん}です。|Xe buýt này chở tối đa năm mươi người.|講座{こうざ}は【定員{ていいん}】に達{たっ}した。|Khóa học đã đủ chỗ.
+落第|らくだい|n|LẠC ĐỆ|sự thi trượt, lưu ban|failure in an exam|彼{かれ}は出席{しゅっせき}不足{ぶそく}で【落第{らくだい}】した。|Cậu ấy lưu ban vì nghỉ nhiều.|【落第{らくだい}】しないように勉強{べんきょう}する。|Học để khỏi bị trượt.
+水平|すいへい|adj-na|THỦY BÌNH|nằm ngang, bằng phẳng|horizontal, level|台{だい}を【水平{すいへい}】に置{お}いてください。|Xin đặt bệ cho cân ngang.|両腕{りょううで}を【水平{すいへい}】に伸{の}ばす。|Dang hai tay ngang bằng.
+増減|ぞうげん|n|TĂNG GIẢM|sự tăng giảm|increase and decrease|人口{じんこう}の【増減{ぞうげん}】を調{しら}べる。|Khảo sát biến động tăng giảm dân số.|売{う}り上{あ}げは季節{きせつ}で【増減{ぞうげん}】する。|Doanh số tăng giảm theo mùa.
+涼む|すずむ|v|LƯƠNG|hóng mát|to cool oneself|木陰{こかげ}で【涼{すず}む】。|Hóng mát dưới bóng cây.|夕方{ゆうがた}、川辺{かわべ}で【涼{すず}んだ】。|Buổi chiều tôi hóng mát bên sông.

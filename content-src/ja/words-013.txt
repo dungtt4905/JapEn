@@ -1,0 +1,50 @@
+採点|さいてん|n|THÁI ĐIỂM|việc chấm điểm|marking, grading|先生{せんせい}はテストの【採点{さいてん}】で忙{いそが}しい。|Thầy bận chấm bài.|審査員{しんさいん}が公平{こうへい}に【採点{さいてん}】する。|Giám khảo chấm điểm công bằng.
+手前|てまえ|n|THỦ TIỀN|phía trước mặt, phía bên này|before, this side|駅{えき}の【手前{てまえ}】で車{くるま}を降{お}りた。|Tôi xuống xe trước ga một đoạn.|【手前{てまえ}】の箱{はこ}を取{と}ってください。|Lấy giúp cái hộp phía bên này.
+だます|だます|v||lừa gạt|to deceive, to cheat|彼{かれ}は老人{ろうじん}を【だまして】金{かね}を取{と}った。|Hắn lừa người già lấy tiền.|うまい話{はなし}に【だまされない】ようにする。|Cẩn thận đừng bị lừa bởi lời ngon ngọt.
+高める|たかめる|v|CAO|nâng cao|to raise, to heighten|品質{ひんしつ}を【高{たか}める】努力{どりょく}をする。|Nỗ lực nâng cao chất lượng.|宣伝{せんでん}で知名度{ちめいど}を【高{たか}めた】。|Quảng cáo đã nâng cao độ nhận biết.
+短所|たんしょ|n|ĐOẢN SỞ|nhược điểm|weak point, demerit|誰{だれ}にでも【短所{たんしょ}】はある。|Ai cũng có nhược điểm.|【短所{たんしょ}】を直{なお}すのは難{むずか}しい。|Sửa nhược điểm thật khó.
+刻む|きざむ|v|KHẮC|thái nhỏ; khắc ghi|to mince, to carve|ねぎを細{こま}かく【刻{きざ}む】。|Thái nhỏ hành.|その言葉{ことば}を心{こころ}に【刻{きざ}んだ】。|Tôi khắc ghi lời ấy trong lòng.
+大小|だいしょう|n|ĐẠI TIỂU|lớn nhỏ, kích cỡ|size, large and small|【大小{だいしょう}】さまざまな島{しま}がある。|Có những hòn đảo lớn nhỏ đủ cỡ.|問題{もんだい}の【大小{だいしょう}】は関係{かんけい}ない。|Vấn đề lớn hay nhỏ không quan trọng.
+用語|ようご|n|DỤNG NGỮ|thuật ngữ|term, terminology|専門{せんもん}【用語{ようご}】が多{おお}くて難{むずか}しい。|Nhiều thuật ngữ chuyên môn nên khó.|この【用語{ようご}】の意味{いみ}を教{おし}えてください。|Xin giải thích nghĩa thuật ngữ này.
+おととい|おととい|n||hôm kia|day before yesterday|【おととい】から熱{ねつ}がある。|Tôi sốt từ hôm kia.|【おととい】の新聞{しんぶん}を探{さが}している。|Tôi đang tìm tờ báo hôm kia.
+詫びる|わびる|v|SÁ|xin lỗi, tạ lỗi|to apologize|彼{かれ}は遅刻{ちこく}を【詫{わ}びた】。|Anh ấy xin lỗi vì đến muộn.|心{こころ}から【詫{わ}びる】手紙{てがみ}を書{か}いた。|Tôi viết thư thành tâm tạ lỗi.
+やむをえない|やむをえない|adj-i||bất đắc dĩ, đành chịu|unavoidable|台風{たいふう}なら中止{ちゅうし}も【やむをえない】。|Nếu bão thì hủy cũng đành chịu.|【やむをえない】事情{じじょう}で欠席{けっせき}した。|Tôi vắng mặt vì lý do bất khả kháng.
+追い掛ける|おいかける|v|TRUY QUẢI|đuổi theo|to chase after|犬{いぬ}が猫{ねこ}を【追{お}い掛{か}ける】。|Chó đuổi theo mèo.|警官{けいかん}は犯人{はんにん}を【追{お}い掛{か}けた】。|Cảnh sát đuổi theo tên tội phạm.
+手頃|てごろ|adj-na|THỦ KHOẢNH|vừa tầm, phải chăng|handy, reasonable|【手頃{てごろ}】な値段{ねだん}の店{みせ}を見{み}つけた。|Tôi tìm được quán giá phải chăng.|旅行{りょこう}に【手頃{てごろ}】な大{おお}きさのかばんだ。|Cái túi cỡ vừa tiện đi du lịch.
+間も無く|まもなく|adv|GIAN VÔ|chẳng bao lâu nữa|soon, shortly|電車{でんしゃ}は【間{ま}も無{な}く】到着{とうちゃく}します。|Tàu sắp đến.|【間{ま}も無{な}く】試合{しあい}が始{はじ}まる。|Trận đấu sắp bắt đầu.
+メニュー|メニュー|n||thực đơn|menu|【メニュー】を見{み}せてください。|Cho tôi xem thực đơn.|季節限定{きせつげんてい}の【メニュー】が増{ふ}えた。|Thực đơn theo mùa đã thêm món.
+ビルディング|ビルディング|n||tòa nhà cao tầng|building|駅前{えきまえ}に高{たか}い【ビルディング】が建{た}った。|Trước ga mọc lên tòa nhà cao.|古{ふる}い【ビルディング】を取{と}り壊{こわ}す。|Phá dỡ tòa nhà cũ.
+かじる|かじる|v||gặm, cắn; học võ vẽ|to gnaw, to nibble|りんごを【かじる】。|Cắn quả táo.|フランス語{ご}を少{すこ}し【かじった】ことがある。|Tôi từng học võ vẽ tiếng Pháp.
+そのうえ|そのうえ|adv||hơn nữa, thêm vào đó|in addition|彼{かれ}は親切{しんせつ}で、【そのうえ】頭{あたま}もいい。|Anh ấy tử tế, lại còn thông minh.|道{みち}に迷{まよ}い、【そのうえ】雨{あめ}も降{ふ}った。|Bị lạc đường, thêm nữa trời còn mưa.
+片付く|かたづく|v|PHIẾN PHÓ|được dọn gọn; được giải quyết xong|to be put in order|部屋{へや}がきれいに【片付{かたづ}いた】。|Phòng đã gọn gàng.|仕事{しごと}が【片付{かたづ}いたら】帰{かえ}ります。|Xong việc tôi sẽ về.
+プラットホーム|プラットホーム|n||sân ga|platform|【プラットホーム】で電車{でんしゃ}を待{ま}つ。|Đợi tàu ở sân ga.|【プラットホーム】は人{ひと}でいっぱいだった。|Sân ga chật người.
+見掛け|みかけ|n|KIẾN QUẢI|vẻ bề ngoài|outward appearance|人{ひと}は【見掛{みか}け】によらない。|Không thể đánh giá người qua vẻ ngoài.|この果物{くだもの}は【見掛{みか}け】は悪{わる}いが甘{あま}い。|Quả này mã xấu nhưng ngọt.
+澄む|すむ|v|TRỪNG|trong, trong trẻo|to become clear|秋{あき}の空{そら}は高{たか}く【澄{す}んで】いる。|Trời thu cao và trong.|川{かわ}の水{みず}が【澄{す}んで】魚{さかな}が見{み}える。|Nước sông trong nhìn thấy cá.
+間隔|かんかく|n|GIAN CÁCH|khoảng cách (không gian, thời gian)|interval, space|バスは十分{じゅっぷん}【間隔{かんかく}】で来{く}る。|Xe buýt đến cách nhau mười phút.|席{せき}の【間隔{かんかく}】を広{ひろ}げた。|Đã nới khoảng cách giữa các ghế.
+パンツ|パンツ|n||quần lót; quần dài|underpants, trousers|旅行{りょこう}に【パンツ】を三枚{さんまい}持{も}っていく。|Đi du lịch mang theo ba chiếc quần lót.|この【パンツ】は丈{たけ}が長{なが}い。|Chiếc quần này hơi dài.
+頼もしい|たのもしい|adj-i|LẠI|đáng tin cậy, đáng trông cậy|reliable, promising|息子{むすこ}は【頼{たの}もしい】青年{せいねん}に育{そだ}った。|Con trai đã trưởng thành thành chàng trai đáng tin cậy.|彼{かれ}がいると本当{ほんとう}に【頼{たの}もしい】。|Có anh ấy thì thật yên tâm.
+綱|つな|n|CƯƠNG|dây thừng lớn|rope, cord|船{ふね}を【綱{つな}】でつなぐ。|Buộc thuyền bằng dây thừng.|運動会{うんどうかい}で【綱{つな}】引{ひ}きをした。|Chúng tôi chơi kéo co ở hội thao.
+句読点|くとうてん|n|CÚ ĐẬU ĐIỂM|dấu chấm câu|punctuation marks|文{ぶん}には【句読点{くとうてん}】を正{ただ}しく打{う}つ。|Hãy đánh dấu câu cho đúng.|【句読点{くとうてん}】がないと読{よ}みにくい。|Không có dấu câu thì khó đọc.
+干す|ほす|v|CAN|phơi khô|to dry, to air|洗濯物{せんたくもの}をベランダに【干{ほ}す】。|Phơi quần áo ở ban công.|天気{てんき}がいいので布団{ふとん}を【干{ほ}した】。|Trời đẹp nên tôi phơi chăn đệm.
+解説|かいせつ|n|GIẢI THUYẾT|lời giải thích, bình luận|explanation, commentary|ニュースを専門家{せんもんか}が【解説{かいせつ}】する。|Chuyên gia phân tích tin tức.|問題集{もんだいしゅう}の【解説{かいせつ}】は分{わ}かりやすい。|Phần giải thích trong sách bài tập dễ hiểu.
+往復|おうふく|n|VÃNG PHỤC|khứ hồi, đi và về|round trip|東京{とうきょう}までの【往復{おうふく}】切符{きっぷ}を買{か}った。|Tôi mua vé khứ hồi đi Tokyo.|会社{かいしゃ}まで【往復{おうふく}】二時間{にじかん}かかる。|Đi về công ty mất hai tiếng.
+トレーニング|トレーニング|n||sự tập luyện|training|毎朝{まいあさ}【トレーニング】をしている。|Sáng nào tôi cũng tập luyện.|新人{しんじん}は一週間{いっしゅうかん}の【トレーニング】を受{う}ける。|Người mới được huấn luyện một tuần.
+ダイヤグラム|ダイヤグラム|n||sơ đồ; biểu đồ giờ chạy tàu|diagram|仕組{しく}みを【ダイヤグラム】で示{しめ}す。|Minh họa cơ chế bằng sơ đồ.|鉄道{てつどう}会社{がいしゃ}は【ダイヤグラム】を改正{かいせい}した。|Công ty đường sắt đã sửa biểu đồ chạy tàu.
+目安|めやす|n|MỤC AN|mức tham khảo, tiêu chuẩn ước chừng|rough standard, yardstick|費用{ひよう}は一万円{いちまんえん}を【目安{めやす}】にする。|Lấy mốc chi phí khoảng mười nghìn yên.|勉強時間{べんきょうじかん}の【目安{めやす}】は一日{いちにち}二時間{にじかん}だ。|Mức học tham khảo là hai tiếng mỗi ngày.
+全身|ぜんしん|n|TOÀN THÂN|toàn thân|whole body|走{はし}って【全身{ぜんしん}】が汗{あせ}びっしょりだ。|Chạy xong người ướt đẫm mồ hôi.|【全身{ぜんしん}】の力{ちから}を抜{ぬ}いてください。|Hãy thả lỏng toàn thân.
+名物|めいぶつ|n|DANH VẬT|đặc sản nổi tiếng|famous product, specialty|この町{まち}の【名物{めいぶつ}】はうなぎだ。|Đặc sản thị trấn này là lươn.|旅先{たびさき}で【名物{めいぶつ}】を食{た}べるのが楽{たの}しみだ。|Ăn đặc sản nơi đến là niềm vui.
+有無|うむ|n|HỮU VÔ|có hay không|existence or nonexistence|経験{けいけん}の【有無{うむ}】は問{と}いません。|Không yêu cầu có hay chưa có kinh nghiệm.|在庫{ざいこ}の【有無{うむ}】を確認{かくにん}する。|Kiểm tra còn hàng hay không.
+続々|ぞくぞく|adv|TỤC TỤC|liên tiếp, lũ lượt|one after another|客{きゃく}が【続々{ぞくぞく}】と集{あつ}まってきた。|Khách lũ lượt kéo đến.|新商品{しんしょうひん}が【続々{ぞくぞく}】発売{はつばい}される。|Sản phẩm mới liên tiếp được tung ra.
+現に|げんに|adv|HIỆN|thực tế là, rõ ràng là|actually, in fact|【現{げん}に】私{わたし}はそれを見{み}た。|Thực tế chính tôi đã thấy điều đó.|効果{こうか}は【現{げん}に】表{あらわ}れている。|Hiệu quả rõ ràng đã xuất hiện.
+まあまあ|まあまあ|adj-na||tàm tạm, kha khá|so-so, passable|テストの出来{でき}は【まあまあ】だった。|Bài kiểm tra làm tàm tạm.|味{あじ}は【まあまあ】だが値段{ねだん}が高{たか}い。|Vị tạm được nhưng giá cao.
+余る|あまる|v|DƯ|thừa, còn lại|to be left over|料理{りょうり}がたくさん【余{あま}った】。|Thức ăn còn thừa nhiều.|予算{よさん}が少{すこ}し【余{あま}る】見込{みこ}みだ。|Dự kiến ngân sách còn dư một ít.
+複数|ふくすう|n|PHỨC SỐ|số nhiều, nhiều (hơn một)|plural, multiple|【複数{ふくすう}】の案{あん}を比{くら}べる。|So sánh nhiều phương án.|英語{えいご}の【複数{ふくすう}】形{けい}を学{まな}ぶ。|Học dạng số nhiều trong tiếng Anh.
+打合せ|うちあわせ|n|ĐẢ HỢP|buổi họp bàn trước|preparatory meeting|午後{ごご}から取引先{とりひきさき}と【打合{うちあわ}せ】がある。|Chiều có buổi bàn bạc với đối tác.|式{しき}の【打合{うちあわ}せ】を念入{ねんい}りにする。|Bàn kỹ việc chuẩn bị buổi lễ.
+職人|しょくにん|n|CHỨC NHÂN|thợ thủ công lành nghề|craftsman, artisan|祖父{そふ}は腕{うで}のいい【職人{しょくにん}】だった。|Ông tôi là người thợ giỏi.|【職人{しょくにん}】が一{ひと}つずつ手{て}で作{つく}る。|Thợ làm thủ công từng cái một.
+剥く|むく|v|BÁC|gọt vỏ, bóc vỏ|to peel, to skin|包丁{ほうちょう}でりんごの皮{かわ}を【剥{む}く】。|Gọt vỏ táo bằng dao.|みかんを【剥{む}いて】子供{こども}に渡{わた}した。|Bóc quýt đưa cho con.
+長短|ちょうたん|n|TRƯỜNG ĐOẢN|dài ngắn; ưu nhược|length, merits and demerits|ひもの【長短{ちょうたん}】をそろえる。|Chỉnh dây cho dài bằng nhau.|どの方法{ほうほう}にも【長短{ちょうたん}】がある。|Cách nào cũng có ưu và nhược.
+速力|そくりょく|n|TỐC LỰC|tốc lực, tốc độ (tàu, xe)|speed|船{ふね}は【速力{そくりょく}】を上{あ}げた。|Con tàu tăng tốc.|車{くるま}は【速力{そくりょく}】を落{お}とした。|Xe giảm tốc độ.
+始めに|はじめに|adv|THỦY|trước hết, đầu tiên|first of all|【始{はじ}めに】自己紹介{じこしょうかい}をします。|Trước hết tôi xin tự giới thiệu.|【始{はじ}めに】説明書{せつめいしょ}を読{よ}んでください。|Đầu tiên hãy đọc hướng dẫn.
+追い越す|おいこす|v|TRUY VIỆT|vượt qua|to overtake|後{うし}ろの車{くるま}に【追{お}い越{こ}された】。|Tôi bị xe phía sau vượt.|弟{おとうと}はいつの間{ま}にか父{ちち}の背{せ}を【追{お}い越{こ}した】。|Em trai đã cao hơn bố từ lúc nào.
+コンセント|コンセント|n||ổ cắm điện|electrical outlet|【コンセント】にプラグを差{さ}し込{こ}む。|Cắm phích vào ổ điện.|この部屋{へや}は【コンセント】が少{すく}ない。|Phòng này ít ổ cắm.
+組み立てる|くみたてる|v|TỔ LẬP|lắp ráp; dựng (bố cục)|to assemble|家具{かぐ}を自分{じぶん}で【組{く}み立{た}てる】。|Tự lắp ráp đồ nội thất.|話{はなし}の順序{じゅんじょ}を【組{く}み立{た}てた】。|Tôi đã sắp xếp bố cục bài nói.
