@@ -58,3 +58,13 @@ tiến độ; giao diện sáng và tối ở màn chính; chim ngủ khi tối;
 
 Chưa kiểm tra trên máy: nghe tiếng chim và tiếng lá, phát nhạc nền bằng file thật (kể cả tắt màn hình khi đồng hồ
 đếm, nhớ vị trí), mở bảng và kéo nút nổi, nút "Dịch", sao chép trên flashcard, thông báo nhắc từ 23:00.
+
+## Bản 1.5 (ngày 29/11/2026)
+
+File cài: `dist/Kotori-1.5.apk`. Nhạc nền: chạm vào tên bài trong Cài đặt để phát bài đó, bài đang phát được đánh dấu;
+hết bài vẫn chuyển sang bài tiếp theo như trước. Unit test 140/140.
+
+Đã cài đè lên điện thoại bản dựng release cùng mã nguồn trước khi tăng số phiên bản (còn ghi 1.4).
+
+Chưa cài `Kotori-1.5.apk` lên máy. Chưa kiểm tra trên máy: chọn bài khi nhạc đang bật và đang tắt, tự chuyển bài
+khi hết bài.
