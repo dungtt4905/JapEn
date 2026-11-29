@@ -81,7 +81,7 @@ class BackupRepository(
         val data = try {
             val root: JsonObject = json.parseToJsonElement(text).jsonObject
             if ((root["app"] as? JsonPrimitive)?.content != APP) {
-                throw BackupException("Đây không phải file sao lưu của FunnyLanguage.")
+                throw BackupException("Đây không phải file sao lưu của Kotori.")
             }
             val version = (root["formatVersion"] as? JsonPrimitive)?.intOrNull
             if (version != FORMAT) throw BackupException("File sao lưu thuộc định dạng app này chưa đọc được.")

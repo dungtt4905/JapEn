@@ -2,7 +2,7 @@
 <!-- App chạy offline hoàn toàn: không khai báo quyền INTERNET. -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <!-- Đồng hồ đọc/nghe: báo đúng giờ, thông báo, rung, đặt lại sau khi khởi động máy. -->
+    <!-- Đồng hồ đọc/nghe và nhắc cuối ngày: báo đúng giờ, thông báo, rung, đặt lại sau khi khởi động máy. -->
     <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
     <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" android:maxSdkVersion="32" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
@@ -28,6 +28,9 @@
         </activity>
         <receiver
             android:name=".platform.TimerReceiver"
+            android:exported="false" />
+        <receiver
+            android:name=".platform.NightNagReceiver"
             android:exported="false" />
         <receiver
             android:name=".platform.RestoreReceiver"

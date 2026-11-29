@@ -60,6 +60,12 @@ fun TimerScreen(container: AppContainer, onBack: () -> Unit) {
         }
     }
 
+    // Đồng hồ vừa chạy thì gỡ ngay lời nhắc cuối ngày đang hiện.
+    val counting = running?.countdown?.paused == false
+    LaunchedEffect(counting) {
+        if (counting) container.nightNag.dismiss()
+    }
+
     fun act(block: suspend () -> Unit) {
         scope.launch {
             block()

@@ -32,6 +32,7 @@ import com.funnylanguage.app.ui.BigButton
 import com.funnylanguage.app.ui.FuriganaToggle
 import com.funnylanguage.app.ui.accent
 import com.funnylanguage.app.ui.RubyText
+import com.funnylanguage.app.ui.StudyingEffect
 import kotlinx.coroutines.launch
 
 @Composable
@@ -59,6 +60,7 @@ fun SessionRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
         is SessionScreenState.Summary -> "s${state.challengeResult}"
         SessionScreenState.Loading -> "l"
     }
+    StudyingEffect(container, active = state !is SessionScreenState.Summary)
     SessionScaffold(
         step = step,
         finished = state is SessionScreenState.Summary,

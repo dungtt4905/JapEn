@@ -13,8 +13,10 @@ import com.funnylanguage.app.data.study.GrammarRepository
 import com.funnylanguage.app.data.study.HabitRepository
 import com.funnylanguage.app.data.study.SkillRepository
 import com.funnylanguage.app.data.study.StudyRepository
+import com.funnylanguage.app.domain.StudyPresence
 import com.funnylanguage.app.platform.AndroidTimerAlarm
 import com.funnylanguage.app.platform.AndroidTimerNotifier
+import com.funnylanguage.app.platform.NightNag
 import com.funnylanguage.app.platform.ReminderScheduler
 import java.time.Clock
 import java.time.Instant
@@ -47,6 +49,8 @@ class AppContainer(private val context: Context) {
     val clock: Clock = LocalClock
     val backup by lazy { BackupRepository(database, settings, LocalClock) }
     val reminders by lazy { ReminderScheduler(context, LocalClock) }
+    val nightNag by lazy { NightNag(context, LocalClock) }
+    val presence = StudyPresence()
     val contentImporter by lazy {
         ContentImporter(database) { path ->
             context.assets.open("content/$path").bufferedReader().use { it.readText() }
@@ -54,7 +58,8 @@ class AppContainer(private val context: Context) {
     }
 }
 
-class FunnyLanguageApp : Application() {
+/** `open` để test khởi tạo WorkManager trước khi app chạy. */
+open class FunnyLanguageApp : Application() {
     val container by lazy { AppContainer(this) }
 
     /** Cho các tác vụ ngắn sống lâu hơn màn hình (báo thức, mở lại app). */
@@ -63,7 +68,9 @@ class FunnyLanguageApp : Application() {
     override fun onCreate() {
         super.onCreate()
         scope.launch {
-            container.reminders.applyAll(container.settings.settings.first().allReminders(), ExistingWorkPolicy.KEEP)
+            val settings = container.settings.settings.first()
+            container.reminders.applyAll(settings.allReminders(), ExistingWorkPolicy.KEEP)
+            container.nightNag.apply(settings.nightNag)
         }
     }
 }

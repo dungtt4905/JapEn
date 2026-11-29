@@ -4,7 +4,8 @@ Bổ sung cho `spec.md`. Chỗ nào khác đặc tả thì theo file này.
 
 ## Chung
 
-- Tên app: FunnyLanguage; tên gói: `com.funnylanguage.app`. Không đổi tên gói sau khi đã cài thật.
+- Tên app: Kotori (小鳥, chim nhỏ; trước bản 1.3 là FunnyLanguage). Tên gói giữ nguyên `com.funnylanguage.app`:
+  không đổi tên gói sau khi đã cài thật. Tên dự án, tên lớp và file khóa ký cũng giữ tên cũ.
 - Máy đích: Redmi Note 14, Android 16.
 - "Sao chép để hỏi AI": dùng mục thứ hai trong đặc tả (khung tiếng Việt, yêu cầu giải thích theo dạng câu,
   thêm dòng "Tôi đã chọn" sau khi trả lời, nút "Sao chép hỏi AI"). Bỏ mẫu tiếng Anh.
@@ -74,3 +75,11 @@ Bổ sung cho `spec.md`. Chỗ nào khác đặc tả thì theo file này.
 - Biểu tượng khai báo trong `ui/Icons.kt` (đường vẽ Material, Apache 2.0), không thêm thư viện.
 - Nút thao tác của phiên học ghim ở đáy màn hình.
 - Chưa kiểm tra giao diện mới khi tăng cỡ chữ.
+
+## Nhắc cuối ngày (ngày 29/11/2026)
+
+- Từ 23:00 đến hết ngày, còn thói quen chưa xong thì cứ 5 phút gửi một thông báo (23:00 … 23:55). Bật sẵn, tắt được trong Cài đặt.
+- Không nhắc khi màn hình phiên từ vựng hoặc ngữ pháp đang mở trước mặt, hoặc đồng hồ đọc/nghe đang chạy.
+  Đồng hồ tạm dừng, màn hình tổng kết phiên, tắt màn hình hay chuyển sang app khác thì vẫn nhắc.
+- Dùng AlarmManager thay vì WorkManager. Trong khung nhắc dùng `setAlarmClock` để giữ đúng nhịp khi máy ngủ,
+  nên thanh trạng thái hiện biểu tượng báo thức.

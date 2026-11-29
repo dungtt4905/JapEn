@@ -7,7 +7,6 @@ import androidx.work.ExistingWorkPolicy
 import androidx.work.WorkInfo
 import androidx.work.WorkManager
 import androidx.work.testing.TestListenableWorkerBuilder
-import androidx.work.testing.WorkManagerTestInitHelper
 import androidx.work.workDataOf
 import com.funnylanguage.app.FunnyLanguageApp
 import com.funnylanguage.app.domain.ActivityKind
@@ -22,7 +21,6 @@ import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
-import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
@@ -30,16 +28,11 @@ import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 
 @RunWith(RobolectricTestRunner::class)
-@Config(application = FunnyLanguageApp::class)
+@Config(application = TestApp::class)
 class ReminderTest {
     private val context: Context = ApplicationProvider.getApplicationContext()
     private val zone = ZoneId.of("Asia/Ho_Chi_Minh")
     private fun at(day: Int, hour: Int, minute: Int = 0) = ZonedDateTime.of(2027, 5, day, hour, minute, 0, 0, zone)
-
-    @Before
-    fun setUp() {
-        WorkManagerTestInitHelper.initializeTestWorkManager(context)
-    }
 
     private fun pending(habit: Habit) = WorkManager.getInstance(context)
         .getWorkInfosForUniqueWork(ReminderScheduler.name(habit)).get()

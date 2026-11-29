@@ -165,12 +165,37 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
                 "Đã học xong thì không nhắc. Máy tiết kiệm pin có thể làm lời nhắc đến trễ.",
                 style = MaterialTheme.typography.bodySmall,
             )
-            if (!notificationsAllowed) {
-                Text(
-                    "Thông báo của app đang bị tắt. Bật lại trong Cài đặt của Android để nhận lời nhắc.",
-                    color = MaterialTheme.colorScheme.error,
+        }
+
+        SectionCard("Nhắc cuối ngày") {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text("Nhắc liên tục từ 23:00", Modifier.weight(1f))
+                Switch(
+                    settings.nightNag,
+                    { enabled ->
+                        scope.launch {
+                            container.settings.setNightNag(enabled)
+                            container.nightNag.apply(enabled)
+                        }
+                        if (enabled && Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                            permission.launch(Manifest.permission.POST_NOTIFICATIONS)
+                        }
+                    },
+                    Modifier.semantics { contentDescription = "Nhắc liên tục từ 23:00" },
                 )
             }
+            Text(
+                "Còn mục chưa xong thì cứ 5 phút nhắc một lần đến hết ngày. " +
+                    "Đang học hoặc đồng hồ đọc/nghe đang chạy thì không nhắc.",
+                style = MaterialTheme.typography.bodySmall,
+            )
+        }
+
+        if (!notificationsAllowed) {
+            Text(
+                "Thông báo của app đang bị tắt. Bật lại trong Cài đặt của Android để nhận lời nhắc.",
+                color = MaterialTheme.colorScheme.error,
+            )
         }
 
         SectionCard("Hiển thị") {
@@ -190,7 +215,7 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
         SectionCard("Sao lưu") {
             Text("File chứa toàn bộ tiến độ và cài đặt. Hãy xuất trước khi xóa app hoặc đổi máy.")
             OutlinedButton(
-                { exportBackup.launch("funnylanguage-${LocalDate.now()}.json") },
+                { exportBackup.launch("kotori-${LocalDate.now()}.json") },
                 Modifier.fillMaxWidth(),
             ) { Text("Xuất file sao lưu") }
             OutlinedButton({ importBackup.launch(arrayOf("*/*")) }, Modifier.fillMaxWidth()) {
@@ -236,10 +261,9 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
                     fileAction("Đã khôi phục tiến độ.") {
                         container.backup.restore(data)
                         container.skills.resetAlarm()
-                        container.reminders.applyAll(
-                            container.settings.settings.first().allReminders(),
-                            ExistingWorkPolicy.REPLACE,
-                        )
+                        val restored = container.settings.settings.first()
+                        container.reminders.applyAll(restored.allReminders(), ExistingWorkPolicy.REPLACE)
+                        container.nightNag.apply(restored.nightNag)
                     }
                 }) { Text("Thay thế") }
             },

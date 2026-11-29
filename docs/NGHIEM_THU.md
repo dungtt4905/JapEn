@@ -38,3 +38,11 @@ File cài: `dist/FunnyLanguage-1.2.apk` (không đưa vào git). Nội dung phi�
 
 Bốn mục (chế độ máy bay, sao lưu và cài lại, nhắc học, khởi động lại) đã đạt. Nhắc học đến đúng giờ đặt (20:55:03) khi app đã thoát về màn hình chính.
 Các lần thử đều cắm USB. Chưa thử khi rút cáp lâu và máy tiết kiệm pin, chưa thử vuốt đóng app rồi chờ nhắc học.
+
+## Bản 1.3 (ngày 29/11/2026)
+
+File cài: `dist/Kotori-1.3.apk`. Đổi tên thành Kotori, logo mới, thêm nhắc cuối ngày. Unit test 129/129.
+
+Trên Redmi Note 14: cài đè lên 1.2 thành công, chuỗi ngày và việc đã làm trong ngày vẫn còn; tên và biểu tượng mới
+hiện đúng ở trang thông tin app; báo thức nhắc cuối ngày đã đặt lúc 23:00.
+Chưa thử trên máy: thông báo thật từ 23:00, nhịp 5 phút khi tắt màn hình, tạm ngưng khi đang học.

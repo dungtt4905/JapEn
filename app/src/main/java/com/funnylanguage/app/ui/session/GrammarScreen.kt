@@ -36,6 +36,7 @@ import com.funnylanguage.app.ui.AppCard
 import com.funnylanguage.app.ui.FuriganaToggle
 import com.funnylanguage.app.ui.accent
 import com.funnylanguage.app.ui.RubyText
+import com.funnylanguage.app.ui.StudyingEffect
 import kotlinx.coroutines.launch
 
 @Composable
@@ -60,6 +61,7 @@ fun GrammarRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
         is GrammarScreenState.Summary -> "s"
         GrammarScreenState.Loading -> "w"
     }
+    StudyingEffect(container, active = state !is GrammarScreenState.Summary)
     SessionScaffold(
         step = step,
         finished = state is GrammarScreenState.Summary,

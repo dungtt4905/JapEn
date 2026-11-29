@@ -22,7 +22,7 @@ import com.funnylanguage.app.domain.N2Skill
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 
-private fun openApp(context: Context): PendingIntent = PendingIntent.getActivity(
+internal fun openApp(context: Context): PendingIntent = PendingIntent.getActivity(
     context,
     0,
     Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP),
@@ -91,7 +91,7 @@ class AndroidTimerNotifier(private val context: Context) : TimerNotifier {
     }
 }
 
-private fun BroadcastReceiver.runShort(context: Context, block: suspend FunnyLanguageApp.() -> Unit) {
+internal fun BroadcastReceiver.runShort(context: Context, block: suspend FunnyLanguageApp.() -> Unit) {
     val app = context.applicationContext as FunnyLanguageApp
     val result = goAsync()
     app.scope.launch {
@@ -118,6 +118,7 @@ class RestoreReceiver : BroadcastReceiver() {
         if (!timeChanged && !restarted) return
         runShort(context) {
             container.skills.restoreAlarm()
+            container.nightNag.apply(container.settings.settings.first().nightNag)
             if (timeChanged) {
                 container.reminders.applyAll(
                     container.settings.settings.first().allReminders(),

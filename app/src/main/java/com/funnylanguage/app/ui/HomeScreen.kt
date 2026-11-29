@@ -104,7 +104,7 @@ fun HomeScreen(
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             Column {
-                Text("FunnyLanguage", style = MaterialTheme.typography.headlineMedium)
+                Text("Kotori", style = MaterialTheme.typography.headlineMedium)
                 Text(
                     data?.today?.longLabel().orEmpty(),
                     style = MaterialTheme.typography.bodyMedium,

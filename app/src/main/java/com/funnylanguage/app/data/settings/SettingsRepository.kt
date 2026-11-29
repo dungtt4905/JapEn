@@ -28,6 +28,8 @@ data class Settings(
     val showFurigana: Boolean = true,
     val timer: TimerMinutes = TimerMinutes(),
     val reminders: Map<Habit, Reminder> = emptyMap(),
+    /** Nhắc liên tục từ 23 giờ khi còn thói quen chưa xong. */
+    val nightNag: Boolean = true,
 ) {
     fun area(area: Area) = if (area == Area.JA) japanese else english
 
@@ -53,6 +55,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
                 val minute = prefs[reminderMinuteKey(habit)]
                 if (enabled == null || minute == null) null else habit to Reminder(enabled, minute)
             }.toMap(),
+            nightNag = prefs[NIGHT_NAG] ?: true,
         )
     }
 
@@ -86,6 +89,10 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         }
     }
 
+    suspend fun setNightNag(enabled: Boolean) {
+        store.edit { it[NIGHT_NAG] = enabled }
+    }
+
     /** Thay toàn bộ cài đặt (khôi phục sao lưu). */
     suspend fun restore(settings: Settings) {
         store.edit { it.clear() }
@@ -96,6 +103,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         setShowFurigana(settings.showFurigana)
         setTimerMinutes(settings.timer)
         settings.reminders.forEach { (habit, reminder) -> setReminder(habit, reminder) }
+        setNightNag(settings.nightNag)
     }
 
     private fun reminderEnabledKey(habit: Habit) = booleanPreferencesKey("reminder_on_${habit.name}")
@@ -118,6 +126,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
 
     private companion object {
         val FURIGANA = booleanPreferencesKey("show_furigana")
+        val NIGHT_NAG = booleanPreferencesKey("night_nag")
         val TIMER_BUSY = intPreferencesKey("timer_busy")
         val TIMER_NORMAL = intPreferencesKey("timer_normal")
         val TIMER_FREE = intPreferencesKey("timer_free")
