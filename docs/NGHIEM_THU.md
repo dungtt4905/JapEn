@@ -68,3 +68,15 @@ hết bài vẫn chuyển sang bài tiếp theo như trước. Unit test 140/140
 
 Chưa cài `Kotori-1.5.apk` lên máy. Chưa kiểm tra trên máy: chọn bài khi nhạc đang bật và đang tắt, tự chuyển bài
 khi hết bài.
+
+## Bản 1.6 (ngày 29/11/2026)
+
+File cài: `dist/Kotori-1.6.apk`. File Excel mẫu: `dist/mau-excel/`. Chủ đề tự import từ Excel (xem `QUYET_DINH.md`).
+
+Đã kiểm tra trên máy tính: unit test (gồm nâng database 1 → 2 giữ tiến độ); Excel 16 mở được file mẫu và app đọc
+được file Excel lưu lại; đi qua các màn hình chủ đề, import, flashcard, trắc nghiệm, quiz bằng Robolectric.
+
+Đã cài `Kotori-1.6.apk` đè lên bản đang dùng trên điện thoại: app mở được, log không có lỗi thoát.
+
+Chưa kiểm tra trên điện thoại: tiến độ cũ sau khi cài đè (mới kiểm tra bằng unit test), chọn file và tải file mẫu
+qua trình chọn file của máy, đọc `.xlsx` bằng bộ đọc XML của Android.
