@@ -39,6 +39,7 @@ import com.funnylanguage.app.data.study.Milestone
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.Habit
 import com.funnylanguage.app.domain.Streak
+import com.funnylanguage.app.domain.TreeStage
 import java.time.LocalDate
 import java.time.LocalTime
 
@@ -167,7 +168,7 @@ private fun AreaCard(area: Area, data: HomeData?, onClick: () -> Unit) {
                         Text("✓ Đã học hôm nay", style = MaterialTheme.typography.labelMedium)
                     }
                 }
-                if (data != null) StreakPill(data.streaks.getValue(area).current)
+                if (data != null) StreakPill(area, data.streaks.getValue(area).current)
                 Icon(AppIcons.ChevronRight, "Mở khu ${area.title}")
             }
         }
@@ -190,15 +191,10 @@ private fun AreaCard(area: Area, data: HomeData?, onClick: () -> Unit) {
 }
 
 @Composable
-private fun StreakPill(days: Int) {
+private fun StreakPill(area: Area, days: Int) {
     Surface(shape = CircleShape, color = MaterialTheme.colorScheme.surfaceContainerLow) {
         Row(Modifier.padding(horizontal = 10.dp, vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
-            Icon(
-                AppIcons.Flame,
-                null,
-                Modifier.size(18.dp),
-                tint = if (days > 0) LocalExtraColors.current.flame else MaterialTheme.colorScheme.outline,
-            )
+            TreeIcon(area, TreeStage.of(days), Modifier.size(22.dp))
             Spacer(Modifier.width(4.dp))
             Text(
                 "$days ngày",

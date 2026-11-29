@@ -17,6 +17,7 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.FilledTonalIconButton
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
@@ -36,6 +37,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
@@ -49,6 +51,7 @@ import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.DayStatus
 import com.funnylanguage.app.domain.Habit
 import com.funnylanguage.app.domain.Streak
+import com.funnylanguage.app.domain.TreeStage
 import java.time.YearMonth
 import java.time.format.DateTimeFormatter
 import kotlinx.coroutines.launch
@@ -103,6 +106,17 @@ private val DayStatus?.foreground: Color
         DayStatus.FREEZE -> MaterialTheme.colorScheme.onTertiaryContainer
         DayStatus.EMPTY, null -> MaterialTheme.colorScheme.onSurface
     }
+
+/** Hai góc nhọn đối nhau, hai góc tròn: hình chiếc lá. */
+private val LeafShape = RoundedCornerShape(
+    topStartPercent = 50,
+    topEndPercent = 8,
+    bottomEndPercent = 50,
+    bottomStartPercent = 8,
+)
+
+private val DayStatus?.shape: Shape
+    get() = if (this == DayStatus.FULL || this == DayStatus.PARTIAL) LeafShape else CircleShape
 
 private val date = DateTimeFormatter.ofPattern("dd/MM/yyyy")
 private val time = DateTimeFormatter.ofPattern("HH:mm")
@@ -214,14 +228,16 @@ fun HabitsScreen(container: AppContainer, onBack: () -> Unit, onStudy: (Habit) -
 @Composable
 private fun StreakBlock(area: Area, streak: Streak) {
     val accent = area.accent
-    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-        Icon(
-            AppIcons.Flame,
-            null,
-            Modifier.size(20.dp),
-            tint = if (streak.current > 0) LocalExtraColors.current.flame else MaterialTheme.colorScheme.outline,
-        )
-        Text(area.title, style = MaterialTheme.typography.titleSmall)
+    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+        TreeIcon(area, TreeStage.of(streak.current), Modifier.size(56.dp))
+        Column {
+            Text(area.title, style = MaterialTheme.typography.titleSmall)
+            Text(
+                treeProgress(streak.current),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
     }
     // Ba ô cao bằng nhau dù nhãn dài ngắn khác nhau.
     Row(Modifier.height(IntrinsicSize.Max), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -285,7 +301,7 @@ private fun Calendar(
             DayStatus.entries.forEach { status ->
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Box(
-                        Modifier.size(12.dp).clip(CircleShape).background(
+                        Modifier.size(12.dp).clip(status.shape).background(
                             if (status == DayStatus.EMPTY) MaterialTheme.colorScheme.outlineVariant
                             else status.background
                         )
@@ -331,7 +347,7 @@ private fun DayCell(day: CalendarDay?, selected: Int?, onSelect: (Int) -> Unit, 
         onClick = { onSelect(number) },
         color = day.status.background,
         contentColor = day.status.foreground,
-        shape = CircleShape,
+        shape = day.status.shape,
         border = border,
         modifier = modifier.padding(vertical = 2.dp).aspectRatio(1f).semantics {
             contentDescription = "Ngày $number: ${day.status?.label ?: "chưa tính"}"

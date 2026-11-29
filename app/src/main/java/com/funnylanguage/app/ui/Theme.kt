@@ -90,7 +90,6 @@ data class ExtraColors(
     val japanese: Accent,
     val english: Accent,
     val success: Accent,
-    val flame: Color,
     val scenery: Scenery,
 )
 
@@ -98,7 +97,6 @@ private val LightExtra = ExtraColors(
     japanese = Accent(Color(0xFFB4335F), Color.White, Color(0xFFFFD9E2), Color(0xFF3F001A)),
     english = Accent(Color(0xFF00696F), Color.White, Color(0xFFBDF0F3), Color(0xFF002022)),
     success = Accent(Color(0xFF1E6E36), Color.White, Color(0xFFC7F0CC), Color(0xFF00210B)),
-    flame = Color(0xFFD9600A),
     scenery = DayScenery,
 )
 
@@ -106,7 +104,6 @@ private val DarkExtra = ExtraColors(
     japanese = Accent(Color(0xFFFFB1C5), Color(0xFF65002E), Color(0xFF7E2246), Color(0xFFFFD9E2)),
     english = Accent(Color(0xFF7FD4DA), Color(0xFF00363A), Color(0xFF004F54), Color(0xFFBDF0F3)),
     success = Accent(Color(0xFF93D89C), Color(0xFF003916), Color(0xFF0B5224), Color(0xFFC7F0CC)),
-    flame = Color(0xFFFFB68A),
     scenery = NightScenery,
 )
 

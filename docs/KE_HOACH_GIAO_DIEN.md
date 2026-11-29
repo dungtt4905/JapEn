@@ -12,7 +12,8 @@ xanh ngọc cho tiếng Anh). Hình vẽ bằng Canvas hoặc vector trong app, 
 
 ## Đợt 2: thói quen thành cây
 
-- Chuỗi ngày hiện bằng cây lớn dần (hạt, mầm, cây non, cây lớn) thay cho ngọn lửa.
+- Chuỗi ngày hiện bằng cây lớn dần thay cho ngọn lửa: hạt giống (0 ngày), mầm (từ 1), cây non (từ 7),
+  cây lớn (từ 30). Đứt chuỗi thì cây về hạt giống.
 - Lịch tháng dùng hình lá cho ngày xong đủ và xong một phần.
 
 ## Đợt 3: chi tiết
