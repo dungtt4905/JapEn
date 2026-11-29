@@ -87,15 +87,15 @@ class ReminderWorker(context: Context, params: WorkerParameters) : CoroutineWork
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
         )
         val text = when (habit) {
-            Habit.JA_VOCAB -> "Vài phút cho từ vựng N2 nhé."
-            Habit.N2_SKILL -> "Đến giờ cho kỹ năng N2 hôm nay."
-            Habit.TOEIC -> "Vài phút cho TOEIC nhé."
+            Habit.JA_VOCAB -> "Chíp chíp! Vài phút cho từ vựng N2 nhé."
+            Habit.N2_SKILL -> "Chíp chíp! Đến giờ cho kỹ năng N2 hôm nay rồi."
+            Habit.TOEIC -> "Chíp chíp! Vài phút cho TOEIC nhé."
         }
         manager.notify(
             FIRST_ID + habit.ordinal,
             android.app.Notification.Builder(applicationContext, CHANNEL)
                 .setSmallIcon(R.drawable.ic_notification)
-                .setContentTitle("Nhắc học")
+                .setContentTitle("Kotori gọi bạn học")
                 .setContentText(text)
                 .setContentIntent(open)
                 .setAutoCancel(true)

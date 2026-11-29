@@ -58,13 +58,13 @@ class NightNag(private val context: Context, private val clock: Clock) {
         notifications.createNotificationChannel(
             NotificationChannel(CHANNEL, "Nhắc cuối ngày", NotificationManager.IMPORTANCE_HIGH)
         )
-        val text = "Còn chưa xong: ${pending.joinToString { it.label }}."
+        val text = "Chíp chíp! Còn chưa xong: ${pending.joinToString { it.label }}."
         // Cùng một mã nên thông báo mới thay thông báo cũ nhưng vẫn kêu lại.
         notifications.notify(
             NOTIFICATION_ID,
             android.app.Notification.Builder(context, CHANNEL)
                 .setSmallIcon(R.drawable.ic_notification)
-                .setContentTitle("Sắp hết ngày rồi!")
+                .setContentTitle("Kotori chưa chịu ngủ!")
                 .setContentText(text)
                 .setStyle(android.app.Notification.BigTextStyle().bigText(text))
                 .setCategory(android.app.Notification.CATEGORY_REMINDER)

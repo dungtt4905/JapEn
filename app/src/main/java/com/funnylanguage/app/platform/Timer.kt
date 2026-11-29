@@ -70,7 +70,7 @@ class AndroidTimerNotifier(private val context: Context) : TimerNotifier {
             val name = if (skill == N2Skill.READING) "đọc hiểu" else "nghe hiểu"
             val notification = android.app.Notification.Builder(context, CHANNEL)
                 .setSmallIcon(R.drawable.ic_notification)
-                .setContentTitle("Hết giờ")
+                .setContentTitle("Chíp! Hết giờ")
                 .setContentText("Đã học xong $minutes phút $name.")
                 .setCategory(android.app.Notification.CATEGORY_ALARM)
                 .setContentIntent(openApp(context))

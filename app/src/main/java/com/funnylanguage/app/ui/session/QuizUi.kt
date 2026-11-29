@@ -55,8 +55,8 @@ import com.funnylanguage.app.ui.AppCard
 import com.funnylanguage.app.ui.AppIcons
 import com.funnylanguage.app.ui.BigButton
 import com.funnylanguage.app.ui.BirdBadge
+import com.funnylanguage.app.ui.BirdProgress
 import com.funnylanguage.app.ui.LocalExtraColors
-import com.funnylanguage.app.ui.RoundedProgress
 import com.funnylanguage.app.ui.RubyText
 import com.funnylanguage.app.ui.StatTile
 import kotlinx.coroutines.launch
@@ -154,7 +154,7 @@ fun Header(title: String, position: Int, total: Int) {
             )
             Text("$position/$total", style = MaterialTheme.typography.labelLarge)
         }
-        RoundedProgress(position.toFloat() / total)
+        BirdProgress(position.toFloat() / total)
     }
 }
 

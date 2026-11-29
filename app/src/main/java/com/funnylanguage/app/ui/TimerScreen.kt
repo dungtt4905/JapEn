@@ -1,6 +1,5 @@
 package com.funnylanguage.app.ui
 
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
@@ -93,13 +92,13 @@ fun TimerScreen(container: AppContainer, onBack: () -> Unit) {
         val remaining = timer.countdown.remaining(now)
         // Làm tròn lên để đồng hồ chỉ về 00:00 khi thật sự hết giờ.
         val seconds = (remaining + 999) / 1000
-        Box(center.padding(vertical = 24.dp), contentAlignment = Alignment.Center) {
+        BirdNest(center.padding(top = 16.dp, bottom = 28.dp)) {
             CircularProgressIndicator(
                 progress = { remaining.toFloat() / timer.countdown.durationMillis },
-                modifier = Modifier.size(280.dp),
+                modifier = Modifier.size(244.dp),
                 color = accent.strong,
                 trackColor = accent.soft,
-                strokeWidth = 14.dp,
+                strokeWidth = 12.dp,
                 strokeCap = StrokeCap.Round,
                 gapSize = 0.dp,
             )

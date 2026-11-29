@@ -18,6 +18,6 @@ xanh ngọc cho tiếng Anh). Hình vẽ bằng Canvas hoặc vector trong app, 
 
 ## Đợt 3: chi tiết
 
-- Đồng hồ đọc/nghe: vòng đếm ngược dạng tổ chim.
+- Đồng hồ đọc/nghe: vòng đếm ngược nằm trong tổ chim.
 - Chim nhỏ đi dọc thanh tiến độ của phiên học.
 - Lời nhắc học và nhắc cuối ngày viết theo giọng chú chim.
