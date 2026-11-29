@@ -29,19 +29,19 @@ private val LightColors = lightColorScheme(
     onTertiary = Color(0xFFFFFFFF),
     tertiaryContainer = Color(0xFFBCE9FB),
     onTertiaryContainer = Color(0xFF001F28),
-    background = Color(0xFFF3F8EE),
+    background = Color(0xFFEDF4E4),
     onBackground = Color(0xFF1A1D18),
-    surface = Color(0xFFF3F8EE),
+    surface = Color(0xFFEDF4E4),
     onSurface = Color(0xFF1A1D18),
-    surfaceVariant = Color(0xFFDDE5D7),
-    onSurfaceVariant = Color(0xFF43493F),
-    surfaceContainerLowest = Color(0xFFFFFFFF),
-    surfaceContainerLow = Color(0xFFFFFFFF),
-    surfaceContainer = Color(0xFFEAF1E3),
-    surfaceContainerHigh = Color(0xFFE3EBDC),
-    surfaceContainerHighest = Color(0xFFDCE5D5),
+    surfaceVariant = Color(0xFFCDDBC0),
+    onSurfaceVariant = Color(0xFF384033),
+    surfaceContainerLowest = Color(0xFFE8F2DC),
+    surfaceContainerLow = Color(0xFFDBEACB),
+    surfaceContainer = Color(0xFFCBDFB8),
+    surfaceContainerHigh = Color(0xFFD3E4C1),
+    surfaceContainerHighest = Color(0xFFBDD3AA),
     outline = Color(0xFF73796E),
-    outlineVariant = Color(0xFFC5CDBE),
+    outlineVariant = Color(0xFFA9BF98),
     error = Color(0xFFBA1A1A),
     onError = Color(0xFFFFFFFF),
     errorContainer = Color(0xFFFFDAD6),
@@ -68,12 +68,12 @@ private val DarkColors = darkColorScheme(
     surfaceVariant = Color(0xFF41493F),
     onSurfaceVariant = Color(0xFFC1C9BB),
     surfaceContainerLowest = Color(0xFF090F0B),
-    surfaceContainerLow = Color(0xFF17201A),
-    surfaceContainer = Color(0xFF1B251E),
-    surfaceContainerHigh = Color(0xFF253028),
-    surfaceContainerHighest = Color(0xFF303B32),
+    surfaceContainerLow = Color(0xFF1C2C20),
+    surfaceContainer = Color(0xFF253828),
+    surfaceContainerHigh = Color(0xFF2C4130),
+    surfaceContainerHighest = Color(0xFF385040),
     outline = Color(0xFF8B9386),
-    outlineVariant = Color(0xFF3A443B),
+    outlineVariant = Color(0xFF4A604D),
     error = Color(0xFFFFB4AB),
     onError = Color(0xFF690005),
     errorContainer = Color(0xFF93000A),
@@ -96,7 +96,7 @@ data class ExtraColors(
 private val LightExtra = ExtraColors(
     japanese = Accent(Color(0xFFB4335F), Color.White, Color(0xFFFFD9E2), Color(0xFF3F001A)),
     english = Accent(Color(0xFF00696F), Color.White, Color(0xFFBDF0F3), Color(0xFF002022)),
-    success = Accent(Color(0xFF1E6E36), Color.White, Color(0xFFC7F0CC), Color(0xFF00210B)),
+    success = Accent(Color(0xFF1E6E36), Color.White, Color(0xFFA9E3B0), Color(0xFF00210B)),
     scenery = DayScenery,
 )
 
@@ -131,14 +131,13 @@ private val AppTypography = Typography().let { base ->
 }
 
 @Composable
-fun AppTheme(content: @Composable () -> Unit) {
-    val dark = isSystemInDarkTheme()
+fun AppTheme(dark: Boolean = isSystemInDarkTheme(), content: @Composable () -> Unit) {
     CompositionLocalProvider(LocalExtraColors provides if (dark) DarkExtra else LightExtra) {
         MaterialTheme(
             colorScheme = if (dark) DarkColors else LightColors,
             shapes = AppShapes,
             typography = AppTypography,
-            content = content,
+            content = { MotionBeat(content) },
         )
     }
 }

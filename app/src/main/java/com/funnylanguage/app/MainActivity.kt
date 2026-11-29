@@ -2,14 +2,27 @@ package com.funnylanguage.app
 
 import android.Manifest
 import android.content.pm.PackageManager
+import android.graphics.Color
 import android.os.Build
 import android.os.Bundle
 import androidx.activity.ComponentActivity
+import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.foundation.layout.Box
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Modifier
 import androidx.lifecycle.lifecycleScope
-import com.funnylanguage.app.ui.AppTheme
+import com.funnylanguage.app.data.settings.Settings
 import com.funnylanguage.app.ui.App
+import com.funnylanguage.app.ui.AppTheme
+import com.funnylanguage.app.ui.LocalChirp
+import com.funnylanguage.app.ui.QuickButton
+import com.funnylanguage.app.ui.onAnyTap
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 
@@ -18,7 +31,28 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         val container = (application as FunnyLanguageApp).container
-        setContent { AppTheme { App(container) } }
+        setContent {
+            // Chờ đọc xong cài đặt để không chớp từ chế độ sáng sang tối.
+            val loaded by container.settings.settings.collectAsState(null)
+            val settings: Settings = loaded ?: return@setContent
+            val dark = settings.darkMode ?: isSystemInDarkTheme()
+            // Màu chữ trên thanh trạng thái theo chế độ đang dùng trong app, không theo máy.
+            LaunchedEffect(dark) {
+                val bars = SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT) { dark }
+                enableEdgeToEdge(statusBarStyle = bars, navigationBarStyle = bars)
+            }
+            CompositionLocalProvider(
+                LocalChirp provides { cue, voice -> if (settings.birdSounds) container.sounds.play(cue, voice) },
+            ) {
+                AppTheme(dark) {
+                    Box(Modifier.onAnyTap { if (settings.touchSounds) container.sounds.rustle() }) {
+                        App(container)
+                        // Đặt sau để nổi trên mọi màn hình.
+                        QuickButton(container)
+                    }
+                }
+            }
+        }
         if (savedInstanceState == null) askForNotifications()
     }
 
@@ -31,6 +65,17 @@ class MainActivity : ComponentActivity() {
                 requestPermissions(arrayOf(Manifest.permission.POST_NOTIFICATIONS), 0)
             }
         }
+    }
+
+    override fun onStart() {
+        super.onStart()
+        (application as FunnyLanguageApp).musicPlayback.setVisible(true)
+    }
+
+    override fun onStop() {
+        super.onStop()
+        // Xoay màn hình hay đổi chế độ sáng tối chỉ dựng lại màn hình, nhạc không cần dừng.
+        if (!isChangingConfigurations) (application as FunnyLanguageApp).musicPlayback.setVisible(false)
     }
 
     override fun onResume() {

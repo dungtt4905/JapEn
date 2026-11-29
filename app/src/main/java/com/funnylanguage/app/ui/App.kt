@@ -3,7 +3,6 @@ package com.funnylanguage.app.ui
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -46,7 +45,7 @@ fun App(container: AppContainer) {
     }
     Surface(Modifier.fillMaxSize()) {
         when (val state = content) {
-            ContentState.Loading -> Box(contentAlignment = Alignment.Center) { CircularProgressIndicator() }
+            ContentState.Loading -> LoadingBird()
             is ContentState.Failed -> Box(Modifier.padding(24.dp), contentAlignment = Alignment.Center) {
                 Text("Không nạp được nội dung: ${state.message}", color = MaterialTheme.colorScheme.error)
             }

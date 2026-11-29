@@ -76,6 +76,41 @@ Bổ sung cho `spec.md`. Chỗ nào khác đặc tả thì theo file này.
 - Nút thao tác của phiên học ghim ở đáy màn hình.
 - Chưa kiểm tra giao diện mới khi tăng cỡ chữ.
 
+## Chỉnh sửa thêm (ngày 29/11/2026)
+
+- Chế độ tối thì chim đi ngủ (chim bay trên banner không hiện). Cú vẫn thức; chim phản ứng với câu trả lời,
+  chúc mừng, màn chờ và chim trên nút nổi khi mở bảng cũng thức.
+- Nút nổi hình chim trên mọi màn hình (trừ khi đang có hộp thoại): kéo thả để đổi chỗ, bấm để bật tắt
+  chế độ tối, nhạc nền, tiếng chim, tiếng chạm. Mờ đi sau 3 giây không dùng; vị trí được ghi nhớ.
+- Cây trong khối có năm kiểu mỗi khu, các khối liền nhau dùng kiểu khác nhau.
+- Chuyển động chạy 20 khung mỗi giây và đứng yên sau 20 giây không chạm, để đỡ tốn pin.
+- Khối của khu Nhật có cây anh đào chìm, khu Anh có cây xanh, ở góc dưới bên phải và nằm sau chữ.
+- Giao diện tối có dây đèn (mép trên, banner, chân trang) và đom đóm; không có lá rơi. Đang học chỉ có
+  vài bóng đèn mờ, không có đom đóm.
+- Flashcard có nút "Sao chép hỏi AI"; chưa lật thẻ thì chỉ sao chép từ, không kèm cách đọc và nghĩa.
+- Chạm banner màn chính để đổi sáng tối; Cài đặt có thêm lựa chọn "Theo máy".
+- Thẻ khu học dùng cờ Nhật Bản và cờ Liên hiệp Anh.
+- Nút "Dịch" trong phiên từ vựng giấu dòng gợi ý tiếng Việt (câu điền từ) cho đến khi trả lời.
+  Câu "Chọn nghĩa" và "Chọn từ" vẫn có tiếng Việt vì đó là nội dung câu hỏi.
+- Tiếng lá xào xạc khi chạm (không phải vuốt) màn hình, bật sẵn, tắt được; không áp dụng trong hộp thoại.
+
+## Nhạc nền (ngày 29/11/2026)
+
+- Người dùng tự chọn file nhạc trên máy; app không kèm nhạc, không đưa vào git, không cần quyền đọc bộ nhớ.
+  Danh sách nhạc không nằm trong file sao lưu. Tắt cho đến khi chọn bài đầu tiên.
+- Đồng hồ đọc/nghe đếm thì nhạc không tắt, kể cả khi tắt màn hình (dịch vụ chạy trước, có thông báo).
+  Không đếm giờ thì rời app là dừng. Không tự bật nhạc từ nền.
+- App khác đang phát thì không chen vào. Bị giành quyền phát hoặc rút tai nghe thì dừng đến khi mở lại app.
+- Hết danh sách thì lặp lại. Nhớ bài và vị trí đang phát (ghi khi dừng và mỗi 5 giây).
+- Chế độ im lặng không chặn nhạc nền (khác tiếng chim): người dùng đã chủ động bật, chỉnh bằng âm lượng.
+
+## Tiếng chim (ngày 29/11/2026)
+
+- Chạm vào chim, bấm nút chính, mở khu học, trả lời đúng hoặc sai và hoàn thành phiên thì có tiếng chim.
+  Bật sẵn, tắt được trong Cài đặt. Máy để im lặng hoặc rung thì không kêu; không giành quyền phát âm.
+- Âm được tổng hợp bằng code (`domain/BirdSong.kt`). Đặc tả loại file âm thanh và phát âm bài học;
+  phần này chỉ là hiệu ứng, không thêm file.
+
 ## Nhắc cuối ngày (ngày 29/11/2026)
 
 - Từ 23:00 đến hết ngày, còn thói quen chưa xong thì cứ 5 phút gửi một thông báo (23:00 … 23:55). Bật sẵn, tắt được trong Cài đặt.

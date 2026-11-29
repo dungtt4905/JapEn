@@ -8,12 +8,15 @@ import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilledTonalIconButton
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Switch
@@ -42,9 +45,11 @@ import com.funnylanguage.app.data.backup.BackupException
 import com.funnylanguage.app.data.backup.ReportExport
 import com.funnylanguage.app.data.settings.Settings
 import com.funnylanguage.app.domain.Area
+import com.funnylanguage.app.domain.Cue
 import com.funnylanguage.app.domain.Habit
 import com.funnylanguage.app.domain.Reminder
 import com.funnylanguage.app.domain.TimerMinutes
+import com.funnylanguage.app.domain.Voice
 import java.io.IOException
 import java.time.Instant
 import java.time.LocalDate
@@ -142,7 +147,7 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
         }
     }
 
-    AppScreen(title = "Cài đặt", onBack = onBack) {
+    AppScreen(title = "Cài đặt", onBack = onBack, scene = Scene.GROVE) {
         SectionCard("Nhắc học") {
             Habit.entries.forEach { habit ->
                 val reminder = settings.reminder(habit)
@@ -198,8 +203,50 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
             )
         }
 
+        SectionCard("Âm thanh") {
+            val chirp = LocalChirp.current
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text("Tiếng chim khi tương tác", Modifier.weight(1f))
+                Switch(
+                    settings.birdSounds,
+                    { enabled -> scope.launch { container.settings.setBirdSounds(enabled) } },
+                    Modifier.semantics { contentDescription = "Tiếng chim khi tương tác" },
+                )
+            }
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text("Tiếng lá khi chạm màn hình", Modifier.weight(1f))
+                Switch(
+                    settings.touchSounds,
+                    { enabled -> scope.launch { container.settings.setTouchSounds(enabled) } },
+                    Modifier.semantics { contentDescription = "Tiếng lá khi chạm màn hình" },
+                )
+            }
+            OutlinedButton(
+                { chirp(Cue.DONE, Voice.KOTORI) },
+                Modifier.fillMaxWidth(),
+                enabled = settings.birdSounds,
+            ) { Text("Nghe thử") }
+            Text(
+                "Chạm vào chim để nghe giọng từng loài. Âm lượng theo âm lượng phương tiện; " +
+                    "máy để im lặng hoặc rung thì không kêu.",
+                style = MaterialTheme.typography.bodySmall,
+            )
+        }
+
+        MusicCard(container.music)
+
         SectionCard("Hiển thị") {
             FuriganaToggle(settings.showFurigana) { scope.launch { container.settings.setShowFurigana(it) } }
+            Text("Giao diện (chạm banner ở màn chính cũng đổi được)")
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                listOf("Theo máy" to null, "Sáng" to false, "Tối" to true).forEach { (label, dark) ->
+                    FilterChip(
+                        selected = settings.darkMode == dark,
+                        onClick = { scope.launch { container.settings.setDarkMode(dark) } },
+                        label = { Text(label) },
+                    )
+                }
+            }
         }
 
         SectionCard("Thời lượng đọc và nghe") {
@@ -247,6 +294,7 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
         val exported = Instant.ofEpochMilli(data.exportedAt).atZone(ZoneId.systemDefault()).format(stamp)
         AlertDialog(
             onDismissRequest = { pendingImport = null },
+            icon = { Bird(BirdKind.OWL, Modifier.size(56.dp), pose = Pose.TILT) },
             title = { Text("Thay toàn bộ tiến độ?") },
             text = {
                 Text(
@@ -274,6 +322,7 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
     message?.let {
         AlertDialog(
             onDismissRequest = { message = null },
+            icon = { Bird(BirdKind.OWL, Modifier.size(56.dp)) },
             text = { Text(it) },
             confirmButton = { TextButton({ message = null }) { Text("Đóng") } },
         )

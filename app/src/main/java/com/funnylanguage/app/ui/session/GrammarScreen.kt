@@ -7,7 +7,6 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
@@ -31,12 +30,15 @@ import com.funnylanguage.app.data.db.GrammarPatternEntity
 import com.funnylanguage.app.data.settings.Settings
 import com.funnylanguage.app.domain.AnswerContext
 import com.funnylanguage.app.domain.Area
+import com.funnylanguage.app.domain.CopyText
 import com.funnylanguage.app.domain.Furigana
 import com.funnylanguage.app.ui.AppCard
 import com.funnylanguage.app.ui.FuriganaToggle
-import com.funnylanguage.app.ui.accent
+import com.funnylanguage.app.ui.LoadingBird
 import com.funnylanguage.app.ui.RubyText
 import com.funnylanguage.app.ui.StudyingEffect
+import com.funnylanguage.app.ui.accent
+import com.funnylanguage.app.ui.scene
 import kotlinx.coroutines.launch
 
 @Composable
@@ -66,6 +68,7 @@ fun GrammarRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
         step = step,
         finished = state is GrammarScreenState.Summary,
         onClose = onClose,
+        scene = area.scene,
         topEnd = {
             if (area == Area.JA) {
                 FuriganaToggle(furigana) { scope.launch { container.settings.setShowFurigana(it) } }
@@ -84,7 +87,7 @@ fun GrammarRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
         },
     ) { copy ->
         when (state) {
-            GrammarScreenState.Loading -> CircularProgressIndicator()
+            GrammarScreenState.Loading -> LoadingBird(Modifier.fillMaxWidth())
 
             is GrammarScreenState.Lesson -> {
                 Header("Mẫu mới", state.position, state.total)
@@ -99,12 +102,12 @@ fun GrammarRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
                     else -> "Câu hỏi"
                 }
                 Header(title, state.position, state.total)
-                QuestionBody(state.question, state.selected, furigana, model::choose)
+                QuestionBody(state.question, state.selected, furigana, onChoose = model::choose)
                 val selected = state.selected
                 if (selected != null) Verdict(selected == state.question.answerIndex)
-                CopyButton { copy(state.question, state.selected) }
+                CopyButton { copy(CopyText.build(state.question, state.selected)) }
                 if (selected != null) {
-                    AppCard {
+                    AppCard(tree = 4) {
                         Label("Giải thích")
                         RubyText(state.explanation, furigana, style = MaterialTheme.typography.bodyLarge)
                         state.toeic?.let { q ->
@@ -172,17 +175,17 @@ fun PatternCard(pattern: GrammarPatternEntity, showFurigana: Boolean) {
             RubyText(pattern.meaningVi, showFurigana, style = body.copy(color = accent.onSoft))
         }
     }
-    AppCard {
+    AppCard(tree = 1) {
         Label("Cách nối")
         RubyText(pattern.connection, showFurigana, style = body)
         Label("Lưu ý")
         RubyText(pattern.notes, showFurigana, style = body)
     }
-    AppCard {
+    AppCard(tree = 2) {
         Label("Ví dụ")
         pattern.examples.forEach { ExampleBlock(it.text, it.target, it.translation, showFurigana) }
     }
-    AppCard {
+    AppCard(tree = 3) {
         Label("Mẫu dễ nhầm")
         pattern.confusables.forEach {
             Column {

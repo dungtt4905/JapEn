@@ -2,14 +2,12 @@ package com.funnylanguage.app.ui
 
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.foundation.Canvas
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.offset
-import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.wrapContentSize
 import androidx.compose.runtime.Composable
@@ -17,16 +15,16 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
-import com.funnylanguage.app.R
 import kotlin.math.cos
 import kotlin.math.sin
 
-/** Tổ chim bao quanh [content] (vòng đếm ngược), chim Kotori đậu ở vành dưới. */
+/** Tổ chim bao quanh [content] (vòng đếm ngược), chim của khu đang học đậu ở vành dưới. */
 @Composable
-fun BirdNest(modifier: Modifier = Modifier, content: @Composable BoxScope.() -> Unit) {
+fun BirdNest(modifier: Modifier = Modifier, pose: Pose = Pose.PERCH, content: @Composable BoxScope.() -> Unit) {
     val scenery = LocalExtraColors.current.scenery
     val twigs = listOf(scenery.branch, scenery.branch.copy(alpha = 0.7f), scenery.leaf)
     Box(modifier.size(304.dp), contentAlignment = Alignment.Center) {
@@ -45,11 +43,35 @@ fun BirdNest(modifier: Modifier = Modifier, content: @Composable BoxScope.() -> 
             }
         }
         content()
-        Image(
-            painterResource(R.drawable.ic_launcher_foreground),
-            contentDescription = null,
-            modifier = Modifier.align(Alignment.BottomCenter).offset(y = 20.dp).size(96.dp),
+        Bird(
+            LocalScene.current.mascot,
+            Modifier.align(Alignment.BottomCenter).offset(y = 8.dp).size(64.dp),
+            pose = pose,
+            sings = true,
         )
+    }
+}
+
+/** Tổ nhỏ có hai quả trứng, dùng làm hình minh họa. */
+@Composable
+fun SmallNest(modifier: Modifier = Modifier) {
+    val scenery = LocalExtraColors.current.scenery
+    Canvas(modifier) {
+        val w = size.width
+        val h = size.height
+        val egg = Size(w * 0.28f, h * 0.38f)
+        drawOval(Color(0xFFF7F1E1), Offset(w * 0.22f, h * 0.28f), egg)
+        drawOval(Color(0xFFCDEBE6), Offset(w * 0.5f, h * 0.24f), egg)
+        drawArc(scenery.branch, 0f, 180f, true, Offset(w * 0.08f, h * 0.24f), Size(w * 0.84f, h * 0.66f))
+        listOf(0.62f to 0.5f, 0.72f to 0.62f, 0.8f to 0.56f).forEach { (y, shift) ->
+            drawLine(
+                scenery.grain,
+                Offset(w * (shift - 0.36f), h * y),
+                Offset(w * (shift + 0.2f), h * (y - 0.05f)),
+                h * 0.05f,
+                StrokeCap.Round,
+            )
+        }
     }
 }
 
@@ -57,16 +79,15 @@ fun BirdNest(modifier: Modifier = Modifier, content: @Composable BoxScope.() -> 
 @Composable
 fun BirdProgress(fraction: Float, modifier: Modifier = Modifier) {
     val shown by animateFloatAsState(fraction.coerceIn(0f, 1f), label = "bird")
-    BoxWithConstraints(modifier.fillMaxWidth().height(30.dp)) {
+    BoxWithConstraints(modifier.fillMaxWidth().height(36.dp)) {
         RoundedProgress(fraction, Modifier.align(Alignment.BottomCenter))
-        // Hình vector chừa lề quanh chim: bù lại để chim đứng sát thanh và không tràn hai đầu.
-        val x = (maxWidth - 28.dp) * shown - 8.dp
-        Image(
-            painterResource(R.drawable.ic_launcher_foreground),
-            contentDescription = null,
-            modifier = Modifier.offset(x = x, y = (-9).dp)
+        val size = 32.dp
+        Bird(
+            LocalScene.current.mascot,
+            // Bụng chim đè nhẹ lên thanh.
+            Modifier.offset(x = (maxWidth - size) * shown, y = 30.dp - size * BIRD_BOTTOM)
                 .wrapContentSize(Alignment.TopStart, unbounded = true)
-                .size(44.dp),
+                .size(size),
         )
     }
 }

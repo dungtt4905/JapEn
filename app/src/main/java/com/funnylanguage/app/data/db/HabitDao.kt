@@ -3,6 +3,7 @@ package com.funnylanguage.app.data.db
 import androidx.room3.Dao
 import androidx.room3.Query
 import androidx.room3.Upsert
+import kotlinx.coroutines.flow.Flow
 
 @Dao
 interface HabitDao {
@@ -19,6 +20,10 @@ interface HabitDao {
 
     @Query("SELECT * FROM running_timer WHERE id = 0")
     suspend fun runningTimer(): RunningTimerEntity?
+
+    /** Phát lại mỗi khi đồng hồ được đặt, tạm dừng hoặc xoá. */
+    @Query("SELECT * FROM running_timer WHERE id = 0")
+    fun watchTimer(): Flow<RunningTimerEntity?>
 
     @Upsert suspend fun upsert(timer: RunningTimerEntity)
 

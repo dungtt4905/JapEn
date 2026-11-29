@@ -1,5 +1,6 @@
 package com.funnylanguage.app.ui
 
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -12,6 +13,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.FilledTonalIconButton
@@ -31,7 +33,10 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.text.style.TextAlign
@@ -49,6 +54,7 @@ import com.funnylanguage.app.domain.Furigana
 import com.funnylanguage.app.domain.QuotaRules
 import com.funnylanguage.app.domain.SkillDay
 import com.funnylanguage.app.domain.StudyLevel
+import com.funnylanguage.app.domain.TreeStage
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter
 import kotlinx.coroutines.launch
@@ -88,6 +94,7 @@ fun AreaScreen(
     val scope = rememberCoroutineScope()
 
     AppScreen(
+        scene = area.scene,
         title = area.title,
         onBack = onBack,
         actions = {
@@ -96,6 +103,7 @@ fun AreaScreen(
             }
         },
     ) {
+        AreaBanner(area)
         if (overview == null) return@AppScreen
 
         VocabCard(area, overview, onVocab)
@@ -132,39 +140,39 @@ fun AreaScreen(
         }
 
         ProgressCard(area, overview)
-        UpcomingCard(overview)
+        UpcomingCard(area, overview)
 
-        SectionCard("Từ hay sai") {
-            if (overview.frequentWrong.isEmpty()) Muted("Chưa có từ nào sai từ 2 lần.")
+        SectionCard("Từ hay sai", tree = 5) {
+            if (overview.frequentWrong.isEmpty()) EmptyNote("Chưa có từ nào sai từ 2 lần.")
             overview.frequentWrong.forEach {
                 LabeledValue("${it.word.headword} — ${it.word.meaningVi}", "${it.wrongCount} lần")
             }
         }
 
         if (japanese != null) {
-            SectionCard("Chủ điểm ngữ pháp yếu") {
-                if (japanese.weak.isEmpty()) Muted("Chưa có mẫu nào sai từ 2 lần.")
+            SectionCard("Chủ điểm ngữ pháp yếu", tree = 6) {
+                if (japanese.weak.isEmpty()) EmptyNote("Chưa có mẫu nào sai từ 2 lần.")
                 japanese.weak.forEach { (pattern, wrong) ->
                     LabeledValue(Furigana.plain(pattern.pattern), "$wrong lần")
                 }
             }
         }
         if (toeic != null) {
-            SectionCard("Chủ điểm ngữ pháp yếu") {
-                if (toeic.weak.isEmpty()) Muted("Chưa có chủ điểm nào trả lời sai.")
+            SectionCard("Chủ điểm ngữ pháp yếu", tree = 6) {
+                if (toeic.weak.isEmpty()) EmptyNote("Chưa có chủ điểm nào trả lời sai.")
                 toeic.weak.forEach {
                     LabeledValue(it.topic.name, "đúng ${it.accuracy}%")
                     RoundedProgress(it.accuracy / 100f, color = area.accent.strong)
                 }
             }
-            SectionCard("Đúng/sai theo chủ điểm") {
-                if (toeic.stats.isEmpty()) Muted("Chưa làm câu nào.")
+            SectionCard("Đúng/sai theo chủ điểm", tree = 7) {
+                if (toeic.stats.isEmpty()) EmptyNote("Chưa làm câu nào.")
                 toeic.stats.forEach { LabeledValue(it.topic.name, "${it.correct} đúng · ${it.wrong} sai") }
             }
         }
 
-        SectionCard("Mục đã báo nghi sai") {
-            if (overview.reported.isEmpty()) Muted("Chưa báo mục nào.")
+        SectionCard("Mục đã báo nghi sai", tree = 8) {
+            if (overview.reported.isEmpty()) EmptyNote("Chưa báo mục nào.")
             overview.reported.forEach { item ->
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Column(Modifier.weight(1f)) {
@@ -201,7 +209,16 @@ private fun VocabCard(area: Area, overview: AreaOverview, onVocab: (extra: Boole
     val nothing = overview.dueNow == 0 && overview.newToday == 0
     val more = overview.notStarted > 0 || overview.dueNow > 0
     AppCard(color = accent.soft) {
-        Text("Từ vựng hôm nay", style = MaterialTheme.typography.titleLarge, color = accent.onSoft)
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Sprig()
+            Text(
+                "Từ vựng hôm nay",
+                Modifier.weight(1f),
+                style = MaterialTheme.typography.titleLarge,
+                color = accent.onSoft,
+            )
+            Bird(LocalScene.current.mascot, Modifier.size(48.dp), if (overview.doneToday) Pose.HAPPY else Pose.PERCH)
+        }
         if (overview.doneToday) {
             DoneBanner("Đã học xong phiên từ vựng hôm nay")
             OutlinedButton(
@@ -224,7 +241,11 @@ private fun VocabCard(area: Area, overview: AreaOverview, onVocab: (extra: Boole
 
 @Composable
 private fun ToeicCard(toeic: ToeicOverview, onGrammar: (extra: Boolean) -> Unit) {
-    SectionCard("Ngữ pháp TOEIC (${toeic.total} câu đang có)") {
+    SectionCard(
+        "Ngữ pháp TOEIC (${toeic.total} câu đang có)",
+        art = { Bird(BirdKind.OWL, Modifier.size(44.dp), if (toeic.doneToday) Pose.HAPPY else Pose.PERCH) },
+        tree = 1,
+    ) {
         when {
             toeic.doneToday -> {
                 DoneBanner("Đã làm xong hôm nay")
@@ -252,7 +273,7 @@ private fun LevelCard(
     overview: AreaOverview,
     onChange: (StudyLevel, CustomAmount?) -> Unit,
 ) {
-    SectionCard("Lượng học mỗi ngày") {
+    SectionCard("Lượng học mỗi ngày", tree = 2) {
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             StudyLevel.entries.forEach { level ->
                 FilterChip(
@@ -298,7 +319,7 @@ private fun ProgressCard(area: Area, overview: AreaOverview) {
         Triple("Đã biết", overview.known, MaterialTheme.colorScheme.tertiary),
         Triple("Chưa học", overview.notStarted, MaterialTheme.colorScheme.surfaceContainerHighest),
     )
-    SectionCard("Tiến độ (${overview.total} từ đang có)") {
+    SectionCard("Tiến độ (${overview.total} từ đang có)", tree = 3) {
         Row(Modifier.fillMaxWidth().height(14.dp).clip(CircleShape)) {
             parts.filter { it.second > 0 }.forEach { (_, count, color) ->
                 // Phần rất nhỏ vẫn được giữ một vạch đủ nhìn thấy.
@@ -307,22 +328,31 @@ private fun ProgressCard(area: Area, overview: AreaOverview) {
                 )
             }
         }
-        parts.forEach { (label, count, color) -> Legend(color, label, "$count") }
-    }
-}
-
-@Composable
-private fun ColumnScope.Legend(color: Color, label: String, value: String) {
-    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-        Box(Modifier.size(12.dp).clip(CircleShape).background(color))
-        Box(Modifier.weight(1f)) { LabeledValue(label, value) }
+        // Mỗi nhóm từ là một giai đoạn của cây: hạt, mầm, cây non, cây lớn.
+        val stages = listOf(TreeStage.SPROUT, TreeStage.TREE, TreeStage.SAPLING, TreeStage.SEED)
+        Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            // Hiển thị theo thứ tự lớn dần.
+            listOf(3, 0, 2, 1).forEach { index ->
+                val (label, count, color) = parts[index]
+                Column(
+                    Modifier.weight(1f).clearAndSetSemantics { contentDescription = "$label: $count" },
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(2.dp),
+                ) {
+                    TreeIcon(area, stages[index], Modifier.size(44.dp))
+                    Text("$count", style = MaterialTheme.typography.titleMedium)
+                    Text(label, style = MaterialTheme.typography.labelSmall, textAlign = TextAlign.Center)
+                    Box(Modifier.width(28.dp).height(5.dp).clip(CircleShape).background(color))
+                }
+            }
+        }
     }
 }
 
 /** Biểu đồ cột số mục đến hạn trong 7 ngày tới. */
 @Composable
-private fun UpcomingCard(overview: AreaOverview) {
-    SectionCard("Lịch ôn") {
+private fun UpcomingCard(area: Area, overview: AreaOverview) {
+    SectionCard("Lịch ôn", tree = 4) {
         val tomorrow = overview.upcoming.first().second
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             StatTile("Ngày mai", "$tomorrow mục", Modifier.weight(1f))
@@ -331,14 +361,14 @@ private fun UpcomingCard(overview: AreaOverview) {
         HorizontalDivider()
         val most = overview.upcoming.maxOf { it.second }.coerceAtLeast(1)
         Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.Bottom) {
-            overview.upcoming.forEach { (date, count) -> Bar(date, count, most, Modifier.weight(1f)) }
+            overview.upcoming.forEach { (date, count) -> Bar(area, date, count, most, Modifier.weight(1f)) }
         }
         if (overview.dueNow > 0) Muted("Đang đến hạn hôm nay: ${overview.dueNow} mục")
     }
 }
 
 @Composable
-private fun Bar(date: LocalDate, count: Int, most: Int, modifier: Modifier) {
+private fun Bar(area: Area, date: LocalDate, count: Int, most: Int, modifier: Modifier) {
     val label = date.format(shortDate)
     Column(
         modifier.clearAndSetSemantics { contentDescription = "$label: $count mục" },
@@ -346,11 +376,18 @@ private fun Bar(date: LocalDate, count: Int, most: Int, modifier: Modifier) {
         verticalArrangement = Arrangement.spacedBy(4.dp),
     ) {
         Text("$count", style = MaterialTheme.typography.labelMedium)
-        Surface(
-            Modifier.fillMaxWidth().height((4 + 56 * count / most).dp),
-            shape = RoundedCornerShape(6.dp),
-            color = if (count > 0) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.surfaceContainerHighest,
-        ) {}
+        val scenery = LocalExtraColors.current.scenery
+        Canvas(Modifier.fillMaxWidth().height((8 + 60 * count / most).dp)) {
+            val crown = minOf(size.width / 2, 13.dp.toPx())
+            val base = Offset(center.x, size.height)
+            if (count > 0) {
+                drawLine(scenery.branch, base, Offset(center.x, crown), 6.dp.toPx(), StrokeCap.Round)
+                drawCircle(scenery.leaf, crown, Offset(center.x, crown))
+                if (area == Area.JA) blossom(scenery.sakura, Offset(center.x, crown), crown * 0.55f)
+            } else {
+                drawOval(scenery.branch, Offset(center.x - 8.dp.toPx(), size.height - 5.dp.toPx()), Size(16.dp.toPx(), 5.dp.toPx()))
+            }
+        }
         Text(label, style = MaterialTheme.typography.labelSmall, textAlign = TextAlign.Center, maxLines = 1)
     }
 }

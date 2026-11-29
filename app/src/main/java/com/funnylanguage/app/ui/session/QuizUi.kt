@@ -43,21 +43,24 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
-import com.funnylanguage.app.domain.CopyText
 import com.funnylanguage.app.domain.Question
 import com.funnylanguage.app.domain.QuestionKind
 import com.funnylanguage.app.ui.AppCard
 import com.funnylanguage.app.ui.AppIcons
 import com.funnylanguage.app.ui.BigButton
-import com.funnylanguage.app.ui.BirdBadge
+import com.funnylanguage.app.ui.Bird
 import com.funnylanguage.app.ui.BirdProgress
 import com.funnylanguage.app.ui.LocalExtraColors
+import com.funnylanguage.app.ui.Pose
 import com.funnylanguage.app.ui.RubyText
+import com.funnylanguage.app.ui.Scene
+import com.funnylanguage.app.ui.SceneBackground
 import com.funnylanguage.app.ui.StatTile
 import kotlinx.coroutines.launch
 
@@ -72,9 +75,10 @@ fun SessionScaffold(
     step: Any,
     finished: Boolean,
     onClose: () -> Unit,
+    scene: Scene,
     topEnd: @Composable () -> Unit,
     bottom: (@Composable () -> Unit)? = null,
-    content: @Composable (copy: (Question, Int?) -> Unit) -> Unit,
+    content: @Composable (copy: (String) -> Unit) -> Unit,
 ) {
     val scope = rememberCoroutineScope()
     val snackbar = remember { SnackbarHostState() }
@@ -83,16 +87,19 @@ fun SessionScaffold(
     val leave = { if (finished) onClose() else confirmExit = true }
     androidx.activity.compose.BackHandler(onBack = leave)
 
-    val copy: (Question, Int?) -> Unit = { question, selected ->
+    val copy: (String) -> Unit = { text ->
         val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
-        clipboard.setPrimaryClip(ClipData.newPlainText("Câu hỏi", CopyText.build(question, selected)))
+        clipboard.setPrimaryClip(ClipData.newPlainText("Hỏi AI", text))
         scope.launch {
             snackbar.currentSnackbarData?.dismiss()
             snackbar.showSnackbar("Đã sao chép", duration = SnackbarDuration.Short)
         }
     }
 
+    SceneBackground(scene, quiet = true) {
     Scaffold(
+        containerColor = Color.Transparent,
+        contentColor = MaterialTheme.colorScheme.onBackground,
         snackbarHost = { SnackbarHost(snackbar) },
         bottomBar = {
             if (bottom != null) {
@@ -111,7 +118,7 @@ fun SessionScaffold(
                     topEnd()
                     Spacer(Modifier.width(12.dp))
                 },
-                colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.surface),
+                colors = TopAppBarDefaults.topAppBarColors(containerColor = Color.Transparent),
             )
         },
     ) { padding ->
@@ -125,10 +132,12 @@ fun SessionScaffold(
             }
         }
     }
+    }
 
     if (confirmExit) {
         AlertDialog(
             onDismissRequest = { confirmExit = false },
+            icon = { Bird(scene.mascot, Modifier.size(56.dp), pose = Pose.TILT) },
             title = { Text("Thoát phiên học?") },
             text = { Text("Các câu đã trả lời vẫn được lưu. Phiên chưa xong thì chưa tính là đã học hôm nay.") },
             confirmButton = {
@@ -182,11 +191,17 @@ fun Verdict(correct: Boolean) {
         color = if (correct) success.soft else colors.errorContainer,
         contentColor = if (correct) success.onSoft else colors.onErrorContainer,
     ) {
-        Text(
-            if (correct) "✓ Đúng" else "✗ Sai",
-            Modifier.padding(horizontal = 16.dp, vertical = 12.dp),
-            style = MaterialTheme.typography.titleLarge,
-        )
+        Row(
+            Modifier.padding(horizontal = 16.dp, vertical = 4.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Text(
+                if (correct) "✓ Đúng" else "✗ Sai",
+                Modifier.weight(1f),
+                style = MaterialTheme.typography.titleLarge,
+            )
+            AnswerBird(correct)
+        }
     }
 }
 
@@ -194,8 +209,8 @@ fun Verdict(correct: Boolean) {
 @Composable
 fun SummaryCard(title: String, correct: Int?, wrong: Int) {
     val success = LocalExtraColors.current.success
-    AppCard {
-        if (correct != null) BirdBadge(Modifier.align(Alignment.CenterHorizontally))
+    AppCard(tree = 3) {
+        if (correct != null) Flock(correct, wrong)
         Text(title, style = MaterialTheme.typography.headlineSmall)
         if (correct != null) {
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -213,7 +228,13 @@ fun SummaryCard(title: String, correct: Int?, wrong: Int) {
 }
 
 @Composable
-fun QuestionBody(question: Question, selected: Int?, showFurigana: Boolean, onChoose: (Int) -> Unit) {
+fun QuestionBody(
+    question: Question,
+    selected: Int?,
+    showFurigana: Boolean,
+    showTranslation: Boolean = true,
+    onChoose: (Int) -> Unit,
+) {
     // Câu cách đọc không bao giờ hiện furigana.
     val ruby = showFurigana && question.kind != QuestionKind.READING
     val request = when (question.kind) {
@@ -229,7 +250,7 @@ fun QuestionBody(question: Question, selected: Int?, showFurigana: Boolean, onCh
     } else {
         MaterialTheme.typography.headlineSmall
     }
-    AppCard {
+    AppCard(tree = question.itemId.hashCode()) {
         Text(
             request,
             style = MaterialTheme.typography.labelLarge,
@@ -237,7 +258,10 @@ fun QuestionBody(question: Question, selected: Int?, showFurigana: Boolean, onCh
         )
         question.context?.let { RubyText(it, ruby, style = MaterialTheme.typography.bodyLarge) }
         RubyText(question.prompt, ruby, style = promptStyle)
-        question.hint?.let { Text("Gợi ý: $it", style = MaterialTheme.typography.bodyMedium) }
+        // Tắt dịch chỉ giấu trước khi trả lời; trả lời xong thì hiện lại để đối chiếu.
+        if (showTranslation || selected != null) {
+            question.hint?.let { Text("Gợi ý: $it", style = MaterialTheme.typography.bodyMedium) }
+        }
         question.note?.let { Text(it, style = MaterialTheme.typography.bodySmall) }
     }
 

@@ -1,15 +1,14 @@
 package com.funnylanguage.app.ui
 
 import androidx.compose.foundation.Canvas
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.requiredSize
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.MaterialTheme
@@ -21,15 +20,12 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.DrawScope
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import com.funnylanguage.app.R
 
-/** Màu của khung cảnh rừng: ban ngày ở chế độ sáng, ban đêm ở chế độ tối. */
+/** Màu của phong cảnh: ban ngày ở chế độ sáng, ban đêm ở chế độ tối. */
 data class Scenery(
     val night: Boolean,
     val skyTop: Color,
@@ -43,6 +39,14 @@ data class Scenery(
     val branch: Color,
     val leaf: Color,
     val text: Color,
+    val sakura: Color,
+    val mountain: Color,
+    val snow: Color,
+    val water: Color,
+    /** Nền biển gỗ, chữ trên biển và vân gỗ. */
+    val wood: Color,
+    val onWood: Color,
+    val grain: Color,
 )
 
 val DayScenery = Scenery(
@@ -57,6 +61,13 @@ val DayScenery = Scenery(
     branch = Color(0xFF7A5232),
     leaf = Color(0xFF5E9E4C),
     text = Color(0xFF0F3320),
+    sakura = Color(0xFFF7A8C0),
+    mountain = Color(0xFF7F9CC4),
+    snow = Color(0xFFFFFFFF),
+    water = Color(0xFF8FD0E8),
+    wood = Color(0xFFE2BE8C),
+    onWood = Color(0xFF2E1C08),
+    grain = Color(0xFFC59A63),
 )
 
 val NightScenery = Scenery(
@@ -71,22 +82,66 @@ val NightScenery = Scenery(
     branch = Color(0xFF6B4A33),
     leaf = Color(0xFF3F7A4A),
     text = Color(0xFFEAF3E4),
+    sakura = Color(0xFFB96C8A),
+    mountain = Color(0xFF314A6B),
+    snow = Color(0xFFBFCBDD),
+    water = Color(0xFF2C5F77),
+    wood = Color(0xFF5A4029),
+    onWood = Color(0xFFF6E6CC),
+    grain = Color(0xFF745538),
 )
 
-/** Đầu màn hình chính: tên app, ngày, lời chào và chim Kotori đậu trên cành. */
+/**
+ * Đầu màn hình chính: tên app, ngày, lời chào, chim Kotori đậu trên cành và hai bạn chim bay qua.
+ * [pose] của Kotori theo việc đã làm hôm nay.
+ */
 @Composable
-fun ForestHeader(date: String, greeting: String, modifier: Modifier = Modifier) {
+fun ForestHeader(
+    date: String,
+    greeting: String,
+    pose: Pose,
+    onToggleTheme: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
     val scenery = LocalExtraColors.current.scenery
-    Box(modifier.fillMaxWidth().heightIn(min = 134.dp).clip(MaterialTheme.shapes.extraLarge)) {
+    Box(
+        modifier.fillMaxWidth().heightIn(min = 134.dp).clip(MaterialTheme.shapes.extraLarge)
+            .clickable(
+                onClickLabel = if (scenery.night) "Chuyển sang chế độ sáng" else "Chuyển sang chế độ tối",
+                onClick = onToggleTheme,
+            ),
+    ) {
         Canvas(Modifier.matchParentSize()) { forest(scenery) }
-        // Hình vector chừa lề rộng quanh chim nên cho lấn ra ngoài một chút để chân chạm cành.
-        Image(
-            painterResource(R.drawable.ic_launcher_foreground),
-            contentDescription = null,
-            modifier = Modifier.align(Alignment.BottomEnd).padding(end = 4.dp).offset(y = 5.dp).size(116.dp),
+        NightLayer(Modifier.matchParentSize()) { t ->
+            val w = size.width
+            stringLights(Offset(0f, 0f), Offset(w * 0.5f, 1.dp.toPx()), 8.dp.toPx(), 8, t)
+            stringLights(Offset(w * 0.5f, 1.dp.toPx()), Offset(w, 0f), 8.dp.toPx(), 8, t + 0.4f)
+            // Vài con đom đóm quanh rừng.
+            fireflies(t)
+        }
+        if (!scenery.night) Bird(
+            BirdKind.MEJIRO,
+            Modifier.align(Alignment.TopCenter).offset(x = 6.dp, y = 6.dp).size(28.dp),
+            pose = Pose.FLY,
+            phase = 1,
+            sings = true,
+        )
+        if (!scenery.night) Bird(
+            BirdKind.ROBIN,
+            Modifier.align(Alignment.TopEnd).offset(x = (-26).dp, y = 10.dp).size(32.dp),
+            pose = Pose.FLY,
+            mirrored = true,
+            phase = 3,
+            sings = true,
+        )
+        Bird(
+            BirdKind.KOTORI,
+            Modifier.align(Alignment.BottomEnd).offset(x = (-30).dp, y = (-22).dp).size(66.dp),
+            pose = pose,
+            sings = true,
         )
         // Chừa chỗ bên phải cho chim.
-        Column(Modifier.padding(start = 20.dp, top = 14.dp, end = 120.dp, bottom = 14.dp)) {
+        Column(Modifier.padding(start = 20.dp, top = 14.dp, end = 112.dp, bottom = 30.dp)) {
             Text("Kotori", style = MaterialTheme.typography.headlineMedium, color = scenery.text)
             Text(date, style = MaterialTheme.typography.bodyMedium, color = scenery.text)
             Text(
@@ -99,16 +154,16 @@ fun ForestHeader(date: String, greeting: String, modifier: Modifier = Modifier) 
     }
 }
 
-/** Chim Kotori trong vòng tròn bầu trời, dùng khi chúc mừng. */
+/** Chim trong vòng tròn rừng, dùng khi chúc mừng. */
 @Composable
-fun BirdBadge(modifier: Modifier = Modifier, size: Dp = 96.dp) {
+fun BirdBadge(modifier: Modifier = Modifier, size: Dp = 96.dp, kind: BirdKind = LocalScene.current.mascot) {
     val scenery = LocalExtraColors.current.scenery
     Box(
         modifier.size(size).clip(CircleShape)
             .background(Brush.verticalGradient(listOf(scenery.nearTree, scenery.ground))),
         contentAlignment = Alignment.Center,
     ) {
-        Image(painterResource(R.drawable.ic_launcher_foreground), null, Modifier.requiredSize(size * 1.4f))
+        Bird(kind, Modifier.size(size * 0.8f), pose = Pose.HAPPY, awake = true)
     }
 }
 
@@ -117,11 +172,11 @@ private fun DrawScope.forest(scenery: Scenery) {
     val h = size.height
     drawRect(Brush.verticalGradient(listOf(scenery.skyTop, scenery.skyBottom)))
 
-    val orb = Offset(w * 0.64f, h * 0.22f)
-    drawCircle(scenery.orb, 15.dp.toPx(), orb)
+    val orb = Offset(w * 0.67f, h * 0.24f)
+    drawCircle(scenery.orb, 13.dp.toPx(), orb)
     if (scenery.night) {
         // Che một phần để thành trăng khuyết.
-        drawCircle(scenery.skyTop, 13.dp.toPx(), orb + Offset(7.dp.toPx(), -5.dp.toPx()))
+        drawCircle(scenery.skyTop, 11.dp.toPx(), orb + Offset(6.dp.toPx(), -4.dp.toPx()))
         STARS.forEach { (x, y) -> drawCircle(scenery.orb, 1.3.dp.toPx(), Offset(w * x, h * y)) }
     }
 
@@ -130,56 +185,16 @@ private fun DrawScope.forest(scenery: Scenery) {
     NEAR_TREES.forEach { (x, height) -> pine(scenery.nearTree, w * x, h * 0.95f, h * height) }
     hill(scenery.ground, h * 0.88f, h * 0.96f)
 
-    // Cành cây chìa ra từ mép phải, ngay dưới chân chim.
-    val perch = h - 25.dp.toPx()
-    val start = Offset(w + 4.dp.toPx(), perch - 4.dp.toPx())
-    val end = Offset(w - 128.dp.toPx(), perch + 4.dp.toPx())
+    // Cành cây chìa ra từ mép phải, ngay dưới chân Kotori.
+    val perch = h - 22.dp.toPx()
+    val start = Offset(w + 4.dp.toPx(), perch - 3.dp.toPx())
+    val end = Offset(w - 128.dp.toPx(), perch + 5.dp.toPx())
     drawLine(scenery.branch, start, end, 7.dp.toPx(), StrokeCap.Round)
     leaf(scenery.leaf, end, -20.dp.toPx(), -9.dp.toPx())
     leaf(scenery.leaf, end + Offset(14.dp.toPx(), 0f), -6.dp.toPx(), 15.dp.toPx())
 }
 
-/** Đồi cong trải hết chiều ngang, hai đầu cao [edge], điểm điều khiển ở [middle]. */
-private fun DrawScope.hill(color: Color, edge: Float, middle: Float) {
-    val path = Path().apply {
-        moveTo(0f, edge)
-        quadraticTo(size.width * 0.5f, middle, size.width, edge)
-        lineTo(size.width, size.height)
-        lineTo(0f, size.height)
-        close()
-    }
-    drawPath(path, color)
-}
-
-/** Cây thông ba tầng, gốc ở ([x], [base]). */
-private fun DrawScope.pine(color: Color, x: Float, base: Float, height: Float) {
-    val half = height * 0.3f
-    val path = Path()
-    listOf(0f to 1f, 0.22f to 0.82f, 0.44f to 0.62f).forEach { (lift, width) ->
-        val bottom = base - height * lift
-        path.moveTo(x - half * width, bottom)
-        path.lineTo(x, bottom - height * 0.56f)
-        path.lineTo(x + half * width, bottom)
-        path.close()
-    }
-    drawPath(path, color)
-}
-
-/** Chiếc lá từ [from] vươn đi một đoạn ([dx], [dy]). */
-private fun DrawScope.leaf(color: Color, from: Offset, dx: Float, dy: Float) {
-    val tip = from + Offset(dx, dy)
-    val middle = from + Offset(dx / 2, dy / 2)
-    val side = Offset(-dy * 0.4f, dx * 0.4f)
-    val path = Path().apply {
-        moveTo(from.x, from.y)
-        quadraticTo(middle.x + side.x, middle.y + side.y, tip.x, tip.y)
-        quadraticTo(middle.x - side.x, middle.y - side.y, from.x, from.y)
-        close()
-    }
-    drawPath(path, color)
-}
-
 // Vị trí theo tỷ lệ chiều ngang và chiều cao.
-private val STARS = listOf(0.45f to 0.12f, 0.52f to 0.34f, 0.76f to 0.10f, 0.86f to 0.30f, 0.93f to 0.15f)
+private val STARS = listOf(0.45f to 0.40f, 0.57f to 0.14f, 0.76f to 0.40f, 0.93f to 0.15f)
 private val FAR_TREES = listOf(0.06f to 0.30f, 0.17f to 0.22f, 0.44f to 0.24f, 0.57f to 0.34f, 0.97f to 0.40f)
 private val NEAR_TREES = listOf(0.02f to 0.22f, 0.31f to 0.18f, 0.67f to 0.36f, 0.87f to 0.58f)

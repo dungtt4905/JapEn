@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
@@ -63,7 +64,11 @@ fun SkillCard(
     }
     val accent = Area.JA.accent
 
-    SectionCard("Kỹ năng hôm nay") {
+    SectionCard(
+        "Kỹ năng hôm nay",
+        art = { Bird(BirdKind.MEJIRO, Modifier.size(44.dp), if (day.done) Pose.HAPPY else Pose.PERCH, phase = 2) },
+        tree = 1,
+    ) {
         val skill = running?.skill ?: day.skill
         Text(skill.label, style = MaterialTheme.typography.headlineSmall, color = accent.strong)
         when {

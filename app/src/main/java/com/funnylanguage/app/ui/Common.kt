@@ -1,6 +1,7 @@
 package com.funnylanguage.app.ui
 
 import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -43,6 +44,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.style.TextAlign
@@ -51,14 +53,12 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.navigation.NavBackStackEntry
 import com.funnylanguage.app.domain.Area
+import com.funnylanguage.app.domain.Cue
 
 /** Chặn bấm đúp khi màn hình đang chuyển. */
 fun NavBackStackEntry.isResumed() = lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)
 
 val Area.title: String get() = if (this == Area.JA) "Tiếng Nhật" else "Tiếng Anh"
-
-/** Chữ ngắn làm biểu tượng của khu học. */
-val Area.glyph: String get() = if (this == Area.JA) "あ" else "En"
 
 /** Tải lại [load] mỗi khi màn hình hiện lại (sau phiên học, qua ngày mới) hoặc khi [key] đổi. */
 @Composable
@@ -79,18 +79,26 @@ fun AppScreen(
     title: String,
     onBack: () -> Unit,
     actions: @Composable RowScope.() -> Unit = {},
+    scene: Scene = Scene.FOREST,
     content: @Composable ColumnScope.() -> Unit,
-) {
+) = SceneBackground(scene) {
     Scaffold(
+        containerColor = Color.Transparent,
+        contentColor = MaterialTheme.colorScheme.onBackground,
         topBar = {
             TopAppBar(
-                title = { Text(title, style = MaterialTheme.typography.titleLarge) },
+                title = {
+                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Text(title, Modifier.weight(1f, fill = false), style = MaterialTheme.typography.titleLarge)
+                        Bird(scene.mascot, Modifier.size(34.dp), sings = true)
+                    }
+                },
                 navigationIcon = { BackButton(onClick = onBack) },
                 actions = {
                     actions()
                     Spacer(Modifier.width(12.dp))
                 },
-                colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.surface),
+                colors = TopAppBarDefaults.topAppBarColors(containerColor = Color.Transparent),
             )
         },
     ) { padding ->
@@ -107,10 +115,16 @@ fun AppScreen(
 fun SectionCard(
     title: String,
     modifier: Modifier = Modifier,
+    art: (@Composable () -> Unit)? = null,
+    tree: Int = 0,
     content: @Composable ColumnScope.() -> Unit,
 ) {
-    AppCard(modifier) {
-        Text(title, style = MaterialTheme.typography.titleMedium)
+    AppCard(modifier, tree = tree) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Sprig()
+            Text(title, Modifier.weight(1f), style = MaterialTheme.typography.titleMedium)
+            art?.invoke()
+        }
         content()
     }
 }
@@ -120,6 +134,8 @@ fun SectionCard(
 fun AppCard(
     modifier: Modifier = Modifier,
     color: Color = MaterialTheme.colorScheme.surfaceContainerLow,
+    /** Kiểu cây chìm ở góc khối, xem [cardTree]. */
+    tree: Int = 0,
     content: @Composable ColumnScope.() -> Unit,
 ) {
     Card(
@@ -127,8 +143,15 @@ fun AppCard(
         shape = MaterialTheme.shapes.large,
         colors = CardDefaults.cardColors(containerColor = color),
         elevation = CardDefaults.cardElevation(defaultElevation = 1.dp),
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
     ) {
-        Column(Modifier.padding(18.dp), verticalArrangement = Arrangement.spacedBy(10.dp), content = content)
+        val scene = LocalScene.current
+        val scenery = LocalExtraColors.current.scenery
+        Column(
+            Modifier.fillMaxWidth().drawBehind { cardTree(scene, scenery, tree) }.padding(18.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp),
+            content = content,
+        )
     }
 }
 
@@ -175,8 +198,13 @@ fun BigButton(
     enabled: Boolean = true,
     accent: Accent? = null,
 ) {
+    val chirp = LocalChirp.current
+    val voice = LocalScene.current.mascot.voice
     Button(
-        onClick,
+        {
+            chirp(Cue.TAP, voice)
+            onClick()
+        },
         modifier.fillMaxWidth().heightIn(min = 54.dp),
         enabled = enabled,
         shape = MaterialTheme.shapes.medium,
@@ -259,6 +287,21 @@ fun FuriganaToggle(checked: Boolean, onChange: (Boolean) -> Unit) {
         selected = checked,
         onClick = { onChange(!checked) },
         label = { Text("Furigana") },
+        leadingIcon = if (checked) {
+            { Icon(AppIcons.Check, null, Modifier.size(16.dp)) }
+        } else {
+            null
+        },
+    )
+}
+
+/** Bật tắt bản dịch gợi ý của câu hỏi khi chưa trả lời. */
+@Composable
+fun TranslationToggle(checked: Boolean, onChange: (Boolean) -> Unit) {
+    FilterChip(
+        selected = checked,
+        onClick = { onChange(!checked) },
+        label = { Text("Dịch") },
         leadingIcon = if (checked) {
             { Icon(AppIcons.Check, null, Modifier.size(16.dp)) }
         } else {

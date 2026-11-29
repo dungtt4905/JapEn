@@ -59,7 +59,7 @@ private val SOURCES = listOf(
 
 @Composable
 fun SourcesScreen(onBack: () -> Unit) {
-    AppScreen(title = "Nguồn và giấy phép", onBack = onBack) {
+    AppScreen(title = "Nguồn và giấy phép", onBack = onBack, scene = Scene.GROVE) {
         // App không có quyền mạng nên địa chỉ để người dùng sao chép.
         SelectionContainer {
             Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {

@@ -8,6 +8,7 @@ import com.funnylanguage.app.data.backup.BackupRepository
 import com.funnylanguage.app.data.content.ContentImporter
 import com.funnylanguage.app.data.db.AppDatabase
 import com.funnylanguage.app.data.progress.ProgressRepository
+import com.funnylanguage.app.data.settings.MusicRepository
 import com.funnylanguage.app.data.settings.SettingsRepository
 import com.funnylanguage.app.data.study.GrammarRepository
 import com.funnylanguage.app.data.study.HabitRepository
@@ -16,6 +17,8 @@ import com.funnylanguage.app.data.study.StudyRepository
 import com.funnylanguage.app.domain.StudyPresence
 import com.funnylanguage.app.platform.AndroidTimerAlarm
 import com.funnylanguage.app.platform.AndroidTimerNotifier
+import com.funnylanguage.app.platform.BirdSounds
+import com.funnylanguage.app.platform.MusicController
 import com.funnylanguage.app.platform.NightNag
 import com.funnylanguage.app.platform.ReminderScheduler
 import java.time.Clock
@@ -25,9 +28,11 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 
 private val Context.settingsStore by preferencesDataStore(name = "settings")
+private val Context.musicStore by preferencesDataStore(name = "music")
 
 /** Đồng hồ luôn dùng múi giờ hiện tại của máy, kể cả khi người dùng đổi múi giờ lúc app đang chạy. */
 private object LocalClock : Clock() {
@@ -51,6 +56,8 @@ class AppContainer(private val context: Context) {
     val reminders by lazy { ReminderScheduler(context, LocalClock) }
     val nightNag by lazy { NightNag(context, LocalClock) }
     val presence = StudyPresence()
+    val sounds by lazy { BirdSounds(context) }
+    val music by lazy { MusicRepository(context.musicStore) }
     val contentImporter by lazy {
         ContentImporter(database) { path ->
             context.assets.open("content/$path").bufferedReader().use { it.readText() }
@@ -61,6 +68,12 @@ class AppContainer(private val context: Context) {
 /** `open` để test khởi tạo WorkManager trước khi app chạy. */
 open class FunnyLanguageApp : Application() {
     val container by lazy { AppContainer(this) }
+
+    val musicPlayback by lazy {
+        val counting = container.database.habitDao().watchTimer()
+            .map { it != null && it.pausedRemainingMillis == null }
+        MusicController(this, container.music, counting, scope, container.sounds::settle)
+    }
 
     /** Cho các tác vụ ngắn sống lâu hơn màn hình (báo thức, mở lại app). */
     val scope = CoroutineScope(SupervisorJob() + Dispatchers.Default)

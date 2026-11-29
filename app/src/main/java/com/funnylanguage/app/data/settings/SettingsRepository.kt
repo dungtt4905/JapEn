@@ -4,6 +4,7 @@ import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.floatPreferencesKey
 import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import com.funnylanguage.app.domain.Area
@@ -30,6 +31,17 @@ data class Settings(
     val reminders: Map<Habit, Reminder> = emptyMap(),
     /** Nhắc liên tục từ 23 giờ khi còn thói quen chưa xong. */
     val nightNag: Boolean = true,
+    /** Tiếng chim khi tương tác. */
+    val birdSounds: Boolean = true,
+    /** Tiếng lá xào xạc khi chạm màn hình. */
+    val touchSounds: Boolean = true,
+    /** Dịch nghĩa gợi ý của câu hỏi khi chưa trả lời. */
+    val showTranslation: Boolean = true,
+    /** Chế độ tối chọn trong app; null là theo máy. */
+    val darkMode: Boolean? = null,
+    /** Vị trí nút nổi, theo tỷ lệ 0..1 chiều ngang và chiều cao vùng đặt được. */
+    val quickX: Float = 1f,
+    val quickY: Float = 0.72f,
 ) {
     fun area(area: Area) = if (area == Area.JA) japanese else english
 
@@ -56,6 +68,12 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
                 if (enabled == null || minute == null) null else habit to Reminder(enabled, minute)
             }.toMap(),
             nightNag = prefs[NIGHT_NAG] ?: true,
+            birdSounds = prefs[BIRD_SOUNDS] ?: true,
+            touchSounds = prefs[TOUCH_SOUNDS] ?: true,
+            showTranslation = prefs[TRANSLATION] ?: true,
+            darkMode = prefs[DARK_MODE],
+            quickX = prefs[QUICK_X] ?: Settings().quickX,
+            quickY = prefs[QUICK_Y] ?: Settings().quickY,
         )
     }
 
@@ -93,6 +111,29 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         store.edit { it[NIGHT_NAG] = enabled }
     }
 
+    suspend fun setBirdSounds(enabled: Boolean) {
+        store.edit { it[BIRD_SOUNDS] = enabled }
+    }
+
+    suspend fun setTouchSounds(enabled: Boolean) {
+        store.edit { it[TOUCH_SOUNDS] = enabled }
+    }
+
+    suspend fun setShowTranslation(show: Boolean) {
+        store.edit { it[TRANSLATION] = show }
+    }
+
+    suspend fun setDarkMode(dark: Boolean?) {
+        store.edit { if (dark == null) it.remove(DARK_MODE) else it[DARK_MODE] = dark }
+    }
+
+    suspend fun setQuickPosition(x: Float, y: Float) {
+        store.edit {
+            it[QUICK_X] = x.coerceIn(0f, 1f)
+            it[QUICK_Y] = y.coerceIn(0f, 1f)
+        }
+    }
+
     /** Thay toàn bộ cài đặt (khôi phục sao lưu). */
     suspend fun restore(settings: Settings) {
         store.edit { it.clear() }
@@ -104,6 +145,11 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         setTimerMinutes(settings.timer)
         settings.reminders.forEach { (habit, reminder) -> setReminder(habit, reminder) }
         setNightNag(settings.nightNag)
+        setBirdSounds(settings.birdSounds)
+        setTouchSounds(settings.touchSounds)
+        setShowTranslation(settings.showTranslation)
+        setDarkMode(settings.darkMode)
+        setQuickPosition(settings.quickX, settings.quickY)
     }
 
     private fun reminderEnabledKey(habit: Habit) = booleanPreferencesKey("reminder_on_${habit.name}")
@@ -127,6 +173,12 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
     private companion object {
         val FURIGANA = booleanPreferencesKey("show_furigana")
         val NIGHT_NAG = booleanPreferencesKey("night_nag")
+        val BIRD_SOUNDS = booleanPreferencesKey("bird_sounds")
+        val TOUCH_SOUNDS = booleanPreferencesKey("touch_sounds")
+        val TRANSLATION = booleanPreferencesKey("show_translation")
+        val DARK_MODE = booleanPreferencesKey("dark_mode")
+        val QUICK_X = floatPreferencesKey("quick_x")
+        val QUICK_Y = floatPreferencesKey("quick_y")
         val TIMER_BUSY = intPreferencesKey("timer_busy")
         val TIMER_NORMAL = intPreferencesKey("timer_normal")
         val TIMER_FREE = intPreferencesKey("timer_free")

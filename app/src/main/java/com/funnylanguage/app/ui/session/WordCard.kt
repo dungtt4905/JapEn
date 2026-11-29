@@ -48,7 +48,7 @@ fun WordDetail(word: Word, showFurigana: Boolean) {
             Text(word.meaningEn, style = MaterialTheme.typography.bodyLarge)
         }
     }
-    AppCard {
+    AppCard(tree = 1) {
         if (word.area == Area.JA) {
             Field("Kana", word.kana.orEmpty(), japanese = true)
             word.hanViet?.let { Field("Hán Việt", it) }
@@ -60,7 +60,7 @@ fun WordDetail(word: Word, showFurigana: Boolean) {
             Field("Họ từ", word.family.joinToString(", "))
         }
     }
-    AppCard {
+    AppCard(tree = 2) {
         Text("Ví dụ", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
         word.examples.forEach { ExampleBlock(it.text, it.target, it.translation, showFurigana) }
     }

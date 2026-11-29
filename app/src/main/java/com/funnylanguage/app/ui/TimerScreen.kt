@@ -74,7 +74,7 @@ fun TimerScreen(container: AppContainer, onBack: () -> Unit) {
 
     val accent = Area.JA.accent
 
-    AppScreen(title = running?.skill?.label ?: "Đồng hồ", onBack = onBack) {
+    AppScreen(title = running?.skill?.label ?: "Đồng hồ", onBack = onBack, scene = Scene.JAPAN) {
         val center = Modifier.align(Alignment.CenterHorizontally)
         val timer = running
         if (timer == null) {
@@ -92,7 +92,11 @@ fun TimerScreen(container: AppContainer, onBack: () -> Unit) {
         val remaining = timer.countdown.remaining(now)
         // Làm tròn lên để đồng hồ chỉ về 00:00 khi thật sự hết giờ.
         val seconds = (remaining + 999) / 1000
-        BirdNest(center.padding(top = 16.dp, bottom = 28.dp)) {
+        BirdNest(
+            center.padding(top = 12.dp, bottom = 20.dp),
+            // Tạm dừng thì chim cũng ngủ.
+            pose = if (timer.countdown.paused) Pose.SLEEP else Pose.PERCH,
+        ) {
             CircularProgressIndicator(
                 progress = { remaining.toFloat() / timer.countdown.durationMillis },
                 modifier = Modifier.size(244.dp),
@@ -134,6 +138,7 @@ fun TimerScreen(container: AppContainer, onBack: () -> Unit) {
     if (confirmCancel) {
         AlertDialog(
             onDismissRequest = { confirmCancel = false },
+            icon = { Bird(BirdKind.MEJIRO, Modifier.size(56.dp), pose = Pose.TILT) },
             title = { Text("Hủy buổi học?") },
             text = { Text("Buổi hủy giữa chừng không được tính.") },
             confirmButton = {

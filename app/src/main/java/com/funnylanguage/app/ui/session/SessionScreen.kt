@@ -1,15 +1,18 @@
 package com.funnylanguage.app.ui.session
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
@@ -20,6 +23,8 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.lifecycle.viewmodel.initializer
@@ -28,11 +33,20 @@ import com.funnylanguage.app.AppContainer
 import com.funnylanguage.app.data.settings.Settings
 import com.funnylanguage.app.domain.AnswerContext
 import com.funnylanguage.app.domain.Area
+import com.funnylanguage.app.domain.CopyText
 import com.funnylanguage.app.ui.BigButton
+import com.funnylanguage.app.ui.Bird
 import com.funnylanguage.app.ui.FuriganaToggle
-import com.funnylanguage.app.ui.accent
+import com.funnylanguage.app.ui.LoadingBird
+import com.funnylanguage.app.ui.LocalExtraColors
+import com.funnylanguage.app.ui.LocalScene
 import com.funnylanguage.app.ui.RubyText
 import com.funnylanguage.app.ui.StudyingEffect
+import com.funnylanguage.app.ui.TranslationToggle
+import com.funnylanguage.app.ui.accent
+import com.funnylanguage.app.ui.blossom
+import com.funnylanguage.app.ui.leaf
+import com.funnylanguage.app.ui.scene
 import kotlinx.coroutines.launch
 
 @Composable
@@ -65,15 +79,20 @@ fun SessionRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
         step = step,
         finished = state is SessionScreenState.Summary,
         onClose = onClose,
+        scene = area.scene,
         topEnd = {
             if (area == Area.JA) {
                 FuriganaToggle(furigana) { scope.launch { container.settings.setShowFurigana(it) } }
+                Spacer(Modifier.width(8.dp))
+            }
+            TranslationToggle(settings.showTranslation) {
+                scope.launch { container.settings.setShowTranslation(it) }
             }
         },
         bottom = bottomActions(state, model),
     ) { copy ->
         when (state) {
-            SessionScreenState.Loading -> CircularProgressIndicator()
+            SessionScreenState.Loading -> LoadingBird(Modifier.fillMaxWidth())
 
             is SessionScreenState.Preview -> {
                 Header("Từ mới", state.position, state.total)
@@ -82,6 +101,7 @@ fun SessionRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
                 } else {
                     FlashcardFront(area, state.word.headword)
                 }
+                CopyButton { copy(CopyText.word(state.word, state.revealed)) }
                 WordActions(state.word, container.study, canEdit = true) { vi, en ->
                     model.editMeaning(state.word, vi, en)
                 }
@@ -90,6 +110,7 @@ fun SessionRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
             is SessionScreenState.Recall -> {
                 Header("Ôn bằng flashcard", state.position, state.total)
                 if (state.revealed) WordDetail(state.word, furigana) else FlashcardFront(area, state.word.headword)
+                CopyButton { copy(CopyText.word(state.word, state.revealed)) }
                 WordActions(state.word, container.study, canEdit = state.revealed) { vi, en ->
                     model.editMeaning(state.word, vi, en)
                 }
@@ -115,9 +136,9 @@ fun SessionRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
                         )
                     }
                 }
-                QuestionBody(state.question, state.selected, furigana, model::choose)
+                QuestionBody(state.question, state.selected, furigana, settings.showTranslation, model::choose)
                 if (state.selected != null) Verdict(state.selected == state.question.answerIndex)
-                CopyButton { copy(state.question, state.selected) }
+                CopyButton { copy(CopyText.build(state.question, state.selected)) }
                 if (state.selected != null) WordDetail(state.word, furigana)
                 WordActions(state.word, container.study, canEdit = state.selected != null) { vi, en ->
                     model.editMeaning(state.word, vi, en)
@@ -187,27 +208,46 @@ private fun TwoButtons(secondary: String, onSecondary: () -> Unit, primary: @Com
     }
 }
 
-/** Mặt trước chỉ có từ, không furigana, để người học tự nhớ. */
+/** Mặt trước chỉ có từ, không furigana, để người học tự nhớ. Thẻ là tấm bảng khung gỗ có chim đậu. */
 @Composable
 private fun FlashcardFront(area: Area, headword: String) {
     val accent = area.accent
-    Card(
-        Modifier.fillMaxWidth(),
-        shape = MaterialTheme.shapes.extraLarge,
-        colors = CardDefaults.cardColors(containerColor = accent.soft, contentColor = accent.onSoft),
-        elevation = CardDefaults.cardElevation(defaultElevation = 3.dp),
-    ) {
-        Box(
-            Modifier.fillMaxWidth().heightIn(min = 260.dp).padding(horizontal = 16.dp, vertical = 40.dp),
-            contentAlignment = Alignment.Center,
+    val scenery = LocalExtraColors.current.scenery
+    Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.TopCenter) {
+        Card(
+            Modifier.fillMaxWidth().padding(top = 44.dp),
+            shape = MaterialTheme.shapes.extraLarge,
+            colors = CardDefaults.cardColors(containerColor = accent.soft, contentColor = accent.onSoft),
+            elevation = CardDefaults.cardElevation(defaultElevation = 3.dp),
+            border = BorderStroke(5.dp, scenery.wood),
         ) {
-            RubyText(
-                headword,
-                showReading = false,
-                modifier = Modifier.fillMaxWidth(),
-                style = MaterialTheme.typography.displayMedium.copy(color = accent.onSoft),
-                centered = true,
-            )
+            Box(
+                Modifier.fillMaxWidth().heightIn(min = 260.dp).drawBehind {
+                    // Trang trí chỉ nằm ở hai góc, không chạm vào chữ.
+                    val edge = 28.dp.toPx()
+                    val corners = listOf(Offset(edge, edge), Offset(size.width - edge, size.height - edge))
+                    corners.forEachIndexed { index, at ->
+                        val side = if (index == 0) 1f else -1f
+                        if (area == Area.JA) {
+                            blossom(scenery.sakura, at, 13.dp.toPx())
+                            blossom(scenery.sakura, at + Offset(side * 24.dp.toPx(), -side * 4.dp.toPx()), 7.dp.toPx())
+                        } else {
+                            leaf(scenery.leaf, at, side * 30.dp.toPx(), -side * 6.dp.toPx())
+                            leaf(scenery.leaf, at, -side * 4.dp.toPx(), side * 26.dp.toPx())
+                        }
+                    }
+                }.padding(horizontal = 16.dp, vertical = 40.dp),
+                contentAlignment = Alignment.Center,
+            ) {
+                RubyText(
+                    headword,
+                    showReading = false,
+                    modifier = Modifier.fillMaxWidth(),
+                    style = MaterialTheme.typography.displayMedium.copy(color = accent.onSoft),
+                    centered = true,
+                )
+            }
         }
+        Bird(LocalScene.current.mascot, Modifier.size(52.dp), sings = true)
     }
 }

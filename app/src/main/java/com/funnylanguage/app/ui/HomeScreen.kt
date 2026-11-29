@@ -1,13 +1,16 @@
 package com.funnylanguage.app.ui
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -28,20 +31,25 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import com.funnylanguage.app.AppContainer
 import com.funnylanguage.app.data.study.AreaOverview
 import com.funnylanguage.app.data.study.Milestone
 import com.funnylanguage.app.domain.Area
+import com.funnylanguage.app.domain.Cue
 import com.funnylanguage.app.domain.Habit
 import com.funnylanguage.app.domain.Streak
 import com.funnylanguage.app.domain.TreeStage
 import java.time.LocalDate
 import java.time.LocalTime
+import kotlinx.coroutines.launch
 
 private data class Task(val done: Boolean, val text: String)
 
@@ -101,13 +109,16 @@ fun HomeScreen(
     onSettings: () -> Unit,
 ) {
     val data = rememberOnResume { load(container) }
+    val scope = rememberCoroutineScope()
+    val night = LocalExtraColors.current.scenery.night
     var milestones by remember { mutableStateOf(emptyList<Milestone>()) }
     // Chỉ kiểm tra sau khi dữ liệu đã tải (đồng hồ hết giờ đã được ghi).
     LaunchedEffect(data) {
         if (data != null) milestones = milestones + container.habits.takeMilestones()
     }
 
-    Scaffold { padding ->
+    SceneBackground(Scene.FOREST, topLights = false) {
+    Scaffold(containerColor = Color.Transparent, contentColor = MaterialTheme.colorScheme.onBackground) { padding ->
         Column(
             Modifier.padding(padding).fillMaxSize().verticalScroll(rememberScrollState())
                 .padding(horizontal = 16.dp, vertical = 12.dp),
@@ -116,6 +127,8 @@ fun HomeScreen(
             ForestHeader(
                 date = data?.today?.longLabel().orEmpty(),
                 greeting = data?.greeting(LocalTime.now().hour).orEmpty(),
+                pose = poseFor(data?.tasks?.values?.flatten()),
+                onToggleTheme = { scope.launch { container.settings.setDarkMode(!night) } },
             )
             if (data?.missedYesterday == true) {
                 AppCard(color = MaterialTheme.colorScheme.tertiaryContainer) {
@@ -124,10 +137,11 @@ fun HomeScreen(
             }
             Area.entries.forEach { area -> AreaCard(area, data) { onOpen(area) } }
             Row(horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-                MenuTile("Thói quen", AppIcons.Calendar, onHabits, Modifier.weight(1f))
-                MenuTile("Cài đặt", AppIcons.Settings, onSettings, Modifier.weight(1f))
+                WoodSign("Thói quen", BirdKind.KOTORI, onHabits, Modifier.weight(1f)) { SmallNest(Modifier.size(34.dp)) }
+                WoodSign("Cài đặt", BirdKind.OWL, onSettings, Modifier.weight(1f)) { Bird(BirdKind.OWL, Modifier.size(34.dp)) }
             }
         }
+    }
     }
 
     milestones.firstOrNull()?.let { milestone ->
@@ -141,40 +155,91 @@ fun HomeScreen(
     }
 }
 
+/** Chưa làm gì thì chim ngủ gật, xong hết thì chim vui. */
+private fun poseFor(tasks: List<Task>?): Pose = when {
+    tasks == null || (tasks.any { it.done } && !tasks.all { it.done }) -> Pose.PERCH
+    tasks.all { it.done } -> Pose.HAPPY
+    else -> Pose.SLEEP
+}
+
+/** Thẻ khu học có một chú chim đậu trên mép. */
 @Composable
 private fun AreaCard(area: Area, data: HomeData?, onClick: () -> Unit) {
+    Box {
+        AreaCardBody(area, data, onClick)
+        Bird(
+            area.scene.mascot,
+            Modifier.align(Alignment.TopEnd).offset(x = (-22).dp, y = (-26).dp).size(40.dp),
+            pose = poseFor(data?.tasks?.get(area)),
+            mirrored = true,
+            phase = area.ordinal + 1,
+            sings = true,
+        )
+    }
+}
+
+@Composable
+private fun AreaCardBody(area: Area, data: HomeData?, onClick: () -> Unit) {
     val accent = area.accent
+    val chirp = LocalChirp.current
     Card(
-        onClick,
+        {
+            chirp(Cue.TAP, area.scene.mascot.voice)
+            onClick()
+        },
         Modifier.fillMaxWidth(),
         shape = MaterialTheme.shapes.extraLarge,
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
         elevation = CardDefaults.cardElevation(defaultElevation = 2.dp),
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
     ) {
         Surface(color = accent.soft, contentColor = accent.onSoft) {
+            val scenery = LocalExtraColors.current.scenery
             Row(
-                Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 10.dp),
+                Modifier.fillMaxWidth().drawBehind {
+                    // Nhành hoa hoặc lá dọc mép trên, nằm sau chữ.
+                    listOf(0.50f to 5f, 0.57f to 8f, 0.64f to 4f, 0.97f to 62f).forEachIndexed { index, (x, y) ->
+                        val at = Offset(size.width * x, y.dp.toPx())
+                        if (area == Area.JA) {
+                            blossom(scenery.sakura, at, (if (index % 2 == 0) 7 else 10).dp.toPx(), 0.85f)
+                        } else {
+                            leaf(scenery.leaf, at, (if (index % 2 == 0) 16 else -13).dp.toPx(), 9.dp.toPx(), 0.6f)
+                        }
+                    }
+                }.padding(horizontal = 16.dp, vertical = 10.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(12.dp),
             ) {
-                Surface(Modifier.size(42.dp), shape = CircleShape, color = accent.strong, contentColor = accent.onStrong) {
-                    Box(contentAlignment = Alignment.Center) {
-                        Text(area.glyph, style = MaterialTheme.typography.titleLarge)
+                FlagIcon(area)
+                FlowRow(
+                    Modifier.weight(1f),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalArrangement = Arrangement.spacedBy(6.dp),
+                ) {
+                    Column(Modifier.align(Alignment.CenterVertically)) {
+                        Text(area.title, style = MaterialTheme.typography.titleLarge)
+                        if (data != null && area in data.studied) {
+                            Text("✓ Đã học hôm nay", style = MaterialTheme.typography.labelMedium)
+                        }
+                    }
+                    if (data != null) {
+                        Box(Modifier.align(Alignment.CenterVertically)) {
+                            StreakPill(area, data.streaks.getValue(area).current)
+                        }
                     }
                 }
-                Column(Modifier.weight(1f)) {
-                    Text(area.title, style = MaterialTheme.typography.titleLarge)
-                    if (data != null && area in data.studied) {
-                        Text("✓ Đã học hôm nay", style = MaterialTheme.typography.labelMedium)
-                    }
-                }
-                if (data != null) StreakPill(area, data.streaks.getValue(area).current)
                 Icon(AppIcons.ChevronRight, "Mở khu ${area.title}")
             }
         }
         if (data == null) return@Card
         val overview = data.areas.getValue(area)
-        Column(Modifier.padding(horizontal = 16.dp, vertical = 12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        val scenery = LocalExtraColors.current.scenery
+        Column(
+            // Màn chính: anh đào cổ thụ cho tiếng Nhật, cây táo cho tiếng Anh.
+            Modifier.fillMaxWidth().drawBehind { cardTree(area.scene, scenery, if (area == Area.JA) 0 else 4) }
+                .padding(horizontal = 16.dp, vertical = 12.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp),
+        ) {
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 StatTile("Cần ôn", "${overview.dueNow}", Modifier.weight(1f))
                 StatTile("Từ mới hôm nay", "${overview.newToday}", Modifier.weight(1f))
@@ -205,20 +270,43 @@ private fun StreakPill(area: Area, days: Int) {
     }
 }
 
+/** Nút dạng biển gỗ có vân. */
 @Composable
-private fun MenuTile(label: String, icon: ImageVector, onClick: () -> Unit, modifier: Modifier = Modifier) {
+private fun WoodSign(
+    label: String,
+    singer: BirdKind,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    art: @Composable () -> Unit,
+) {
+    val scenery = LocalExtraColors.current.scenery
+    val chirp = LocalChirp.current
     Card(
-        onClick,
+        {
+            chirp(Cue.TAP, singer.voice)
+            onClick()
+        },
         modifier.heightIn(min = 56.dp),
-        shape = MaterialTheme.shapes.large,
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer),
+        shape = MaterialTheme.shapes.medium,
+        colors = CardDefaults.cardColors(containerColor = scenery.wood, contentColor = scenery.onWood),
+        elevation = CardDefaults.cardElevation(defaultElevation = 2.dp),
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
     ) {
         Row(
-            Modifier.fillMaxWidth().heightIn(min = 56.dp).padding(horizontal = 16.dp),
+            Modifier.fillMaxWidth().heightIn(min = 56.dp).drawBehind {
+                listOf(0.13f to 0.6f, 0.87f to 0.85f).forEach { (y, to) ->
+                    drawLine(
+                        scenery.grain,
+                        Offset(size.width * (to - 0.45f), size.height * y),
+                        Offset(size.width * to, size.height * y),
+                        2.dp.toPx(),
+                    )
+                }
+            }.padding(horizontal = 12.dp),
             horizontalArrangement = Arrangement.spacedBy(10.dp, Alignment.CenterHorizontally),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            Icon(icon, null)
+            art()
             Text(label, style = MaterialTheme.typography.titleSmall)
         }
     }
