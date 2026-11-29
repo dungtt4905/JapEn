@@ -8,6 +8,9 @@ import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.selection.selectable
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Slider
@@ -23,10 +26,14 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import com.funnylanguage.app.FunnyLanguageApp
 import com.funnylanguage.app.data.settings.Music
 import com.funnylanguage.app.data.settings.MusicRepository
 import com.funnylanguage.app.data.settings.Track
@@ -35,11 +42,13 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
-/** Mục "Nhạc nền" trong Cài đặt: chọn file trên máy, bật tắt và chỉnh âm lượng. */
+/** Mục "Nhạc nền" trong Cài đặt: chọn file trên máy, chọn bài để phát, bật tắt và chỉnh âm lượng. */
 @Composable
 fun MusicCard(repository: MusicRepository) {
     val music by repository.music.collectAsState(Music())
     val context = LocalContext.current
+    val playback = (context.applicationContext as FunnyLanguageApp).musicPlayback
+    val current by playback.currentTrack.collectAsState()
     val scope = rememberCoroutineScope()
     // Giá trị đang kéo; chỉ lưu khi thả tay.
     var dragged by remember { mutableStateOf<Float?>(null) }
@@ -80,8 +89,27 @@ fun MusicCard(repository: MusicRepository) {
         )
         if (music.tracks.isEmpty()) EmptyNote("Chưa chọn bài nào.")
         music.tracks.forEach { track ->
+            val playing = track.uri == current
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Text(track.name, Modifier.weight(1f), maxLines = 2, overflow = TextOverflow.Ellipsis)
+                Row(
+                    Modifier.weight(1f)
+                        .heightIn(min = 48.dp)
+                        .selectable(selected = playing, onClick = { playback.play(track.uri) }),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Text(
+                        if (playing) "♪" else "▶",
+                        Modifier.padding(end = 12.dp),
+                        color = MaterialTheme.colorScheme.primary,
+                    )
+                    Text(
+                        track.name,
+                        color = if (playing) MaterialTheme.colorScheme.primary else Color.Unspecified,
+                        fontWeight = if (playing) FontWeight.Bold else null,
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                }
                 TextButton({
                     scope.launch {
                         repository.remove(track.uri)
@@ -92,7 +120,8 @@ fun MusicCard(repository: MusicRepository) {
         }
         OutlinedButton({ pick.launch(arrayOf("audio/*")) }, Modifier.fillMaxWidth()) { Text("Chọn file nhạc") }
         Text(
-            "Nhạc vẫn chạy khi đồng hồ đọc/nghe đang đếm, kể cả lúc tắt màn hình. Ngoài ra, rời app thì nhạc dừng. " +
+            "Chạm vào tên bài để phát; hết bài sẽ chuyển sang bài tiếp theo trong danh sách. " +
+                "Nhạc vẫn chạy khi đồng hồ đọc/nghe đang đếm, kể cả lúc tắt màn hình. Ngoài ra, rời app thì nhạc dừng. " +
                 "Đang có app khác phát âm thanh thì nhạc không tự bật.",
             style = MaterialTheme.typography.bodySmall,
         )

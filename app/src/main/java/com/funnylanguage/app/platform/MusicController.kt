@@ -18,6 +18,7 @@ import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.distinctUntilChanged
@@ -50,6 +51,10 @@ class MusicController(
     /** Đang giữ phiên phát nhạc (kể cả khi tạm nhường tiếng trong giây lát). */
     private var active = false
     private var interrupted = false
+
+    /** Bài người dùng vừa chọn, chờ được phát. */
+    private var chosen: String? = null
+    private val picks = MutableStateFlow(0)
     private var serviceOn = false
     private var lastMusic: Music? = null
     private var wasVisible = false
@@ -72,14 +77,28 @@ class MusicController(
         override fun onReceive(context: Context, intent: Intent) = interrupt()
     }
 
+    /** Địa chỉ bài đang phát; null khi không phát. */
+    val currentTrack: StateFlow<String?> get() = player.current
+
+    /** Người dùng chọn một bài: bật nhạc nền nếu đang tắt rồi phát bài đó. */
+    fun play(uri: String) {
+        scope.launch(Dispatchers.Main) {
+            chosen = uri
+            interrupted = false
+            repository.setEnabled(true)
+            picks.value++
+        }
+    }
+
     /** Gọi khi màn hình app hiện ra hoặc khuất đi. */
     fun setVisible(shown: Boolean) {
         visible.value = shown
         if (started) return
         started = true
         scope.launch(Dispatchers.Main) {
-            combine(repository.music, timerCounting.distinctUntilChanged(), visible, ::Triple)
-                .collectLatest { (music, counting, shownNow) -> apply(music, counting, shownNow) }
+            combine(repository.music, timerCounting.distinctUntilChanged(), visible, picks) { music, counting, shownNow, _ ->
+                Triple(music, counting, shownNow)
+            }.collectLatest { (music, counting, shownNow) -> apply(music, counting, shownNow) }
         }
     }
 
@@ -98,8 +117,12 @@ class MusicController(
         if (!active) {
             if (mark == null) mark = repository.bookmark()
             awaitOwnSounds()
-            if (audio.isMusicActive) return
-            if (audio.requestAudioFocus(focus) != AudioManager.AUDIOFOCUS_REQUEST_GRANTED) return
+            // Tự bật thì không chen vào app khác; người dùng chọn bài thì được.
+            if (chosen == null && audio.isMusicActive) return
+            if (!requestFocus()) {
+                chosen = null
+                return
+            }
             active = true
             ContextCompat.registerReceiver(
                 context,
@@ -107,7 +130,8 @@ class MusicController(
                 IntentFilter(AudioManager.ACTION_AUDIO_BECOMING_NOISY),
                 ContextCompat.RECEIVER_NOT_EXPORTED,
             )
-            player.restore(mark)
+            // Chọn bài khác bài nghe dở thì phát từ đầu bài được chọn.
+            player.restore(chosen?.takeIf { it != mark?.uri }?.let { Bookmark(it, 0) } ?: mark)
             // Ghi định kỳ phòng khi app bị tắt đột ngột.
             saving = scope.launch(Dispatchers.Main) {
                 while (isActive) {
@@ -117,12 +141,20 @@ class MusicController(
             }
         }
         player.update(music.tracks, music.volume)
+        chosen?.let {
+            chosen = null
+            // Có thể đang tạm nhường tiếng, nên xin lại trước khi phát.
+            if (requestFocus()) player.play(it)
+        }
         // Dịch vụ nền chỉ cần khi đồng hồ đếm: để nhạc không bị tắt lúc tắt màn hình.
         setService(counting)
     }
 
+    private fun requestFocus() = audio.requestAudioFocus(focus) == AudioManager.AUDIOFOCUS_REQUEST_GRANTED
+
     private fun interrupt() {
         interrupted = true
+        chosen = null
         stop()
     }
 

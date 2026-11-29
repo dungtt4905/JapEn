@@ -8,6 +8,9 @@ import android.os.PowerManager
 import com.funnylanguage.app.data.settings.Bookmark
 import com.funnylanguage.app.data.settings.Track
 import java.io.IOException
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
 
 /** Phát lần lượt các bài rồi quay lại từ đầu. Chỉ gọi từ luồng giao diện. */
 class MusicPlayer(private val context: Context, private val attributes: AudioAttributes) {
@@ -17,6 +20,10 @@ class MusicPlayer(private val context: Context, private val attributes: AudioAtt
     private var player: MediaPlayer? = null
     private var ready = false
     private var paused = false
+    private val opened = MutableStateFlow<String?>(null)
+
+    /** Địa chỉ bài đang mở; null khi không phát. */
+    val current: StateFlow<String?> = opened.asStateFlow()
 
     /** Chỗ cần phát tiếp, dùng một lần khi mở đúng bài đó. */
     private var resumeAt: Bookmark? = null
@@ -53,6 +60,19 @@ class MusicPlayer(private val context: Context, private val attributes: AudioAtt
         }
     }
 
+    /** Chuyển sang bài [uri] và phát từ đầu; đang phát đúng bài đó thì giữ nguyên. */
+    fun play(uri: String) {
+        val chosen = tracks.indexOfFirst { it.uri == uri }
+        if (chosen < 0) return
+        val same = chosen == index && player != null && !paused
+        paused = false
+        if (same) return
+        index = chosen
+        failures = 0
+        resumeAt = null
+        open()
+    }
+
     fun pause() {
         paused = true
         if (ready) player?.pause()
@@ -76,6 +96,7 @@ class MusicPlayer(private val context: Context, private val attributes: AudioAtt
         val track = tracks.getOrNull(index) ?: return
         val next = MediaPlayer()
         player = next
+        opened.value = track.uri
         try {
             next.setAudioAttributes(attributes)
             // Giữ máy thức đủ để phát khi tắt màn hình.
@@ -119,6 +140,7 @@ class MusicPlayer(private val context: Context, private val attributes: AudioAtt
         ready = false
         player?.release()
         player = null
+        opened.value = null
     }
 
     private companion object {
