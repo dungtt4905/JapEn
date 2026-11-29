@@ -2,7 +2,9 @@ package com.funnylanguage.app.domain
 
 import kotlin.math.PI
 import kotlin.math.abs
+import kotlin.math.cos
 import kotlin.math.min
+import kotlin.math.pow
 import kotlin.math.roundToInt
 import kotlin.math.sin
 import kotlin.random.Random
@@ -30,15 +32,15 @@ object BirdSong {
     )
 
     private fun notes(cue: Cue, voice: Voice): List<Note> = if (voice == Voice.OWL) owl(cue) else {
-        // Cao độ gốc của loài; vành khuyên cao và líu lo, cổ đỏ trầm hơn và luyến.
+        // Cao độ gốc của loài, giữ dưới vùng chói tai; vành khuyên cao và líu lo, cổ đỏ trầm hơn và luyến.
         val base = when (voice) {
-            Voice.MEJIRO -> 3600.0
-            Voice.ROBIN -> 2500.0
-            else -> 3000.0
+            Voice.MEJIRO -> 2300.0
+            Voice.ROBIN -> 1600.0
+            else -> 1900.0
         }
         val trill = when (voice) {
-            Voice.MEJIRO -> 38.0
-            Voice.ROBIN -> 18.0
+            Voice.MEJIRO -> 24.0
+            Voice.ROBIN -> 12.0
             else -> 0.0
         }
         when (cue) {
@@ -61,7 +63,7 @@ object BirdSong {
                 Note(120, 90, base * 1.2, base, 0.7),
                 Note(240, 90, base * 1.1, base * 1.45, 0.8, trill),
                 Note(370, 70, base * 1.45, base * 1.3, 0.65),
-                Note(460, 240, base * 1.2, base * 1.65, 0.9, trill.coerceAtLeast(24.0)),
+                Note(460, 220, base * 1.2, base * 1.6, 0.85, trill.coerceAtLeast(16.0)),
             )
         }
     }
@@ -76,7 +78,7 @@ object BirdSong {
         Cue.DONE -> listOf(
             Note(0, 160, 520.0, 480.0, 0.7),
             Note(220, 160, 560.0, 520.0, 0.8),
-            Note(440, 300, 600.0, 470.0, 0.85, 8.0),
+            Note(440, 270, 600.0, 470.0, 0.85, 8.0),
         )
     }
 
@@ -84,7 +86,7 @@ object BirdSong {
     fun samples(cue: Cue, voice: Voice): ShortArray {
         val notes = notes(cue, voice)
         fun count(ms: Int) = ms * SAMPLE_RATE / 1000
-        val out = DoubleArray(count(notes.maxOf { it.startMs + it.lengthMs }))
+        val dry = DoubleArray(count(notes.maxOf { it.startMs + it.lengthMs }))
         notes.forEach { note ->
             val length = count(note.lengthMs)
             val offset = count(note.startMs)
@@ -92,16 +94,27 @@ object BirdSong {
             for (i in 0 until length) {
                 val t = i.toDouble() / length
                 val seconds = i.toDouble() / SAMPLE_RATE
-                val glide = note.fromHz + (note.toHz - note.fromHz) * t
-                val wobble = if (note.trillHz == 0.0) 0.0 else sin(2 * PI * note.trillHz * seconds) * 0.06
+                // Trượt cao độ chậm dần ở hai đầu cho tiếng mượt.
+                val glide = note.fromHz + (note.toHz - note.fromHz) * t * t * (3 - 2 * t)
+                val wobble = if (note.trillHz == 0.0) 0.0 else sin(2 * PI * note.trillHz * seconds) * TRILL_DEPTH
                 phase += 2 * PI * glide * (1 + wobble) / SAMPLE_RATE
-                // Vào và tắt êm để không nghe tiếng "tách".
-                val envelope = min(1.0, min(t / 0.15, (1 - t) / 0.35))
-                // Thêm chút hoạ âm cho đỡ giống tiếng bíp.
-                out[offset + i] += (sin(phase) + 0.18 * sin(2 * phase)) / 1.18 * envelope * note.volume
+                // Lên êm rồi ngân và tắt dần như tiếng chuông nhỏ.
+                val envelope = if (t < ATTACK) {
+                    sin(t / ATTACK * PI / 2).pow(2)
+                } else {
+                    cos((t - ATTACK) / (1 - ATTACK) * PI / 2).pow(2)
+                }
+                // Gần như âm thuần, chỉ thêm rất ít hoạ âm cho đỡ đơn điệu.
+                dry[offset + i] += (sin(phase) + HARMONIC * sin(2 * phase)) / (1 + HARMONIC) * envelope * note.volume
             }
         }
-        return ShortArray(out.size) { (out[it].coerceIn(-1.0, 1.0) * PEAK).roundToInt().toShort() }
+        // Một tiếng vọng nhẹ gợi không gian rừng.
+        val delay = count(ECHO_MILLIS)
+        return ShortArray(dry.size + delay) { i ->
+            val direct = if (i < dry.size) dry[i] else 0.0
+            val echo = if (i >= delay) dry[i - delay] * ECHO else 0.0
+            ((direct + echo).coerceIn(-1.0, 1.0) * PEAK).roundToInt().toShort()
+        }
     }
 
     /**
@@ -135,5 +148,11 @@ object BirdSong {
     private const val RUSTLE_PEAK = 0.1 * Short.MAX_VALUE
 
     /** Để dành khoảng trống, âm lượng thật do người dùng chỉnh. */
-    private const val PEAK = 0.32 * Short.MAX_VALUE
+    private const val PEAK = 0.24 * Short.MAX_VALUE
+
+    private const val ATTACK = 0.22
+    private const val HARMONIC = 0.05
+    private const val TRILL_DEPTH = 0.025
+    private const val ECHO_MILLIS = 70
+    private const val ECHO = 0.16
 }
