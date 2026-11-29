@@ -46,3 +46,15 @@ File cài: `dist/Kotori-1.3.apk`. Đổi tên thành Kotori, logo mới, thêm n
 Trên Redmi Note 14: cài đè lên 1.2 thành công, chuỗi ngày và việc đã làm trong ngày vẫn còn; tên và biểu tượng mới
 hiện đúng ở trang thông tin app; báo thức nhắc cuối ngày đã đặt lúc 23:00.
 Chưa thử trên máy: thông báo thật từ 23:00, nhịp 5 phút khi tắt màn hình, tạm ngưng khi đang học.
+
+## Bản 1.4 (ngày 29/11/2026)
+
+File cài: `dist/Kotori-1.4.apk`. Giao diện rừng và chim, tiếng chim và tiếng lá, nhạc nền từ file trên máy,
+nút nổi bật tắt nhanh, một số chỉnh sửa khác (xem `QUYET_DINH.md`). Unit test 140/140. APK không xin quyền INTERNET.
+
+Đã cài `Kotori-1.4.apk` đè lên 1.3 trên Redmi Note 14, app mở được. Đã thấy trên máy (trên các bản dựng trong ngày,
+cùng mã nguồn trước khi tăng số phiên bản): cài đè giữ
+tiến độ; giao diện sáng và tối ở màn chính; chim ngủ khi tối; nút nổi hiện; sau khi không chạm thì app ngừng vẽ.
+
+Chưa kiểm tra trên máy: nghe tiếng chim và tiếng lá, phát nhạc nền bằng file thật (kể cả tắt màn hình khi đồng hồ
+đếm, nhớ vị trí), mở bảng và kéo nút nổi, nút "Dịch", sao chép trên flashcard, thông báo nhắc từ 23:00.
