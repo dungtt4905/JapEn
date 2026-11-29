@@ -81,6 +81,7 @@ fun TimerScreen(container: AppContainer, onBack: () -> Unit) {
         if (timer == null) {
             if (loaded) {
                 if (completed) {
+                    BirdBadge(center.padding(vertical = 12.dp), size = 140.dp)
                     DoneBanner("Hết giờ — đã ghi nhận buổi học")
                 } else {
                     Text("Không còn đồng hồ nào đang chạy.", style = MaterialTheme.typography.titleMedium)

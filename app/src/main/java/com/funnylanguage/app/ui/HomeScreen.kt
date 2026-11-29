@@ -40,6 +40,7 @@ import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.Habit
 import com.funnylanguage.app.domain.Streak
 import java.time.LocalDate
+import java.time.LocalTime
 
 private data class Task(val done: Boolean, val text: String)
 
@@ -83,6 +84,14 @@ private fun LocalDate.longLabel(): String {
     return "$weekday, $dayOfMonth tháng $monthValue"
 }
 
+private fun HomeData.greeting(hour: Int): String = when {
+    tasks.values.flatten().all { it.done } -> "Xong hết việc hôm nay rồi!"
+    hour in 5..10 -> "Chào buổi sáng!"
+    hour in 11..13 -> "Chào buổi trưa!"
+    hour in 14..17 -> "Chào buổi chiều!"
+    else -> "Chào buổi tối!"
+}
+
 @Composable
 fun HomeScreen(
     container: AppContainer,
@@ -103,14 +112,10 @@ fun HomeScreen(
                 .padding(horizontal = 16.dp, vertical = 12.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
-            Column {
-                Text("Kotori", style = MaterialTheme.typography.headlineMedium)
-                Text(
-                    data?.today?.longLabel().orEmpty(),
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
-            }
+            ForestHeader(
+                date = data?.today?.longLabel().orEmpty(),
+                greeting = data?.greeting(LocalTime.now().hour).orEmpty(),
+            )
             if (data?.missedYesterday == true) {
                 AppCard(color = MaterialTheme.colorScheme.tertiaryContainer) {
                     Text("Chào bạn quay lại. Hôm nay làm một phiên ngắn ở mức Bận là đủ.")
@@ -127,7 +132,7 @@ fun HomeScreen(
     milestones.firstOrNull()?.let { milestone ->
         AlertDialog(
             onDismissRequest = { milestones = milestones.drop(1) },
-            icon = { Icon(AppIcons.Flame, null, tint = LocalExtraColors.current.flame) },
+            icon = { BirdBadge() },
             title = { Text("Chúc mừng!") },
             text = { Text("${milestone.area.title}: bạn đã giữ chuỗi ${milestone.days} ngày.") },
             confirmButton = { TextButton({ milestones = milestones.drop(1) }) { Text("Tuyệt") } },

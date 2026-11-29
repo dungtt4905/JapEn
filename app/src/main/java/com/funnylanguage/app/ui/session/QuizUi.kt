@@ -54,6 +54,7 @@ import com.funnylanguage.app.domain.QuestionKind
 import com.funnylanguage.app.ui.AppCard
 import com.funnylanguage.app.ui.AppIcons
 import com.funnylanguage.app.ui.BigButton
+import com.funnylanguage.app.ui.BirdBadge
 import com.funnylanguage.app.ui.LocalExtraColors
 import com.funnylanguage.app.ui.RoundedProgress
 import com.funnylanguage.app.ui.RubyText
@@ -194,6 +195,7 @@ fun Verdict(correct: Boolean) {
 fun SummaryCard(title: String, correct: Int?, wrong: Int) {
     val success = LocalExtraColors.current.success
     AppCard {
+        if (correct != null) BirdBadge(Modifier.align(Alignment.CenterHorizontally))
         Text(title, style = MaterialTheme.typography.headlineSmall)
         if (correct != null) {
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
