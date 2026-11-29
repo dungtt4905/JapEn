@@ -42,6 +42,7 @@ import androidx.compose.ui.unit.dp
 import com.funnylanguage.app.AppContainer
 import com.funnylanguage.app.data.study.AreaOverview
 import com.funnylanguage.app.data.study.Milestone
+import com.funnylanguage.app.data.study.TopicOverview
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.Cue
 import com.funnylanguage.app.domain.Habit
@@ -60,12 +61,13 @@ private data class HomeData(
     val studied: Set<Area>,
     val tasks: Map<Area, List<Task>>,
     val missedYesterday: Boolean,
+    val topics: List<TopicOverview>,
 )
 
 private suspend fun load(container: AppContainer): HomeData {
     container.skills.finishIfDue()
     val habits = container.habits.overview()
-    val areas = Area.entries.associateWith { container.study.overview(it) }
+    val areas = Area.builtIn.associateWith { container.study.overview(it) }
     val skill = container.skills.day()
     val toeic = container.grammar.toeicOverview()
     val todayActivities = habits.calendar.firstOrNull { it.date == habits.today }?.activities.orEmpty()
@@ -85,6 +87,7 @@ private suspend fun load(container: AppContainer): HomeData {
             ),
         ),
         missedYesterday = habits.missedYesterday,
+        topics = container.custom.overviews(),
     )
 }
 
@@ -107,6 +110,7 @@ fun HomeScreen(
     onOpen: (Area) -> Unit,
     onHabits: () -> Unit,
     onSettings: () -> Unit,
+    onTopics: () -> Unit,
 ) {
     val data = rememberOnResume { load(container) }
     val scope = rememberCoroutineScope()
@@ -135,7 +139,8 @@ fun HomeScreen(
                     Text("Chào bạn quay lại. Hôm nay làm một phiên ngắn ở mức Bận là đủ.")
                 }
             }
-            Area.entries.forEach { area -> AreaCard(area, data) { onOpen(area) } }
+            Area.builtIn.forEach { area -> AreaCard(area, data) { onOpen(area) } }
+            TopicsCard(data?.topics, onTopics)
             Row(horizontalArrangement = Arrangement.spacedBy(14.dp)) {
                 WoodSign("Thói quen", BirdKind.KOTORI, onHabits, Modifier.weight(1f)) { SmallNest(Modifier.size(34.dp)) }
                 WoodSign("Cài đặt", BirdKind.OWL, onSettings, Modifier.weight(1f)) { Bird(BirdKind.OWL, Modifier.size(34.dp)) }
@@ -252,6 +257,51 @@ private fun AreaCardBody(area: Area, data: HomeData?, onClick: () -> Unit) {
             RoundedProgress(tasks.count { it.done }.toFloat() / tasks.size, color = accent.strong)
             tasks.forEach { TaskRow(it.done, it.text) }
         }
+    }
+}
+
+/** Thẻ vào các chủ đề tự import, cùng kiểu với khu tiếng Anh. */
+@Composable
+private fun TopicsCard(topics: List<TopicOverview>?, onClick: () -> Unit) {
+    val accent = Area.CUSTOM.accent
+    val scenery = LocalExtraColors.current.scenery
+    val chirp = LocalChirp.current
+    Card(
+        {
+            chirp(Cue.TAP, Area.CUSTOM.scene.mascot.voice)
+            onClick()
+        },
+        Modifier.fillMaxWidth(),
+        shape = MaterialTheme.shapes.extraLarge,
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
+        elevation = CardDefaults.cardElevation(defaultElevation = 2.dp),
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+    ) {
+        Surface(color = accent.soft, contentColor = accent.onSoft) {
+            Row(
+                Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 14.dp),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+            ) {
+                Bird(Area.CUSTOM.scene.mascot, Modifier.size(40.dp))
+                Text(Area.CUSTOM.title, Modifier.weight(1f), style = MaterialTheme.typography.titleLarge)
+                Icon(AppIcons.ChevronRight, "Mở ${Area.CUSTOM.title}")
+            }
+        }
+        val summary = when {
+            topics == null -> ""
+            topics.isEmpty() -> "Import từ vựng, quiz từ file Excel để học thêm chủ đề mới."
+            else -> {
+                val due = topics.sumOf { it.words.due + it.questions.due }
+                "${topics.size} chủ đề · cần ôn $due mục"
+            }
+        }
+        Text(
+            summary,
+            Modifier.fillMaxWidth().drawBehind { cardTree(Area.CUSTOM.scene, scenery, 2) }
+                .padding(horizontal = 16.dp, vertical = 16.dp),
+            style = MaterialTheme.typography.bodyLarge,
+        )
     }
 }
 

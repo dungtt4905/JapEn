@@ -1,6 +1,7 @@
 package com.funnylanguage.app.data.db
 
 import android.content.Context
+import androidx.room3.AutoMigration
 import androidx.room3.ColumnTypeConverters
 import androidx.room3.Database
 import androidx.room3.Room
@@ -29,9 +30,14 @@ import androidx.sqlite.driver.AndroidSQLiteDriver
         RunningTimerEntity::class,
         WeeklyGoalEntity::class,
         MilestoneShownEntity::class,
+        CustomTopicEntity::class,
+        CustomWordEntity::class,
+        CustomQuestionEntity::class,
     ],
-    version = 1,
+    version = 2,
     exportSchema = true,
+    // Bản 2 chỉ thêm bảng chủ đề tự import.
+    autoMigrations = [AutoMigration(from = 1, to = 2)],
 )
 @ColumnTypeConverters(Converters::class)
 abstract class AppDatabase : RoomDatabase() {
@@ -39,6 +45,7 @@ abstract class AppDatabase : RoomDatabase() {
     abstract fun progressDao(): ProgressDao
     abstract fun habitDao(): HabitDao
     abstract fun backupDao(): BackupDao
+    abstract fun customDao(): CustomDao
 
     companion object {
         const val NAME = "funnylanguage.db"

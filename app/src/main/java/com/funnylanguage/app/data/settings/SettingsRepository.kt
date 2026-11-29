@@ -137,7 +137,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
     /** Thay toàn bộ cài đặt (khôi phục sao lưu). */
     suspend fun restore(settings: Settings) {
         store.edit { it.clear() }
-        Area.entries.forEach {
+        Area.builtIn.forEach {
             setLevel(it, settings.area(it).level)
             setCustom(it, settings.area(it).custom)
         }

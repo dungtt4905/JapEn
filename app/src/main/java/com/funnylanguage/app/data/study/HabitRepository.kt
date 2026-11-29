@@ -78,7 +78,7 @@ class HabitRepository(private val db: AppDatabase, private val clock: Clock) {
         val activities = dao.activities()
         val logs = activities.groupBy { LocalDate.ofEpochDay(it.day) }
         val kinds = logs.mapValues { entry -> entry.value.mapTo(HashSet()) { it.kind } as Set<ActivityKind> }
-        val streaks = Area.entries.associateWith { StreakRules.compute(activeDays(activities, it), today) }
+        val streaks = Area.builtIn.associateWith { StreakRules.compute(activeDays(activities, it), today) }
         val first = logs.keys.minOrNull()
         val calendar = (1..shown.lengthOfMonth()).map { number ->
             val date = shown.atDay(number)
@@ -126,7 +126,7 @@ class HabitRepository(private val db: AppDatabase, private val clock: Clock) {
         val activities = dao.activities()
         val today = today()
         val shown = dao.milestones().groupBy({ it.area }, { it.days })
-        Area.entries.mapNotNull { area ->
+        Area.builtIn.mapNotNull { area ->
             val current = StreakRules.compute(activeDays(activities, area), today).current
             val reached = Milestones.reached(current, shown[area].orEmpty().toSet())
             reached.forEach { dao.upsert(MilestoneShownEntity(area, it, today.toEpochDay())) }

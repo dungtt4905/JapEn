@@ -393,7 +393,7 @@ private fun Bar(area: Area, date: LocalDate, count: Int, most: Int, modifier: Mo
 }
 
 @Composable
-private fun Stepper(label: String, value: Int, onChange: (Int) -> Unit) {
+internal fun Stepper(label: String, value: Int, onChange: (Int) -> Unit) {
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
         Text(label, Modifier.weight(1f))
         FilledTonalIconButton({ onChange(value - 1) }, enabled = value > 0) {

@@ -7,18 +7,25 @@ object CopyText {
      * không kèm cách đọc, nghĩa và ví dụ để không lộ đáp án.
      */
     fun word(word: Word, revealed: Boolean): String = buildString {
-        val japanese = word.area == Area.JA
-        val language = if (japanese) "tiếng Nhật" else "tiếng Anh"
+        val japanese = word.area == Area.JA || word.format == VocabFormat.JAPANESE
+        val language = when {
+            japanese -> "tiếng Nhật"
+            word.area == Area.EN || word.format == VocabFormat.ENGLISH -> "tiếng Anh"
+            else -> "ngoại ngữ"
+        }
         appendLine("Hãy giải thích bằng tiếng Việt từ $language dưới đây để tôi hiểu rõ và dùng đúng.")
         append("Nêu nghĩa, sắc thái, ngữ cảnh hay dùng, cụm từ đi kèm, từ dễ nhầm và cách phân biệt, ")
         appendLine("kèm 3 câu ví dụ có bản dịch.")
-        if (japanese) appendLine("Nêu thêm cách đọc, âm Hán Việt và cách dùng trong đề JLPT N2.")
+        if (word.area == Area.JA) appendLine("Nêu thêm cách đọc, âm Hán Việt và cách dùng trong đề JLPT N2.")
+        else if (japanese) appendLine("Nêu thêm cách đọc và âm Hán Việt.")
         appendLine()
         appendLine("Từ: ${word.headword}")
         if (revealed) {
             word.kana?.let { appendLine("Cách đọc: $it") }
-            appendLine("Từ loại: ${word.posLabel}")
-            appendLine("Nghĩa trong app: ${word.meaningVi} (${word.meaningEn})")
+            word.phonetic?.let { appendLine("Phiên âm: $it") }
+            if (word.pos.isNotBlank()) appendLine("Từ loại: ${word.posLabel}")
+            val english = if (word.meaningEn.isBlank()) "" else " (${word.meaningEn})"
+            appendLine("Nghĩa trong app: ${word.meaningVi}$english")
             word.examples.forEach { appendLine("Ví dụ: ${Furigana.plain(it.text)}") }
             appendLine("Nếu nghĩa hoặc ví dụ trên có chỗ sai, hãy nói rõ.")
         }
@@ -26,7 +33,11 @@ object CopyText {
 
     /** [selected] là vị trí (từ 0) người dùng đã chọn, null nếu chưa trả lời. */
     fun build(question: Question, selected: Int? = null): String = buildString {
-        val language = if (question.area == Area.JA) "tiếng Nhật" else "tiếng Anh"
+        val language = when (question.area) {
+            Area.JA -> "tiếng Nhật"
+            Area.EN -> "tiếng Anh"
+            Area.CUSTOM -> "ngoại ngữ"
+        }
         appendLine("Hãy chọn đáp án đúng cho câu $language dưới đây và giải thích bằng tiếng Việt.")
         appendLine("Dạng câu: ${question.kind.label}")
         appendLine(question.kind.explainRequest)

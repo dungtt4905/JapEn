@@ -206,6 +206,8 @@ class StudyRepository(
             ContentType.EN_WORD -> content.enWords().first { it.id == itemId }.let { it.meaningVi to it.meaningEn }
             ContentType.N2_PATTERN -> content.patterns().first { it.id == itemId }.meaningVi to ""
             ContentType.TOEIC_QUESTION -> error("Câu TOEIC không có nghĩa để sửa")
+            ContentType.CUSTOM_WORD -> db.customDao().word(itemId)!!.let { it.meaningVi to it.meaningEn }
+            ContentType.CUSTOM_QUESTION -> error("Câu quiz không có nghĩa để sửa")
         }
         val vi = meaningVi.trim().takeIf { it.isNotEmpty() && it != original.first }
         val en = meaningEn.trim().takeIf { it.isNotEmpty() && it != original.second }

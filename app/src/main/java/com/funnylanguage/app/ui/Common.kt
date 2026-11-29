@@ -58,7 +58,12 @@ import com.funnylanguage.app.domain.Cue
 /** Chặn bấm đúp khi màn hình đang chuyển. */
 fun NavBackStackEntry.isResumed() = lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)
 
-val Area.title: String get() = if (this == Area.JA) "Tiếng Nhật" else "Tiếng Anh"
+val Area.title: String
+    get() = when (this) {
+        Area.JA -> "Tiếng Nhật"
+        Area.EN -> "Tiếng Anh"
+        Area.CUSTOM -> "Chủ đề của tôi"
+    }
 
 /** Tải lại [load] mỗi khi màn hình hiện lại (sau phiên học, qua ngày mới) hoặc khi [key] đổi. */
 @Composable

@@ -49,14 +49,27 @@ sealed interface SessionScreenState {
 }
 
 class SessionViewModel(
+    private val deck: VocabDeck,
     private val study: StudyRepository,
     private val progress: ProgressRepository,
-    private val area: Area,
     private val extra: Boolean,
     private val random: Random = Random.Default,
-    private val onComplete: suspend () -> Unit = { study.completeVocabSession(area) },
 ) : ViewModel() {
+    /** Phiên của một khu dựng sẵn. */
+    constructor(
+        study: StudyRepository,
+        progress: ProgressRepository,
+        area: Area,
+        extra: Boolean,
+        random: Random = Random.Default,
+        onComplete: suspend () -> Unit = { study.completeVocabSession(area) },
+    ) : this(AreaDeck(study, area, onComplete), study, progress, extra, random)
+
     var state by mutableStateOf<SessionScreenState>(SessionScreenState.Loading)
+        private set
+
+    /** Có từ nào hiện được furigana không. */
+    var hasFurigana by mutableStateOf(false)
         private set
 
     private lateinit var words: Map<String, Word>
@@ -75,7 +88,7 @@ class SessionViewModel(
     init {
         run {
             loadWords()
-            val plan = study.plan(area, extra)
+            val plan = deck.plan(extra)
             session = VocabSession(plan.newIds, plan.reviewIds, random)
             nothingToStudy = plan.newIds.isEmpty() && plan.reviewIds.isEmpty()
             showCurrent()
@@ -83,7 +96,10 @@ class SessionViewModel(
     }
 
     private suspend fun loadWords() {
-        words = study.words(area).associateBy { it.id }
+        words = deck.words().associateBy { it.id }
+        hasFurigana = words.values.any { word ->
+            word.kana != null || word.examples.any { '{' in it.text }
+        }
     }
 
     private fun run(block: suspend () -> Unit) {
@@ -126,8 +142,8 @@ class SessionViewModel(
 
     private suspend fun finishSession(): SessionScreenState.Summary {
         // Phiên rỗng chỉ tính là hoàn thành nếu hôm nay đã thật sự trả lời (ví dụ app bị đóng lúc làm lại).
-        if (!nothingToStudy || study.answeredToday(area)) onComplete()
-        challenge = if (nothingToStudy) emptyList() else study.challengeWords(area)
+        if (!nothingToStudy || deck.answeredToday()) deck.complete()
+        challenge = if (nothingToStudy) emptyList() else deck.challengeWords()
         return summary()
     }
 
@@ -156,7 +172,7 @@ class SessionViewModel(
         val s = state as? SessionScreenState.Preview ?: return
         run {
             progress.markKnown(s.word.id)
-            session.replaceKnown(study.replacement(area, session.newItemIds))
+            session.replaceKnown(deck.replacement(session.newItemIds))
             showCurrent()
         }
     }

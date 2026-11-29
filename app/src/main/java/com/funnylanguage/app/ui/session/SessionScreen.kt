@@ -61,6 +61,26 @@ fun SessionRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
             }
         }
     )
+    VocabSessionScreen(container, model, area, onClose)
+}
+
+/** Phiên từ vựng của một chủ đề tự import. */
+@Composable
+fun TopicSessionRoute(container: AppContainer, topicId: String, extra: Boolean, onClose: () -> Unit) {
+    val model: SessionViewModel = viewModel(
+        factory = viewModelFactory {
+            initializer {
+                SessionViewModel(
+                    TopicDeck(container.custom, topicId), container.study, container.progress, extra,
+                )
+            }
+        }
+    )
+    VocabSessionScreen(container, model, Area.CUSTOM, onClose)
+}
+
+@Composable
+private fun VocabSessionScreen(container: AppContainer, model: SessionViewModel, area: Area, onClose: () -> Unit) {
     val settings by container.settings.settings.collectAsState(Settings())
     val furigana = settings.showFurigana
     val scope = rememberCoroutineScope()
@@ -81,7 +101,7 @@ fun SessionRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
         onClose = onClose,
         scene = area.scene,
         topEnd = {
-            if (area == Area.JA) {
+            if (area == Area.JA || (area == Area.CUSTOM && model.hasFurigana)) {
                 FuriganaToggle(furigana) { scope.launch { container.settings.setShowFurigana(it) } }
                 Spacer(Modifier.width(8.dp))
             }

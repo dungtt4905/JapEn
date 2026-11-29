@@ -13,6 +13,9 @@ enum class QuestionKind(val label: String, val explainRequest: String) {
         "Ngữ pháp TOEIC",
         "Chỉ ra dấu hiệu trong câu, cấu trúc áp dụng, lý do loại từng đáp án và bẫy thường gặp.",
     ),
+
+    /** Câu hỏi người dùng tự import. */
+    CUSTOM("Trắc nghiệm", "Dịch câu, giải thích vì sao từng lựa chọn đúng hoặc sai."),
 }
 
 /** [prompt], [context] và [options] có thể chứa furigana; câu cách đọc thì không bao giờ có. */
@@ -59,7 +62,9 @@ object QuizGenerator {
             )
             QuestionKind.WORD -> question(word, kind, word.meaningVi, word.ruby, others.map { it.ruby }, random)
             QuestionKind.CLOZE -> {
-                val example = word.examples.randomOrNull(random) ?: return null
+                // Ví dụ tự import có thể không chứa từ; khi đó không đục lỗ được.
+                val example = word.examples.filter { it.target.isNotEmpty() && it.target in it.text }
+                    .randomOrNull(random) ?: return null
                 val inflected = !Furigana.plain(example.target).equals(word.headword, ignoreCase = true)
                 question(
                     word, kind, example.text.replaceFirst(example.target, BLANK), word.ruby,
@@ -74,14 +79,14 @@ object QuizGenerator {
                 question(word, kind, word.headword, kana, readingDistractors(word, pool, random), random)
             }
             QuestionKind.SYNONYM -> {
-                if (word.area != Area.EN) return null
+                if (word.area == Area.JA) return null
                 val correct = word.synonyms.randomOrNull(random) ?: return null
                 val forbidden = (word.synonyms + word.headword).mapTo(HashSet()) { it.lowercase() }
                 val distractors = others.flatMap { it.synonyms.shuffled(random).take(1) + it.synonyms }
                     .filter { it.lowercase() !in forbidden }
                 question(word, kind, word.headword, correct, distractors, random)
             }
-            QuestionKind.N2_GRAMMAR, QuestionKind.TOEIC_GRAMMAR -> null
+            QuestionKind.N2_GRAMMAR, QuestionKind.TOEIC_GRAMMAR, QuestionKind.CUSTOM -> null
         }
     }
 

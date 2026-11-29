@@ -118,3 +118,17 @@ Bổ sung cho `spec.md`. Chỗ nào khác đặc tả thì theo file này.
   Đồng hồ tạm dừng, màn hình tổng kết phiên, tắt màn hình hay chuyển sang app khác thì vẫn nhắc.
 - Dùng AlarmManager thay vì WorkManager. Trong khung nhắc dùng `setAlarmClock` để giữ đúng nhịp khi máy ngủ,
   nên thanh trạng thái hiện biểu tượng báo thức.
+
+## Chủ đề tự import từ Excel (bản 1.6, ngày 29/11/2026)
+
+- Người dùng tạo chủ đề (ví dụ N1), import từ vựng, quiz hoặc cả hai từ file `.xlsx` (sheet đầu, dòng 1 là tên cột).
+  Giao diện theo khu tiếng Anh. Đây là ngoại lệ của yêu cầu "toàn bộ dữ liệu đóng gói trong app" trong đặc tả.
+- File từ vựng có ba loại: Tiếng Nhật, Tiếng Anh, Ngôn ngữ khác; chỉ bắt buộc `Từ` và `Nghĩa`.
+  Quiz một cấu trúc chung: `Câu hỏi`, `A`–`D`, `Đáp án` bắt buộc. Cột cụ thể: `domain/VocabFormat.kt`.
+- Dòng lỗi bị bỏ, các dòng đúng vẫn nhập; xem trước rồi mới ghi. Mỗi câu quiz đúng 4 đáp án.
+- Import lại: trùng Từ + Cách đọc (từ vựng) hoặc Câu hỏi + Ngữ cảnh + bộ đáp án (quiz) thì cập nhật và giữ tiến độ.
+  Mục không còn trong file được giữ lại; muốn bỏ thì xóa cả chủ đề.
+- Mỗi chủ đề có chỉ tiêu riêng (mặc định 10 từ mới, 10 câu mới mỗi ngày). Không tính vào chuỗi ngày,
+  thói quen, nhắc học.
+- Sao lưu định dạng 2 chứa cả chủ đề. Khôi phục file định dạng 1 giữ nguyên chủ đề đang có.
+- Database lên version 2, chỉ thêm bảng. Đọc Excel bằng code riêng (`data/imports/Xlsx.kt`), không thêm thư viện.

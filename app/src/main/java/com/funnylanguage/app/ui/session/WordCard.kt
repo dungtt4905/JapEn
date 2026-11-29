@@ -39,30 +39,35 @@ fun WordDetail(word: Word, showFurigana: Boolean) {
     ) {
         Column(Modifier.padding(18.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             val headline = MaterialTheme.typography.headlineLarge.copy(color = accent.onSoft)
-            if (word.area == Area.JA) {
+            if (word.kana != null || word.area == Area.JA) {
                 RubyText(word.ruby, showFurigana, style = headline)
             } else {
                 Text(word.headword, style = headline)
             }
+            word.phonetic?.let { Text(it, style = MaterialTheme.typography.titleMedium) }
             Text(word.meaningVi, style = MaterialTheme.typography.titleLarge)
-            Text(word.meaningEn, style = MaterialTheme.typography.bodyLarge)
+            if (word.meaningEn.isNotBlank()) Text(word.meaningEn, style = MaterialTheme.typography.bodyLarge)
         }
     }
-    AppCard(tree = 1) {
-        if (word.area == Area.JA) {
-            Field("Kana", word.kana.orEmpty(), japanese = true)
-            word.hanViet?.let { Field("Hán Việt", it) }
-        }
-        Field("Từ loại", word.posLabel)
-        if (word.area == Area.EN) {
-            Field("Từ đi kèm", word.collocations.joinToString(", "))
-            Field("Đồng nghĩa", word.synonyms.joinToString(", "))
-            Field("Họ từ", word.family.joinToString(", "))
+    // Từ tự import có thể chỉ có từ và nghĩa; ô nào trống thì ẩn.
+    val fields = listOf(
+        "Hán Việt" to word.hanViet.orEmpty(),
+        "Từ loại" to word.posLabel,
+        "Từ đi kèm" to word.collocations.joinToString(", "),
+        "Đồng nghĩa" to word.synonyms.joinToString(", "),
+        "Họ từ" to word.family.joinToString(", "),
+    ).filter { it.second.isNotBlank() }
+    if (word.kana != null || fields.isNotEmpty()) {
+        AppCard(tree = 1) {
+            word.kana?.let { Field("Kana", it, japanese = true) }
+            fields.forEach { (label, value) -> Field(label, value) }
         }
     }
-    AppCard(tree = 2) {
-        Text("Ví dụ", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
-        word.examples.forEach { ExampleBlock(it.text, it.target, it.translation, showFurigana) }
+    if (word.examples.isNotEmpty()) {
+        AppCard(tree = 2) {
+            Text("Ví dụ", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+            word.examples.forEach { ExampleBlock(it.text, it.target, it.translation, showFurigana) }
+        }
     }
 }
 
@@ -76,11 +81,13 @@ fun ExampleBlock(text: String, target: String, translation: String, showFurigana
     ) {
         Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             RubyText(text, showFurigana, style = MaterialTheme.typography.bodyLarge, highlight = target)
-            Text(
-                translation,
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
+            if (translation.isNotBlank()) {
+                Text(
+                    translation,
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
         }
     }
 }
@@ -125,7 +132,9 @@ fun WordActions(
             text = {
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     OutlinedTextField(vi, { vi = it }, label = { Text("Nghĩa Việt") })
-                    OutlinedTextField(en, { en = it }, label = { Text("Nghĩa Anh") })
+                    if (word.format == null || word.meaningEn.isNotBlank()) {
+                        OutlinedTextField(en, { en = it }, label = { Text("Nghĩa Anh") })
+                    }
                     Text("Để trống một ô để dùng lại nghĩa gốc.", style = MaterialTheme.typography.bodySmall)
                 }
             },

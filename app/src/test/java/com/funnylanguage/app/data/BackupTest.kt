@@ -7,6 +7,14 @@ import com.funnylanguage.app.data.backup.BackupException
 import com.funnylanguage.app.data.backup.BackupRepository
 import com.funnylanguage.app.data.backup.ReportExport
 import com.funnylanguage.app.data.db.AppDatabase
+import com.funnylanguage.app.data.imports.SheetImport
+import com.funnylanguage.app.data.imports.SheetRow
+import com.funnylanguage.app.data.study.CustomRepository
+import com.funnylanguage.app.domain.VocabFormat
+import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.jsonArray
 import com.funnylanguage.app.data.db.RunningTimerEntity
 import com.funnylanguage.app.data.db.SkillScheduleEntity
 import com.funnylanguage.app.data.db.WeeklyGoalEntity
@@ -97,6 +105,45 @@ class BackupTest {
         old.settings.setShowFurigana(false)
         old.settings.setTimerMinutes(TimerMinutes(15, 25, 45))
         old.settings.setReminder(Habit.TOEIC, Reminder(true, 6 * 60 + 5))
+        val custom = CustomRepository(old.db, clock)
+        val topic = custom.createTopic("N1")
+        custom.importVocab(topic.id, VocabFormat.JAPANESE, SheetImport.vocab(vocabRows, VocabFormat.JAPANESE).items)
+        custom.importQuiz(topic.id, SheetImport.quiz(quizRows).items)
+        old.progress.recordAnswer(custom.words(topic.id)[0].id, true, AnswerContext.SCHEDULED)
+    }
+
+    private val vocabRows = listOf(SheetRow(1, listOf("Từ", "Nghĩa")), SheetRow(2, listOf("概念", "khái niệm")))
+    private val quizRows = listOf(
+        SheetRow(1, listOf("Câu hỏi", "A", "B", "C", "D", "Đáp án")),
+        SheetRow(2, listOf("q", "1", "2", "3", "4", "B")),
+    )
+
+    /** Khôi phục file của bản 1.5 trở về trước không được làm mất chủ đề tự import. */
+    @Test
+    fun oldBackupKeepsCustomTopics() = runBlocking<Unit> {
+        val full = Json.parseToJsonElement(old.backup.export()).jsonObject
+        val oldFile = JsonObject(
+            full.filterKeys { !it.startsWith("custom") }.mapValues { (key, value) ->
+                when (key) {
+                    "formatVersion" -> JsonPrimitive(1)
+                    "progress", "reviews" -> JsonArray(
+                        value.jsonArray.filter { it.jsonObject.getValue("area").jsonPrimitive.content != "CUSTOM" }
+                    )
+                    else -> value
+                }
+            }
+        ).toString()
+        val custom = CustomRepository(old.db, clock)
+        val topic = custom.topics().single()
+        val wordId = custom.words(topic.id).single().id
+
+        old.backup.restore(old.backup.parse(oldFile))
+
+        assertEquals(listOf("N1"), custom.topics().map { it.name })
+        assertEquals(1, custom.questions(topic.id).size)
+        assertEquals(1, old.db.progressDao().progress(wordId)?.level)
+        assertEquals(1, old.db.progressDao().logsFor(wordId).size)
+        assertEquals(1, old.db.progressDao().progress("j:a:a")?.level)
     }
 
     @After
@@ -138,7 +185,7 @@ class BackupTest {
 
     @Test
     fun everyProgressTableIsInTheBackup() {
-        val schema = File("schemas/com.funnylanguage.app.data.db.AppDatabase/1.json").readText()
+        val schema = File("schemas/com.funnylanguage.app.data.db.AppDatabase/2.json").readText()
         val tables = Regex("\"tableName\": \"([a-z_]+)\"").findAll(schema).map { it.groupValues[1] }.toSet()
         val content = setOf(
             "ja_word", "en_word", "grammar_pattern", "grammar_question", "toeic_topic", "toeic_question",
@@ -148,6 +195,7 @@ class BackupTest {
             setOf(
                 "item_progress", "review_log", "meaning_override", "issue_report", "activity_log",
                 "skill_schedule", "running_timer", "weekly_goal", "milestone_shown",
+                "custom_topic", "custom_word", "custom_question",
             ),
             tables - content,
         )
@@ -155,7 +203,7 @@ class BackupTest {
         val keys = runBlocking { Json.parseToJsonElement(old.backup.export()).jsonObject }
         listOf(
             "progress", "reviews", "meaningOverrides", "reports", "activities", "skillSchedule", "runningTimer",
-            "weeklyGoals", "milestones",
+            "weeklyGoals", "milestones", "customTopics", "customWords", "customQuestions",
         ).forEach { key -> assertTrue(key, keys.getValue(key).toString().length > 4) }
         assertEquals("com.funnylanguage.app", keys.getValue("app").jsonPrimitive.content)
     }
@@ -169,7 +217,10 @@ class BackupTest {
             "[1,2]",
             "{}",
             file.dropLast(20),
-            file.replace("\"formatVersion\":1", "\"formatVersion\":2"),
+            file.replace("\"formatVersion\":2", "\"formatVersion\":3"),
+            // File cũ thì không thể chứa chủ đề tự import.
+            file.replace("\"formatVersion\":2", "\"formatVersion\":1"),
+            file.replace("\"topicId\":\"", "\"topicId\":\"x"),
             file.replace("com.funnylanguage.app", "com.khac"),
             file.replace("\"level\":1", "\"level\":99"),
             file.replace("\"itemId\":\"j:a:a\"", "\"itemId\":\"x\""),

@@ -54,6 +54,7 @@ enum class Scene(val mascot: BirdKind) {
     GROVE(BirdKind.OWL),
 }
 
+/** Chủ đề tự import dùng chung phong cảnh (và màu) với khu tiếng Anh. */
 val Area.scene: Scene get() = if (this == Area.JA) Scene.JAPAN else Scene.EUROPE
 
 val LocalScene = compositionLocalOf { Scene.FOREST }

@@ -15,11 +15,15 @@ data class Word(
     val collocations: List<String> = emptyList(),
     val synonyms: List<String> = emptyList(),
     val family: List<String> = emptyList(),
+    val phonetic: String? = null,
+    /** Loại file của từ tự import; null với từ dựng sẵn. */
+    val format: VocabFormat? = null,
 ) {
     val area: Area get() = ContentType.fromId(id).area
 
     /** Từ đầu mục kèm furigana (khu Nhật). */
-    val ruby: String get() = if (kana != null) Furigana.annotate(headword, kana) else headword
+    val ruby: String
+        get() = if (kana != null && Furigana.hasKanji(headword)) Furigana.annotate(headword, kana) else headword
 
     val posLabel: String
         get() = when (pos) {

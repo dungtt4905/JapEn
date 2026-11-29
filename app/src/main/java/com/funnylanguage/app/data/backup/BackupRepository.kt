@@ -3,6 +3,9 @@ package com.funnylanguage.app.data.backup
 import androidx.room3.withWriteTransaction
 import com.funnylanguage.app.data.db.ActivityLogEntity
 import com.funnylanguage.app.data.db.AppDatabase
+import com.funnylanguage.app.data.db.CustomQuestionEntity
+import com.funnylanguage.app.data.db.CustomTopicEntity
+import com.funnylanguage.app.data.db.CustomWordEntity
 import com.funnylanguage.app.data.db.IssueReportEntity
 import com.funnylanguage.app.data.db.ItemProgressEntity
 import com.funnylanguage.app.data.db.MeaningOverrideEntity
@@ -13,6 +16,7 @@ import com.funnylanguage.app.data.db.SkillScheduleEntity
 import com.funnylanguage.app.data.db.WeeklyGoalEntity
 import com.funnylanguage.app.data.settings.Settings
 import com.funnylanguage.app.data.settings.SettingsRepository
+import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.ContentType
 import com.funnylanguage.app.domain.SkillRules
 import com.funnylanguage.app.domain.SrsRules
@@ -26,7 +30,10 @@ import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.intOrNull
 import kotlinx.serialization.json.jsonObject
 
-/** Toàn bộ tiến độ và cài đặt. Nội dung học không nằm trong sao lưu vì đã đóng gói trong app. */
+/**
+ * Toàn bộ tiến độ, cài đặt và các chủ đề tự import. Nội dung dựng sẵn không nằm trong sao lưu vì đã
+ * đóng gói trong app. Định dạng 2 thêm các chủ đề; file định dạng 1 vẫn đọc được.
+ */
 @Serializable
 data class BackupData(
     val app: String,
@@ -42,7 +49,13 @@ data class BackupData(
     val runningTimer: RunningTimerEntity?,
     val weeklyGoals: List<WeeklyGoalEntity>,
     val milestones: List<MilestoneShownEntity>,
-)
+    val customTopics: List<CustomTopicEntity> = emptyList(),
+    val customWords: List<CustomWordEntity> = emptyList(),
+    val customQuestions: List<CustomQuestionEntity> = emptyList(),
+) {
+    /** File cũ không biết tới chủ đề tự import, nên khôi phục nó không được đụng tới các chủ đề đang có. */
+    val hasCustomTopics: Boolean get() = formatVersion >= 2
+}
 
 class BackupException(message: String, cause: Throwable? = null) : Exception(message, cause)
 
@@ -71,6 +84,9 @@ class BackupRepository(
                 runningTimer = dao.timer(),
                 weeklyGoals = dao.goals(),
                 milestones = dao.milestones(),
+                customTopics = dao.customTopics(),
+                customWords = dao.customWords(),
+                customQuestions = dao.customQuestions(),
             )
         }
         return json.encodeToString(data)
@@ -84,7 +100,9 @@ class BackupRepository(
                 throw BackupException("Đây không phải file sao lưu của Kotori.")
             }
             val version = (root["formatVersion"] as? JsonPrimitive)?.intOrNull
-            if (version != FORMAT) throw BackupException("File sao lưu thuộc định dạng app này chưa đọc được.")
+            if (version == null || version !in 1..FORMAT) {
+                throw BackupException("File sao lưu thuộc định dạng app này chưa đọc được.")
+            }
             json.decodeFromString<BackupData>(text)
         } catch (e: SerializationException) {
             throw BackupException("File sao lưu bị hỏng.", e)
@@ -100,6 +118,16 @@ class BackupRepository(
         // Đồng hồ đã quá giờ kết thúc không được khôi phục: không biết buổi đó có được học hết hay không.
         val timer = data.runningTimer?.takeIf { it.endAtMillis == null || it.endAtMillis > clock.millis() }
         db.withWriteTransaction {
+            // Phải đọc trước khi xóa các bảng.
+            val data = if (data.hasCustomTopics) data else data.keepingCustomProgress()
+            if (data.hasCustomTopics) {
+                dao.clearCustomTopics()
+                dao.clearCustomWords()
+                dao.clearCustomQuestions()
+                dao.insertCustomTopics(data.customTopics)
+                dao.insertCustomWords(data.customWords)
+                dao.insertCustomQuestions(data.customQuestions)
+            }
             dao.clearProgress()
             dao.clearReviews()
             dao.clearOverrides()
@@ -120,6 +148,18 @@ class BackupRepository(
             dao.insertMilestones(data.milestones)
         }
         settings.restore(data.settings)
+    }
+
+    /** Ghép tiến độ của các chủ đề tự import đang có vào dữ liệu của file cũ. */
+    private suspend fun BackupData.keepingCustomProgress(): BackupData {
+        fun custom(id: String) = ContentType.fromIdOrNull(id)?.area == Area.CUSTOM
+        return copy(
+            progress = progress + dao.progress().filter { it.area == Area.CUSTOM },
+            // ID 0 để database cấp ID mới, tránh trùng với lượt trả lời trong file.
+            reviews = reviews + dao.reviews().filter { it.area == Area.CUSTOM }.map { it.copy(id = 0) },
+            meaningOverrides = meaningOverrides + dao.overrides().filter { custom(it.itemId) },
+            reports = reports + dao.reports().filter { it.area == Area.CUSTOM },
+        )
     }
 
     private fun validate(data: BackupData) {
@@ -145,6 +185,21 @@ class BackupRepository(
         unique(data.weeklyGoals.map { it.habit })
         unique(data.milestones.map { it.area to it.days })
         data.weeklyGoals.forEach { check(it.daysPerWeek in 1..7) }
+        unique(data.customTopics.map { it.id })
+        unique(data.customWords.map { it.id })
+        unique(data.customQuestions.map { it.id })
+        val topics = data.customTopics.mapTo(HashSet()) { it.id }
+        data.customTopics.forEach { check(it.name.isNotBlank()) }
+        data.customWords.forEach {
+            check(it.topicId in topics && ContentType.fromIdOrNull(it.id) == ContentType.CUSTOM_WORD)
+        }
+        data.customQuestions.forEach {
+            check(it.topicId in topics && ContentType.fromIdOrNull(it.id) == ContentType.CUSTOM_QUESTION)
+            check(it.options.size == 4 && it.answerIndex in 0..3)
+        }
+        if (!data.hasCustomTopics) {
+            check(data.customTopics.isEmpty() && data.progress.none { it.area == Area.CUSTOM })
+        }
         data.skillSchedule?.let { check(it.id == 0 && it.turnIndex in SkillRules.CYCLE.indices) }
         data.runningTimer?.let {
             check(it.id == 0 && it.durationMillis > 0)
@@ -155,7 +210,7 @@ class BackupRepository(
 
     private companion object {
         const val APP = "com.funnylanguage.app"
-        const val FORMAT = 1
+        const val FORMAT = 2
         val json = Json { encodeDefaults = true }
     }
 }

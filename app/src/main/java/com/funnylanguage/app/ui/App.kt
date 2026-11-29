@@ -23,8 +23,10 @@ import com.funnylanguage.app.data.content.ContentException
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.Habit
 import com.funnylanguage.app.domain.N2Skill
+import com.funnylanguage.app.ui.session.CustomQuizRoute
 import com.funnylanguage.app.ui.session.GrammarRoute
 import com.funnylanguage.app.ui.session.SessionRoute
+import com.funnylanguage.app.ui.session.TopicSessionRoute
 import kotlinx.coroutines.launch
 
 private sealed interface ContentState {
@@ -60,6 +62,11 @@ private object Routes {
     const val TIMER = "timer"
     const val SETTINGS = "settings"
     const val SOURCES = "sources"
+    const val TOPICS = "topics"
+    fun topic(id: String) = "topic/$id"
+    fun topicVocab(id: String, extra: Boolean) = "topic/$id/vocab/$extra"
+    fun topicQuiz(id: String, extra: Boolean) = "topic/$id/quiz/$extra"
+    fun topicImport(id: String, kind: ImportKind) = "topic/$id/import/${kind.name}"
     fun area(area: Area) = "area/${area.name}"
     fun vocab(area: Area, extra: Boolean) = "vocab/${area.name}/$extra"
     fun grammar(area: Area, extra: Boolean) = "grammar/${area.name}/$extra"
@@ -68,6 +75,8 @@ private object Routes {
 private fun NavBackStackEntry.area() = Area.valueOf(arguments!!.getString("area")!!)
 
 private fun NavBackStackEntry.extra() = arguments!!.getString("extra").toBoolean()
+
+private fun NavBackStackEntry.topicId() = arguments!!.getString("topic")!!
 
 @Composable
 private fun Navigation(container: AppContainer) {
@@ -81,7 +90,32 @@ private fun Navigation(container: AppContainer) {
                 onOpen = { entry.go(nav, Routes.area(it)) },
                 onHabits = { entry.go(nav, Routes.HABITS) },
                 onSettings = { entry.go(nav, Routes.SETTINGS) },
+                onTopics = { entry.go(nav, Routes.TOPICS) },
             )
+        }
+        composable(Routes.TOPICS) { entry ->
+            TopicListScreen(container, onBack = { entry.back(nav) }) { entry.go(nav, Routes.topic(it)) }
+        }
+        composable("topic/{topic}") { entry ->
+            val id = entry.topicId()
+            TopicScreen(
+                container = container,
+                topicId = id,
+                onBack = { entry.back(nav) },
+                onVocab = { entry.go(nav, Routes.topicVocab(id, it)) },
+                onQuiz = { entry.go(nav, Routes.topicQuiz(id, it)) },
+                onImport = { entry.go(nav, Routes.topicImport(id, it)) },
+            )
+        }
+        composable("topic/{topic}/vocab/{extra}") { entry ->
+            TopicSessionRoute(container, entry.topicId(), entry.extra()) { entry.back(nav) }
+        }
+        composable("topic/{topic}/quiz/{extra}") { entry ->
+            CustomQuizRoute(container, entry.topicId(), entry.extra()) { entry.back(nav) }
+        }
+        composable("topic/{topic}/import/{kind}") { entry ->
+            val kind = ImportKind.valueOf(entry.arguments!!.getString("kind")!!)
+            ImportScreen(container, entry.topicId(), kind) { entry.back(nav) }
         }
         composable(Routes.HABITS) { entry ->
             HabitsScreen(

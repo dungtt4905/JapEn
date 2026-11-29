@@ -141,7 +141,8 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
     val exportReports = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("text/csv")) { uri ->
         if (uri != null) {
             fileAction("Đã xuất danh sách mục báo lỗi.") {
-                val items = Area.entries.flatMap { container.study.overview(it).reported }
+                val items = Area.builtIn.flatMap { container.study.overview(it).reported } +
+                    container.custom.reported()
                 write(uri, ReportExport.csv(items, ZoneId.systemDefault()))
             }
         }
@@ -260,7 +261,7 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
         }
 
         SectionCard("Sao lưu") {
-            Text("File chứa toàn bộ tiến độ và cài đặt. Hãy xuất trước khi xóa app hoặc đổi máy.")
+            Text("File chứa toàn bộ tiến độ, cài đặt và các chủ đề đã import. Hãy xuất trước khi xóa app hoặc đổi máy.")
             OutlinedButton(
                 { exportBackup.launch("kotori-${LocalDate.now()}.json") },
                 Modifier.fillMaxWidth(),
@@ -300,7 +301,12 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
                 Text(
                     "File xuất lúc $exported: ${data.progress.size} mục đã học, " +
                         "${data.activities.size} buổi đã hoàn thành.\n\n" +
-                        "Tiến độ và cài đặt hiện tại sẽ bị thay bằng nội dung file."
+                        "Tiến độ và cài đặt hiện tại sẽ bị thay bằng nội dung file. " +
+                        if (data.hasCustomTopics) {
+                            "Chủ đề của tôi cũng được thay bằng ${data.customTopics.size} chủ đề trong file."
+                        } else {
+                            "File cũ không chứa chủ đề tự import nên các chủ đề đang có được giữ nguyên."
+                        }
                 )
             },
             confirmButton = {

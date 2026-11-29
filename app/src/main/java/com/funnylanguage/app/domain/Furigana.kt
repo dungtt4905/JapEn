@@ -49,6 +49,44 @@ object Furigana {
         return result.append(word.substring(last)).toString()
     }
 
+    /**
+     * Tìm đoạn trong [text] ứng với [target], không kể furigana và chữ hoa thường. Trả về đúng đoạn gốc
+     * (còn nguyên phần đọc) để thay bằng chỗ trống không làm lộ cách đọc; null nếu không có.
+     * Chữ Latin phải khớp trọn từ.
+     */
+    fun locate(text: String, target: String): String? {
+        val wanted = plain(target).trim()
+        if (wanted.isEmpty()) return null
+        // Vị trí trong [text] của từng ký tự văn bản thuần.
+        val shown = StringBuilder()
+        val starts = mutableListOf<Int>()
+        val ends = mutableListOf<Int>()
+        var reading = false
+        text.forEachIndexed { i, char ->
+            when {
+                char == '{' -> reading = true
+                char == '}' -> {
+                    reading = false
+                    if (ends.isNotEmpty()) ends[ends.lastIndex] = i + 1
+                }
+                !reading -> {
+                    shown.append(char)
+                    starts += i
+                    ends += i + 1
+                }
+            }
+        }
+        fun latin(index: Int) = shown.getOrNull(index)?.let { it.code < 0x3000 && it.isLetterOrDigit() } == true
+        var from = shown.indexOf(wanted, ignoreCase = true)
+        while (from >= 0) {
+            val to = from + wanted.length
+            val cutsWord = (latin(from) && latin(from - 1)) || (latin(to - 1) && latin(to))
+            if (!cutsWord) return text.substring(starts[from], ends[to - 1])
+            from = shown.indexOf(wanted, from + 1, ignoreCase = true)
+        }
+        return null
+    }
+
     private const val NO_LINE_START = "、。，．！？!?」』）)】〉》・：；:;,.ー〜…ぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮ々"
     private const val NO_LINE_END = "「『（(【〈《"
 

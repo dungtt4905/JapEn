@@ -243,9 +243,9 @@ fun QuestionBody(
         QuestionKind.CLOZE -> "Chọn từ điền vào chỗ trống"
         QuestionKind.READING -> "Chọn cách đọc đúng"
         QuestionKind.SYNONYM -> "Chọn từ đồng nghĩa"
-        QuestionKind.N2_GRAMMAR, QuestionKind.TOEIC_GRAMMAR -> "Chọn đáp án đúng"
+        QuestionKind.N2_GRAMMAR, QuestionKind.TOEIC_GRAMMAR, QuestionKind.CUSTOM -> "Chọn đáp án đúng"
     }
-    val promptStyle = if (question.kind == QuestionKind.TOEIC_GRAMMAR) {
+    val promptStyle = if (question.kind == QuestionKind.TOEIC_GRAMMAR || question.kind == QuestionKind.CUSTOM) {
         MaterialTheme.typography.titleLarge
     } else {
         MaterialTheme.typography.headlineSmall

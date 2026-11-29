@@ -17,6 +17,18 @@ interface BackupDao {
     @Query("SELECT * FROM weekly_goal ORDER BY habit") suspend fun goals(): List<WeeklyGoalEntity>
     @Query("SELECT * FROM milestone_shown ORDER BY area, days") suspend fun milestones(): List<MilestoneShownEntity>
 
+    @Query("SELECT * FROM custom_topic ORDER BY id") suspend fun customTopics(): List<CustomTopicEntity>
+    @Query("SELECT * FROM custom_word ORDER BY id") suspend fun customWords(): List<CustomWordEntity>
+    @Query("SELECT * FROM custom_question ORDER BY id") suspend fun customQuestions(): List<CustomQuestionEntity>
+
+    @Query("DELETE FROM custom_topic") suspend fun clearCustomTopics()
+    @Query("DELETE FROM custom_word") suspend fun clearCustomWords()
+    @Query("DELETE FROM custom_question") suspend fun clearCustomQuestions()
+
+    @Insert suspend fun insertCustomTopics(rows: List<CustomTopicEntity>)
+    @Insert suspend fun insertCustomWords(rows: List<CustomWordEntity>)
+    @Insert suspend fun insertCustomQuestions(rows: List<CustomQuestionEntity>)
+
     @Query("DELETE FROM item_progress") suspend fun clearProgress()
     @Query("DELETE FROM review_log") suspend fun clearReviews()
     @Query("DELETE FROM meaning_override") suspend fun clearOverrides()

@@ -166,7 +166,7 @@ fun HabitsScreen(container: AppContainer, onBack: () -> Unit, onStudy: (Habit) -
         }
 
         SectionCard("Chuỗi ngày") {
-            Area.entries.forEach { area -> StreakBlock(area, overview.streaks.getValue(area)) }
+            Area.builtIn.forEach { area -> StreakBlock(area, overview.streaks.getValue(area)) }
         }
 
         Calendar(
