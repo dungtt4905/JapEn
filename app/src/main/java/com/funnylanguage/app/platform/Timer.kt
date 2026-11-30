@@ -118,7 +118,8 @@ class RestoreReceiver : BroadcastReceiver() {
         if (!timeChanged && !restarted) return
         runShort(context) {
             container.skills.restoreAlarm()
-            container.nightNag.apply(container.settings.settings.first().nightNag)
+            val chosen = container.settings.settings.first()
+            container.nightNag.apply(chosen.nightNag, chosen.nightNagStart)
             if (timeChanged) {
                 container.reminders.applyAll(
                     container.settings.settings.first().allReminders(),

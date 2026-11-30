@@ -85,7 +85,7 @@ open class FunnyLanguageApp : Application() {
         scope.launch {
             val settings = container.settings.settings.first()
             container.reminders.applyAll(settings.allReminders(), ExistingWorkPolicy.KEEP)
-            container.nightNag.apply(settings.nightNag)
+            container.nightNag.apply(settings.nightNag, settings.nightNagStart)
         }
     }
 }

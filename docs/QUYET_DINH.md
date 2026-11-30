@@ -150,3 +150,8 @@ Bổ sung cho `spec.md`. Chỗ nào khác đặc tả thì theo file này.
 
 - Đang học N1 thì mọi màn hình tiếng Nhật và thẻ tiếng Nhật ở màn chính đổi sang lá phong mùa thu: nền và thẻ màu ấm,
   màu nhấn đỏ cam, banner, cây trong khối, lá rơi. N2 giữ hoa anh đào; khu khác không đổi. Vẽ trong `ui/Momiji.kt`.
+
+## Giờ bắt đầu nhắc cuối ngày (bản 1.9, ngày 30/11/2026)
+
+- Người dùng chọn giờ bắt đầu nhắc liên tục trong Cài đặt (mặc định 23:00, muộn nhất 23:55). Từ giờ đó cứ 5 phút
+  nhắc một lần đến hết ngày. Đổi giờ thì lời nhắc đang hiện bị gỡ. Giờ đã chọn nằm trong file sao lưu.

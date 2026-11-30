@@ -8,10 +8,12 @@ import com.funnylanguage.app.FunnyLanguageApp
 import com.funnylanguage.app.domain.ActivityKind
 import com.funnylanguage.app.domain.Habit
 import com.funnylanguage.app.domain.N2Skill
+import com.funnylanguage.app.domain.NightNagRules
 import com.funnylanguage.app.platform.runNightNag
 import java.time.LocalDate
 import java.time.ZoneId
 import java.time.ZonedDateTime
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Test
@@ -57,11 +59,30 @@ class NightNagTest {
     }
 
     @Test
+    fun earlierStartTimeNagsEarlier() = runBlocking<Unit> {
+        val container = (context as FunnyLanguageApp).container
+        val notifications = shadowOf(context.getSystemService(NotificationManager::class.java))
+        val evening = LocalDate.now().atTime(20, 10).atZone(ZoneId.systemDefault())
+        // Cài đặt dùng chung giữa các test trong cùng tiến trình.
+        container.settings.setNightNag(true)
+        container.settings.setNightNagStart(NightNagRules.DEFAULT_START_MINUTE)
+        container.runNightNag(evening)
+        assertEquals(0, notifications.allNotifications.size)
+        container.settings.setNightNagStart(20 * 60)
+        container.runNightNag(evening)
+        assertEquals(1, notifications.allNotifications.size)
+        // Cài đặt này đi theo bản sao lưu và bị chặn ở mốc muộn nhất.
+        container.settings.setNightNagStart(24 * 60)
+        assertEquals(NightNagRules.LAST_START_MINUTE, container.settings.settings.first().nightNagStart)
+        container.settings.setNightNagStart(NightNagRules.DEFAULT_START_MINUTE)
+    }
+
+    @Test
     fun turningOffCancelsTheAlarm() = runBlocking<Unit> {
         val container = (context as FunnyLanguageApp).container
         val alarms = shadowOf(context.getSystemService(AlarmManager::class.java))
         container.settings.setNightNag(true)
-        container.nightNag.apply(true)
+        container.nightNag.apply(true, NightNagRules.DEFAULT_START_MINUTE)
         assertEquals(1, alarms.scheduledAlarms.size)
         container.settings.setNightNag(false)
         container.runNightNag(ZonedDateTime.now())

@@ -11,6 +11,7 @@ import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.CustomAmount
 import com.funnylanguage.app.domain.Habit
 import com.funnylanguage.app.domain.JlptLevel
+import com.funnylanguage.app.domain.NightNagRules
 import com.funnylanguage.app.domain.QuotaRules
 import com.funnylanguage.app.domain.Reminder
 import com.funnylanguage.app.domain.ReminderRules
@@ -33,8 +34,10 @@ data class Settings(
     val jaLevel: JlptLevel? = null,
     val timer: TimerMinutes = TimerMinutes(),
     val reminders: Map<Habit, Reminder> = emptyMap(),
-    /** Nhắc liên tục từ 23 giờ khi còn thói quen chưa xong. */
+    /** Nhắc liên tục khi còn thói quen chưa xong. */
     val nightNag: Boolean = true,
+    /** Phút trong ngày bắt đầu nhắc liên tục. */
+    val nightNagStart: Int = NightNagRules.DEFAULT_START_MINUTE,
     /** Tiếng chim khi tương tác. */
     val birdSounds: Boolean = true,
     /** Tiếng lá xào xạc khi chạm màn hình. */
@@ -76,6 +79,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
                 if (enabled == null || minute == null) null else habit to Reminder(enabled, minute)
             }.toMap(),
             nightNag = prefs[NIGHT_NAG] ?: true,
+            nightNagStart = prefs[NIGHT_NAG_START] ?: NightNagRules.DEFAULT_START_MINUTE,
             birdSounds = prefs[BIRD_SOUNDS] ?: true,
             touchSounds = prefs[TOUCH_SOUNDS] ?: true,
             showTranslation = prefs[TRANSLATION] ?: true,
@@ -123,6 +127,10 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         store.edit { it[NIGHT_NAG] = enabled }
     }
 
+    suspend fun setNightNagStart(minuteOfDay: Int) {
+        store.edit { it[NIGHT_NAG_START] = minuteOfDay.coerceIn(0, NightNagRules.LAST_START_MINUTE) }
+    }
+
     suspend fun setBirdSounds(enabled: Boolean) {
         store.edit { it[BIRD_SOUNDS] = enabled }
     }
@@ -160,6 +168,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         setTimerMinutes(settings.timer)
         settings.reminders.forEach { (habit, reminder) -> setReminder(habit, reminder) }
         setNightNag(settings.nightNag)
+        setNightNagStart(settings.nightNagStart)
         setBirdSounds(settings.birdSounds)
         setTouchSounds(settings.touchSounds)
         setShowTranslation(settings.showTranslation)
@@ -189,6 +198,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         val FURIGANA = booleanPreferencesKey("show_furigana")
         val JA_LEVEL = stringPreferencesKey("jlpt_level")
         val NIGHT_NAG = booleanPreferencesKey("night_nag")
+        val NIGHT_NAG_START = intPreferencesKey("night_nag_start")
         val BIRD_SOUNDS = booleanPreferencesKey("bird_sounds")
         val TOUCH_SOUNDS = booleanPreferencesKey("touch_sounds")
         val TRANSLATION = booleanPreferencesKey("show_translation")

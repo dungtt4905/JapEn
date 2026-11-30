@@ -34,20 +34,21 @@ class NightNag(private val context: Context, private val clock: Clock) {
     )
 
     /** Đặt lần kiểm tra kế tiếp, hoặc hủy và gỡ thông báo khi đã tắt. */
-    fun apply(enabled: Boolean) {
+    fun apply(enabled: Boolean, startMinute: Int) {
         if (!enabled) {
             alarms.cancel(intent())
             dismiss()
             return
         }
-        val next = NightNagRules.next(ZonedDateTime.now(clock))
+        val start = NightNagRules.startTime(startMinute)
+        val next = NightNagRules.next(ZonedDateTime.now(clock), start)
         val at = next.toInstant().toEpochMilli()
         val exact = Build.VERSION.SDK_INT < Build.VERSION_CODES.S || alarms.canScheduleExactAlarms()
         when {
             // Không có quyền báo thức chính xác: vẫn đặt báo thức thường, có thể trễ.
             !exact -> alarms.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at, intent())
-            // Chờ đến 23 giờ: không hiện biểu tượng báo thức suốt cả ngày.
-            next.toLocalTime() == NightNagRules.START ->
+            // Chờ đến giờ bắt đầu: không hiện biểu tượng báo thức suốt cả ngày.
+            next.toLocalTime() == start ->
                 alarms.setExactAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at, intent())
             // Trong khung nhắc: máy ngủ sâu giãn các báo thức khác ra quá 5 phút, setAlarmClock thì không.
             else -> alarms.setAlarmClock(AlarmManager.AlarmClockInfo(at, openApp(context)), intent())
@@ -85,15 +86,18 @@ class NightNag(private val context: Context, private val clock: Clock) {
 
 /** Một lần kiểm tra: đặt lần kế tiếp trước để lỗi phía sau không làm đứt chuỗi, rồi nhắc nếu cần. */
 suspend fun AppContainer.runNightNag(now: ZonedDateTime) {
-    val enabled = settings.settings.first().nightNag
-    nightNag.apply(enabled)
-    if (!enabled) return
+    val chosen = settings.settings.first()
+    nightNag.apply(chosen.nightNag, chosen.nightNagStart)
+    if (!chosen.nightNag) return
 
     skills.finishIfDue()
     // Đồng hồ đang tạm dừng thì không tính là đang học.
     val counting = skills.runningTimer()?.countdown?.paused == false
-    val pending = NightNagRules.pending(now, habits.overview().doneToday, presence.studying || counting)
-    if (pending.isEmpty()) nightNag.dismiss() else nightNag.show(pending, settings.settings.first().studyLevel)
+    val pending = NightNagRules.pending(
+        now, habits.overview().doneToday, presence.studying || counting,
+        NightNagRules.startTime(chosen.nightNagStart),
+    )
+    if (pending.isEmpty()) nightNag.dismiss() else nightNag.show(pending, chosen.studyLevel)
 }
 
 class NightNagReceiver : BroadcastReceiver() {

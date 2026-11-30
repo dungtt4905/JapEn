@@ -48,6 +48,7 @@ import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.Cue
 import com.funnylanguage.app.domain.Habit
 import com.funnylanguage.app.domain.JlptLevel
+import com.funnylanguage.app.domain.NightNagRules
 import com.funnylanguage.app.domain.Reminder
 import com.funnylanguage.app.domain.TimerMinutes
 import com.funnylanguage.app.domain.Voice
@@ -71,6 +72,7 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
     val scope = rememberCoroutineScope()
     var message by remember { mutableStateOf<String?>(null) }
     var picking by remember { mutableStateOf<Habit?>(null) }
+    var pickingNag by remember { mutableStateOf(false) }
     var pendingImport by remember { mutableStateOf<BackupData?>(null) }
     var notificationsAllowed by remember { mutableStateOf(true) }
 
@@ -192,24 +194,32 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
         }
 
         SectionCard("Nhắc cuối ngày") {
+            val start = NightNagRules.startTime(settings.nightNagStart).format(clockTime)
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Text("Nhắc liên tục từ 23:00", Modifier.weight(1f))
+                Text("Nhắc liên tục", Modifier.weight(1f))
                 Switch(
                     settings.nightNag,
                     { enabled ->
                         scope.launch {
                             container.settings.setNightNag(enabled)
-                            container.nightNag.apply(enabled)
+                            container.nightNag.apply(enabled, settings.nightNagStart)
                         }
                         if (enabled && Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
                             permission.launch(Manifest.permission.POST_NOTIFICATIONS)
                         }
                     },
-                    Modifier.semantics { contentDescription = "Nhắc liên tục từ 23:00" },
+                    Modifier.semantics { contentDescription = "Nhắc liên tục" },
                 )
             }
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text("Bắt đầu nhắc lúc", Modifier.weight(1f))
+                TextButton(
+                    { pickingNag = true },
+                    Modifier.semantics { contentDescription = "Bắt đầu nhắc lúc $start" },
+                ) { Text(start) }
+            }
             Text(
-                "Còn mục chưa xong thì cứ 5 phút nhắc một lần đến hết ngày. " +
+                "Từ $start, còn mục chưa xong thì cứ 5 phút nhắc một lần đến hết ngày. " +
                     "Đang học hoặc đồng hồ đọc/nghe đang chạy thì không nhắc.",
                 style = MaterialTheme.typography.bodySmall,
             )
@@ -309,6 +319,23 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
         )
     }
 
+    if (pickingNag) {
+        TimeDialog(
+            Reminder(settings.nightNag, settings.nightNagStart),
+            onDismiss = { pickingNag = false },
+            onPick = { picked ->
+                val minute = picked.coerceAtMost(NightNagRules.LAST_START_MINUTE)
+                scope.launch {
+                    container.settings.setNightNagStart(minute)
+                    // Gỡ lời nhắc đang hiện theo giờ cũ; đến giờ mới sẽ nhắc lại nếu còn việc.
+                    container.nightNag.dismiss()
+                    container.nightNag.apply(settings.nightNag, minute)
+                }
+                pickingNag = false
+            },
+        )
+    }
+
     pendingImport?.let { data ->
         val exported = Instant.ofEpochMilli(data.exportedAt).atZone(ZoneId.systemDefault()).format(stamp)
         AlertDialog(
@@ -335,7 +362,7 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
                         container.skills.resetAlarm()
                         val restored = container.settings.settings.first()
                         container.reminders.applyAll(restored.allReminders(), ExistingWorkPolicy.REPLACE)
-                        container.nightNag.apply(restored.nightNag)
+                        container.nightNag.apply(restored.nightNag, restored.nightNagStart)
                     }
                 }) { Text("Thay thế") }
             },
