@@ -145,3 +145,8 @@ Bổ sung cho `spec.md`. Chỗ nào khác đặc tả thì theo file này.
 - Ngữ pháp N1: mỗi mẫu 2 câu hỏi (một mẫu gộp có 4); cột "Ngữ cảnh" của file nguồn là nhãn chủ đề nên không hiển thị.
 - Nội dung N1 giữ nguyên theo file người dùng, chưa rà nghĩa. Furigana câu từ vựng gắn tự động, rà theo danh sách
   cặp chữ - cách đọc, không đọc lại từng câu.
+
+## Theme Momiji cho N1 (ngày 30/11/2026)
+
+- Đang học N1 thì mọi màn hình tiếng Nhật và thẻ tiếng Nhật ở màn chính đổi sang lá phong mùa thu: nền và thẻ màu ấm,
+  màu nhấn đỏ cam, banner, cây trong khối, lá rơi. N2 giữ hoa anh đào; khu khác không đổi. Vẽ trong `ui/Momiji.kt`.

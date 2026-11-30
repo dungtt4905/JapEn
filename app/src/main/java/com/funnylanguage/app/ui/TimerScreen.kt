@@ -74,7 +74,7 @@ fun TimerScreen(container: AppContainer, onBack: () -> Unit) {
 
     val accent = Area.JA.accent
 
-    AppScreen(title = running?.skill?.label ?: "Đồng hồ", onBack = onBack, scene = Scene.JAPAN) {
+    AppScreen(title = running?.skill?.label ?: "Đồng hồ", onBack = onBack, scene = Area.JA.scene) {
         val center = Modifier.align(Alignment.CenterHorizontally)
         val timer = running
         if (timer == null) {

@@ -44,7 +44,7 @@ import com.funnylanguage.app.ui.RubyText
 import com.funnylanguage.app.ui.StudyingEffect
 import com.funnylanguage.app.ui.TranslationToggle
 import com.funnylanguage.app.ui.accent
-import com.funnylanguage.app.ui.blossom
+import com.funnylanguage.app.ui.flora
 import com.funnylanguage.app.ui.leaf
 import com.funnylanguage.app.ui.scene
 import kotlinx.coroutines.launch
@@ -233,6 +233,7 @@ private fun TwoButtons(secondary: String, onSecondary: () -> Unit, primary: @Com
 private fun FlashcardFront(area: Area, headword: String) {
     val accent = area.accent
     val scenery = LocalExtraColors.current.scenery
+    val scene = area.scene
     Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.TopCenter) {
         Card(
             Modifier.fillMaxWidth().padding(top = 44.dp),
@@ -249,8 +250,9 @@ private fun FlashcardFront(area: Area, headword: String) {
                     corners.forEachIndexed { index, at ->
                         val side = if (index == 0) 1f else -1f
                         if (area == Area.JA) {
-                            blossom(scenery.sakura, at, 13.dp.toPx())
-                            blossom(scenery.sakura, at + Offset(side * 24.dp.toPx(), -side * 4.dp.toPx()), 7.dp.toPx())
+                            flora(scene, scenery, at, 13.dp.toPx(), index = index)
+                            val small = at + Offset(side * 24.dp.toPx(), -side * 4.dp.toPx())
+                            flora(scene, scenery, small, 7.dp.toPx(), index = index + 1)
                         } else {
                             leaf(scenery.leaf, at, side * 30.dp.toPx(), -side * 6.dp.toPx())
                             leaf(scenery.leaf, at, -side * 4.dp.toPx(), side * 26.dp.toPx())

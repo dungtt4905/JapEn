@@ -7,9 +7,11 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
@@ -27,7 +29,7 @@ private val JlptLevel.summary: String
 
 /** Hỏi cấp độ ở lần mở app đầu tiên (người đang dùng được hỏi một lần sau khi cập nhật). */
 @Composable
-fun LevelScreen(onChoose: (JlptLevel) -> Unit) = SceneBackground(Area.JA.scene) {
+fun LevelScreen(onChoose: (JlptLevel) -> Unit) = SceneBackground(Scene.JAPAN) {
     Column(
         Modifier.fillMaxSize().safeDrawingPadding().verticalScroll(rememberScrollState()).padding(20.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp),
@@ -38,9 +40,20 @@ fun LevelScreen(onChoose: (JlptLevel) -> Unit) = SceneBackground(Area.JA.scene) 
             color = MaterialTheme.colorScheme.onBackground,
         )
         JlptLevel.entries.forEach { level ->
-            SectionCard("JLPT $level", tree = level.ordinal + 1) {
-                Text(level.summary, style = MaterialTheme.typography.bodyMedium)
-                BigButton("Học $level", { onChoose(level) }, accent = Area.JA.accent)
+            // Mỗi thẻ mang theme của cấp đó: N2 anh đào, N1 lá phong.
+            CompositionLocalProvider(LocalJlptLevel provides level) {
+                val scene = Area.JA.scene
+                SeasonTheme(scene) {
+                    CompositionLocalProvider(
+                        LocalScene provides scene,
+                        LocalContentColor provides MaterialTheme.colorScheme.onSurface,
+                    ) {
+                        SectionCard("JLPT $level", tree = level.ordinal + 1) {
+                            Text(level.summary, style = MaterialTheme.typography.bodyMedium)
+                            BigButton("Học $level", { onChoose(level) }, accent = Area.JA.accent)
+                        }
+                    }
+                }
             }
         }
         Text(

@@ -38,6 +38,7 @@ import androidx.compose.ui.text.intl.LocaleList
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.funnylanguage.app.domain.Area
+import com.funnylanguage.app.domain.JlptLevel
 
 /** Phong cảnh của một nhóm màn hình, cùng loài chim đại diện. */
 enum class Scene(val mascot: BirdKind) {
@@ -52,10 +53,18 @@ enum class Scene(val mascot: BirdKind) {
 
     /** Rừng có cú mèo: Cài đặt và Nguồn dữ liệu. */
     GROVE(BirdKind.OWL),
+
+    /** Momiji, lá phong mùa thu: khu tiếng Nhật khi học N1. */
+    MOMIJI(BirdKind.MEJIRO),
 }
 
 /** Chủ đề tự import dùng chung phong cảnh (và màu) với khu tiếng Anh. */
-val Area.scene: Scene get() = if (this == Area.JA) Scene.JAPAN else Scene.EUROPE
+val Area.scene: Scene
+    @Composable get() = when {
+        this != Area.JA -> Scene.EUROPE
+        LocalJlptLevel.current == JlptLevel.N1 -> Scene.MOMIJI
+        else -> Scene.JAPAN
+    }
 
 val LocalScene = compositionLocalOf { Scene.FOREST }
 
@@ -70,7 +79,7 @@ fun SceneBackground(
     /** Ban đêm treo dây đèn dọc mép trên màn hình. */
     topLights: Boolean = true,
     content: @Composable BoxScope.() -> Unit,
-) {
+) = SeasonTheme(scene) {
     val scenery = LocalExtraColors.current.scenery
     val time = loop(16_000, enabled = !quiet)
     val motion = motionEnabled()
@@ -128,6 +137,16 @@ private fun DrawScope.backdrop(scene: Scene, scenery: Scenery, tall: Float, alph
             hill(scenery.ground, h - tall * 0.08f, h - tall * 0.26f, h - tall * 0.12f, alpha)
         }
 
+        Scene.MOMIJI -> {
+            fuji(scenery.mountain, scenery.snow, w * 0.68f, h - tall * 0.2f, tall * 0.75f, alpha)
+            hill(scenery.farHill, h - tall * 0.34f, h - tall * 0.6f, h - tall * 0.22f, alpha)
+            mapleTree(scenery, w * 0.1f, h - tall * 0.1f, tall * 0.68f, alpha, index = 1)
+            mapleTree(scenery, w * 0.89f, h - tall * 0.08f, tall * 0.72f, alpha)
+            mapleTree(scenery, w * 0.74f, h - tall * 0.12f, tall * 0.44f, alpha, index = 2)
+            torii(w * 0.37f, h - tall * 0.14f, tall * 0.3f, alpha)
+            hill(scenery.ground, h - tall * 0.08f, h - tall * 0.26f, h - tall * 0.12f, alpha)
+        }
+
         Scene.EUROPE -> {
             hill(scenery.farHill, h - tall * 0.55f, top + tall * 0.2f, h - tall * 0.25f, alpha)
             roundTree(scenery.farTree, scenery.branch, w * 0.12f, h - tall * 0.22f, tall * 0.65f, alpha)
@@ -161,8 +180,8 @@ private fun DrawScope.garland(scene: Scene, scenery: Scenery, top: Float, alpha:
     repeat(6) { index ->
         val at = from + (to - from) * (0.07f + index * 0.17f)
         val side = if (index % 2 == 0) 1f else -1f
-        if (scene == Scene.JAPAN) {
-            blossom(scenery.sakura, at + Offset(0f, side * 6.dp.toPx()), 7.dp.toPx(), alpha)
+        if (scene == Scene.JAPAN || scene == Scene.MOMIJI) {
+            flora(scene, scenery, at + Offset(0f, side * 6.dp.toPx()), 7.dp.toPx(), alpha, index)
         } else {
             leaf(scenery.leaf, at, 7.dp.toPx(), side * 14.dp.toPx(), alpha)
         }
@@ -180,6 +199,7 @@ private fun DrawScope.falling(scene: Scene, scenery: Scenery, t: Float) {
         rotate(progress * 360f * (1 + index % 2), pivot = at) {
             when (scene) {
                 Scene.JAPAN -> leaf(scenery.sakura, at, 9.dp.toPx(), 5.dp.toPx(), 0.9f)
+                Scene.MOMIJI -> maple(scenery.mapleColor(index), at, 9.dp.toPx(), 0.9f)
                 Scene.EUROPE -> leaf(
                     if (index % 2 == 0) Color(0xFFD98E3A) else scenery.leaf,
                     at, 11.dp.toPx(), 6.dp.toPx(), 0.75f,
@@ -201,9 +221,10 @@ private val FALLING = listOf(
 fun AreaBanner(area: Area) {
     val scenery = LocalExtraColors.current.scenery
     val japanese = area == Area.JA
+    val scene = area.scene
     BoxWithConstraints(Modifier.fillMaxWidth().height(BANNER).clip(MaterialTheme.shapes.extraLarge)) {
         val width = maxWidth
-        Canvas(Modifier.matchParentSize()) { if (japanese) japanBanner(scenery) else europeBanner(scenery) }
+        Canvas(Modifier.matchParentSize()) { if (japanese) japanBanner(scene, scenery) else europeBanner(scenery) }
         NightLayer(Modifier.matchParentSize()) { t ->
             val w = size.width
             stringLights(Offset(0f, 0f), Offset(w * 0.5f, 1.dp.toPx()), 7.dp.toPx(), 8, t)
@@ -218,7 +239,7 @@ fun AreaBanner(area: Area) {
             color = scenery.text,
         )
         if (japanese) {
-            // Hai chim vành khuyên đậu trên cành anh đào.
+            // Hai chim vành khuyên đậu trên cành anh đào hoặc cành phong.
             Perched(BirdKind.MEJIRO, 50.dp, x = width - 78.dp, y = 62.dp, mirrored = true)
             Perched(BirdKind.MEJIRO, 38.dp, x = width - 138.dp, y = 55.dp, phase = 2)
         } else {
@@ -253,7 +274,7 @@ private fun DrawScope.sky(scenery: Scenery) {
     drawRect(Brush.verticalGradient(listOf(scenery.skyTop, scenery.skyBottom)))
 }
 
-private fun DrawScope.japanBanner(scenery: Scenery) {
+private fun DrawScope.japanBanner(scene: Scene, scenery: Scenery) {
     val w = size.width
     val h = size.height
     sky(scenery)
@@ -262,10 +283,15 @@ private fun DrawScope.japanBanner(scenery: Scenery) {
     fuji(scenery.mountain, scenery.snow, w * 0.4f, h * 0.9f, h * 0.55f)
     hill(scenery.farHill, h * 0.82f, h * 0.64f, h * 0.86f)
     torii(w * 0.14f, h * 0.92f, h * 0.3f)
-    bamboo(if (scenery.night) scenery.leaf else scenery.farTree, w * 0.68f, h * 0.95f, h * 0.42f)
+    if (scene == Scene.MOMIJI) {
+        mapleTree(scenery, w * 0.68f, h * 0.95f, h * 0.46f)
+        mapleTree(scenery, w * 0.28f, h * 0.93f, h * 0.3f, index = 2)
+    } else {
+        bamboo(if (scenery.night) scenery.leaf else scenery.farTree, w * 0.68f, h * 0.95f, h * 0.42f)
+    }
     hill(scenery.ground, h * 0.9f, h * 0.84f, h * 0.94f)
 
-    // Cành anh đào chìa vào từ bên phải, đúng độ cao chân hai chú chim.
+    // Cành anh đào (hoặc cành phong) chìa vào từ bên phải, đúng độ cao chân hai chú chim.
     val start = Offset(w + 4.dp.toPx(), 66.dp.toPx())
     val end = Offset(w - 146.dp.toPx(), 55.dp.toPx())
     val path = Path().apply {
@@ -276,8 +302,8 @@ private fun DrawScope.japanBanner(scenery: Scenery) {
     listOf(
         Triple(150f, 52f, 8f), Triple(138f, 66f, 6f), Triple(96f, 74f, 7f), Triple(26f, 76f, 9f),
         Triple(10f, 56f, 7f), Triple(16f, 26f, 8f), Triple(36f, 14f, 6f), Triple(6f, 96f, 6f),
-    ).forEach { (fromRight, y, radius) ->
-        blossom(scenery.sakura, Offset(w - fromRight.dp.toPx(), y.dp.toPx()), radius.dp.toPx())
+    ).forEachIndexed { index, (fromRight, y, radius) ->
+        flora(scene, scenery, Offset(w - fromRight.dp.toPx(), y.dp.toPx()), radius.dp.toPx(), index = index)
     }
 }
 
@@ -306,14 +332,14 @@ private fun DrawScope.europeBanner(scenery: Scenery) {
     drawPath(stream, scenery.water)
 }
 
-/** Nhành nhỏ đứng trước tiêu đề thẻ: hoa anh đào ở khu Nhật, hai chiếc lá ở nơi khác. */
+/** Nhành nhỏ đứng trước tiêu đề thẻ: hoa anh đào hoặc lá phong ở khu Nhật, hai chiếc lá ở nơi khác. */
 @Composable
 fun Sprig(modifier: Modifier = Modifier) {
     val scene = LocalScene.current
     val scenery = LocalExtraColors.current.scenery
     Canvas(modifier.size(18.dp)) {
-        if (scene == Scene.JAPAN) {
-            blossom(scenery.sakura, center, size.minDimension * 0.5f)
+        if (scene == Scene.JAPAN || scene == Scene.MOMIJI) {
+            flora(scene, scenery, center, size.minDimension * 0.5f)
         } else {
             val root = Offset(size.width * 0.4f, size.height)
             leaf(scenery.leaf, root, -size.width * 0.35f, -size.height * 0.65f)

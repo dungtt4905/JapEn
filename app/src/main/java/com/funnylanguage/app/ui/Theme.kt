@@ -15,6 +15,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.funnylanguage.app.domain.Area
+import com.funnylanguage.app.domain.JlptLevel
 
 private val LightColors = lightColorScheme(
     primary = Color(0xFF2F6B3F),
@@ -110,7 +111,15 @@ private val DarkExtra = ExtraColors(
 val LocalExtraColors = staticCompositionLocalOf { LightExtra }
 
 val Area.accent: Accent
-    @Composable get() = if (this == Area.JA) LocalExtraColors.current.japanese else LocalExtraColors.current.english
+    @Composable get() {
+        val colors = LocalExtraColors.current
+        return when {
+            this != Area.JA -> colors.english
+            LocalJlptLevel.current != JlptLevel.N1 -> colors.japanese
+            colors.scenery.night -> MomijiDarkAccent
+            else -> MomijiLightAccent
+        }
+    }
 
 private val AppShapes = Shapes(
     extraSmall = RoundedCornerShape(8.dp),

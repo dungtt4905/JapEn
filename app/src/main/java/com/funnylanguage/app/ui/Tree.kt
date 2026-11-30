@@ -30,11 +30,17 @@ fun treeProgress(streakDays: Int): String {
     return "${stage.label} · còn ${next.fromDays - streakDays} ngày nữa thành ${next.label.lowercase()}"
 }
 
-/** Cây của khu [area]: cây lớn ở khu Nhật nở hoa anh đào, ở khu Anh kết quả vàng. */
+/** Cây của khu [area]: cây lớn ở khu Nhật nở hoa anh đào (N1: lá phong đỏ), ở khu Anh kết quả vàng. */
 @Composable
 fun TreeIcon(area: Area, stage: TreeStage, modifier: Modifier = Modifier) {
-    val scenery = LocalExtraColors.current.scenery
-    val bloom = if (area == Area.JA) Color(0xFFFF9DBB) else Color(0xFFFFC233)
+    val current = LocalExtraColors.current.scenery
+    val autumn = area.scene == Scene.MOMIJI
+    val scenery = if (autumn) momijiScenery(current.night) else current
+    val bloom = when {
+        autumn -> scenery.sakura
+        area == Area.JA -> Color(0xFFFF9DBB)
+        else -> Color(0xFFFFC233)
+    }
     Canvas(modifier.semantics { contentDescription = stage.label }) {
         // Vẽ trên lưới 24×24.
         val unit = size.minDimension / 24f

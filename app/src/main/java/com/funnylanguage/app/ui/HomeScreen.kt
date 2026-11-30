@@ -170,26 +170,31 @@ private fun poseFor(tasks: List<Task>?): Pose = when {
 /** Thẻ khu học có một chú chim đậu trên mép. */
 @Composable
 private fun AreaCard(area: Area, data: HomeData?, onClick: () -> Unit) {
-    Box {
-        AreaCardBody(area, data, onClick)
-        Bird(
-            area.scene.mascot,
-            Modifier.align(Alignment.TopEnd).offset(x = (-22).dp, y = (-26).dp).size(40.dp),
-            pose = poseFor(data?.tasks?.get(area)),
-            mirrored = true,
-            phase = area.ordinal + 1,
-            sings = true,
-        )
+    val scene = area.scene
+    // Thẻ tiếng Nhật đổi sang màu thu khi học N1.
+    SeasonTheme(scene) {
+        Box {
+            AreaCardBody(area, data, onClick)
+            Bird(
+                scene.mascot,
+                Modifier.align(Alignment.TopEnd).offset(x = (-22).dp, y = (-26).dp).size(40.dp),
+                pose = poseFor(data?.tasks?.get(area)),
+                mirrored = true,
+                phase = area.ordinal + 1,
+                sings = true,
+            )
+        }
     }
 }
 
 @Composable
 private fun AreaCardBody(area: Area, data: HomeData?, onClick: () -> Unit) {
     val accent = area.accent
+    val scene = area.scene
     val chirp = LocalChirp.current
     Card(
         {
-            chirp(Cue.TAP, area.scene.mascot.voice)
+            chirp(Cue.TAP, scene.mascot.voice)
             onClick()
         },
         Modifier.fillMaxWidth(),
@@ -206,7 +211,7 @@ private fun AreaCardBody(area: Area, data: HomeData?, onClick: () -> Unit) {
                     listOf(0.50f to 5f, 0.57f to 8f, 0.64f to 4f, 0.97f to 62f).forEachIndexed { index, (x, y) ->
                         val at = Offset(size.width * x, y.dp.toPx())
                         if (area == Area.JA) {
-                            blossom(scenery.sakura, at, (if (index % 2 == 0) 7 else 10).dp.toPx(), 0.85f)
+                            flora(scene, scenery, at, (if (index % 2 == 0) 7 else 10).dp.toPx(), 0.85f, index)
                         } else {
                             leaf(scenery.leaf, at, (if (index % 2 == 0) 16 else -13).dp.toPx(), 9.dp.toPx(), 0.6f)
                         }
@@ -241,7 +246,7 @@ private fun AreaCardBody(area: Area, data: HomeData?, onClick: () -> Unit) {
         val scenery = LocalExtraColors.current.scenery
         Column(
             // Màn chính: anh đào cổ thụ cho tiếng Nhật, cây táo cho tiếng Anh.
-            Modifier.fillMaxWidth().drawBehind { cardTree(area.scene, scenery, if (area == Area.JA) 0 else 4) }
+            Modifier.fillMaxWidth().drawBehind { cardTree(scene, scenery, if (area == Area.JA) 0 else 4) }
                 .padding(horizontal = 16.dp, vertical = 12.dp),
             verticalArrangement = Arrangement.spacedBy(8.dp),
         ) {
@@ -264,11 +269,12 @@ private fun AreaCardBody(area: Area, data: HomeData?, onClick: () -> Unit) {
 @Composable
 private fun TopicsCard(topics: List<TopicOverview>?, onClick: () -> Unit) {
     val accent = Area.CUSTOM.accent
+    val scene = Area.CUSTOM.scene
     val scenery = LocalExtraColors.current.scenery
     val chirp = LocalChirp.current
     Card(
         {
-            chirp(Cue.TAP, Area.CUSTOM.scene.mascot.voice)
+            chirp(Cue.TAP, scene.mascot.voice)
             onClick()
         },
         Modifier.fillMaxWidth(),
@@ -298,7 +304,7 @@ private fun TopicsCard(topics: List<TopicOverview>?, onClick: () -> Unit) {
         }
         Text(
             summary,
-            Modifier.fillMaxWidth().drawBehind { cardTree(Area.CUSTOM.scene, scenery, 2) }
+            Modifier.fillMaxWidth().drawBehind { cardTree(scene, scenery, 2) }
                 .padding(horizontal = 16.dp, vertical = 16.dp),
             style = MaterialTheme.typography.bodyLarge,
         )

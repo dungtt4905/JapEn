@@ -16,31 +16,35 @@ private const val DESIGNS = 5
  * Cây chìm ở góc dưới bên phải một khối. Mỗi khu có năm kiểu, chọn theo [variant]; các khối liền
  * nhau nên dùng số liên tiếp để khác nhau, từ vòng thứ hai cây thấp hơn một chút.
  *
- * Khu Nhật: anh đào cổ thụ, anh đào rủ, cành hoa chìa ngang, đôi anh đào non, chậu bonsai.
+ * Khu Nhật: anh đào cổ thụ, anh đào rủ, cành hoa chìa ngang, đôi anh đào non, chậu bonsai;
+ * cảnh Momiji dùng cùng dáng cây với lá phong.
  * Khu Anh: sồi, đôi thông, liễu, cành quả mọng, táo.
  *
  * Vẽ mờ và nằm sau chữ; ban đêm treo vài đốm đèn. Cảnh khác thì không vẽ gì.
  */
 fun DrawScope.cardTree(scene: Scene, scenery: Scenery, variant: Int = 0) {
-    if (scene != Scene.JAPAN && scene != Scene.EUROPE) return
+    val japanese = scene == Scene.JAPAN || scene == Scene.MOMIJI
+    if (!japanese && scene != Scene.EUROPE) return
     val design = Math.floorMod(variant, DESIGNS)
     val round = Math.floorMod(Math.floorDiv(variant, DESIGNS), 2)
     // Khối thấp thì cây thấp theo, khối cao cũng không cho cây quá lớn.
     val height = minOf(size.height * 0.84f, 118.dp.toPx()) * (1f - 0.14f * round)
     val brush = TreeBrush(
         scope = this,
+        scene = scene,
         scenery = scenery,
         height = height,
         base = Offset(size.width - height * 0.3f, size.height + 4.dp.toPx()),
         alpha = if (scenery.night) 0.27f else 0.25f,
     )
-    val lamps = if (scene == Scene.JAPAN) brush.japanese(design) else brush.european(design)
+    val lamps = if (japanese) brush.japanese(design) else brush.european(design)
     if (scenery.night) lamps.forEach { (x, y) -> glow(LAMP, brush.at(x, y), 1.6.dp.toPx(), 0.55f) }
 }
 
 /** Dụng cụ vẽ một cây: toạ độ tính theo chiều cao cây, gốc ở chân thân, y hướng lên. */
 private class TreeBrush(
     val scope: DrawScope,
+    val scene: Scene,
     val scenery: Scenery,
     val height: Float,
     val base: Offset,
@@ -65,7 +69,7 @@ private class TreeBrush(
     }
 
     fun flower(x: Float, y: Float, radius: Float, extra: Float = 0.08f) {
-        scope.blossom(scenery.sakura, at(x, y), radius * height, alpha + extra)
+        scope.flora(scene, scenery, at(x, y), radius * height, alpha + extra, shade(x, y))
     }
 
     fun blade(x: Float, y: Float, dx: Float, dy: Float, color: Color = scenery.nearTree, extra: Float = 0f) {
@@ -74,14 +78,24 @@ private class TreeBrush(
 
     /** Chùm hoa: quầng hồng, một bông lớn và một bông nhỏ. */
     fun cluster(x: Float, y: Float, radius: Float) {
-        puff(scenery.sakura, x, y, radius * 1.5f, 0.45f)
+        puff(crown(x, y), x, y, radius * 1.5f, 0.45f)
         flower(x, y, radius)
         flower(x + radius, y + radius * 0.8f, radius * 0.6f, 0.05f)
     }
 
     fun petals(vararg spots: Pair<Float, Float>) {
-        spots.forEach { (x, y) -> blade(x, y, 0.06f, -0.03f, scenery.sakura, 0.05f) }
+        spots.forEach { (x, y) ->
+            if (scene == Scene.MOMIJI) flower(x, y, 0.04f, 0.05f)
+            else blade(x, y, 0.06f, -0.03f, scenery.sakura, 0.05f)
+        }
     }
+
+    /** Màu lá phong khác nhau theo vị trí, cố định giữa các lần vẽ. */
+    private fun shade(x: Float, y: Float) = ((x + y) * 37).toInt()
+
+    /** Màu tán cây của khu Nhật tại một vị trí. */
+    fun crown(x: Float, y: Float): Color =
+        if (scene == Scene.MOMIJI) scenery.mapleColor(shade(x, y)) else scenery.sakura
 }
 
 /** Vẽ cây kiểu [design] của khu Nhật, trả về chỗ treo đèn. */
@@ -134,7 +148,7 @@ private fun TreeBrush.japanese(design: Int): List<Pair<Float, Float>> = when (de
         limb(0.12f, 0f, 0.1f, 0.2f, 0.1f, 0.5f, 0.05f)
         limb(-0.42f, 0f, -0.44f, 0.12f, -0.4f, 0.3f, 0.035f)
         listOf(Triple(0.1f, 0.66f, 0.25f), Triple(-0.07f, 0.54f, 0.15f), Triple(0.28f, 0.54f, 0.15f),
-            Triple(-0.4f, 0.4f, 0.17f)).forEach { (x, y, r) -> puff(scenery.sakura, x, y, r, 0.65f) }
+            Triple(-0.4f, 0.4f, 0.17f)).forEach { (x, y, r) -> puff(crown(x, y), x, y, r, 0.65f) }
         listOf(0.02f to 0.74f, 0.2f to 0.66f, -0.1f to 0.52f, 0.14f to 0.52f, -0.45f to 0.45f, -0.33f to 0.35f)
             .forEach { (x, y) -> flower(x, y, 0.055f) }
         petals(-0.68f to 0.1f, -0.2f to 0.12f)

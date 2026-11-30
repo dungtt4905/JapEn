@@ -378,13 +378,14 @@ private fun Bar(area: Area, date: LocalDate, count: Int, most: Int, modifier: Mo
     ) {
         Text("$count", style = MaterialTheme.typography.labelMedium)
         val scenery = LocalExtraColors.current.scenery
+        val scene = area.scene
         Canvas(Modifier.fillMaxWidth().height((8 + 60 * count / most).dp)) {
             val crown = minOf(size.width / 2, 13.dp.toPx())
             val base = Offset(center.x, size.height)
             if (count > 0) {
                 drawLine(scenery.branch, base, Offset(center.x, crown), 6.dp.toPx(), StrokeCap.Round)
                 drawCircle(scenery.leaf, crown, Offset(center.x, crown))
-                if (area == Area.JA) blossom(scenery.sakura, Offset(center.x, crown), crown * 0.55f)
+                if (area == Area.JA) flora(scene, scenery, Offset(center.x, crown), crown * 0.55f)
             } else {
                 drawOval(scenery.branch, Offset(center.x - 8.dp.toPx(), size.height - 5.dp.toPx()), Size(16.dp.toPx(), 5.dp.toPx()))
             }
