@@ -4,10 +4,13 @@ import android.net.Uri
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.relocation.BringIntoViewRequester
+import androidx.compose.foundation.relocation.bringIntoViewRequester
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
@@ -21,6 +24,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
@@ -65,6 +69,7 @@ fun ImportScreen(container: AppContainer, topicId: String, kind: ImportKind, onB
     var preview by remember { mutableStateOf<Preview?>(null) }
     var done by remember { mutableStateOf<ImportCount?>(null) }
     var message by remember { mutableStateOf<String?>(null) }
+    var error by remember { mutableStateOf<String?>(null) }
     var busy by remember { mutableStateOf(false) }
 
     // Nhớ loại đã chọn lần trước của chủ đề.
@@ -80,16 +85,17 @@ fun ImportScreen(container: AppContainer, topicId: String, kind: ImportKind, onB
         busy = true
         scope.launch {
             message = null
+            error = null
             try {
                 block()
             } catch (e: SheetException) {
-                message = e.message
+                error = e.message
             } catch (e: TopicException) {
-                message = e.message
+                error = e.message
             } catch (e: IOException) {
-                message = "Không đọc hoặc ghi được file: ${e.message}"
+                error = "Không đọc hoặc ghi được file: ${e.message}"
             } catch (e: SecurityException) {
-                message = "Không có quyền truy cập file này."
+                error = "Không có quyền truy cập file này."
             } finally {
                 busy = false
             }
@@ -154,6 +160,7 @@ fun ImportScreen(container: AppContainer, topicId: String, kind: ImportKind, onB
                                 preview = null
                                 done = null
                                 message = null
+                                error = null
                             },
                             label = { Text(option.label) },
                         )
@@ -179,25 +186,46 @@ fun ImportScreen(container: AppContainer, topicId: String, kind: ImportKind, onB
                 enabled = !busy,
                 accent = Area.CUSTOM.accent,
             )
-            message?.let { Text(it, style = MaterialTheme.typography.bodyLarge) }
+            message?.let { Reveal(it) { Text(it, style = MaterialTheme.typography.bodyLarge) } }
+            error?.let {
+                Reveal(it) {
+                    Text(it, style = MaterialTheme.typography.titleSmall, color = MaterialTheme.colorScheme.error)
+                }
+            }
         }
 
         preview?.let { found ->
-            PreviewCard(found, busy) {
-                work {
-                    done = found.apply()
-                    preview = null
+            Reveal(found) {
+                PreviewCard(found, busy) {
+                    work {
+                        done = found.apply()
+                        preview = null
+                    }
                 }
             }
         }
 
         done?.let {
-            AppCard(tree = 4) {
-                DoneBanner("Đã nhập: ${it.added} mục mới, ${it.updated} mục cập nhật")
-                OutlinedButton(onBack, Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Về chủ đề để học") }
+            Reveal(it) {
+                AppCard(tree = 4) {
+                    DoneBanner("Đã nhập: ${it.added} mục mới, ${it.updated} mục cập nhật")
+                    OutlinedButton(onBack, Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Về chủ đề để học") }
+                }
             }
         }
     }
+}
+
+/** Cuộn màn hình tới [content] khi nó vừa hiện ra hoặc khi [key] đổi, để kết quả không bị khuất bên dưới. */
+@Composable
+private fun Reveal(key: Any, content: @Composable () -> Unit) {
+    val requester = remember { BringIntoViewRequester() }
+    LaunchedEffect(key) {
+        // Đợi một khung hình để nội dung có kích thước rồi mới cuộn.
+        withFrameNanos {}
+        requester.bringIntoView()
+    }
+    Box(Modifier.bringIntoViewRequester(requester)) { content() }
 }
 
 private fun <T> SheetResult<T>.preview(count: ImportCount, apply: suspend () -> ImportCount) =
