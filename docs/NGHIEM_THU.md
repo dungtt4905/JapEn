@@ -80,3 +80,15 @@ File cài: `dist/Kotori-1.6.apk`. File Excel mẫu: `dist/mau-excel/`. Chủ đ�
 
 Chưa kiểm tra trên điện thoại: tiến độ cũ sau khi cài đè (mới kiểm tra bằng unit test), chọn file và tải file mẫu
 qua trình chọn file của máy, đọc `.xlsx` bằng bộ đọc XML của Android.
+
+## Bản 1.7 (ngày 30/11/2026)
+
+File cài: `dist/Kotori-1.7.apk`. Màn hình import tự cuộn tới khung xem trước, thông báo và kết quả; thông báo lỗi
+chữ đỏ.
+
+Đã kiểm tra trên máy tính: unit test và build bản release.
+
+Đã kiểm tra trên điện thoại (bản dựng cùng mã nguồn, còn mang số 1.6): file sai tên cột hiện lỗi đỏ trong tầm nhìn;
+chọn `BJT.xlsx` thì khung xem trước tự hiện (348 mục). Trên bản 1.6 đã nhập được 348 từ từ file này.
+
+Chưa cài `Kotori-1.7.apk` lên điện thoại. Chưa kiểm tra trên điện thoại: tự cuộn tới thông báo "Đã nhập".
