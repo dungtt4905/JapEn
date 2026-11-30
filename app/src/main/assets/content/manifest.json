@@ -1,9 +1,13 @@
 {
-  "version": 31,
+  "version": 32,
   "files": [
     {
       "type": "ja_word",
       "path": "ja/words.json"
+    },
+    {
+      "type": "ja_word",
+      "path": "ja/words-n1.json"
     },
     {
       "type": "en_word",
@@ -12,6 +16,10 @@
     {
       "type": "n2_pattern",
       "path": "ja/grammar.json"
+    },
+    {
+      "type": "n2_pattern",
+      "path": "ja/grammar-n1.json"
     },
     {
       "type": "toeic_topic",

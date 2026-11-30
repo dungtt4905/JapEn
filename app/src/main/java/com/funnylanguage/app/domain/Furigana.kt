@@ -6,11 +6,10 @@ data class RubySegment(val base: String, val reading: String? = null)
 /** Furigana ghi dạng 漢字{かんじ}: cách đọc áp cho cụm kanji liền ngay trước dấu {. */
 object Furigana {
     private const val KANJI_CLASS = "[\\u3400-\\u9fff々]"
-    private val kanji = Regex(KANJI_CLASS)
     private val kanjiRun = Regex("$KANJI_CLASS+")
     private val annotated = Regex("($KANJI_CLASS+)\\{([^{}]*)\\}")
 
-    fun hasKanji(text: String): Boolean = kanji.containsMatchIn(text)
+    fun hasKanji(text: String): Boolean = text.any { it in '㐀'..'鿿' || it == '々' }
 
     fun parse(text: String): List<RubySegment> {
         val segments = mutableListOf<RubySegment>()

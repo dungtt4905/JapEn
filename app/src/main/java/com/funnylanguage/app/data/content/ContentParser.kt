@@ -8,6 +8,7 @@ import com.funnylanguage.app.data.db.JaWordEntity
 import com.funnylanguage.app.data.db.ToeicQuestionEntity
 import com.funnylanguage.app.data.db.ToeicTopicEntity
 import com.funnylanguage.app.domain.ContentType
+import com.funnylanguage.app.domain.JlptLevel
 import java.io.IOException
 import kotlinx.serialization.SerializationException
 import kotlinx.serialization.json.Json
@@ -57,7 +58,8 @@ class ContentParser(private val source: ContentSource) {
         ja.forEach {
             itemId(it.id, ContentType.JA_WORD)
             filled(it.id, it.word, it.kana, it.pos, it.meaningVi, it.meaningEn)
-            examples(it.id, it.examples)
+            // Ví dụ N1 chuyển từ file Excel có câu không chứa nguyên từ nên đoạn đích được để trống.
+            examples(it.id, it.examples, targetOptional = it.level == JlptLevel.N1)
         }
         en.forEach {
             itemId(it.id, ContentType.EN_WORD)
@@ -91,7 +93,10 @@ class ContentParser(private val source: ContentSource) {
         return ContentBundle(
             version = manifest.version,
             jaWords = ja.mapIndexed { i, w ->
-                JaWordEntity(w.id, w.word, w.kana, w.pos, w.hanViet, w.meaningVi, w.meaningEn, w.examples, i)
+                JaWordEntity(
+                    w.id, w.word, w.kana, w.pos, w.hanViet, w.meaningVi, w.meaningEn, w.examples, i,
+                    level = w.level, synonyms = w.synonyms, collocations = w.collocations,
+                )
             },
             enWords = en.mapIndexed { i, w ->
                 EnWordEntity(
@@ -100,7 +105,10 @@ class ContentParser(private val source: ContentSource) {
                 )
             },
             patterns = patterns.mapIndexed { i, p ->
-                GrammarPatternEntity(p.id, p.pattern, p.meaningVi, p.connection, p.notes, p.confusables, p.examples, i)
+                GrammarPatternEntity(
+                    p.id, p.pattern, p.meaningVi, p.connection, p.notes, p.confusables, p.examples, i,
+                    level = p.level,
+                )
             },
             grammarQuestions = patterns.flatMap { p ->
                 p.questions.map {
@@ -135,10 +143,11 @@ class ContentParser(private val source: ContentSource) {
     private fun filled(id: String, vararg values: String) =
         require(values.all { it.isNotBlank() }) { "$id: có trường bắt buộc bị trống" }
 
-    private fun examples(id: String, examples: List<Example>) {
+    private fun examples(id: String, examples: List<Example>, targetOptional: Boolean = false) {
         require(examples.isNotEmpty()) { "$id: không có ví dụ" }
         examples.forEach {
-            filled(id, it.text, it.translation, it.target)
+            filled(id, it.text, it.translation)
+            if (!targetOptional) filled(id, it.target)
             require(it.target in it.text) { "$id: ví dụ không chứa đoạn đích '${it.target}'" }
         }
     }

@@ -10,6 +10,7 @@ import com.funnylanguage.app.data.settings.SettingsRepository
 import com.funnylanguage.app.data.study.StudyRepository
 import com.funnylanguage.app.domain.AnswerContext
 import com.funnylanguage.app.domain.Area
+import com.funnylanguage.app.domain.JlptLevel
 import com.funnylanguage.app.domain.StudyLevel
 import com.funnylanguage.app.ui.session.SessionScreenState
 import com.funnylanguage.app.ui.session.SessionViewModel
@@ -90,6 +91,33 @@ class StudyTest {
         assertEquals(7, study.plan(Area.JA, true).newIds.size)
         // Khu Anh không bị ảnh hưởng.
         assertEquals(2, study.plan(Area.EN, false).newIds.size)
+    }
+
+    @Test
+    fun levelChoosesNewWordsAndKeepsReviewsOfTheOtherLevel() = runBlocking<Unit> {
+        val first = on(day1)
+        val n2 = first.study.plan(Area.JA, false).newIds
+        first.progress.recordAnswer(n2[0], true, AnswerContext.SCHEDULED)
+
+        settings.setJaLevel(JlptLevel.N1)
+        val byId = first.study.words(Area.JA).associateBy { it.id }
+        // Đổi cấp giữa ngày không được thêm lượt từ mới.
+        val today = first.study.plan(Area.JA, false).newIds
+        assertEquals(2, today.size)
+        assertTrue(today.all { byId.getValue(it).level == JlptLevel.N1 })
+        val replacement = first.study.replacement(Area.JA, today)!!
+        assertEquals(JlptLevel.N1, byId.getValue(replacement).level)
+
+        val next = on(day1.plusDays(1)).study
+        assertEquals(listOf(n2[0]), next.plan(Area.JA, false).reviewIds)
+        val overview = next.overview(Area.JA)
+        assertEquals(JlptLevel.N1, overview.level)
+        assertEquals(byId.values.count { it.level == JlptLevel.N1 }, overview.total)
+        assertEquals(overview.total, overview.notStarted)
+        assertEquals(1, overview.dueNow)
+
+        settings.setJaLevel(JlptLevel.N2)
+        assertEquals(1, next.overview(Area.JA).learning + next.overview(Area.JA).mastered)
     }
 
     @Test

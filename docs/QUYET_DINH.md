@@ -132,3 +132,16 @@ Bổ sung cho `spec.md`. Chỗ nào khác đặc tả thì theo file này.
   thói quen, nhắc học.
 - Sao lưu định dạng 2 chứa cả chủ đề. Khôi phục file định dạng 1 giữ nguyên chủ đề đang có.
 - Database lên version 2, chỉ thêm bảng. Đọc Excel bằng code riêng (`data/imports/Xlsx.kt`), không thêm thư viện.
+
+## Cấp độ N1 (bản 1.8, ngày 30/11/2026)
+
+- Chọn một cấp (N2 hoặc N1) ở lần mở đầu tiên; người đang dùng được hỏi một lần sau khi cập nhật. Đổi trong Cài đặt.
+- Cấp quyết định từ mới, mẫu mới và số liệu tiến độ. Lịch ôn, từ hay sai, thử thách và mẫu yếu gồm mọi cấp đã học.
+  Chỉ tiêu mỗi ngày dùng chung: đổi cấp giữa ngày không thêm lượt mới.
+- Chuỗi ngày, thói quen, lịch kỹ năng không tách theo cấp.
+- Từ N1 trùng ID với từ N2 bị bỏ khỏi N1 (người chỉ học N1 sẽ không gặp các từ này). Từ trùng trong file giữ dòng đầu,
+  tính sau khi đã bỏ ký hiệu が/を, ngoặc. Mẫu `～にもまして` có ở cả hai cấp, tiến độ riêng.
+- N1 mỗi từ một ví dụ; câu không xác định được đoạn chứa từ thì không có câu điền từ.
+- Ngữ pháp N1: mỗi mẫu 2 câu hỏi (một mẫu gộp có 4); cột "Ngữ cảnh" của file nguồn là nhãn chủ đề nên không hiển thị.
+- Nội dung N1 giữ nguyên theo file người dùng, chưa rà nghĩa. Furigana câu từ vựng gắn tự động, rà theo danh sách
+  cặp chữ - cách đọc, không đọc lại từng câu.

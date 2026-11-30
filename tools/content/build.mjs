@@ -5,6 +5,7 @@ import { createHash } from 'node:crypto';
 import { createReadStream, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createInterface } from 'node:readline';
 import { pathToFileURL } from 'node:url';
+import { checkN1Pattern, checkN1Word } from './n1-check.mjs';
 import {
   buildPattern, checkEnWord, checkJaWord, checkPattern, checkToeicQuestion, furiganaPairs, parseEnLine, parseJaLine,
   parseToeicText, validId,
@@ -116,6 +117,25 @@ for (const topic of grammarSources('content-src/en')) {
   }
 }
 
+// N1: chuyển từ file Excel bằng prepare-n1.mjs; có lỗi nội dung thì sửa ở file nguồn rồi chạy lại.
+const n1Items = (path) => JSON.parse(read(path)).items;
+const n1Words = n1Items('content-src/ja/n1-words.json').map(({ row, ...w }) => ({ ...w, level: 'N1' }));
+const n1Patterns = n1Items('content-src/ja/n1-grammar.json').map((p) => ({ ...p, level: 'N1' }));
+const n2WordIds = new Set(ja.map((w) => w.id));
+for (const w of n1Words) {
+  if (n2WordIds.has(w.id)) errors.push(`${w.id}: trùng ID`);
+  n2WordIds.add(w.id);
+  checkN1Word(w).forEach((e) => errors.push(`${w.id}: ${e}`));
+}
+const n1Pos = new Map();
+for (const w of n1Words) n1Pos.set(w.pos, (n1Pos.get(w.pos) ?? 0) + 1);
+for (const [pos, n] of n1Pos) if (n < 4) errors.push(`N1: từ loại ${pos} chỉ có ${n} từ (cần từ 4)`);
+for (const p of n1Patterns) {
+  unique(p.id);
+  p.questions.forEach((q) => unique(q.id));
+  checkN1Pattern(p).forEach((e) => errors.push(`${p.id}: ${e}`));
+}
+
 // Đối chiếu cách đọc của cụm từ 2 kanji trở lên với JMdict (chỉ cảnh báo, cần người xem).
 const jmdictFlag = process.argv.indexOf('--jmdict');
 if (jmdictFlag > 0) {
@@ -154,6 +174,7 @@ if (jmdictFlag > 0) {
 
 console.log(`Từ N2: ${ja.length} · Từ TOEIC: ${en.length}`);
 console.log(`Mẫu N2: ${patterns.length} · Chủ điểm TOEIC: ${topics.length} · Câu TOEIC: ${toeic.length}`);
+console.log(`Từ N1: ${n1Words.length} · Mẫu N1: ${n1Patterns.length}`);
 console.log(`Lỗi: ${errors.length} · Cảnh báo: ${warnings.length}`);
 [...errors.map((e) => `LỖI ${e}`), ...warnings.map((w) => `CẢNH BÁO ${w}`)].forEach((m) => console.log(m));
 if (errors.length) process.exit(1);
@@ -168,6 +189,8 @@ const itemsJson = (items) => `{"items":[\n${items.map((i) => JSON.stringify(i)).
 // Thứ tự trong file là thứ tự học; theo danh sách ứng viên để đợt sau nối tiếp được.
 ja.sort((a, b) => candidateIds.get(a.id) - candidateIds.get(b.id));
 write('ja/words.json', itemsJson(ja));
+write('ja/words-n1.json', itemsJson(n1Words));
+write('ja/grammar-n1.json', itemsJson(n1Patterns));
 write('en/words.json', itemsJson(en));
 write('ja/grammar.json', itemsJson(patterns));
 write('en/topics.json', itemsJson(topics));
@@ -176,8 +199,10 @@ write('manifest.json', `${JSON.stringify({
   version,
   files: [
     { type: 'ja_word', path: 'ja/words.json' },
+    { type: 'ja_word', path: 'ja/words-n1.json' },
     { type: 'en_word', path: 'en/words.json' },
     { type: 'n2_pattern', path: 'ja/grammar.json' },
+    { type: 'n2_pattern', path: 'ja/grammar-n1.json' },
     { type: 'toeic_topic', path: 'en/topics.json' },
     { type: 'toeic_question', path: 'en/questions.json' },
   ],

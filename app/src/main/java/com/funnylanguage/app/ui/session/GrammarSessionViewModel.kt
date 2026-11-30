@@ -121,7 +121,7 @@ class GrammarSessionViewModel(
         if (n2Content != null) {
             val q = n2Content.questions.getValue(id)
             return GrammarScreenState.Ask(
-                shuffled(id, QuestionKind.N2_GRAMMAR, q.prompt, q.context, q.options, q.answerIndex),
+                shuffled(id, QuestionKind.JA_GRAMMAR, q.prompt, q.context, q.options, q.answerIndex),
                 null, step.position, step.total, step.task.context, q.explanation,
                 pattern = pattern(q.patternId),
             )

@@ -10,12 +10,14 @@ import androidx.datastore.preferences.core.stringPreferencesKey
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.CustomAmount
 import com.funnylanguage.app.domain.Habit
+import com.funnylanguage.app.domain.JlptLevel
 import com.funnylanguage.app.domain.QuotaRules
 import com.funnylanguage.app.domain.Reminder
 import com.funnylanguage.app.domain.ReminderRules
 import com.funnylanguage.app.domain.StudyLevel
 import com.funnylanguage.app.domain.TimerMinutes
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import kotlinx.serialization.Serializable
 
@@ -27,6 +29,8 @@ data class Settings(
     val japanese: AreaSettings = AreaSettings(),
     val english: AreaSettings = AreaSettings(),
     val showFurigana: Boolean = true,
+    /** Cấp độ tiếng Nhật; null khi người dùng chưa chọn. */
+    val jaLevel: JlptLevel? = null,
     val timer: TimerMinutes = TimerMinutes(),
     val reminders: Map<Habit, Reminder> = emptyMap(),
     /** Nhắc liên tục từ 23 giờ khi còn thói quen chưa xong. */
@@ -45,6 +49,9 @@ data class Settings(
 ) {
     fun area(area: Area) = if (area == Area.JA) japanese else english
 
+    /** Cấp độ dùng khi chọn mục mới. */
+    val studyLevel: JlptLevel get() = jaLevel ?: JlptLevel.DEFAULT
+
     /** Giờ nhắc đã đặt, hoặc mặc định (đang tắt). */
     fun reminder(habit: Habit): Reminder = reminders[habit] ?: ReminderRules.DEFAULTS.getValue(habit)
 
@@ -57,6 +64,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
             japanese = prefs.area(Area.JA),
             english = prefs.area(Area.EN),
             showFurigana = prefs[FURIGANA] ?: true,
+            jaLevel = JlptLevel.entries.firstOrNull { it.name == prefs[JA_LEVEL] },
             timer = TimerMinutes(
                 busy = prefs[TIMER_BUSY] ?: TimerMinutes().busy,
                 normal = prefs[TIMER_NORMAL] ?: TimerMinutes().normal,
@@ -79,6 +87,10 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
 
     suspend fun setLevel(area: Area, level: StudyLevel) {
         store.edit { it[levelKey(area)] = level.name }
+    }
+
+    suspend fun setJaLevel(level: JlptLevel) {
+        store.edit { it[JA_LEVEL] = level.name }
     }
 
     suspend fun setCustom(area: Area, custom: CustomAmount) {
@@ -136,7 +148,10 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
 
     /** Thay toàn bộ cài đặt (khôi phục sao lưu). */
     suspend fun restore(settings: Settings) {
+        // Bản sao lưu cũ không ghi cấp độ thì giữ cấp đang chọn.
+        val level = settings.jaLevel ?: this.settings.first().jaLevel
         store.edit { it.clear() }
+        level?.let { setJaLevel(it) }
         Area.builtIn.forEach {
             setLevel(it, settings.area(it).level)
             setCustom(it, settings.area(it).custom)
@@ -172,6 +187,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
 
     private companion object {
         val FURIGANA = booleanPreferencesKey("show_furigana")
+        val JA_LEVEL = stringPreferencesKey("jlpt_level")
         val NIGHT_NAG = booleanPreferencesKey("night_nag")
         val BIRD_SOUNDS = booleanPreferencesKey("bird_sounds")
         val TOUCH_SOUNDS = booleanPreferencesKey("touch_sounds")

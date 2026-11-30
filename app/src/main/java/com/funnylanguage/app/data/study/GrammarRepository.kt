@@ -72,12 +72,16 @@ class GrammarRepository(
     )
 
     suspend fun n2Plan(random: Random): GrammarPlan {
-        val patterns = content.patterns().map { it.id }
+        // Mẫu mới lấy theo cấp đang học; mẫu đến hạn và mẫu luyện lại gồm mọi cấp đã học.
+        val level = settings.settings.first().studyLevel
+        val all = content.patterns()
+        val patterns = all.map { it.id }
+        val current = all.filter { it.level == level }.map { it.id }
         val questions = content.grammarQuestions().groupBy({ it.patternId }, { it.id })
         val rows = dao.allProgress(ContentType.N2_PATTERN).associateBy { it.itemId }
         val newLeft = QuotaRules.remainingNew(GrammarPlans.N2_NEW, progress.introducedToday(ContentType.N2_PATTERN))
         return GrammarPlans.n2(
-            newIds = patterns.filter { it !in rows && it in questions }.take(newLeft),
+            newIds = current.filter { it !in rows && it in questions }.take(newLeft),
             dueIds = progress.dueReviews(ContentType.N2_PATTERN, GrammarPlans.N2_DUE)
                 .map { it.id }.filter { it in questions },
             learnedIds = patterns.filter { rows[it]?.status == ItemStatus.LEARNING && it in questions },
@@ -153,7 +157,7 @@ class GrammarRepository(
         )
     }
 
-    /** Mẫu N2 sai từ 2 lần trở lên, sai nhiều nhất trước. */
+    /** Mẫu ngữ pháp tiếng Nhật sai từ 2 lần trở lên, sai nhiều nhất trước. */
     suspend fun weakPatterns(): List<Pair<GrammarPatternEntity, Int>> {
         val patterns = content.patterns().associateBy { it.id }
         return dao.allProgress(ContentType.N2_PATTERN)

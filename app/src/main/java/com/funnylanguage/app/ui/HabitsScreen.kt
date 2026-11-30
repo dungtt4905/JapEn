@@ -50,25 +50,29 @@ import com.funnylanguage.app.domain.ActivityKind
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.DayStatus
 import com.funnylanguage.app.domain.Habit
+import com.funnylanguage.app.domain.JlptLevel
 import com.funnylanguage.app.domain.Streak
 import com.funnylanguage.app.domain.TreeStage
 import java.time.YearMonth
 import java.time.format.DateTimeFormatter
 import kotlinx.coroutines.launch
 
+/** Tên thói quen theo cấp độ tiếng Nhật đang học; dùng cả cho thông báo. */
+fun Habit.title(level: JlptLevel): String = when (this) {
+    Habit.JA_VOCAB -> "Từ vựng $level"
+    Habit.N2_SKILL -> "Kỹ năng $level"
+    Habit.TOEIC -> "TOEIC"
+}
+
 val Habit.label: String
-    get() = when (this) {
-        Habit.JA_VOCAB -> "Từ vựng N2"
-        Habit.N2_SKILL -> "Kỹ năng N2"
-        Habit.TOEIC -> "TOEIC"
-    }
+    @Composable get() = title(LocalJlptLevel.current)
 
 private val Habit.area: Area get() = if (this == Habit.TOEIC) Area.EN else Area.JA
 
 private val ActivityKind.label: String
     get() = when (this) {
-        ActivityKind.JA_VOCAB -> "Phiên từ vựng N2"
-        ActivityKind.N2_GRAMMAR -> "Buổi ngữ pháp N2"
+        ActivityKind.JA_VOCAB -> "Phiên từ vựng tiếng Nhật"
+        ActivityKind.N2_GRAMMAR -> "Buổi ngữ pháp tiếng Nhật"
         ActivityKind.N2_READING -> "Đọc hiểu"
         ActivityKind.N2_LISTENING -> "Nghe hiểu"
         ActivityKind.EN_VOCAB -> "Phiên từ vựng TOEIC"

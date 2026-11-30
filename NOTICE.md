@@ -18,8 +18,14 @@ Giấy phép dưới đây áp dụng cho **dữ liệu** trong `app/src/main/as
 
 ## Nội dung soạn riêng
 
-Nghĩa tiếng Việt, âm Hán Việt, ví dụ, ngữ pháp và câu hỏi do Claude (Anthropic) soạn, chưa được người thứ hai
-rà soát, có thể còn sai sót. Không chép từ sách hay đề thi có bản quyền.
+Trừ phần N1: nghĩa tiếng Việt, âm Hán Việt, ví dụ, ngữ pháp và câu hỏi do Claude (Anthropic) soạn, chưa được
+người thứ hai rà soát, có thể còn sai sót. Không chép từ sách hay đề thi có bản quyền.
+
+## Dữ liệu N1
+
+Từ vựng và ngữ pháp N1 (`content-src/ja/n1-*`, `assets/content/ja/*-n1.json`) lấy từ file Excel do chủ dự án cung cấp.
+Giấy phép Creative Commons ở dưới không áp dụng cho phần này.
+Furigana còn thiếu được gắn tự động bằng kuromoji (Apache License 2.0, từ điển IPADIC) rồi rà lại.
 
 ## Giấy phép dữ liệu
 

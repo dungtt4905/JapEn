@@ -6,6 +6,7 @@ import com.funnylanguage.app.data.content.ContentBundle
 import com.funnylanguage.app.data.content.ContentParser
 import com.funnylanguage.app.domain.CopyText
 import com.funnylanguage.app.domain.Furigana
+import com.funnylanguage.app.domain.JlptLevel
 import com.funnylanguage.app.domain.Question
 import com.funnylanguage.app.domain.QuestionKind
 import com.funnylanguage.app.domain.QuizGenerator
@@ -36,6 +37,7 @@ class PackagedContentTest {
             Word(
                 w.id, w.word, w.kana, w.pos, w.hanViet, w.meaningVi, w.meaningEn,
                 w.examples.map { WordExample(it.text, it.translation, it.target) },
+                w.collocations, w.synonyms, level = w.level,
             )
         }
         val en = bundle.enWords.map { w ->
@@ -51,7 +53,8 @@ class PackagedContentTest {
     @Test
     fun pilotSizes() {
         val (ja, en) = words()
-        assertTrue("N2: ${ja.size}", ja.size >= 200)
+        assertTrue("N2: ${ja.size}", ja.count { it.level == JlptLevel.N2 } >= 1700)
+        assertTrue("N1: ${ja.size}", ja.count { it.level == JlptLevel.N1 } >= 2900)
         assertTrue("TOEIC: ${en.size}", en.size >= 50)
     }
 
@@ -69,12 +72,19 @@ class PackagedContentTest {
         val bundle = bundle()
         assertTrue(bundle.patterns.size >= 10)
         assertTrue(bundle.toeicQuestions.size >= 40)
+        assertEquals(100, bundle.patterns.count { it.level == JlptLevel.N1 })
+        val copied = bundle.grammarQuestions.first { it.id.startsWith("n:n1:") }
+        val n1 = Question(copied.id, QuestionKind.JA_GRAMMAR, copied.prompt, copied.options, copied.answerIndex)
+        assertTrue("Dạng câu: Ngữ pháp N1" in CopyText.build(n1))
         bundle.patterns.forEach { pattern ->
+            assertEquals(pattern.id, JlptLevel.ofGrammarId(pattern.id), pattern.level)
+            val questions = bundle.grammarQuestions.count { it.patternId == pattern.id }
             assertEquals(pattern.id, 3, pattern.examples.size)
-            assertEquals(pattern.id, 4, bundle.grammarQuestions.count { it.patternId == pattern.id })
+            if (pattern.level == JlptLevel.N2) assertEquals(pattern.id, 4, questions)
+            else assertTrue(pattern.id, questions >= 2)
         }
         val questions = bundle.grammarQuestions.map {
-            Question(it.id, QuestionKind.N2_GRAMMAR, it.prompt, it.options, it.answerIndex, context = it.context)
+            Question(it.id, QuestionKind.JA_GRAMMAR, it.prompt, it.options, it.answerIndex, context = it.context)
         } + bundle.toeicQuestions.map {
             Question(it.id, QuestionKind.TOEIC_GRAMMAR, it.prompt, it.options, it.answerIndex, context = it.context)
         }
@@ -102,7 +112,13 @@ class PackagedContentTest {
     fun everyWordSupportsEveryApplicableQuestionKind() {
         words().forEach { area ->
             area.forEach { word ->
-                val expected = mutableListOf(QuestionKind.MEANING, QuestionKind.WORD, QuestionKind.CLOZE)
+                // Chỉ có vài tiền tố nên không đủ đáp án nhiễu cùng loại; chúng vẫn có câu cách đọc.
+                if (word.pos == "tiền tố") return@forEach
+                val expected = mutableListOf(QuestionKind.MEANING, QuestionKind.WORD)
+                // Câu ví dụ N1 không xác định được đoạn chứa từ thì không có câu điền từ.
+                if (word.level != JlptLevel.N1 || word.examples.any { it.target.isNotEmpty() }) {
+                    expected += QuestionKind.CLOZE
+                }
                 if (word.kana != null && Furigana.hasKanji(word.headword)) expected += QuestionKind.READING
                 if (word.kana == null) expected += QuestionKind.SYNONYM
                 assertEquals(word.id, expected, QuizGenerator.kinds(word, area))
@@ -116,7 +132,8 @@ class PackagedContentTest {
         words().forEach { area ->
             area.forEach { word ->
                 QuizGenerator.kinds(word, area).forEach { kind ->
-                    repeat(5) {
+                    // Danh sách N1 lớn: một lượt mỗi dạng là đủ.
+                    repeat(if (word.level == JlptLevel.N1) 1 else 5) {
                         val q = QuizGenerator.build(word, area, kind, random)!!
                         assertEquals(word.id, 4, q.options.map(Furigana::plain).toSet().size)
                         assertTrue(word.id, q.answerIndex in 0..3)

@@ -7,6 +7,8 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.rememberCoroutineScope
@@ -20,6 +22,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.funnylanguage.app.AppContainer
 import com.funnylanguage.app.data.content.ContentException
+import com.funnylanguage.app.data.settings.Settings
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.Habit
 import com.funnylanguage.app.domain.N2Skill
@@ -51,8 +54,22 @@ fun App(container: AppContainer) {
             is ContentState.Failed -> Box(Modifier.padding(24.dp), contentAlignment = Alignment.Center) {
                 Text("Không nạp được nội dung: ${state.message}", color = MaterialTheme.colorScheme.error)
             }
-            ContentState.Ready -> Navigation(container)
+            ContentState.Ready -> LevelGate(container)
         }
+    }
+}
+
+/** Chưa chọn cấp độ tiếng Nhật thì hỏi trước khi vào app. */
+@Composable
+private fun LevelGate(container: AppContainer) {
+    val loaded by container.settings.settings.collectAsState(null)
+    val settings: Settings = loaded ?: return
+    val scope = rememberCoroutineScope()
+    val level = settings.jaLevel
+    if (level == null) {
+        LevelScreen { chosen -> scope.launch { container.settings.setJaLevel(chosen) } }
+    } else {
+        CompositionLocalProvider(LocalJlptLevel provides level) { Navigation(container) }
     }
 }
 

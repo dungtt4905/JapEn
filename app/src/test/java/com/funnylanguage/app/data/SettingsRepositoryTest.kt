@@ -5,6 +5,7 @@ import com.funnylanguage.app.data.settings.Settings
 import com.funnylanguage.app.data.settings.SettingsRepository
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.CustomAmount
+import com.funnylanguage.app.domain.JlptLevel
 import com.funnylanguage.app.domain.StudyLevel
 import java.io.File
 import kotlinx.coroutines.flow.first
@@ -36,5 +37,21 @@ class SettingsRepositoryTest {
         assertEquals(8, settings.japanese.custom.newWords)
         assertEquals(StudyLevel.BUSY, settings.english.level)
         assertEquals(false, settings.showFurigana)
+    }
+
+    @Test
+    fun japaneseLevelIsUnsetAtFirstAndSurvivesOldBackups() = runTest {
+        val store = PreferenceDataStoreFactory.create(scope = backgroundScope) {
+            File(folder.root, "level.preferences_pb")
+        }
+        val repo = SettingsRepository(store)
+        assertEquals(null, repo.settings.first().jaLevel)
+        assertEquals(JlptLevel.N2, repo.settings.first().studyLevel)
+
+        repo.setJaLevel(JlptLevel.N1)
+        repo.restore(Settings())
+        assertEquals(JlptLevel.N1, repo.settings.first().jaLevel)
+        repo.restore(Settings(jaLevel = JlptLevel.N2))
+        assertEquals(JlptLevel.N2, repo.settings.first().jaLevel)
     }
 }

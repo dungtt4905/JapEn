@@ -18,6 +18,8 @@ data class Word(
     val phonetic: String? = null,
     /** Loại file của từ tự import; null với từ dựng sẵn. */
     val format: VocabFormat? = null,
+    /** Cấp độ của từ tiếng Nhật dựng sẵn. */
+    val level: JlptLevel? = null,
 ) {
     val area: Area get() = ContentType.fromId(id).area
 

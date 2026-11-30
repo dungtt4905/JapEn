@@ -11,8 +11,9 @@ import android.os.Build
 import com.funnylanguage.app.AppContainer
 import com.funnylanguage.app.R
 import com.funnylanguage.app.domain.Habit
+import com.funnylanguage.app.domain.JlptLevel
 import com.funnylanguage.app.domain.NightNagRules
-import com.funnylanguage.app.ui.label
+import com.funnylanguage.app.ui.title
 import java.time.Clock
 import java.time.ZonedDateTime
 import kotlinx.coroutines.flow.first
@@ -53,12 +54,12 @@ class NightNag(private val context: Context, private val clock: Clock) {
         }
     }
 
-    fun show(pending: List<Habit>) {
+    fun show(pending: List<Habit>, level: JlptLevel) {
         if (!notifications.areNotificationsEnabled()) return
         notifications.createNotificationChannel(
             NotificationChannel(CHANNEL, "Nhắc cuối ngày", NotificationManager.IMPORTANCE_HIGH)
         )
-        val text = "Chíp chíp! Còn chưa xong: ${pending.joinToString { it.label }}."
+        val text = "Chíp chíp! Còn chưa xong: ${pending.joinToString { it.title(level) }}."
         // Cùng một mã nên thông báo mới thay thông báo cũ nhưng vẫn kêu lại.
         notifications.notify(
             NOTIFICATION_ID,
@@ -92,7 +93,7 @@ suspend fun AppContainer.runNightNag(now: ZonedDateTime) {
     // Đồng hồ đang tạm dừng thì không tính là đang học.
     val counting = skills.runningTimer()?.countdown?.paused == false
     val pending = NightNagRules.pending(now, habits.overview().doneToday, presence.studying || counting)
-    if (pending.isEmpty()) nightNag.dismiss() else nightNag.show(pending)
+    if (pending.isEmpty()) nightNag.dismiss() else nightNag.show(pending, settings.settings.first().studyLevel)
 }
 
 class NightNagReceiver : BroadcastReceiver() {

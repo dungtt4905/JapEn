@@ -5,6 +5,7 @@ import android.database.sqlite.SQLiteDatabase
 import androidx.test.core.app.ApplicationProvider
 import com.funnylanguage.app.data.db.AppDatabase
 import com.funnylanguage.app.data.study.CustomRepository
+import com.funnylanguage.app.domain.JlptLevel
 import java.io.File
 import java.time.Clock
 import kotlinx.coroutines.runBlocking
@@ -24,9 +25,9 @@ class MigrationTest {
     private val context: Context = ApplicationProvider.getApplicationContext()
 
     /** Dựng database đúng như bản 1.5 tạo ra, theo lược đồ đã xuất. */
-    private fun createVersion1(name: String) {
+    private fun create(version: Int, name: String, extra: SQLiteDatabase.() -> Unit = {}) {
         val schema = Json.parseToJsonElement(
-            File("schemas/com.funnylanguage.app.data.db.AppDatabase/1.json").readText()
+            File("schemas/com.funnylanguage.app.data.db.AppDatabase/$version.json").readText()
         ).jsonObject.getValue("database").jsonObject
         val file = context.getDatabasePath(name)
         file.parentFile!!.mkdirs()
@@ -44,13 +45,14 @@ class MigrationTest {
             "INSERT INTO item_progress VALUES ('j:a:a', 'JA', 'JA_WORD', 'LEARNING', 3, 100, 2, 90, 95)"
         )
         db.execSQL("INSERT INTO weekly_goal VALUES ('TOEIC', 3)")
-        db.version = 1
+        db.extra()
+        db.version = version
         db.close()
     }
 
     @Test
     fun upgradingFromVersion1KeepsProgress() = runBlocking<Unit> {
-        createVersion1("old.db")
+        create(1, "old.db")
         val db = AppDatabase.open(context, "old.db")
         val progress = db.progressDao().progress("j:a:a")!!
         assertEquals(3 to 2, progress.level to progress.wrongCount)
@@ -58,6 +60,22 @@ class MigrationTest {
         val custom = CustomRepository(db, Clock.systemUTC())
         custom.createTopic("N1")
         assertEquals(1, custom.topics().size)
+        db.close()
+    }
+
+    /** Bản 1.7 → 1.8: từ và mẫu đang có là N2, tiến độ giữ nguyên. */
+    @Test
+    fun upgradingFromVersion2MarksExistingContentAsN2() = runBlocking<Unit> {
+        create(2, "v2.db") {
+            execSQL("INSERT INTO ja_word VALUES ('j:a:a', 'a', 'a', 'n', NULL, 'nghĩa', 'en', '[]', 0, 0)")
+            execSQL("INSERT INTO grammar_pattern VALUES ('n:a', 'a', 'nghĩa', 'N', '', '[]', '[]', 0, 0)")
+        }
+        val db = AppDatabase.open(context, "v2.db")
+        val word = db.contentDao().jaWords().single()
+        assertEquals(JlptLevel.N2, word.level)
+        assertEquals(emptyList<String>(), word.synonyms + word.collocations)
+        assertEquals(JlptLevel.N2, db.contentDao().patterns().single().level)
+        assertEquals(3, db.progressDao().progress("j:a:a")!!.level)
         db.close()
     }
 }

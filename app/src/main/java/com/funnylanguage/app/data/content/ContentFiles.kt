@@ -2,6 +2,7 @@ package com.funnylanguage.app.data.content
 
 import com.funnylanguage.app.data.db.Confusable
 import com.funnylanguage.app.data.db.Example
+import com.funnylanguage.app.domain.JlptLevel
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
@@ -35,6 +36,9 @@ data class JaWordJson(
     val meaningVi: String,
     val meaningEn: String,
     val examples: List<Example>,
+    val level: JlptLevel = JlptLevel.DEFAULT,
+    val synonyms: List<String> = emptyList(),
+    val collocations: List<String> = emptyList(),
 )
 
 @Serializable
@@ -70,6 +74,7 @@ data class PatternJson(
     val confusables: List<Confusable>,
     val examples: List<Example>,
     val questions: List<QuestionJson>,
+    val level: JlptLevel = JlptLevel.DEFAULT,
 )
 
 @Serializable

@@ -16,7 +16,8 @@ object CopyText {
         appendLine("Hãy giải thích bằng tiếng Việt từ $language dưới đây để tôi hiểu rõ và dùng đúng.")
         append("Nêu nghĩa, sắc thái, ngữ cảnh hay dùng, cụm từ đi kèm, từ dễ nhầm và cách phân biệt, ")
         appendLine("kèm 3 câu ví dụ có bản dịch.")
-        if (word.area == Area.JA) appendLine("Nêu thêm cách đọc, âm Hán Việt và cách dùng trong đề JLPT N2.")
+        val level = word.level ?: JlptLevel.DEFAULT
+        if (word.area == Area.JA) appendLine("Nêu thêm cách đọc, âm Hán Việt và cách dùng trong đề JLPT $level.")
         else if (japanese) appendLine("Nêu thêm cách đọc và âm Hán Việt.")
         appendLine()
         appendLine("Từ: ${word.headword}")
@@ -39,7 +40,9 @@ object CopyText {
             Area.CUSTOM -> "ngoại ngữ"
         }
         appendLine("Hãy chọn đáp án đúng cho câu $language dưới đây và giải thích bằng tiếng Việt.")
-        appendLine("Dạng câu: ${question.kind.label}")
+        val graded = question.kind == QuestionKind.JA_GRAMMAR && question.itemId.startsWith("n:")
+        val grade = if (graded) " ${JlptLevel.ofGrammarId(question.itemId)}" else ""
+        appendLine("Dạng câu: ${question.kind.label}$grade")
         appendLine(question.kind.explainRequest)
         appendLine("Nếu có hơn một đáp án đúng hoặc đề có lỗi, hãy nói rõ.")
         appendLine()

@@ -35,8 +35,13 @@ private val SOURCES = listOf(
             "https://www.newgeneralservicelist.com/business-service-list. Đã chọn lọc từ nâng cao.",
     ),
     Source(
+        "Dữ liệu N1",
+        "Từ vựng và ngữ pháp N1 lấy từ file do người dùng cung cấp. Furigana còn thiếu được gắn tự động " +
+            "bằng kuromoji (Apache License 2.0, từ điển IPADIC) rồi rà lại, có thể còn sai.",
+    ),
+    Source(
         "Nội dung soạn riêng",
-        "Nghĩa tiếng Việt, âm Hán Việt, ví dụ, ngữ pháp và câu hỏi do Claude (Anthropic) soạn, " +
+        "Trừ phần N1: nghĩa tiếng Việt, âm Hán Việt, ví dụ, ngữ pháp và câu hỏi do Claude (Anthropic) soạn, " +
             "chưa được người thứ hai rà soát, có thể còn sai sót. Hãy dùng \"Báo nghi sai\" khi thấy lỗi. " +
             "Không chép từ sách hay đề thi có bản quyền.",
     ),

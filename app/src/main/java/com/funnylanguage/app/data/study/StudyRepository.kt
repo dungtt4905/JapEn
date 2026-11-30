@@ -14,6 +14,7 @@ import com.funnylanguage.app.domain.Challenge
 import com.funnylanguage.app.domain.ContentType
 import com.funnylanguage.app.domain.DailyQuota
 import com.funnylanguage.app.domain.Furigana
+import com.funnylanguage.app.domain.JlptLevel
 import com.funnylanguage.app.domain.QuotaRules
 import com.funnylanguage.app.domain.SrsRules
 import com.funnylanguage.app.domain.WeakCandidate
@@ -44,6 +45,8 @@ data class AreaOverview(
     val frequentWrong: List<WrongWord>,
     val reported: List<ReportedItem>,
     val finishDate: LocalDate?,
+    /** Cấp độ đang học của khu Nhật; null với khu Anh. */
+    val level: JlptLevel? = null,
 )
 
 class StudyRepository(
@@ -66,7 +69,7 @@ class StudyRepository(
             content.jaWords().map {
                 Word(
                     it.id, it.word, it.kana, it.pos, it.hanViet, it.meaningVi, it.meaningEn,
-                    it.examples.map(::example),
+                    it.examples.map(::example), it.collocations, it.synonyms, level = it.level,
                 )
             }
         } else {
@@ -88,6 +91,16 @@ class StudyRepository(
 
     private fun example(e: Example) = WordExample(e.text, e.translation, e.target)
 
+    /** Cấp độ đang học của khu; null với khu Anh. */
+    private suspend fun level(area: Area): JlptLevel? =
+        if (area == Area.JA) settings.settings.first().studyLevel else null
+
+    /** Các từ thuộc cấp đang học (khu Anh: mọi từ). Từ mới và số liệu tiến độ tính trên danh sách này. */
+    private suspend fun studying(area: Area, words: List<Word>): List<Word> {
+        val level = level(area) ?: return words
+        return words.filter { it.level == level }
+    }
+
     private suspend fun quota(area: Area): DailyQuota {
         val chosen = settings.settings.first().area(area)
         return QuotaRules.quota(area, chosen.level, chosen.custom)
@@ -95,7 +108,7 @@ class StudyRepository(
 
     private suspend fun unstarted(area: Area, words: List<Word>): List<Word> {
         val started = dao.allProgress(type(area)).mapTo(HashSet()) { it.itemId }
-        return words.filter { it.id !in started }
+        return studying(area, words).filter { it.id !in started }
     }
 
     /** [extra] là "Học thêm": lấy thêm một lượt từ mới đúng bằng chỉ tiêu. */
@@ -147,32 +160,38 @@ class StudyRepository(
         val today = today()
         val words = words(area)
         val byId = words.associateBy { it.id }
-        val rows = dao.allProgress(type(area)).filter { it.itemId in byId }
+        // Lịch ôn và từ hay sai gồm mọi cấp; tiến độ chỉ tính cấp đang học.
+        val allRows = dao.allProgress(type(area)).filter { it.itemId in byId }
+        val allLearning = allRows.filter { it.status == ItemStatus.LEARNING }
+        val current = studying(area, words)
+        val currentIds = current.mapTo(HashSet()) { it.id }
+        val rows = allRows.filter { it.itemId in currentIds }
         val learningRows = rows.filter { it.status == ItemStatus.LEARNING }
         val mastered = learningRows.count { SrsRules.isMastered(it.level) }
         val quota = quota(area)
-        val notStarted = words.size - rows.size
+        val notStarted = current.size - rows.size
         val introduced = progress.introducedToday(type(area))
         return AreaOverview(
             quota = quota,
-            total = words.size,
+            total = current.size,
             learning = learningRows.size - mastered,
             mastered = mastered,
             known = rows.size - learningRows.size,
             notStarted = notStarted,
-            dueNow = learningRows.count { it.dueDay <= today.toEpochDay() },
+            dueNow = allLearning.count { it.dueDay <= today.toEpochDay() },
             newToday = minOf(QuotaRules.remainingNew(quota.newWords, introduced), notStarted),
             doneToday = vocabDoneToday(area),
             upcoming = (1L..7L).map { offset ->
                 val date = today.plusDays(offset)
-                date to learningRows.count { it.dueDay == date.toEpochDay() }
+                date to allLearning.count { it.dueDay == date.toEpochDay() }
             },
-            frequentWrong = learningRows.filter { it.wrongCount >= FREQUENT_WRONG }
+            frequentWrong = allLearning.filter { it.wrongCount >= FREQUENT_WRONG }
                 .sortedByDescending { it.wrongCount }
                 .take(20)
                 .map { WrongWord(byId.getValue(it.itemId), it.wrongCount) },
             reported = reportedItems(area, byId),
             finishDate = QuotaRules.finishDate(notStarted, quota.newWords, introduced, today),
+            level = level(area),
         )
     }
 

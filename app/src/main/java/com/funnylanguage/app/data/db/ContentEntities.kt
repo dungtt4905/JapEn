@@ -1,8 +1,10 @@
 package com.funnylanguage.app.data.db
 
+import androidx.room3.ColumnInfo
 import androidx.room3.Entity
 import androidx.room3.Index
 import androidx.room3.PrimaryKey
+import com.funnylanguage.app.domain.JlptLevel
 import kotlinx.serialization.Serializable
 
 // Bảng nội dung: chỉ được ghi bằng upsert theo ID.
@@ -27,6 +29,9 @@ data class JaWordEntity(
     val examples: List<Example>,
     val sortOrder: Int,
     val retired: Boolean = false,
+    @ColumnInfo(defaultValue = "N2") val level: JlptLevel = JlptLevel.DEFAULT,
+    @ColumnInfo(defaultValue = "[]") val synonyms: List<String> = emptyList(),
+    @ColumnInfo(defaultValue = "[]") val collocations: List<String> = emptyList(),
 )
 
 @Entity(tableName = "en_word")
@@ -55,9 +60,10 @@ data class GrammarPatternEntity(
     val examples: List<Example>,
     val sortOrder: Int,
     val retired: Boolean = false,
+    @ColumnInfo(defaultValue = "N2") val level: JlptLevel = JlptLevel.DEFAULT,
 )
 
-/** Câu hỏi của mẫu N2; lịch ôn tính theo mẫu, không theo câu. */
+/** Câu hỏi của mẫu ngữ pháp tiếng Nhật; lịch ôn tính theo mẫu, không theo câu. */
 @Entity(tableName = "grammar_question", indices = [Index("patternId")])
 data class GrammarQuestionEntity(
     @PrimaryKey val id: String,

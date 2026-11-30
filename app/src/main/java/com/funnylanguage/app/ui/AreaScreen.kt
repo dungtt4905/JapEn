@@ -82,7 +82,7 @@ fun AreaScreen(
     val settings by container.settings.settings.collectAsState(Settings())
     val chosen = settings.area(area)
     val reload = remember { mutableIntStateOf(0) }
-    val overview = rememberOnResume(chosen, reload.intValue) { container.study.overview(area) }
+    val overview = rememberOnResume(chosen, settings.jaLevel, reload.intValue) { container.study.overview(area) }
     val japanese = rememberOnResume(reload.intValue) {
         if (area != Area.JA) return@rememberOnResume null
         container.skills.finishIfDue()
@@ -212,7 +212,7 @@ private fun VocabCard(area: Area, overview: AreaOverview, onVocab: (extra: Boole
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Sprig()
             Text(
-                "Từ vựng hôm nay",
+                overview.level?.let { "Từ vựng $it hôm nay" } ?: "Từ vựng hôm nay",
                 Modifier.weight(1f),
                 style = MaterialTheme.typography.titleLarge,
                 color = accent.onSoft,
@@ -319,7 +319,8 @@ private fun ProgressCard(area: Area, overview: AreaOverview) {
         Triple("Đã biết", overview.known, MaterialTheme.colorScheme.tertiary),
         Triple("Chưa học", overview.notStarted, MaterialTheme.colorScheme.surfaceContainerHighest),
     )
-    SectionCard("Tiến độ (${overview.total} từ đang có)", tree = 3) {
+    val level = overview.level?.let { " $it" }.orEmpty()
+    SectionCard("Tiến độ$level (${overview.total} từ đang có)", tree = 3) {
         Row(Modifier.fillMaxWidth().height(14.dp).clip(CircleShape)) {
             parts.filter { it.second > 0 }.forEach { (_, count, color) ->
                 // Phần rất nhỏ vẫn được giữ một vạch đủ nhìn thấy.

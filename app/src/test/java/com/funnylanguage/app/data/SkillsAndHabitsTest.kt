@@ -20,6 +20,7 @@ import com.funnylanguage.app.domain.ContentType
 import com.funnylanguage.app.domain.CustomAmount
 import com.funnylanguage.app.domain.DayStatus
 import com.funnylanguage.app.domain.Habit
+import com.funnylanguage.app.domain.JlptLevel
 import com.funnylanguage.app.domain.N2Skill
 import com.funnylanguage.app.domain.StudyLevel
 import com.funnylanguage.app.ui.session.GrammarScreenState
@@ -260,6 +261,16 @@ class SkillsAndHabitsTest {
         val next = grammar.n2Plan(Random(1))
         assertEquals(2, next.lessons.size)
         assertEquals(6, next.tasks.size) // 2 mẫu đến hạn và 2 mẫu mới × 2 câu
+    }
+
+    @Test
+    fun n1LevelTeachesN1Patterns() = runBlocking<Unit> {
+        settings.setJaLevel(JlptLevel.N1)
+        val plan = grammar.n2Plan(Random(1))
+        assertEquals(2, plan.lessons.size)
+        assertTrue(plan.lessons.all { JlptLevel.ofGrammarId(it) == JlptLevel.N1 })
+        assertEquals(4, plan.tasks.size)
+        assertTrue(plan.tasks.all { JlptLevel.ofGrammarId(it.questionId) == JlptLevel.N1 })
     }
 
     @Test

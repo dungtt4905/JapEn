@@ -47,6 +47,7 @@ import com.funnylanguage.app.data.settings.Settings
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.Cue
 import com.funnylanguage.app.domain.Habit
+import com.funnylanguage.app.domain.JlptLevel
 import com.funnylanguage.app.domain.Reminder
 import com.funnylanguage.app.domain.TimerMinutes
 import com.funnylanguage.app.domain.Voice
@@ -149,11 +150,28 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
     }
 
     AppScreen(title = "Cài đặt", onBack = onBack, scene = Scene.GROVE) {
+        SectionCard("Cấp độ tiếng Nhật") {
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                JlptLevel.entries.forEach { level ->
+                    FilterChip(
+                        selected = settings.jaLevel == level,
+                        onClick = { scope.launch { container.settings.setJaLevel(level) } },
+                        label = { Text(level.name) },
+                    )
+                }
+            }
+            Text(
+                "Từ mới và mẫu ngữ pháp mới lấy theo cấp đã chọn. Mục đã học ở cấp khác vẫn ôn theo lịch.",
+                style = MaterialTheme.typography.bodySmall,
+            )
+        }
+
         SectionCard("Nhắc học") {
             Habit.entries.forEach { habit ->
                 val reminder = settings.reminder(habit)
+                val name = habit.label
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text(habit.label, Modifier.weight(1f))
+                    Text(name, Modifier.weight(1f))
                     TextButton({ picking = habit }) { Text(reminder.time.format(clockTime)) }
                     Switch(
                         reminder.enabled,
@@ -163,7 +181,7 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
                                 permission.launch(Manifest.permission.POST_NOTIFICATIONS)
                             }
                         },
-                        Modifier.semantics { contentDescription = "Nhắc ${habit.label}" },
+                        Modifier.semantics { contentDescription = "Nhắc $name" },
                     )
                 }
             }

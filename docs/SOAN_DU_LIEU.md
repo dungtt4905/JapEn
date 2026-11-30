@@ -29,3 +29,16 @@
 Không có lượt rà độc lập. Script kiểm tra cấu trúc, furigana, cách đọc của từ đang học và số âm Hán Việt;
 nó không phát hiện được nghĩa sai, âm Hán Việt sai chữ, hay câu hỏi có hơn một đáp án đúng.
 Âm Hán Việt của chữ hiếm (ví dụ 丼, 錆, 繰) cần kiểm tra thêm.
+
+## N1 (từ file Excel)
+
+Nguồn: `content-src/ja/n1-vocab.xlsx` (sheet đầu, cột như file import từ vựng tiếng Nhật) và `n1-grammar.xlsx`
+(hai sheet như `docs/mau/mau-ngu-phap-n1.xlsx`).
+
+1. Cài công cụ gắn furigana vào một thư mục ngoài dự án (thư mục phải có sẵn `package.json`, nếu không npm
+   cài nhầm lên thư mục cha): `npm install kuromoji@0.1.2 --ignore-scripts`
+2. `node tools/content/prepare-n1.mjs <thư mục đó> [thư mục báo cáo]` ghi lại `n1-words.json`, `n1-grammar.json`.
+3. Furigana sai thì thêm vào `tools/content/n1-fixes.mjs` rồi chạy lại bước 2.
+4. Tăng `content-src/version.txt`, chạy `node tools/content/build.mjs`.
+
+ID của từ ghép từ mặt chữ và cách đọc: sửa hai cột đó trong file nguồn sẽ làm mất tiến độ của từ ấy.

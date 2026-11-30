@@ -15,6 +15,7 @@ import com.funnylanguage.app.FunnyLanguageApp
 import com.funnylanguage.app.MainActivity
 import com.funnylanguage.app.R
 import com.funnylanguage.app.domain.Habit
+import com.funnylanguage.app.domain.JlptLevel
 import com.funnylanguage.app.domain.Reminder
 import com.funnylanguage.app.domain.ReminderRules
 import java.time.Clock
@@ -68,13 +69,13 @@ class ReminderWorker(context: Context, params: WorkerParameters) : CoroutineWork
             // Đang đếm giờ thì không cần nhắc.
             (habit == Habit.N2_SKILL && container.skills.runningTimer() != null)
         if (ReminderRules.shouldNotify(done, inputData.getLong(TARGET, 0), ZonedDateTime.now(container.clock))) {
-            notify(habit)
+            notify(habit, container.settings.settings.first().studyLevel)
         }
         container.reminders.apply(habit, reminder, ExistingWorkPolicy.APPEND_OR_REPLACE)
         return Result.success()
     }
 
-    private fun notify(habit: Habit) {
+    private fun notify(habit: Habit, level: JlptLevel) {
         val manager = applicationContext.getSystemService(NotificationManager::class.java)
         if (!manager.areNotificationsEnabled()) return
         manager.createNotificationChannel(
@@ -87,8 +88,8 @@ class ReminderWorker(context: Context, params: WorkerParameters) : CoroutineWork
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
         )
         val text = when (habit) {
-            Habit.JA_VOCAB -> "Chíp chíp! Vài phút cho từ vựng N2 nhé."
-            Habit.N2_SKILL -> "Chíp chíp! Đến giờ cho kỹ năng N2 hôm nay rồi."
+            Habit.JA_VOCAB -> "Chíp chíp! Vài phút cho từ vựng $level nhé."
+            Habit.N2_SKILL -> "Chíp chíp! Đến giờ cho kỹ năng $level hôm nay rồi."
             Habit.TOEIC -> "Chíp chíp! Vài phút cho TOEIC nhé."
         }
         manager.notify(
