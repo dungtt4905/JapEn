@@ -92,3 +92,16 @@ chữ đỏ.
 chọn `BJT.xlsx` thì khung xem trước tự hiện (348 mục). Trên bản 1.6 đã nhập được 348 từ từ file này.
 
 Chưa cài `Kotori-1.7.apk` lên điện thoại. Chưa kiểm tra trên điện thoại: tự cuộn tới thông báo "Đã nhập".
+
+## Bản 1.8 (ngày 30/11/2026)
+
+File cài: `dist/Kotori-1.8.apk`. Thêm cấp độ N1 (2.918 từ, 100 mẫu ngữ pháp, 202 câu hỏi), chọn cấp ở lần mở đầu
+và đổi trong Cài đặt. Database 2 → 3, nội dung phiên bản 32.
+
+Đã kiểm tra trên máy tính: 164 unit test (gồm nâng database 2 → 3 giữ tiến độ, lọc từ và mẫu theo cấp), test
+script nội dung, build bản release; APK ký cùng khóa với 1.7, không xin quyền Internet.
+
+Đã cài đè lên Redmi Note 14 đang dùng 1.7: app mở được, hiện màn chọn cấp độ, log không có lỗi thoát.
+
+Chưa kiểm tra trên điện thoại: tiến độ cũ sau khi chọn cấp (mới kiểm tra bằng unit test), phiên từ vựng và ngữ pháp
+N1, hiển thị furigana N1, đổi cấp trong Cài đặt, tốc độ mở khu tiếng Nhật với danh sách từ lớn hơn.
