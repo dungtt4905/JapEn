@@ -105,3 +105,16 @@ script nội dung, build bản release; APK ký cùng khóa với 1.7, không xi
 
 Chưa kiểm tra trên điện thoại: tiến độ cũ sau khi chọn cấp (mới kiểm tra bằng unit test), phiên từ vựng và ngữ pháp
 N1, hiển thị furigana N1, đổi cấp trong Cài đặt, tốc độ mở khu tiếng Nhật với danh sách từ lớn hơn.
+
+## Bản 1.9 (ngày 30/11/2026)
+
+File cài: `dist/Kotori-1.9.apk`. Theme Momiji cho N1; chọn được giờ bắt đầu nhắc liên tục (mặc định 23:00).
+
+Đã kiểm tra trên máy tính: unit test, build bản release; dựng ảnh khu tiếng Nhật theme Momiji (sáng, tối, thẻ mẫu)
+và màn chọn cấp độ.
+
+Đã cài đè lên Redmi Note 14 đang dùng 1.8: app mở được, log không có lỗi thoát, màn chọn cấp độ hiện thẻ N1 theme
+lá phong, báo thức nhắc cuối ngày đặt lúc 23:00.
+
+Chưa kiểm tra trên điện thoại: theme N1 ở khu học, phiên học, đồng hồ và màn chính; đổi giờ nhắc trong Cài đặt và
+thông báo thật theo giờ đã chọn.
