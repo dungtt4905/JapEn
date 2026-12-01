@@ -40,6 +40,26 @@ class SettingsRepositoryTest {
     }
 
     @Test
+    fun christmasKeepsTheLightDarkChoiceUntilOneIsPickedAgain() = runTest {
+        val store = PreferenceDataStoreFactory.create(scope = backgroundScope) {
+            File(folder.root, "theme.preferences_pb")
+        }
+        val repo = SettingsRepository(store)
+        repo.setDarkMode(false)
+        repo.setChristmas(true)
+        assertEquals(true, repo.settings.first().christmas)
+        assertEquals(false, repo.settings.first().darkMode)
+
+        repo.setDarkMode(true)
+        assertEquals(false, repo.settings.first().christmas)
+
+        repo.restore(Settings(christmas = true))
+        assertEquals(true, repo.settings.first().christmas)
+        repo.restore(Settings())
+        assertEquals(false, repo.settings.first().christmas)
+    }
+
+    @Test
     fun japaneseLevelIsUnsetAtFirstAndSurvivesOldBackups() = runTest {
         val store = PreferenceDataStoreFactory.create(scope = backgroundScope) {
             File(folder.root, "level.preferences_pb")

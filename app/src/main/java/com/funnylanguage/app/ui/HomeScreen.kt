@@ -114,7 +114,7 @@ fun HomeScreen(
 ) {
     val data = rememberOnResume { load(container) }
     val scope = rememberCoroutineScope()
-    val night = LocalExtraColors.current.scenery.night
+    val scenery = LocalExtraColors.current.scenery
     var milestones by remember { mutableStateOf(emptyList<Milestone>()) }
     // Chỉ kiểm tra sau khi dữ liệu đã tải (đồng hồ hết giờ đã được ghi).
     LaunchedEffect(data) {
@@ -132,7 +132,16 @@ fun HomeScreen(
                 date = data?.today?.longLabel().orEmpty(),
                 greeting = data?.greeting(LocalTime.now().hour).orEmpty(),
                 pose = poseFor(data?.tasks?.values?.flatten()),
-                onToggleTheme = { scope.launch { container.settings.setDarkMode(!night) } },
+                // Xoay vòng: sáng, tối, Giáng sinh.
+                onToggleTheme = {
+                    scope.launch {
+                        when {
+                            scenery.festive -> container.settings.setDarkMode(false)
+                            scenery.night -> container.settings.setChristmas(true)
+                            else -> container.settings.setDarkMode(true)
+                        }
+                    }
+                },
             )
             if (data?.missedYesterday == true) {
                 AppCard(color = MaterialTheme.colorScheme.tertiaryContainer) {
@@ -207,7 +216,8 @@ private fun AreaCardBody(area: Area, data: HomeData?, onClick: () -> Unit) {
             val scenery = LocalExtraColors.current.scenery
             Row(
                 Modifier.fillMaxWidth().drawBehind {
-                    // Nhành hoa hoặc lá dọc mép trên, nằm sau chữ.
+                    // Nhành hoa hoặc lá dọc mép trên, nằm sau chữ; Giáng sinh thì nhường chỗ cho dây đèn.
+                    if (scenery.festive) return@drawBehind
                     listOf(0.50f to 5f, 0.57f to 8f, 0.64f to 4f, 0.97f to 62f).forEachIndexed { index, (x, y) ->
                         val at = Offset(size.width * x, y.dp.toPx())
                         if (area == Area.JA) {
@@ -216,7 +226,8 @@ private fun AreaCardBody(area: Area, data: HomeData?, onClick: () -> Unit) {
                             leaf(scenery.leaf, at, (if (index % 2 == 0) 16 else -13).dp.toPx(), 9.dp.toPx(), 0.6f)
                         }
                     }
-                }.padding(horizontal = 16.dp, vertical = 10.dp),
+                }.ledSwag().padding(horizontal = 16.dp)
+                    .padding(top = if (scenery.festive) 20.dp else 10.dp, bottom = if (scenery.festive) 12.dp else 10.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(12.dp),
             ) {
@@ -247,8 +258,14 @@ private fun AreaCardBody(area: Area, data: HomeData?, onClick: () -> Unit) {
         Column(
             // Màn chính: anh đào cổ thụ cho tiếng Nhật, cây táo cho tiếng Anh.
             Modifier.fillMaxWidth().drawBehind { cardTree(scene, scenery, if (area == Area.JA) 0 else 4) }
-                .padding(horizontal = 16.dp, vertical = 12.dp),
-            verticalArrangement = Arrangement.spacedBy(8.dp),
+                .snowyBlock(if (area == Area.JA) BlockCharm.TORII else BlockCharm.CABIN)
+                .padding(horizontal = 16.dp)
+                .padding(
+                    top = if (scenery.festive) 16.dp else 12.dp,
+                    // Chừa dải đáy cho cảnh tuyết.
+                    bottom = if (scenery.festive) BLOCK_SCENE else 12.dp,
+                ),
+            verticalArrangement = Arrangement.spacedBy(if (scenery.festive) 10.dp else 8.dp),
         ) {
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 StatTile("Cần ôn", "${overview.dueNow}", Modifier.weight(1f))
@@ -285,7 +302,8 @@ private fun TopicsCard(topics: List<TopicOverview>?, onClick: () -> Unit) {
     ) {
         Surface(color = accent.soft, contentColor = accent.onSoft) {
             Row(
-                Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 14.dp),
+                Modifier.fillMaxWidth().ledSwag().padding(horizontal = 16.dp)
+                    .padding(top = if (scenery.festive) 22.dp else 14.dp, bottom = 14.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(12.dp),
             ) {
@@ -305,7 +323,9 @@ private fun TopicsCard(topics: List<TopicOverview>?, onClick: () -> Unit) {
         Text(
             summary,
             Modifier.fillMaxWidth().drawBehind { cardTree(scene, scenery, 2) }
-                .padding(horizontal = 16.dp, vertical = 16.dp),
+                .snowyBlock(BlockCharm.SNOWMAN)
+                .padding(horizontal = 16.dp)
+                .padding(top = 16.dp, bottom = if (scenery.festive) BLOCK_SCENE + 8.dp else 16.dp),
             style = MaterialTheme.typography.bodyLarge,
         )
     }

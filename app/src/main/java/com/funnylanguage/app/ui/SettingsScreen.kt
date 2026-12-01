@@ -270,11 +270,16 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 listOf("Theo máy" to null, "Sáng" to false, "Tối" to true).forEach { (label, dark) ->
                     FilterChip(
-                        selected = settings.darkMode == dark,
+                        selected = !settings.christmas && settings.darkMode == dark,
                         onClick = { scope.launch { container.settings.setDarkMode(dark) } },
                         label = { Text(label) },
                     )
                 }
+                FilterChip(
+                    selected = settings.christmas,
+                    onClick = { scope.launch { container.settings.setChristmas(true) } },
+                    label = { Text("Giáng sinh") },
+                )
             }
         }
 

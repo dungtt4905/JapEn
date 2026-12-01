@@ -63,8 +63,8 @@ private val BUTTON = 60.dp
 private val PANEL = 272.dp
 
 /**
- * Nút tròn nổi trên mọi màn hình, kéo thả được: bấm để bật tắt nhanh chế độ tối, nhạc nền,
- * tiếng chim và tiếng chạm. Không dùng đến một lúc thì mờ đi.
+ * Nút tròn nổi trên mọi màn hình, kéo thả được: bấm để bật tắt nhanh chế độ tối, Giáng sinh,
+ * nhạc nền, tiếng chim và tiếng chạm. Không dùng đến một lúc thì mờ đi.
  */
 @Composable
 fun QuickButton(container: AppContainer) {
@@ -119,7 +119,12 @@ fun QuickButton(container: AppContainer) {
                 elevation = CardDefaults.cardElevation(defaultElevation = 8.dp),
             ) {
                 Column(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
-                    QuickRow("Chế độ tối", night) { scope.launch { container.settings.setDarkMode(it) } }
+                    QuickRow("Chế độ tối", night && !settings.christmas) {
+                        scope.launch { container.settings.setDarkMode(it) }
+                    }
+                    QuickRow("Giáng sinh", settings.christmas) {
+                        scope.launch { container.settings.setChristmas(it) }
+                    }
                     QuickRow(
                         "Nhạc nền",
                         music.enabled && music.tracks.isNotEmpty(),

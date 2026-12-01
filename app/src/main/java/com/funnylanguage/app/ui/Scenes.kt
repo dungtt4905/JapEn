@@ -88,13 +88,16 @@ fun SceneBackground(
         Box(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
             Canvas(Modifier.matchParentSize()) {
                 val alpha = when {
-                    quiet -> if (scenery.night) 0.4f else 0.22f
-                    else -> if (scenery.night) 0.75f else 0.45f
+                    quiet -> if (scenery.festive) 0.28f else if (scenery.night) 0.4f else 0.22f
+                    // Rừng và tuyết Giáng sinh vẽ mờ hơn cảnh đêm thường để nội dung nổi lên.
+                    else -> if (scenery.festive) 0.62f else if (scenery.night) 0.75f else 0.45f
                 }
-                backdrop(scene, scenery, if (quiet) 84.dp.toPx() else 150.dp.toPx(), alpha)
+                if (scenery.festive) winterSky(scenery, stars = !quiet)
+                val tall = if (quiet) 84.dp else if (scenery.festive) WINTER_HEIGHT else 150.dp
+                backdrop(scene, scenery, tall.toPx(), alpha)
                 if (quiet) garland(scene, scenery, statusBar.toFloat(), alpha + 0.25f)
             }
-            if (!quiet && motion && !scenery.night) {
+            if (!quiet && motion && (scenery.festive || !scenery.night)) {
                 Canvas(Modifier.matchParentSize().graphicsLayer()) { falling(scene, scenery, time.value) }
             }
             NightLayer(Modifier.matchParentSize()) { t ->
@@ -102,30 +105,48 @@ fun SceneBackground(
                 if (quiet) {
                     // Đang học: chỉ vài bóng đèn mờ trên cành ở thanh trên.
                     val y = statusBar + 36.dp.toPx()
-                    stringLights(Offset(w * 0.21f, y), Offset(w * 0.47f, y + 6.dp.toPx()), 7.dp.toPx(), 6, t, 0.7f)
+                    stringLights(Offset(w * 0.21f, y), Offset(w * 0.47f, y + 6.dp.toPx()), 7.dp.toPx(), 6, t, 0.7f, bulbs = scenery.bulbs())
                     return@NightLayer
                 }
                 if (topLights) {
                     val y = statusBar.toFloat()
-                    stringLights(Offset(0f, y), Offset(w * 0.52f, y + 2.dp.toPx()), 8.dp.toPx(), 7, t)
-                    stringLights(Offset(w * 0.52f, y + 2.dp.toPx()), Offset(w, y), 8.dp.toPx(), 6, t + 0.3f)
+                    stringLights(Offset(0f, y), Offset(w * 0.52f, y + 2.dp.toPx()), 8.dp.toPx(), 7, t, bulbs = scenery.bulbs())
+                    stringLights(Offset(w * 0.52f, y + 2.dp.toPx()), Offset(w, y), 8.dp.toPx(), 6, t + 0.3f, bulbs = scenery.bulbs())
                 }
+                // Giáng sinh đã có cây và cabin sáng đèn ở chân trang.
+                if (scenery.festive) return@NightLayer
                 // Dây đèn mắc ngang các ngọn cây ở chân trang.
                 val low = size.height - 104.dp.toPx()
-                stringLights(Offset(0f, low), Offset(w * 0.46f, low + 22.dp.toPx()), 20.dp.toPx(), 8, t + 0.55f, 0.85f)
-                stringLights(Offset(w * 0.46f, low + 22.dp.toPx()), Offset(w, low - 14.dp.toPx()), 20.dp.toPx(), 9, t + 0.1f, 0.85f)
+                stringLights(Offset(0f, low), Offset(w * 0.46f, low + 22.dp.toPx()), 20.dp.toPx(), 8, t + 0.55f, 0.85f, bulbs = scenery.bulbs())
+                stringLights(Offset(w * 0.46f, low + 22.dp.toPx()), Offset(w, low - 14.dp.toPx()), 20.dp.toPx(), 9, t + 0.1f, 0.85f, bulbs = scenery.bulbs())
             }
+            // Đèn cây thông ở chân trang, nằm sau nội dung.
+            if (!quiet && scenery.festive) NightLayer(Modifier.matchParentSize()) { t -> winterLights(WINTER_HEIGHT.toPx(), t) }
             content()
-            // Đom đóm bay phía trước, nhỏ và mờ dần nên không cản đọc.
-            if (!quiet) NightLayer(Modifier.matchParentSize()) { t -> fireflies(t) }
+            // Đom đóm (Giáng sinh: tuyết gần và sao loé) ở phía trước, nhỏ và mờ nên không cản đọc.
+            if (!quiet) NightLayer(Modifier.matchParentSize()) { t ->
+                if (scenery.festive) {
+                    snowfall(scenery.snow, t, count = 14, strength = 0.45f)
+                    twinkles(t)
+                } else {
+                    fireflies(t)
+                }
+            }
         }
     }
 }
+
+/** Chiều cao cảnh chân trang mùa Giáng sinh. */
+private val WINTER_HEIGHT = 170.dp
 
 private fun DrawScope.backdrop(scene: Scene, scenery: Scenery, tall: Float, alpha: Float) {
     val w = size.width
     val h = size.height
     val top = h - tall
+    if (scenery.festive) {
+        winter(scene, scenery, tall, alpha)
+        return
+    }
     when (scene) {
         Scene.JAPAN -> {
             fuji(scenery.mountain, scenery.snow, w * 0.7f, h - tall * 0.2f, tall * 0.75f, alpha)
@@ -180,7 +201,9 @@ private fun DrawScope.garland(scene: Scene, scenery: Scenery, top: Float, alpha:
     repeat(6) { index ->
         val at = from + (to - from) * (0.07f + index * 0.17f)
         val side = if (index % 2 == 0) 1f else -1f
-        if (scene == Scene.JAPAN || scene == Scene.MOMIJI) {
+        if (scenery.festive) {
+            if (index % 2 == 0) holly(scenery, at, 7.dp.toPx(), alpha)
+        } else if (scene == Scene.JAPAN || scene == Scene.MOMIJI) {
             flora(scene, scenery, at + Offset(0f, side * 6.dp.toPx()), 7.dp.toPx(), alpha, index)
         } else {
             leaf(scenery.leaf, at, 7.dp.toPx(), side * 14.dp.toPx(), alpha)
@@ -188,8 +211,12 @@ private fun DrawScope.garland(scene: Scene, scenery: Scenery, top: Float, alpha:
     }
 }
 
-/** Ban ngày: cánh hoa hoặc lá rơi chầm chậm. */
+/** Ban ngày: cánh hoa hoặc lá rơi chầm chậm; Giáng sinh: tuyết rơi. */
 private fun DrawScope.falling(scene: Scene, scenery: Scenery, t: Float) {
+    if (scenery.festive) {
+        snowfall(scenery.snow, t)
+        return
+    }
     FALLING.forEachIndexed { index, (x, start, speed) ->
         val progress = (start + t * speed) % 1f
         val at = Offset(
@@ -227,8 +254,12 @@ fun AreaBanner(area: Area) {
         Canvas(Modifier.matchParentSize()) { if (japanese) japanBanner(scene, scenery) else europeBanner(scenery) }
         NightLayer(Modifier.matchParentSize()) { t ->
             val w = size.width
-            stringLights(Offset(0f, 0f), Offset(w * 0.5f, 1.dp.toPx()), 7.dp.toPx(), 8, t)
-            stringLights(Offset(w * 0.5f, 1.dp.toPx()), Offset(w, 0f), 7.dp.toPx(), 8, t + 0.4f)
+            stringLights(Offset(0f, 0f), Offset(w * 0.5f, 1.dp.toPx()), 7.dp.toPx(), 8, t, bulbs = scenery.bulbs())
+            stringLights(Offset(w * 0.5f, 1.dp.toPx()), Offset(w, 0f), 7.dp.toPx(), 8, t + 0.4f, bulbs = scenery.bulbs())
+            if (scenery.festive) {
+                twinkles(t, 0.8f)
+                snowfall(scenery.snow, t, count = 20, strength = 0.7f)
+            }
         }
         Text(
             if (japanese) "がんばって！" else "Keep going!",
@@ -283,7 +314,10 @@ private fun DrawScope.japanBanner(scene: Scene, scenery: Scenery) {
     fuji(scenery.mountain, scenery.snow, w * 0.4f, h * 0.9f, h * 0.55f)
     hill(scenery.farHill, h * 0.82f, h * 0.64f, h * 0.86f)
     torii(w * 0.14f, h * 0.92f, h * 0.3f)
-    if (scene == Scene.MOMIJI) {
+    if (scenery.festive) {
+        christmasTree(scenery, w * 0.68f, h * 0.95f, h * 0.54f)
+        christmasTree(scenery, w * 0.28f, h * 0.93f, h * 0.36f)
+    } else if (scene == Scene.MOMIJI) {
         mapleTree(scenery, w * 0.68f, h * 0.95f, h * 0.46f)
         mapleTree(scenery, w * 0.28f, h * 0.93f, h * 0.3f, index = 2)
     } else {
@@ -313,9 +347,15 @@ private fun DrawScope.europeBanner(scenery: Scenery) {
     sky(scenery)
     drawCircle(scenery.orb, 15.dp.toPx(), Offset(w * 0.66f, h * 0.26f))
     hill(scenery.farHill, h * 0.7f, h * 0.36f, h * 0.76f)
-    roundTree(scenery.farTree, scenery.branch, w * 0.6f, h * 0.72f, h * 0.4f)
-    roundTree(scenery.nearTree, scenery.branch, w * 0.94f, h * 0.84f, h * 0.66f)
-    roundTree(scenery.farTree, scenery.branch, w * 0.08f, h * 0.84f, h * 0.4f)
+    if (scenery.festive) {
+        christmasTree(scenery, w * 0.6f, h * 0.72f, h * 0.46f)
+        christmasTree(scenery, w * 0.94f, h * 0.84f, h * 0.7f)
+        christmasTree(scenery, w * 0.08f, h * 0.84f, h * 0.46f)
+    } else {
+        roundTree(scenery.farTree, scenery.branch, w * 0.6f, h * 0.72f, h * 0.4f)
+        roundTree(scenery.nearTree, scenery.branch, w * 0.94f, h * 0.84f, h * 0.66f)
+        roundTree(scenery.farTree, scenery.branch, w * 0.08f, h * 0.84f, h * 0.4f)
+    }
     hill(scenery.nearTree, h * 0.84f, h * 0.62f, h * 0.8f)
 
     // Cọc rào phải cao đúng chỗ chim đậu.
@@ -332,13 +372,16 @@ private fun DrawScope.europeBanner(scenery: Scenery) {
     drawPath(stream, scenery.water)
 }
 
-/** Nhành nhỏ đứng trước tiêu đề thẻ: hoa anh đào hoặc lá phong ở khu Nhật, hai chiếc lá ở nơi khác. */
+/** Nhành nhỏ đứng trước tiêu đề thẻ: hoa anh đào hoặc lá phong ở khu Nhật, hai chiếc lá ở nơi khác, sao khi Giáng sinh. */
 @Composable
 fun Sprig(modifier: Modifier = Modifier) {
     val scene = LocalScene.current
     val scenery = LocalExtraColors.current.scenery
     Canvas(modifier.size(18.dp)) {
-        if (scene == Scene.JAPAN || scene == Scene.MOMIJI) {
+        if (scenery.festive) {
+            // Sao vàng nổi trên cả thẻ đỏ lẫn thẻ xanh.
+            star(Xmas.Gold, center, size.minDimension * 0.45f)
+        } else if (scene == Scene.JAPAN || scene == Scene.MOMIJI) {
             flora(scene, scenery, center, size.minDimension * 0.5f)
         } else {
             val root = Offset(size.width * 0.4f, size.height)

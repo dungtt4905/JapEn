@@ -47,6 +47,8 @@ data class Scenery(
     val wood: Color,
     val onWood: Color,
     val grain: Color,
+    /** Giáng sinh: có tuyết rơi, cây thông trang trí và chim đội mũ. */
+    val festive: Boolean = false,
 )
 
 val DayScenery = Scenery(
@@ -107,17 +109,27 @@ fun ForestHeader(
     Box(
         modifier.fillMaxWidth().heightIn(min = 134.dp).clip(MaterialTheme.shapes.extraLarge)
             .clickable(
-                onClickLabel = if (scenery.night) "Chuyển sang chế độ sáng" else "Chuyển sang chế độ tối",
+                onClickLabel = when {
+                    scenery.festive -> "Chuyển sang chế độ sáng"
+                    scenery.night -> "Chuyển sang giao diện Giáng sinh"
+                    else -> "Chuyển sang chế độ tối"
+                },
                 onClick = onToggleTheme,
             ),
     ) {
         Canvas(Modifier.matchParentSize()) { forest(scenery) }
         NightLayer(Modifier.matchParentSize()) { t ->
             val w = size.width
-            stringLights(Offset(0f, 0f), Offset(w * 0.5f, 1.dp.toPx()), 8.dp.toPx(), 8, t)
-            stringLights(Offset(w * 0.5f, 1.dp.toPx()), Offset(w, 0f), 8.dp.toPx(), 8, t + 0.4f)
-            // Vài con đom đóm quanh rừng.
-            fireflies(t)
+            stringLights(Offset(0f, 0f), Offset(w * 0.5f, 1.dp.toPx()), 8.dp.toPx(), 8, t, bulbs = scenery.bulbs())
+            stringLights(Offset(w * 0.5f, 1.dp.toPx()), Offset(w, 0f), 8.dp.toPx(), 8, t + 0.4f, bulbs = scenery.bulbs())
+            // Vài con đom đóm quanh rừng; Giáng sinh thì tuyết rơi, cây thông nhấp nháy.
+            if (scenery.festive) {
+                treeLights(w * TREE_X, size.height * TREE_BASE, size.height * TREE_HEIGHT, t)
+                twinkles(t, 0.7f)
+                snowfall(scenery.snow, t, count = 22, strength = 0.8f)
+            } else {
+                fireflies(t)
+            }
         }
         if (!scenery.night) Bird(
             BirdKind.MEJIRO,
@@ -158,12 +170,15 @@ fun ForestHeader(
 @Composable
 fun BirdBadge(modifier: Modifier = Modifier, size: Dp = 96.dp, kind: BirdKind = LocalScene.current.mascot) {
     val scenery = LocalExtraColors.current.scenery
-    Box(
-        modifier.size(size).clip(CircleShape)
-            .background(Brush.verticalGradient(listOf(scenery.nearTree, scenery.ground))),
-        contentAlignment = Alignment.Center,
-    ) {
-        Bird(kind, Modifier.size(size * 0.8f), pose = Pose.HAPPY, awake = true)
+    Box(modifier.size(size), contentAlignment = Alignment.Center) {
+        Box(
+            Modifier.matchParentSize().clip(CircleShape)
+                .background(Brush.verticalGradient(listOf(scenery.nearTree, scenery.ground))),
+            contentAlignment = Alignment.Center,
+        ) {
+            Bird(kind, Modifier.size(size * 0.8f), pose = Pose.HAPPY, awake = true)
+        }
+        FestiveBurst(Modifier.matchParentSize())
     }
 }
 
@@ -184,6 +199,11 @@ private fun DrawScope.forest(scenery: Scenery) {
     FAR_TREES.forEach { (x, height) -> pine(scenery.farTree, w * x, h * 0.84f, h * height) }
     NEAR_TREES.forEach { (x, height) -> pine(scenery.nearTree, w * x, h * 0.95f, h * height) }
     hill(scenery.ground, h * 0.88f, h * 0.96f)
+    if (scenery.festive) {
+        christmasTree(scenery, w * TREE_X, h * TREE_BASE, h * TREE_HEIGHT)
+        gift(w * TREE_X - h * 0.2f, h * 0.97f, h * 0.13f, Xmas.Berry, Xmas.Gold)
+        gift(w * TREE_X + h * 0.19f, h * 0.98f, h * 0.1f, Xmas.Gold, Xmas.Berry)
+    }
 
     // Cành cây chìa ra từ mép phải, ngay dưới chân Kotori.
     val perch = h - 22.dp.toPx()
@@ -193,6 +213,11 @@ private fun DrawScope.forest(scenery: Scenery) {
     leaf(scenery.leaf, end, -20.dp.toPx(), -9.dp.toPx())
     leaf(scenery.leaf, end + Offset(14.dp.toPx(), 0f), -6.dp.toPx(), 15.dp.toPx())
 }
+
+// Cây thông Noel ở banner: vị trí ngang, gốc và chiều cao.
+private const val TREE_X = 0.64f
+private const val TREE_BASE = 0.96f
+private const val TREE_HEIGHT = 0.45f
 
 // Vị trí theo tỷ lệ chiều ngang và chiều cao.
 private val STARS = listOf(0.45f to 0.40f, 0.57f to 0.14f, 0.76f to 0.40f, 0.93f to 0.15f)

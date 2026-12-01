@@ -115,7 +115,7 @@ val Area.accent: Accent
         val colors = LocalExtraColors.current
         return when {
             this != Area.JA -> colors.english
-            LocalJlptLevel.current != JlptLevel.N1 -> colors.japanese
+            colors.scenery.festive || LocalJlptLevel.current != JlptLevel.N1 -> colors.japanese
             colors.scenery.night -> MomijiDarkAccent
             else -> MomijiLightAccent
         }
@@ -140,10 +140,23 @@ private val AppTypography = Typography().let { base ->
 }
 
 @Composable
-fun AppTheme(dark: Boolean = isSystemInDarkTheme(), content: @Composable () -> Unit) {
-    CompositionLocalProvider(LocalExtraColors provides if (dark) DarkExtra else LightExtra) {
+fun AppTheme(
+    dark: Boolean = isSystemInDarkTheme(),
+    christmas: Boolean = false,
+    content: @Composable () -> Unit,
+) {
+    val extra = when {
+        christmas -> ChristmasExtra
+        dark -> DarkExtra
+        else -> LightExtra
+    }
+    CompositionLocalProvider(LocalExtraColors provides extra) {
         MaterialTheme(
-            colorScheme = if (dark) DarkColors else LightColors,
+            colorScheme = when {
+                christmas -> ChristmasColors
+                dark -> DarkColors
+                else -> LightColors
+            },
             shapes = AppShapes,
             typography = AppTypography,
             content = { MotionBeat(content) },

@@ -46,6 +46,8 @@ data class Settings(
     val showTranslation: Boolean = true,
     /** Chế độ tối chọn trong app; null là theo máy. */
     val darkMode: Boolean? = null,
+    /** Giao diện Giáng sinh; đang bật thì thay cho sáng và tối. */
+    val christmas: Boolean = false,
     /** Vị trí nút nổi, theo tỷ lệ 0..1 chiều ngang và chiều cao vùng đặt được. */
     val quickX: Float = 1f,
     val quickY: Float = 0.72f,
@@ -84,6 +86,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
             touchSounds = prefs[TOUCH_SOUNDS] ?: true,
             showTranslation = prefs[TRANSLATION] ?: true,
             darkMode = prefs[DARK_MODE],
+            christmas = prefs[CHRISTMAS] ?: false,
             quickX = prefs[QUICK_X] ?: Settings().quickX,
             quickY = prefs[QUICK_Y] ?: Settings().quickY,
         )
@@ -143,8 +146,17 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         store.edit { it[TRANSLATION] = show }
     }
 
+    /** Chọn sáng, tối hoặc theo máy; đồng thời tắt giao diện Giáng sinh. */
     suspend fun setDarkMode(dark: Boolean?) {
-        store.edit { if (dark == null) it.remove(DARK_MODE) else it[DARK_MODE] = dark }
+        store.edit {
+            if (dark == null) it.remove(DARK_MODE) else it[DARK_MODE] = dark
+            it.remove(CHRISTMAS)
+        }
+    }
+
+    /** Bật hoặc tắt Giáng sinh; lựa chọn sáng tối trước đó được giữ để quay về. */
+    suspend fun setChristmas(enabled: Boolean) {
+        store.edit { it[CHRISTMAS] = enabled }
     }
 
     suspend fun setQuickPosition(x: Float, y: Float) {
@@ -173,6 +185,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         setTouchSounds(settings.touchSounds)
         setShowTranslation(settings.showTranslation)
         setDarkMode(settings.darkMode)
+        setChristmas(settings.christmas)
         setQuickPosition(settings.quickX, settings.quickY)
     }
 
@@ -203,6 +216,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         val TOUCH_SOUNDS = booleanPreferencesKey("touch_sounds")
         val TRANSLATION = booleanPreferencesKey("show_translation")
         val DARK_MODE = booleanPreferencesKey("dark_mode")
+        val CHRISTMAS = booleanPreferencesKey("christmas_theme")
         val QUICK_X = floatPreferencesKey("quick_x")
         val QUICK_Y = floatPreferencesKey("quick_y")
         val TIMER_BUSY = intPreferencesKey("timer_busy")

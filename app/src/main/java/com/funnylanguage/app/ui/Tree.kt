@@ -34,9 +34,11 @@ fun treeProgress(streakDays: Int): String {
 @Composable
 fun TreeIcon(area: Area, stage: TreeStage, modifier: Modifier = Modifier) {
     val current = LocalExtraColors.current.scenery
-    val autumn = area.scene == Scene.MOMIJI
+    val autumn = area.scene == Scene.MOMIJI && !current.festive
     val scenery = if (autumn) momijiScenery(current.night) else current
     val bloom = when {
+        // Giáng sinh: quả châu đỏ ở khu Nhật, vàng ở khu khác.
+        current.festive && area == Area.JA -> baubleColor(0)
         autumn -> scenery.sakura
         area == Area.JA -> Color(0xFFFF9DBB)
         else -> Color(0xFFFFC233)

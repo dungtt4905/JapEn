@@ -16,6 +16,10 @@ import kotlin.math.abs
 /** Màu đèn vàng ấm, cũng là bóng đầu tiên của dây đèn. */
 internal val LAMP = Color(0xFFFFD98A)
 private val BULBS = listOf(LAMP, Color(0xFFFF9EBB), Color(0xFF8FE3DA), Color(0xFFFFB066))
+
+/** Màu bóng của dây đèn theo giao diện. */
+internal fun Scenery.bulbs(): List<Color> = if (festive) FESTIVE_BULBS else BULBS
+
 private val WIRE = Color(0xFF7C8F86)
 private val FIREFLY = Color(0xFFF1FF9E)
 
@@ -35,7 +39,15 @@ internal fun DrawScope.glow(color: Color, center: Offset, radius: Float, alpha: 
 }
 
 /** Dây đèn võng xuống [sag] giữa [from] và [to], [count] bóng nhấp nháy lệch nhau. */
-fun DrawScope.stringLights(from: Offset, to: Offset, sag: Float, count: Int, t: Float, alpha: Float = 1f) {
+fun DrawScope.stringLights(
+    from: Offset,
+    to: Offset,
+    sag: Float,
+    count: Int,
+    t: Float,
+    alpha: Float = 1f,
+    bulbs: List<Color>,
+) {
     val control = Offset((from.x + to.x) / 2, maxOf(from.y, to.y) + sag * 2)
     val wire = Path().apply {
         moveTo(from.x, from.y)
@@ -48,7 +60,7 @@ fun DrawScope.stringLights(from: Offset, to: Offset, sag: Float, count: Int, t: 
         val on = from * (v * v) + control * (2 * v * u) + to * (u * u)
         val bright = 0.62f + 0.38f * abs(wave(t + index * 0.137f, 2))
         val bulb = on + Offset(0f, 4.dp.toPx())
-        val color = BULBS[index % BULBS.size]
+        val color = bulbs[index % bulbs.size]
         drawCircle(color, 8.dp.toPx(), bulb, alpha = 0.2f * bright * alpha)
         drawOval(
             color,

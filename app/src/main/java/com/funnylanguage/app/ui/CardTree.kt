@@ -24,7 +24,8 @@ private const val DESIGNS = 5
  */
 fun DrawScope.cardTree(scene: Scene, scenery: Scenery, variant: Int = 0) {
     val japanese = scene == Scene.JAPAN || scene == Scene.MOMIJI
-    if (!japanese && scene != Scene.EUROPE) return
+    // Giáng sinh để trống thân khối cho chữ và số liệu dễ đọc.
+    if (scenery.festive || (!japanese && scene != Scene.EUROPE)) return
     val design = Math.floorMod(variant, DESIGNS)
     val round = Math.floorMod(Math.floorDiv(variant, DESIGNS), 2)
     // Khối thấp thì cây thấp theo, khối cao cũng không cho cây quá lớn.
@@ -40,6 +41,7 @@ fun DrawScope.cardTree(scene: Scene, scenery: Scenery, variant: Int = 0) {
     val lamps = if (japanese) brush.japanese(design) else brush.european(design)
     if (scenery.night) lamps.forEach { (x, y) -> glow(LAMP, brush.at(x, y), 1.6.dp.toPx(), 0.55f) }
 }
+
 
 /** Dụng cụ vẽ một cây: toạ độ tính theo chiều cao cây, gốc ở chân thân, y hướng lên. */
 private class TreeBrush(

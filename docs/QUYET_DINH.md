@@ -155,3 +155,13 @@ Bổ sung cho `spec.md`. Chỗ nào khác đặc tả thì theo file này.
 
 - Người dùng chọn giờ bắt đầu nhắc liên tục trong Cài đặt (mặc định 23:00, muộn nhất 23:55). Từ giờ đó cứ 5 phút
   nhắc một lần đến hết ngày. Đổi giờ thì lời nhắc đang hiện bị gỡ. Giờ đã chọn nằm trong file sao lưu.
+
+## Giao diện Giáng sinh (ngày 01/12/2026)
+
+- Lựa chọn thứ ba cạnh Sáng và Tối: chọn trong Cài đặt, nút nổi, hoặc chạm banner màn chính (sáng, tối, Giáng sinh).
+  Bật thủ công, không tự bật theo ngày. Chọn lại Sáng, Tối hoặc Theo máy thì tắt.
+- Áp dụng cho mọi khu, phủ cả Momiji của N1. Bảng màu: xanh đêm #142B45, xanh thông #174E43, đỏ #B93642,
+  vàng #E8B957, kem #F3EBDD; đầu thẻ Nhật đỏ, Anh và chủ đề riêng xanh thông, tiến độ vàng.
+- Ba lớp: trời có trăng sao; rừng thông tuyết, cabin, quà, người tuyết; tuyết rơi thưa và sao thỉnh thoảng loé.
+  Ba khối ở màn chính có dây đèn ở đầu; thân có cảnh tuyết, cây Noel sáng đèn và tuyết rơi, chừa dải đáy để không đè chữ. Xong phiên hoặc đạt mốc thì có pháo mừng.
+- Vẽ trong `ui/Christmas.kt` (màu), `ui/ChristmasScene.kt` (cảnh), `ui/ChristmasEffects.kt` (chuyển động).

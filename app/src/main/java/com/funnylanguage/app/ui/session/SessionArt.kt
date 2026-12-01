@@ -23,10 +23,12 @@ import com.funnylanguage.app.domain.Cue
 import com.funnylanguage.app.ui.BIRD_BOTTOM
 import com.funnylanguage.app.ui.Bird
 import com.funnylanguage.app.ui.BirdKind
+import com.funnylanguage.app.ui.FestiveBurst
 import com.funnylanguage.app.ui.LocalChirp
 import com.funnylanguage.app.ui.LocalExtraColors
 import com.funnylanguage.app.ui.LocalScene
 import com.funnylanguage.app.ui.Pose
+import com.funnylanguage.app.ui.burst
 import com.funnylanguage.app.ui.leaf
 import com.funnylanguage.app.ui.motionEnabled
 import com.funnylanguage.app.ui.voice
@@ -38,18 +40,18 @@ import kotlin.math.sin
 fun AnswerBird(correct: Boolean, modifier: Modifier = Modifier) {
     val scenery = LocalExtraColors.current.scenery
     val motion = motionEnabled()
-    val burst = remember { Animatable(0f) }
+    val spread = remember { Animatable(0f) }
     val chirp = LocalChirp.current
     val voice = LocalScene.current.mascot.voice
     LaunchedEffect(Unit) {
         chirp(if (correct) Cue.CORRECT else Cue.WRONG, voice)
-        if (correct && motion) burst.animateTo(1f, tween(900, easing = LinearOutSlowInEasing))
+        if (correct && motion) spread.animateTo(1f, tween(900, easing = LinearOutSlowInEasing))
     }
     Box(modifier.size(52.dp), contentAlignment = Alignment.Center) {
         Canvas(Modifier.matchParentSize()) {
-            val t = burst.value
+            val t = spread.value
             if (t > 0f && t < 1f) {
-                repeat(7) { index ->
+                if (scenery.festive) burst(t) else repeat(7) { index ->
                     val angle = index * 6.283f / 7
                     val at = center + Offset(cos(angle), sin(angle)) * (size.width * (0.3f + 0.8f * t))
                     rotate(angle * 57f + t * 180f, pivot = at) {
@@ -105,5 +107,7 @@ fun Flock(correct: Int, wrong: Int, modifier: Modifier = Modifier) {
                 awake = true,
             )
         }
+        // Giáng sinh: pháo mừng khi xong phiên.
+        FestiveBurst(Modifier.matchParentSize())
     }
 }

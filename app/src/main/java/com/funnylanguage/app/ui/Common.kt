@@ -187,7 +187,12 @@ fun StatTile(
             Modifier.padding(vertical = 8.dp, horizontal = 8.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            Text(value, style = MaterialTheme.typography.titleLarge)
+            // Giáng sinh: số liệu màu vàng để lướt mắt là thấy.
+            Text(
+                value,
+                style = MaterialTheme.typography.titleLarge,
+                color = if (LocalExtraColors.current.scenery.festive) MaterialTheme.colorScheme.primary else Color.Unspecified,
+            )
             Text(label, style = MaterialTheme.typography.labelMedium, textAlign = TextAlign.Center)
         }
     }

@@ -35,7 +35,8 @@ class MainActivity : ComponentActivity() {
             // Chờ đọc xong cài đặt để không chớp từ chế độ sáng sang tối.
             val loaded by container.settings.settings.collectAsState(null)
             val settings: Settings = loaded ?: return@setContent
-            val dark = settings.darkMode ?: isSystemInDarkTheme()
+            // Giáng sinh là cảnh đêm nên dùng chữ sáng như chế độ tối.
+            val dark = settings.christmas || (settings.darkMode ?: isSystemInDarkTheme())
             // Màu chữ trên thanh trạng thái theo chế độ đang dùng trong app, không theo máy.
             LaunchedEffect(dark) {
                 val bars = SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT) { dark }
@@ -44,7 +45,7 @@ class MainActivity : ComponentActivity() {
             CompositionLocalProvider(
                 LocalChirp provides { cue, voice -> if (settings.birdSounds) container.sounds.play(cue, voice) },
             ) {
-                AppTheme(dark) {
+                AppTheme(dark, settings.christmas) {
                     Box(Modifier.onAnyTap { if (settings.touchSounds) container.sounds.rustle() }) {
                         App(container)
                         // Đặt sau để nổi trên mọi màn hình.

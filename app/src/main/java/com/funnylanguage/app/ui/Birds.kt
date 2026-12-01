@@ -135,8 +135,9 @@ fun Bird(
     /** Vẫn thức ở chế độ tối, dành cho chim đang phản ứng với việc học. */
     awake: Boolean = false,
 ) {
-    // Trời tối thì chim đi ngủ; cú là loài thức đêm.
-    val asleep = LocalExtraColors.current.scenery.night && kind != BirdKind.OWL && !awake
+    // Trời tối thì chim đi ngủ; cú là loài thức đêm, đêm Giáng sinh thì cả đàn cùng thức.
+    val scenery = LocalExtraColors.current.scenery
+    val asleep = scenery.night && !scenery.festive && kind != BirdKind.OWL && !awake
     val shown = if (asleep) Pose.SLEEP else pose
     val time = loop(3600 + phase * 370, animated)
     Canvas((if (sings) modifier.singsOnTap(kind) else modifier).graphicsLayer()) {
@@ -156,6 +157,10 @@ fun Bird(
                 rotate(if (shown == Pose.TILT) -16f else 0f, pivot = Offset(52f, 66f)) {
                     val closed = shown == Pose.SLEEP || blink
                     if (kind == BirdKind.OWL) owl(shown, closed, t) else songbird(kind, shown, closed, t)
+                    if (scenery.festive) {
+                        scarf(kind)
+                        santaHat(kind)
+                    }
                 }
                 if (shown == Pose.SLEEP) snore(t, mirrored)
             }
@@ -262,6 +267,29 @@ private fun DrawScope.eye(center: Offset, radius: Float, pose: Pose, closed: Boo
     } else {
         drawCircle(color, radius, center)
         drawCircle(Color.White, radius * 0.34f, center + Offset(radius * 0.34f, -radius * 0.34f))
+    }
+}
+
+/** Khăn len quàng ngang dưới mỏ, một đầu buông; màu tương phản với bộ lông. */
+private fun DrawScope.scarf(kind: BirdKind) {
+    val owl = kind == BirdKind.OWL
+    val wool = if (kind == BirdKind.ROBIN || owl) Color(0xFF2A7A5E) else Xmas.Berry
+    val band = if (owl) "M31,64Q53,76 75,64" else "M32,66Q52,76 72,64"
+    drawPath(shape(if (owl) "M38,68L34,81L43,79L45,70z" else "M39,69L34,82L43,80L47,72z"), wool)
+    drawPath(shape(band), wool, style = Stroke(6f, cap = StrokeCap.Round))
+    drawPath(shape(band), Xmas.Cream, alpha = 0.55f, style = Stroke(1.4f, cap = StrokeCap.Round))
+}
+
+/** Mũ ông già Noel đội lệch ra sau đầu; cú đội cao hơn, giữa hai chùm lông tai. */
+private fun DrawScope.santaHat(kind: BirdKind) {
+    val owl = kind == BirdKind.OWL
+    translate(if (owl) -1.5f else 0f, if (owl) -3f else 0f) {
+        // Đuôi mũ rủ ra sau gáy, vẽ trước để thân mũ đè lên.
+        drawPath(shape("M52,24Q36,20 30,34Q39,29 46,33z"), Color(0xFFB92831))
+        // Thân mũ tròn đầy, mép trước ôm xuống tận viền lông.
+        drawPath(shape("M41,39Q42,24 54,22Q65,23 67,39Q54,33 41,39z"), Color(0xFFE23B44))
+        drawPath(shape("M41,39Q54,32 67,39"), Color.White, style = Stroke(5.5f, cap = StrokeCap.Round))
+        drawCircle(Color.White, 4f, Offset(30.5f, 34f))
     }
 }
 

@@ -80,12 +80,15 @@ private fun ColorScheme.autumn(night: Boolean): ColorScheme = if (night) {
     )
 }
 
-/** Đổi màu giao diện và phong cảnh theo [scene]; chỉ cảnh Momiji đổi, cảnh khác giữ nguyên. */
+/**
+ * Đổi màu giao diện và phong cảnh theo [scene]; chỉ cảnh Momiji đổi, cảnh khác giữ nguyên.
+ * Giao diện Giáng sinh phủ lên mọi mùa nên không đổi sang màu thu.
+ */
 @Composable
 fun SeasonTheme(scene: Scene, content: @Composable () -> Unit) {
     val extra = LocalExtraColors.current
     val colors = MaterialTheme.colorScheme
-    val autumn = scene == Scene.MOMIJI
+    val autumn = scene == Scene.MOMIJI && !extra.scenery.festive
     val night = extra.scenery.night
     // Cấu trúc giữ nguyên ở mọi cảnh để đổi cấp độ không làm mất trạng thái màn hình.
     CompositionLocalProvider(
@@ -127,7 +130,7 @@ internal fun Scenery.mapleColor(index: Int): Color = when (Math.floorMod(index, 
     else -> if (night) Color(0xFFB98A2E) else Color(0xFFF2A81D)
 }
 
-/** Điểm trang trí của khu Nhật: hoa anh đào (N2) hoặc lá phong (N1). */
+/** Điểm trang trí của khu Nhật: hoa anh đào (N2), lá phong (N1) hoặc holly (Giáng sinh). */
 internal fun DrawScope.flora(
     scene: Scene,
     scenery: Scenery,
@@ -136,7 +139,9 @@ internal fun DrawScope.flora(
     alpha: Float = 1f,
     index: Int = 0,
 ) {
-    if (scene == Scene.MOMIJI) {
+    if (scenery.festive) {
+        holly(scenery, center, radius * 0.8f, alpha)
+    } else if (scene == Scene.MOMIJI) {
         maple(scenery.mapleColor(index), center, radius * 1.15f, alpha, turn = (index * 47 % 90 - 45).toFloat())
     } else {
         blossom(scenery.sakura, center, radius, alpha)
