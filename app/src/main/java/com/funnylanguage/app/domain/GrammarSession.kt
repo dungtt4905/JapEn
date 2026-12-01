@@ -50,9 +50,20 @@ object GrammarPlans {
         return GrammarPlan(newIds, tasks)
     }
 
-    /** Ngữ pháp TOEIC: câu đến hạn trước, thiếu mới lấy câu mới. */
-    fun toeic(remaining: Int, dueIds: List<String>, newIds: List<String>): GrammarPlan {
-        val due = dueIds.take(remaining)
+    /**
+     * Ngữ pháp TOEIC: câu đến hạn trước, thiếu mới lấy câu mới. Câu đánh dấu sao ([starred]) được chọn
+     * trước nhưng chỉ chiếm tối đa một nửa, trừ khi không đủ câu khác, để vẫn gặp câu mới.
+     */
+    fun toeic(
+        remaining: Int,
+        dueIds: List<String>,
+        newIds: List<String>,
+        starred: Set<String> = emptySet(),
+    ): GrammarPlan {
+        val (marked, normal) = dueIds.partition { it in starred }
+        val forMarked = marked.take(maxOf(remaining / 2, remaining - normal.size - newIds.size))
+            .take(remaining)
+        val due = forMarked + normal.take(remaining - forMarked.size)
         val chosen = due + newIds.take(remaining - due.size)
         return GrammarPlan(emptyList(), chosen.map { GrammarTask(it, it, AnswerContext.SCHEDULED) })
     }

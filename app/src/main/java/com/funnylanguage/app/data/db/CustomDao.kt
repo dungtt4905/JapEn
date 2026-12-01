@@ -43,6 +43,9 @@ interface CustomDao {
     @Query("DELETE FROM issue_report WHERE itemId IN ($ITEMS_OF_TOPIC)")
     suspend fun deleteReports(topicId: String)
 
+    @Query("DELETE FROM item_mark WHERE itemId IN ($ITEMS_OF_TOPIC)")
+    suspend fun deleteMarks(topicId: String)
+
     @Query("DELETE FROM custom_word WHERE topicId = :topicId")
     suspend fun deleteWords(topicId: String)
 

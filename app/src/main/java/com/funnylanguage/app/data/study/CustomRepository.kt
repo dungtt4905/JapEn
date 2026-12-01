@@ -116,6 +116,7 @@ class CustomRepository(private val db: AppDatabase, private val clock: Clock) {
         dao.deleteReviews(id)
         dao.deleteOverrides(id)
         dao.deleteReports(id)
+        dao.deleteMarks(id)
         dao.deleteWords(id)
         dao.deleteQuestions(id)
         dao.deleteTopic(id)
@@ -231,10 +232,14 @@ class CustomRepository(private val db: AppDatabase, private val clock: Clock) {
         return progressDao.allProgress(type).filter { it.itemId in wanted }.associateBy { it.itemId }
     }
 
-    private fun due(rows: Collection<ItemProgressEntity>, limit: Int): List<String> = ReviewQueue.select(
+    private fun due(
+        rows: Collection<ItemProgressEntity>,
+        limit: Int,
+        starred: Set<String> = emptySet(),
+    ): List<String> = ReviewQueue.select(
         rows.filter { it.status == ItemStatus.LEARNING }
             .map { DueItem(it.itemId, LocalDate.ofEpochDay(it.dueDay)) },
-        today(), limit,
+        today(), limit, starred,
     ).map { it.id }
 
     private fun introducedToday(rows: Collection<ItemProgressEntity>): Int =
@@ -254,7 +259,8 @@ class CustomRepository(private val db: AppDatabase, private val clock: Clock) {
     ): Pair<List<String>, List<String>> {
         val rows = progressOf(type, ids)
         val count = if (extra) perDay else QuotaRules.remainingNew(perDay, introducedToday(rows.values))
-        return ids.filter { it !in rows }.take(count) to due(rows.values, limit)
+        val starred = progressDao.markedIds(type).toSet()
+        return ids.filter { it !in rows }.take(count) to due(rows.values, limit, starred)
     }
 
     suspend fun vocabPlan(topicId: String, extra: Boolean): SessionPlan {
@@ -313,6 +319,16 @@ class CustomRepository(private val db: AppDatabase, private val clock: Clock) {
             due = due(rows, Int.MAX_VALUE).size,
             newToday = minOf(QuotaRules.remainingNew(perDay, introducedToday(rows)), ids.size - rows.size),
         )
+    }
+
+    /** Mục đánh dấu sao của một chủ đề, mới đánh dấu nhất trước. */
+    suspend fun starred(topicId: String): List<StarredItem> {
+        val marks = progressDao.marks(Area.CUSTOM)
+        if (marks.isEmpty()) return emptyList()
+        val titles = HashMap<String, String>()
+        words(topicId).forEach { titles[it.id] = "${it.headword} — ${it.meaningVi}" }
+        dao.questions(topicId).forEach { titles[it.id] = Furigana.plain(it.prompt) }
+        return starredItems(marks, titles, progressDao)
     }
 
     /** Mục đã báo nghi sai, của một chủ đề hoặc (khi [topicId] null) của mọi chủ đề. */

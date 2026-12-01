@@ -2,9 +2,14 @@ package com.funnylanguage.app.ui
 
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.StrokeJoin
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.graphics.vector.PathParser
 import androidx.compose.ui.unit.dp
+import kotlin.math.cos
+import kotlin.math.hypot
+import kotlin.math.sin
 
 /**
  * Vài biểu tượng Material (Apache 2.0) khai báo tại chỗ để không phải thêm thư viện.
@@ -27,8 +32,48 @@ object AppIcons {
         "M3,17.25V21h3.75L17.81,9.94l-3.75,-3.75L3,17.25zM20.71,7.04c0.39,-0.39 0.39,-1.02 0,-1.41l-2.34,-2.34" +
             "c-0.39,-0.39 -1.02,-0.39 -1.41,0l-1.83,1.83 3.75,3.75 1.83,-1.83z"
     )
+    /** Ngôi sao bo tròn các góc: [Star] tô đặc, [StarOutline] chỉ có viền. */
+    val Star by lazy { star(filled = true) }
+    val StarOutline by lazy { star(filled = false) }
     val Play by icon("M8,5v14l11,-7z")
     val Pause by icon("M6,19h4V5H6v14zM14,5v14h4V5h-4z")
+
+    private fun star(filled: Boolean): ImageVector =
+        ImageVector.Builder(defaultWidth = 24.dp, defaultHeight = 24.dp, viewportWidth = 24f, viewportHeight = 24f)
+            .addPath(
+                pathData = PathParser().parsePathString(roundedStar()).toNodes(),
+                fill = if (filled) SolidColor(Color.Black) else null,
+                // Viền bản tô đặc giữ cho hai trạng thái to bằng nhau.
+                stroke = SolidColor(Color.Black),
+                strokeLineWidth = 1.8f,
+                strokeLineCap = StrokeCap.Round,
+                strokeLineJoin = StrokeJoin.Round,
+            ).build()
+
+    /** Đường viền sao năm cánh trên lưới 24×24, mỗi đỉnh và mỗi khe lượn qua một đường cong. */
+    private fun roundedStar(): String {
+        val corners = List(10) { index ->
+            val angle = Math.toRadians(index * 36.0)
+            val radius = if (index % 2 == 0) 10.4 else 5.5
+            12 + radius * sin(angle) to 12.8 - radius * cos(angle)
+        }
+
+        /** Điểm trên cạnh từ [from] tới [to], cách [from] một đoạn [distance]. */
+        fun toward(from: Pair<Double, Double>, to: Pair<Double, Double>, distance: Double): String {
+            val share = distance / hypot(to.first - from.first, to.second - from.second)
+            val x = from.first + (to.first - from.first) * share
+            val y = from.second + (to.second - from.second) * share
+            return "$x,$y"
+        }
+        return corners.indices.joinToString("", postfix = "Z") { index ->
+            val corner = corners[index]
+            // Đỉnh nhọn bo rộng hơn khe giữa hai cánh.
+            val round = if (index % 2 == 0) 2.4 else 1.3
+            val start = toward(corner, corners[(index + 9) % 10], round)
+            val end = toward(corner, corners[(index + 1) % 10], round)
+            "${if (index == 0) "M" else "L"}$start Q${corner.first},${corner.second} $end "
+        }
+    }
 
     private fun icon(path: String) = lazy {
         ImageVector.Builder(

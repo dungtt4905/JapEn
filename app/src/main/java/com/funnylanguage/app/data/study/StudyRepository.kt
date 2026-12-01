@@ -195,6 +195,20 @@ class StudyRepository(
         )
     }
 
+    /** Mục đánh dấu sao của khu tiếng Nhật hoặc tiếng Anh, mới đánh dấu nhất trước. */
+    suspend fun starred(area: Area): List<StarredItem> {
+        val marks = dao.marks(area)
+        if (marks.isEmpty()) return emptyList()
+        val titles = HashMap<String, String>()
+        words(area).forEach { titles[it.id] = "${it.headword} — ${it.meaningVi}" }
+        if (area == Area.JA) {
+            content.patterns().forEach { titles[it.id] = "${Furigana.plain(it.pattern)} — ${Furigana.plain(it.meaningVi)}" }
+        } else {
+            content.toeicQuestions().forEach { titles[it.id] = it.prompt }
+        }
+        return starredItems(marks, titles, dao)
+    }
+
     private suspend fun reportedItems(area: Area, words: Map<String, Word>): List<ReportedItem> {
         val reports = dao.reports(area)
         if (reports.isEmpty()) return emptyList()

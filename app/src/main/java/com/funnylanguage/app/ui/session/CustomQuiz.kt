@@ -34,6 +34,8 @@ import com.funnylanguage.app.ui.AppCard
 import com.funnylanguage.app.ui.FuriganaToggle
 import com.funnylanguage.app.ui.LoadingBird
 import com.funnylanguage.app.ui.RubyText
+import com.funnylanguage.app.ui.StarButton
+import com.funnylanguage.app.ui.UnstarPrompt
 import com.funnylanguage.app.ui.StudyingEffect
 import com.funnylanguage.app.ui.scene
 import kotlin.random.Random
@@ -169,15 +171,20 @@ fun CustomQuizRoute(container: AppContainer, topicId: String, extra: Boolean, on
         } else {
             null
         },
+        star = (state as? CustomQuizState.Ask)?.question?.itemId?.let { id ->
+            { alone -> StarButton(id, container.progress, alone) }
+        },
     ) { copy ->
         when (state) {
             CustomQuizState.Loading -> LoadingBird(Modifier.fillMaxWidth())
 
             is CustomQuizState.Ask -> {
-                Header(if (state.context == AnswerContext.RETRY) "Làm lại" else "Câu hỏi", state.position, state.total)
+                val title = if (state.context == AnswerContext.RETRY) "Làm lại" else "Câu hỏi"
+                Header(title, state.position, state.total)
                 QuestionBody(state.question, state.selected, furigana, onChoose = model::choose)
                 val selected = state.selected
                 if (selected != null) Verdict(selected == state.question.answerIndex)
+                UnstarPrompt(state.question.itemId, container.progress)
                 CopyButton { copy(CopyText.build(state.question, state.selected)) }
                 if (selected != null) {
                     val details = listOf(

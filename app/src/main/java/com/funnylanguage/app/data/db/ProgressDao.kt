@@ -8,6 +8,7 @@ import androidx.room3.Upsert
 import com.funnylanguage.app.domain.ActivityKind
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.ContentType
+import kotlinx.coroutines.flow.Flow
 
 @Dao
 interface ProgressDao {
@@ -68,6 +69,23 @@ interface ProgressDao {
 
     @Query("DELETE FROM issue_report WHERE itemId = :itemId")
     suspend fun deleteReport(itemId: String)
+
+    @Query("SELECT * FROM item_mark WHERE itemId = :itemId")
+    suspend fun mark(itemId: String): ItemMarkEntity?
+
+    @Query("SELECT * FROM item_mark WHERE itemId = :itemId")
+    fun watchMark(itemId: String): Flow<ItemMarkEntity?>
+
+    @Query("SELECT * FROM item_mark WHERE area = :area ORDER BY markedDay DESC, itemId")
+    suspend fun marks(area: Area): List<ItemMarkEntity>
+
+    @Query("SELECT itemId FROM item_mark WHERE type = :type")
+    suspend fun markedIds(type: ContentType): List<String>
+
+    @Upsert suspend fun upsert(mark: ItemMarkEntity)
+
+    @Query("DELETE FROM item_mark WHERE itemId = :itemId")
+    suspend fun deleteMark(itemId: String)
 
     @Insert suspend fun log(entry: ReviewLogEntity)
 

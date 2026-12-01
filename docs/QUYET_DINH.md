@@ -165,3 +165,14 @@ Bổ sung cho `spec.md`. Chỗ nào khác đặc tả thì theo file này.
 - Ba lớp: trời có trăng sao; rừng thông tuyết, cabin, quà, người tuyết; tuyết rơi thưa và sao thỉnh thoảng loé.
   Ba khối ở màn chính có dây đèn ở đầu; thân có cảnh tuyết, cây Noel sáng đèn và tuyết rơi, chừa dải đáy để không đè chữ. Xong phiên hoặc đạt mốc thì có pháo mừng.
 - Vẽ trong `ui/Christmas.kt` (màu), `ui/ChristmasScene.kt` (cảnh), `ui/ChristmasEffects.kt` (chuyển động).
+
+## Đánh dấu sao và sao chép chữ (ngày 01/12/2026)
+
+- Ngôi sao bo góc ở bên trái thanh đáy màn học (từ, mẫu N2, câu TOEIC, quiz tự import) để ôn dày hơn; không có nút luyện riêng.
+  Khoảng cách theo cấp 1 đến 6: bình thường 1, 3, 7, 14, 30, 60 ngày; mục sao 1, 2, 4, 6, 10, 14 ngày.
+- Đánh dấu mục đang học thì lịch hẹn xa được kéo về ngày mai, giữ cấp. Bỏ sao giữ ngày hẹn. Mục chưa học chỉ vào danh sách.
+- Bài đến hạn vượt giới hạn phiên: mục sao chọn trước, tối đa một nửa (trừ khi không đủ mục khác). TOEIC chung chỉ tiêu
+  nên câu sao cũng tối đa một nửa khi còn câu thường hoặc câu mới.
+- Đúng khi đang ở cấp 6 thì hỏi có bỏ sao không. Danh sách "Đánh dấu sao" nằm trong từng khu và từng chủ đề.
+- Database 3 → 4 (thêm bảng item_mark). Sao lưu định dạng 3; khôi phục file cũ giữ nguyên các sao đang có.
+- Trong phiên học, chữ thường bôi đen sao chép được. Chữ Nhật có furigana và nút đáp án thì nhấn giữ để mở hộp sao chép.

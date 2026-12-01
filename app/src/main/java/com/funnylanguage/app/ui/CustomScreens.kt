@@ -143,6 +143,7 @@ fun TopicScreen(
     val data = rememberOnResume(reload.intValue) {
         container.custom.overview(topicId)?.let { it to container.custom.reported(topicId) }
     }
+    val starred = rememberOnResume(reload.intValue) { container.custom.starred(topicId) }
     val scope = rememberCoroutineScope()
     var renaming by rememberSaveable { mutableStateOf(false) }
     var deleting by rememberSaveable { mutableStateOf(false) }
@@ -183,6 +184,24 @@ fun TopicScreen(
                     style = MaterialTheme.typography.bodySmall,
                 )
             }
+        }
+
+        if (!empty && starred != null) {
+            StarredCard(
+                starred,
+                onUnstar = {
+                    scope.launch {
+                        container.progress.setStarred(it, false)
+                        reload.intValue++
+                    }
+                },
+                onKeep = {
+                    scope.launch {
+                        container.progress.keepStarred(it)
+                        reload.intValue++
+                    }
+                },
+            )
         }
 
         if (data.second.isNotEmpty()) {

@@ -36,6 +36,8 @@ import com.funnylanguage.app.ui.AppCard
 import com.funnylanguage.app.ui.FuriganaToggle
 import com.funnylanguage.app.ui.LoadingBird
 import com.funnylanguage.app.ui.RubyText
+import com.funnylanguage.app.ui.StarButton
+import com.funnylanguage.app.ui.UnstarPrompt
 import com.funnylanguage.app.ui.StudyingEffect
 import com.funnylanguage.app.ui.accent
 import com.funnylanguage.app.ui.scene
@@ -85,6 +87,12 @@ fun GrammarRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
 
             else -> null
         },
+        // Ngữ pháp N2 ôn theo mẫu, TOEIC ôn theo từng câu.
+        star = when (state) {
+            is GrammarScreenState.Lesson -> state.pattern.id
+            is GrammarScreenState.Ask -> state.pattern?.id ?: state.question.itemId
+            GrammarScreenState.Loading, is GrammarScreenState.Summary -> null
+        }?.let { id -> { alone -> StarButton(id, container.progress, alone) } },
     ) { copy ->
         when (state) {
             GrammarScreenState.Loading -> LoadingBird(Modifier.fillMaxWidth())
@@ -105,6 +113,7 @@ fun GrammarRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
                 QuestionBody(state.question, state.selected, furigana, onChoose = model::choose)
                 val selected = state.selected
                 if (selected != null) Verdict(selected == state.question.answerIndex)
+                UnstarPrompt(state.pattern?.id ?: state.question.itemId, container.progress)
                 CopyButton { copy(CopyText.build(state.question, state.selected)) }
                 if (selected != null) {
                     AppCard(tree = 4) {

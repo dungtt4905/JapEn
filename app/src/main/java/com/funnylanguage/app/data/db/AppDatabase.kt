@@ -33,11 +33,14 @@ import androidx.sqlite.driver.AndroidSQLiteDriver
         CustomTopicEntity::class,
         CustomWordEntity::class,
         CustomQuestionEntity::class,
+        ItemMarkEntity::class,
     ],
-    version = 3,
+    version = 4,
     exportSchema = true,
-    // Bản 2 chỉ thêm bảng chủ đề tự import; bản 3 thêm cột cho từ và mẫu tiếng Nhật (cấp độ...).
-    autoMigrations = [AutoMigration(from = 1, to = 2), AutoMigration(from = 2, to = 3)],
+    // Bản 2 thêm bảng chủ đề tự import; bản 3 thêm cột cho từ và mẫu tiếng Nhật; bản 4 thêm bảng đánh dấu sao.
+    autoMigrations = [
+        AutoMigration(from = 1, to = 2), AutoMigration(from = 2, to = 3), AutoMigration(from = 3, to = 4),
+    ],
 )
 @ColumnTypeConverters(Converters::class)
 abstract class AppDatabase : RoomDatabase() {

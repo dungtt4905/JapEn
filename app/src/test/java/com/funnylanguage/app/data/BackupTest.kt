@@ -85,6 +85,7 @@ class BackupTest {
         old.progress.recordAnswer("j:a:a", true, AnswerContext.SCHEDULED)
         old.progress.recordAnswer("e:b", false, AnswerContext.SCHEDULED)
         old.progress.markKnown("n:c")
+        old.progress.setStarred("e:b", true)
         old.db.progressDao().upsert(com.funnylanguage.app.data.db.MeaningOverrideEntity("j:a:a", "của tôi", null, 5))
         old.db.progressDao().upsert(
             com.funnylanguage.app.data.db.IssueReportEntity("g:q", Area.EN, "ghi chú \"nháy\", phẩy", 6)
@@ -123,7 +124,7 @@ class BackupTest {
     fun oldBackupKeepsCustomTopics() = runBlocking<Unit> {
         val full = Json.parseToJsonElement(old.backup.export()).jsonObject
         val oldFile = JsonObject(
-            full.filterKeys { !it.startsWith("custom") }.mapValues { (key, value) ->
+            full.filterKeys { !it.startsWith("custom") && it != "marks" }.mapValues { (key, value) ->
                 when (key) {
                     "formatVersion" -> JsonPrimitive(1)
                     "progress", "reviews" -> JsonArray(
@@ -144,6 +145,17 @@ class BackupTest {
         assertEquals(1, old.db.progressDao().progress(wordId)?.level)
         assertEquals(1, old.db.progressDao().logsFor(wordId).size)
         assertEquals(1, old.db.progressDao().progress("j:a:a")?.level)
+    }
+
+    /** File của bản 2.0 trở về trước không biết đánh dấu sao: khôi phục nó không làm mất sao. */
+    @Test
+    fun backupWithoutStarsKeepsCurrentStars() = runBlocking<Unit> {
+        val full = Json.parseToJsonElement(old.backup.export()).jsonObject
+        val older = JsonObject(full.filterKeys { it != "marks" } + ("formatVersion" to JsonPrimitive(2))).toString()
+        old.progress.setStarred("j:a:a", true)
+        old.backup.restore(old.backup.parse(older))
+        assertEquals(listOf("e:b"), old.db.progressDao().marks(Area.EN).map { it.itemId })
+        assertEquals(listOf("j:a:a"), old.db.progressDao().marks(Area.JA).map { it.itemId })
     }
 
     @After
@@ -185,7 +197,7 @@ class BackupTest {
 
     @Test
     fun everyProgressTableIsInTheBackup() {
-        val schema = File("schemas/com.funnylanguage.app.data.db.AppDatabase/2.json").readText()
+        val schema = File("schemas/com.funnylanguage.app.data.db.AppDatabase/4.json").readText()
         val tables = Regex("\"tableName\": \"([a-z_]+)\"").findAll(schema).map { it.groupValues[1] }.toSet()
         val content = setOf(
             "ja_word", "en_word", "grammar_pattern", "grammar_question", "toeic_topic", "toeic_question",
@@ -195,7 +207,7 @@ class BackupTest {
             setOf(
                 "item_progress", "review_log", "meaning_override", "issue_report", "activity_log",
                 "skill_schedule", "running_timer", "weekly_goal", "milestone_shown",
-                "custom_topic", "custom_word", "custom_question",
+                "custom_topic", "custom_word", "custom_question", "item_mark",
             ),
             tables - content,
         )
@@ -203,7 +215,7 @@ class BackupTest {
         val keys = runBlocking { Json.parseToJsonElement(old.backup.export()).jsonObject }
         listOf(
             "progress", "reviews", "meaningOverrides", "reports", "activities", "skillSchedule", "runningTimer",
-            "weeklyGoals", "milestones", "customTopics", "customWords", "customQuestions",
+            "weeklyGoals", "milestones", "customTopics", "customWords", "customQuestions", "marks",
         ).forEach { key -> assertTrue(key, keys.getValue(key).toString().length > 4) }
         assertEquals("com.funnylanguage.app", keys.getValue("app").jsonPrimitive.content)
     }
@@ -217,9 +229,9 @@ class BackupTest {
             "[1,2]",
             "{}",
             file.dropLast(20),
-            file.replace("\"formatVersion\":2", "\"formatVersion\":3"),
+            file.replace("\"formatVersion\":3", "\"formatVersion\":4"),
             // File cũ thì không thể chứa chủ đề tự import.
-            file.replace("\"formatVersion\":2", "\"formatVersion\":1"),
+            file.replace("\"formatVersion\":3", "\"formatVersion\":1"),
             file.replace("\"topicId\":\"", "\"topicId\":\"x"),
             file.replace("com.funnylanguage.app", "com.khac"),
             file.replace("\"level\":1", "\"level\":99"),

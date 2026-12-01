@@ -4,6 +4,14 @@ import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.combinedClickable
+import androidx.compose.foundation.text.selection.DisableSelection
+import androidx.compose.foundation.text.selection.SelectionContainer
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.text.intl.LocaleList
+import com.funnylanguage.app.domain.Furigana
+import com.funnylanguage.app.ui.LocalTextPicker
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -46,8 +54,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.Role
-import androidx.compose.ui.semantics.role
-import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import com.funnylanguage.app.domain.Question
 import com.funnylanguage.app.domain.QuestionKind
@@ -78,7 +84,9 @@ fun SessionScaffold(
     scene: Scene,
     topEnd: @Composable () -> Unit,
     bottom: (@Composable () -> Unit)? = null,
-    content: @Composable (copy: (String) -> Unit) -> Unit,
+    /** Nút của mục đang học, đứng bên trái thanh đáy; tham số đúng khi thanh không còn nút nào khác. */
+    star: (@Composable (alone: Boolean) -> Unit)? = null,
+    content:@Composable (copy: (String) -> Unit) -> Unit,
 ) {
     val scope = rememberCoroutineScope()
     val snackbar = remember { SnackbarHostState() }
@@ -96,16 +104,25 @@ fun SessionScaffold(
         }
     }
 
+    // Đoạn chữ đang mở trong hộp sao chép; null khi hộp đóng.
+    var picked by remember { mutableStateOf<String?>(null) }
+
     SceneBackground(scene, quiet = true) {
     Scaffold(
         containerColor = Color.Transparent,
         contentColor = MaterialTheme.colorScheme.onBackground,
         snackbarHost = { SnackbarHost(snackbar) },
         bottomBar = {
-            if (bottom != null) {
+            if (bottom != null || star != null) {
                 Surface(color = MaterialTheme.colorScheme.surfaceContainer) {
-                    Box(Modifier.fillMaxWidth().navigationBarsPadding().padding(horizontal = 16.dp, vertical = 12.dp)) {
-                        bottom()
+                    Row(
+                        Modifier.fillMaxWidth().navigationBarsPadding().padding(horizontal = 16.dp, vertical = 12.dp),
+                        horizontalArrangement = Arrangement.spacedBy(12.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        // Đổi bước thì nút sao theo mục mới.
+                        star?.let { it(bottom == null) }
+                        if (bottom != null) Box(Modifier.weight(1f)) { bottom() }
                     }
                 }
             }
@@ -123,15 +140,39 @@ fun SessionScaffold(
         },
     ) { padding ->
         key(step) {
-            Column(
-                Modifier.padding(padding).fillMaxSize().verticalScroll(rememberScrollState())
-                    .padding(start = 16.dp, end = 16.dp, bottom = 16.dp),
-                verticalArrangement = Arrangement.spacedBy(14.dp),
-            ) {
-                content(copy)
+            // Chữ trong thẻ và câu hỏi bôi đen sao chép được; chữ Nhật có furigana thì nhấn giữ.
+            CompositionLocalProvider(LocalTextPicker provides { picked = it }) {
+                SelectionContainer(Modifier.padding(padding)) {
+                    Column(
+                        Modifier.fillMaxSize().verticalScroll(rememberScrollState())
+                            .padding(start = 16.dp, end = 16.dp, bottom = 16.dp),
+                        verticalArrangement = Arrangement.spacedBy(14.dp),
+                    ) {
+                        content(copy)
+                    }
+                }
             }
         }
     }
+    }
+
+    picked?.let { text ->
+        AlertDialog(
+            onDismissRequest = { picked = null },
+            title = { Text("Sao chép") },
+            text = {
+                SelectionContainer {
+                    Text(text, style = MaterialTheme.typography.titleLarge.copy(localeList = japaneseLocale(text)))
+                }
+            },
+            confirmButton = {
+                TextButton({
+                    copy(text)
+                    picked = null
+                }) { Text("Sao chép tất cả") }
+            },
+            dismissButton = { TextButton({ picked = null }) { Text("Đóng") } },
+        )
     }
 
     if (confirmExit) {
@@ -150,6 +191,10 @@ fun SessionScaffold(
         )
     }
 }
+
+/** Chữ Hán và kana cần phông tiếng Nhật; chữ khác theo ngôn ngữ của máy. */
+private fun japaneseLocale(text: String): LocaleList? =
+    if (text.any { it in '぀'..'ヿ' || it in '㐀'..'鿿' }) LocaleList("ja-JP") else null
 
 @Composable
 fun Header(title: String, position: Int, total: Int) {
@@ -267,6 +312,7 @@ fun QuestionBody(
 
     val colors = MaterialTheme.colorScheme
     val success = LocalExtraColors.current.success
+    val pick = LocalTextPicker.current
     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
         question.options.forEachIndexed { index, option ->
             val answered = selected != null
@@ -277,10 +323,9 @@ fun QuestionBody(
                 isWrongPick -> colors.error
                 else -> colors.outlineVariant
             }
+            val shape = MaterialTheme.shapes.medium
             Surface(
-                onClick = { onChoose(index) },
-                enabled = !answered,
-                shape = MaterialTheme.shapes.medium,
+                shape = shape,
                 color = when {
                     isAnswer -> success.soft
                     isWrongPick -> colors.errorContainer
@@ -292,8 +337,17 @@ fun QuestionBody(
                     else -> colors.onSurface
                 },
                 border = BorderStroke(if (isAnswer || isWrongPick) 2.dp else 1.dp, edge),
-                modifier = Modifier.fillMaxWidth().semantics { role = Role.Button },
+                // Chạm để chọn, nhấn giữ để sao chép; trả lời rồi thì chỉ còn sao chép.
+                modifier = Modifier.fillMaxWidth().clip(shape).combinedClickable(
+                    role = Role.Button,
+                    onLongClickLabel = "Sao chép",
+                    onLongClick = pick?.let { { it(Furigana.plain(option)) } },
+                    onClick = { if (!answered) onChoose(index) },
+                ),
             ) {
+                // Nút đáp án tự xử lý nhấn giữ, chữ bên trong không bôi đen riêng.
+                CompositionLocalProvider(LocalTextPicker provides null) {
+                DisableSelection {
                 Row(
                     Modifier.heightIn(min = 56.dp).padding(horizontal = 14.dp, vertical = 10.dp),
                     verticalAlignment = Alignment.CenterVertically,
@@ -321,6 +375,8 @@ fun QuestionBody(
                         }
                     }
                     RubyText(option, ruby, Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
+                }
+                }
                 }
             }
         }

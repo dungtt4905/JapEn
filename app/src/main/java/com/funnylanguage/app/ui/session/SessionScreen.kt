@@ -41,6 +41,8 @@ import com.funnylanguage.app.ui.LoadingBird
 import com.funnylanguage.app.ui.LocalExtraColors
 import com.funnylanguage.app.ui.LocalScene
 import com.funnylanguage.app.ui.RubyText
+import com.funnylanguage.app.ui.StarButton
+import com.funnylanguage.app.ui.UnstarPrompt
 import com.funnylanguage.app.ui.StudyingEffect
 import com.funnylanguage.app.ui.TranslationToggle
 import com.funnylanguage.app.ui.accent
@@ -110,6 +112,12 @@ private fun VocabSessionScreen(container: AppContainer, model: SessionViewModel,
             }
         },
         bottom = bottomActions(state, model),
+        star = when (state) {
+            is SessionScreenState.Preview -> state.word.id
+            is SessionScreenState.Recall -> state.word.id
+            is SessionScreenState.Quiz -> state.word.id
+            SessionScreenState.Loading, is SessionScreenState.Summary -> null
+        }?.let { id -> { alone -> StarButton(id, container.progress, alone) } },
     ) { copy ->
         when (state) {
             SessionScreenState.Loading -> LoadingBird(Modifier.fillMaxWidth())
@@ -129,6 +137,7 @@ private fun VocabSessionScreen(container: AppContainer, model: SessionViewModel,
 
             is SessionScreenState.Recall -> {
                 Header("Ôn bằng flashcard", state.position, state.total)
+                UnstarPrompt(state.word.id, container.progress)
                 if (state.revealed) WordDetail(state.word, furigana) else FlashcardFront(area, state.word.headword)
                 CopyButton { copy(CopyText.word(state.word, state.revealed)) }
                 WordActions(state.word, container.study, canEdit = state.revealed) { vi, en ->
@@ -158,6 +167,7 @@ private fun VocabSessionScreen(container: AppContainer, model: SessionViewModel,
                 }
                 QuestionBody(state.question, state.selected, furigana, settings.showTranslation, model::choose)
                 if (state.selected != null) Verdict(state.selected == state.question.answerIndex)
+                UnstarPrompt(state.word.id, container.progress)
                 CopyButton { copy(CopyText.build(state.question, state.selected)) }
                 if (state.selected != null) WordDetail(state.word, furigana)
                 WordActions(state.word, container.study, canEdit = state.selected != null) { vi, en ->

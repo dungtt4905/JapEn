@@ -1,19 +1,24 @@
 package com.funnylanguage.app.ui
 
+import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.text.selection.DisableSelection
 import androidx.compose.material3.LocalTextStyle
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.onLongClick
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.buildAnnotatedString
@@ -25,6 +30,9 @@ import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import com.funnylanguage.app.domain.Furigana
+
+/** Mở hộp sao chép cho một đoạn chữ; null ở màn hình không hỗ trợ nhấn giữ. */
+val LocalTextPicker = staticCompositionLocalOf<((String) -> Unit)?> { null }
 
 /** Dấu câu, kana và kanji bắt đầu từ đây. */
 private const val JAPANESE_START = 0x3000
@@ -84,28 +92,44 @@ fun RubyText(
         return
     }
 
-    FlowRow(
-        modifier = modifier.clearAndSetSemantics { contentDescription = plain },
-        horizontalArrangement = if (centered) Arrangement.Center else Arrangement.Start,
-        verticalArrangement = Arrangement.spacedBy(2.dp),
-        itemVerticalAlignment = Alignment.Bottom,
-    ) {
-        var offset = 0
-        for (unit in units) {
-            Row(verticalAlignment = Alignment.Bottom) {
-                for (segment in unit) {
-                    val start = offset
-                    offset += segment.base.length
-                    val base = buildAnnotatedString {
-                        segment.base.forEachIndexed { i, char ->
-                            if (start + i in marked) withStyle(accent) { append(char) } else append(char)
-                        }
+    // Chữ ghép từ nhiều khối nhỏ nên bôi đen sẽ lẫn furigana; thay vào đó nhấn giữ để mở cả câu mà chép.
+    val pick = LocalTextPicker.current
+    val picking = if (pick == null) Modifier else Modifier.pointerInput(plain) {
+        detectTapGestures(onLongPress = { pick(plain) })
+    }
+
+    DisableSelection {
+        FlowRow(
+            modifier = modifier.then(picking).clearAndSetSemantics {
+                contentDescription = plain
+                if (pick != null) {
+                    onLongClick("Sao chép") {
+                        pick(plain)
+                        true
                     }
-                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                        if (showReading && segment.reading != null) {
-                            Text(segment.reading, style = readingStyle, softWrap = false)
+                }
+            },
+            horizontalArrangement = if (centered) Arrangement.Center else Arrangement.Start,
+            verticalArrangement = Arrangement.spacedBy(2.dp),
+            itemVerticalAlignment = Alignment.Bottom,
+        ) {
+            var offset = 0
+            for (unit in units) {
+                Row(verticalAlignment = Alignment.Bottom) {
+                    for (segment in unit) {
+                        val start = offset
+                        offset += segment.base.length
+                        val base = buildAnnotatedString {
+                            segment.base.forEachIndexed { i, char ->
+                                if (start + i in marked) withStyle(accent) { append(char) } else append(char)
+                            }
                         }
-                        Text(base, style = japanese)
+                        Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                            if (showReading && segment.reading != null) {
+                                Text(segment.reading, style = readingStyle, softWrap = false)
+                            }
+                            Text(base, style = japanese)
+                        }
                     }
                 }
             }

@@ -32,8 +32,19 @@ data class ItemProgressEntity(
     val lastAnsweredDay: Long,
 )
 
+/** Mục người dùng đánh dấu sao: ôn dày hơn. [askUnstar] bật khi đã nhớ lâu, để hỏi có bỏ sao không. */
 @Serializable
-@Entity(tableName = "review_log", indices = [Index("area", "day"), Index("itemId")])
+@Entity(tableName = "item_mark", indices = [Index("area")])
+data class ItemMarkEntity(
+    @PrimaryKey val itemId: String,
+    val area: Area,
+    val type: ContentType,
+    val markedDay: Long,
+    val askUnstar: Boolean = false,
+)
+
+@Serializable
+@Entity(tableName = "review_log",indices = [Index("area", "day"), Index("itemId")])
 data class ReviewLogEntity(
     @PrimaryKey(autoGenerate = true) val id: Long = 0,
     val itemId: String,

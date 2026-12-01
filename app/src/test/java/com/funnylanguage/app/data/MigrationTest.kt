@@ -4,6 +4,7 @@ import android.content.Context
 import android.database.sqlite.SQLiteDatabase
 import androidx.test.core.app.ApplicationProvider
 import com.funnylanguage.app.data.db.AppDatabase
+import com.funnylanguage.app.data.progress.ProgressRepository
 import com.funnylanguage.app.data.study.CustomRepository
 import com.funnylanguage.app.domain.JlptLevel
 import java.io.File
@@ -63,7 +64,18 @@ class MigrationTest {
         db.close()
     }
 
-    /** Bản 1.7 → 1.8: từ và mẫu đang có là N2, tiến độ giữ nguyên. */
+    /** Bản 2.0 → bản có đánh dấu sao: thêm bảng, tiến độ giữ nguyên. */
+    @Test
+    fun upgradingFromVersion3AddsStarsAndKeepsProgress() = runBlocking<Unit> {
+        create(3, "v3.db")
+        val db = AppDatabase.open(context, "v3.db")
+        assertEquals(3, db.progressDao().progress("j:a:a")!!.level)
+        ProgressRepository(db, Clock.systemUTC()).setStarred("j:a:a", true)
+        assertEquals("j:a:a", db.progressDao().mark("j:a:a")?.itemId)
+        db.close()
+    }
+
+    /** Bản 1.7 → 1.8:từ và mẫu đang có là N2, tiến độ giữ nguyên. */
     @Test
     fun upgradingFromVersion2MarksExistingContentAsN2() = runBlocking<Unit> {
         create(2, "v2.db") {

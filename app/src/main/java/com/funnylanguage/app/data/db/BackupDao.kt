@@ -17,6 +17,10 @@ interface BackupDao {
     @Query("SELECT * FROM weekly_goal ORDER BY habit") suspend fun goals(): List<WeeklyGoalEntity>
     @Query("SELECT * FROM milestone_shown ORDER BY area, days") suspend fun milestones(): List<MilestoneShownEntity>
 
+    @Query("SELECT * FROM item_mark ORDER BY itemId") suspend fun marks(): List<ItemMarkEntity>
+    @Query("DELETE FROM item_mark") suspend fun clearMarks()
+    @Insert suspend fun insertMarks(rows: List<ItemMarkEntity>)
+
     @Query("SELECT * FROM custom_topic ORDER BY id") suspend fun customTopics(): List<CustomTopicEntity>
     @Query("SELECT * FROM custom_word ORDER BY id") suspend fun customWords(): List<CustomWordEntity>
     @Query("SELECT * FROM custom_question ORDER BY id") suspend fun customQuestions(): List<CustomQuestionEntity>

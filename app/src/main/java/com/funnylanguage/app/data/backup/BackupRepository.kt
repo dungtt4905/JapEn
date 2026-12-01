@@ -7,6 +7,7 @@ import com.funnylanguage.app.data.db.CustomQuestionEntity
 import com.funnylanguage.app.data.db.CustomTopicEntity
 import com.funnylanguage.app.data.db.CustomWordEntity
 import com.funnylanguage.app.data.db.IssueReportEntity
+import com.funnylanguage.app.data.db.ItemMarkEntity
 import com.funnylanguage.app.data.db.ItemProgressEntity
 import com.funnylanguage.app.data.db.MeaningOverrideEntity
 import com.funnylanguage.app.data.db.MilestoneShownEntity
@@ -32,7 +33,7 @@ import kotlinx.serialization.json.jsonObject
 
 /**
  * Toàn bộ tiến độ, cài đặt và các chủ đề tự import. Nội dung dựng sẵn không nằm trong sao lưu vì đã
- * đóng gói trong app. Định dạng 2 thêm các chủ đề; file định dạng 1 vẫn đọc được.
+ * đóng gói trong app. Định dạng 2 thêm các chủ đề, định dạng 3 thêm mục đánh dấu sao; file cũ vẫn đọc được.
  */
 @Serializable
 data class BackupData(
@@ -52,7 +53,11 @@ data class BackupData(
     val customTopics: List<CustomTopicEntity> = emptyList(),
     val customWords: List<CustomWordEntity> = emptyList(),
     val customQuestions: List<CustomQuestionEntity> = emptyList(),
+    val marks: List<ItemMarkEntity> = emptyList(),
 ) {
+    /** File cũ không ghi mục đánh dấu sao, nên khôi phục nó giữ nguyên các sao đang có. */
+    val hasMarks: Boolean get() = formatVersion >= 3
+
     /** File cũ không biết tới chủ đề tự import, nên khôi phục nó không được đụng tới các chủ đề đang có. */
     val hasCustomTopics: Boolean get() = formatVersion >= 2
 }
@@ -87,6 +92,7 @@ class BackupRepository(
                 customTopics = dao.customTopics(),
                 customWords = dao.customWords(),
                 customQuestions = dao.customQuestions(),
+                marks = dao.marks(),
             )
         }
         return json.encodeToString(data)
@@ -146,6 +152,10 @@ class BackupRepository(
             timer?.let { dao.insertTimer(it) }
             dao.insertGoals(data.weeklyGoals)
             dao.insertMilestones(data.milestones)
+            if (data.hasMarks) {
+                dao.clearMarks()
+                dao.insertMarks(data.marks)
+            }
         }
         settings.restore(data.settings)
     }
@@ -176,6 +186,12 @@ class BackupRepository(
         data.reviews.forEach { check(ContentType.fromIdOrNull(it.itemId) == it.type && it.area == it.type.area) }
         data.reports.forEach { check(ContentType.fromIdOrNull(it.itemId)?.area == it.area) }
         data.activities.forEach { check(it.sessionKey.isNotBlank() && it.area == it.kind.area && it.minutes >= 0) }
+        data.marks.forEach {
+            val type = ContentType.fromIdOrNull(it.itemId)
+            check(type == it.type && it.area == it.type.area)
+        }
+        unique(data.marks.map { it.itemId })
+        if (!data.hasMarks) check(data.marks.isEmpty())
         unique(data.progress.map { it.itemId })
         unique(data.reviews.map { it.id })
         unique(data.meaningOverrides.map { it.itemId })
@@ -210,7 +226,7 @@ class BackupRepository(
 
     private companion object {
         const val APP = "com.funnylanguage.app"
-        const val FORMAT = 2
+        const val FORMAT = 3
         val json = Json { encodeDefaults = true }
     }
 }

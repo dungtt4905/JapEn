@@ -104,10 +104,12 @@ class GrammarRepository(
     suspend fun toeicPlan(extra: Boolean): GrammarPlan {
         val quota = toeicQuota()
         val remaining = if (extra) quota else QuotaRules.remainingNew(quota, answeredToeicToday())
-        val due = progress.dueReviews(ContentType.TOEIC_QUESTION, remaining).map { it.id }
+        // Lấy hết câu đến hạn; [GrammarPlans.toeic] chia chỗ giữa câu sao, câu thường và câu mới.
+        val due = progress.dueReviews(ContentType.TOEIC_QUESTION, Int.MAX_VALUE).map { it.id }
+        val starred = dao.markedIds(ContentType.TOEIC_QUESTION).toSet()
         val started = dao.allProgress(ContentType.TOEIC_QUESTION).mapTo(HashSet()) { it.itemId }
         val fresh = content.toeicQuestions().map { it.id }.filter { it !in started }
-        return GrammarPlans.toeic(remaining, due, fresh)
+        return GrammarPlans.toeic(remaining, due, fresh, starred)
     }
 
     suspend fun completeToeic() {

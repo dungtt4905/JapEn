@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -91,6 +92,7 @@ fun AreaScreen(
     val toeic = rememberOnResume(chosen, reload.intValue) {
         if (area == Area.EN) container.grammar.toeicOverview() else null
     }
+    val starred = rememberOnResume(reload.intValue) { container.study.starred(area) }
     val scope = rememberCoroutineScope()
 
     AppScreen(
@@ -142,10 +144,32 @@ fun AreaScreen(
         ProgressCard(area, overview)
         UpcomingCard(area, overview)
 
+        if (starred != null) {
+            StarredCard(
+                starred,
+                onUnstar = {
+                    scope.launch {
+                        container.progress.setStarred(it, false)
+                        reload.intValue++
+                    }
+                },
+                onKeep = {
+                    scope.launch {
+                        container.progress.keepStarred(it)
+                        reload.intValue++
+                    }
+                },
+            )
+        }
+
         SectionCard("Từ hay sai", tree = 5) {
             if (overview.frequentWrong.isEmpty()) EmptyNote("Chưa có từ nào sai từ 2 lần.")
-            overview.frequentWrong.forEach {
-                LabeledValue("${it.word.headword} — ${it.word.meaningVi}", "${it.wrongCount} lần")
+            SelectionContainer {
+                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    overview.frequentWrong.forEach {
+                        LabeledValue("${it.word.headword} — ${it.word.meaningVi}", "${it.wrongCount} lần")
+                    }
+                }
             }
         }
 

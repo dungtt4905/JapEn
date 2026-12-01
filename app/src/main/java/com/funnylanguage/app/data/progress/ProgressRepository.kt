@@ -2,6 +2,7 @@ package com.funnylanguage.app.data.progress
 
 import androidx.room3.withWriteTransaction
 import com.funnylanguage.app.data.db.AppDatabase
+import com.funnylanguage.app.data.db.ItemMarkEntity
 import com.funnylanguage.app.data.db.ItemProgressEntity
 import com.funnylanguage.app.data.db.ItemStatus
 import com.funnylanguage.app.data.db.ReviewLogEntity
@@ -13,6 +14,7 @@ import com.funnylanguage.app.domain.SrsRules
 import com.funnylanguage.app.domain.SrsState
 import java.time.Clock
 import java.time.LocalDate
+import kotlinx.coroutines.flow.Flow
 
 class ProgressRepository(private val db: AppDatabase, private val clock: Clock) {
     private val dao = db.progressDao()
@@ -30,7 +32,13 @@ class ProgressRepository(private val db: AppDatabase, private val clock: Clock) 
                 val state = current?.let {
                     SrsState(it.level, LocalDate.ofEpochDay(it.dueDay), it.wrongCount)
                 }
-                val next = SrsRules.answer(state, correct, today)
+                val mark = dao.mark(itemId)
+                val next = SrsRules.answer(state, correct, today, starred = mark != null)
+                // Đã ở cấp cao nhất mà vẫn đúng thì hỏi có còn khó không; sai thì thôi hỏi.
+                if (mark != null) {
+                    val ask = correct && current?.level == SrsRules.MAX_LEVEL
+                    if (ask != mark.askUnstar) dao.upsert(mark.copy(askUnstar = ask))
+                }
                 dao.upsert(
                     ItemProgressEntity(
                         itemId = itemId,
@@ -86,7 +94,36 @@ class ProgressRepository(private val db: AppDatabase, private val clock: Clock) 
         val today = LocalDate.now(clock)
         val due = dao.due(type, today.toEpochDay())
             .map { DueItem(it.itemId, LocalDate.ofEpochDay(it.dueDay)) }
-        return ReviewQueue.select(due, today, limit)
+        return ReviewQueue.select(due, today, limit, dao.markedIds(type).toSet())
+    }
+
+    fun watchMark(itemId: String): Flow<ItemMarkEntity?> = dao.watchMark(itemId)
+
+    /**
+     * Đánh dấu hoặc bỏ sao. Đánh dấu một mục đang học mà lịch hẹn còn xa thì kéo về ngày mai, giữ nguyên
+     * cấp. Bỏ sao giữ ngày hẹn đang có.
+     */
+    suspend fun setStarred(itemId: String, starred: Boolean) {
+        val type = ContentType.fromId(itemId)
+        val today = LocalDate.now(clock).toEpochDay()
+        db.withWriteTransaction {
+            if (!starred) {
+                dao.deleteMark(itemId)
+            } else if (dao.mark(itemId) == null) {
+                dao.upsert(ItemMarkEntity(itemId, type.area, type, today))
+                val current = dao.progress(itemId)
+                if (current?.status == ItemStatus.LEARNING && current.dueDay > today + 1) {
+                    dao.upsert(current.copy(dueDay = today + 1))
+                }
+            }
+        }
+    }
+
+    /** Trả lời "còn khó": giữ sao và thôi hỏi cho đến lần đạt tiếp theo. */
+    suspend fun keepStarred(itemId: String) {
+        db.withWriteTransaction {
+            dao.mark(itemId)?.let { dao.upsert(it.copy(askUnstar = false)) }
+        }
     }
 
     /** Số mục mới đã được ghi nhận hôm nay (không tính mục "Biết rồi"). */
