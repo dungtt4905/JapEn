@@ -140,5 +140,5 @@ sao lưu định dạng 3: cài bản này rồi thì không quay về 2.0 đư�
 sao lưu cũ), lint không lỗi, build bản release; APK ký cùng khóa với 1.9, không xin quyền Internet. Giả lập nhấn
 giữ đáp án và câu tiếng Nhật mở hộp sao chép, chạm đáp án vẫn chọn đúng.
 
-Bản dựng cùng mã nguồn (còn mang số 2.0) đã cài đè lên Redmi Note 14: app mở được, log không có lỗi thoát.
-Chưa cài `Kotori-2.1.apk` lên điện thoại; tiến độ cũ, ngôi sao và sao chép trên máy thật chưa được xác nhận.
+Đã cài đè `Kotori-2.1.apk` lên Redmi Note 14 (ngày 02/12/2026): app mở được, log không có lỗi thoát. Người dùng
+đã dùng thử tiến độ cũ, đánh dấu sao và sao chép chữ trên máy và xác nhận ổn.
