@@ -118,3 +118,15 @@ lá phong, báo thức nhắc cuối ngày đặt lúc 23:00.
 
 Chưa kiểm tra trên điện thoại: theme N1 ở khu học, phiên học, đồng hồ và màn chính; đổi giờ nhắc trong Cài đặt và
 thông báo thật theo giờ đã chọn.
+
+## Bản 2.0 (ngày 01/12/2026)
+
+File cài: `dist/Kotori-2.0.apk`. Thêm giao diện Giáng sinh cạnh Sáng và Tối.
+
+Đã kiểm tra trên máy tính: 168 unit test (gồm lưu và khôi phục lựa chọn Giáng sinh, tương phản chữ), lint không lỗi,
+build bản release; APK ký cùng khóa với 1.9, không xin quyền Internet. Dựng ảnh màn chính (rộng 320dp, 393dp, 800dp)
+và khu tiếng Nhật; sau lần chỉnh cuối cây ở khối Chủ đề của tôi chưa dựng ảnh lại.
+
+Đã cài đè lên Redmi Note 14: app mở được, log không có lỗi thoát.
+
+Chưa kiểm tra: pháo mừng, màn đang học, Cài đặt và cấp N1 ở giao diện Giáng sinh; độ mượt và pin trên máy thật.
