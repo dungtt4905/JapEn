@@ -130,3 +130,15 @@ và khu tiếng Nhật; sau lần chỉnh cuối cây ở khối Chủ đề c�
 Đã cài đè lên Redmi Note 14: app mở được, log không có lỗi thoát.
 
 Chưa kiểm tra: pháo mừng, màn đang học, Cài đặt và cấp N1 ở giao diện Giáng sinh; độ mượt và pin trên máy thật.
+
+## Bản 2.1 (ngày 02/12/2026)
+
+File cài: `dist/Kotori-2.1.apk`. Đánh dấu sao để ôn dày hơn; sao chép chữ trong phiên học. Database 3 → 4,
+sao lưu định dạng 3: cài bản này rồi thì không quay về 2.0 được nếu không xóa dữ liệu.
+
+Đã kiểm tra trên máy tính: 178 unit test (gồm nâng database 3 → 4 giữ tiến độ, lịch ôn mục sao, khôi phục file
+sao lưu cũ), lint không lỗi, build bản release; APK ký cùng khóa với 1.9, không xin quyền Internet. Giả lập nhấn
+giữ đáp án và câu tiếng Nhật mở hộp sao chép, chạm đáp án vẫn chọn đúng.
+
+Bản dựng cùng mã nguồn (còn mang số 2.0) đã cài đè lên Redmi Note 14: app mở được, log không có lỗi thoát.
+Chưa cài `Kotori-2.1.apk` lên điện thoại; tiến độ cũ, ngôi sao và sao chép trên máy thật chưa được xác nhận.
