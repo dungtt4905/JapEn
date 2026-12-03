@@ -142,3 +142,18 @@ giữ đáp án và câu tiếng Nhật mở hộp sao chép, chạm đáp án v
 
 Đã cài đè `Kotori-2.1.apk` lên Redmi Note 14 (ngày 02/12/2026): app mở được, log không có lỗi thoát. Người dùng
 đã dùng thử tiến độ cũ, đánh dấu sao và sao chép chữ trên máy và xác nhận ổn.
+
+## Bản 2.2 (ngày 03/12/2026)
+
+File cài: `dist/Kotori-2.2.apk`. Phiên âm IPA (giọng Mỹ) cho 1.512 từ TOEIC; nút loa đọc từ và câu ví dụ bằng bộ
+đọc văn bản của máy, cho cả tiếng Anh và tiếng Nhật (tiếng Nhật đọc theo furigana). Nội dung phiên bản 33,
+database 4 → 5 (thêm cột phiên âm): cài bản này rồi thì không quay về 2.1 được nếu không xóa dữ liệu.
+
+Đã kiểm tra trên máy tính: 181 unit test (gồm nâng database 4 → 5 giữ tiến độ, mọi từ TOEIC có phiên âm, đổi
+furigana sang chữ để đọc), build bản release; APK ký cùng khóa với 2.1, không xin quyền Internet. Chưa chạy lint.
+
+Đã cài đè `Kotori-2.2.apk` lên Redmi Note 14 (ngày 03/12/2026): app mở được, log không có lỗi thoát, bộ đọc mặc định
+là Google. Người dùng đã dùng thử trên máy và xác nhận ổn.
+
+Còn giới hạn: phiên âm lấy từ ipa-dict, mới sửa tay khoảng 35 từ đọc khác nhau theo từ loại, có thể còn sai trọng
+âm; loa ở mặt trước flashcard tiếng Nhật làm lộ cách đọc nếu bấm.
