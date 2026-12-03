@@ -157,3 +157,21 @@ là Google. Người dùng đã dùng thử trên máy và xác nhận ổn.
 
 Còn giới hạn: phiên âm lấy từ ipa-dict, mới sửa tay khoảng 35 từ đọc khác nhau theo từ loại, có thể còn sai trọng
 âm; loa ở mặt trước flashcard tiếng Nhật làm lộ cách đọc nếu bấm.
+
+## Bản 2.3 (ngày 04/12/2026)
+
+File cài: `dist/Kotori-2.3.apk`. Sổ tay ngữ pháp tiếng Anh: 80 bài cho đủ 40 chủ điểm TOEIC. Chủ điểm rộng được tách
+thành nhiều bài (12 thì, 7 bài câu điều kiện, 4 bài bị động...), có công thức, ví dụ có nút loa, mẹo và bẫy, hình minh
+họa (trục thời gian, thanh so sánh, sơ đồ chuyển câu, tô màu thành phần câu, vị trí giới từ). Bấm vào chủ điểm ở
+màn quiz ngữ pháp, ở thống kê chủ điểm, hoặc mở thẻ "Sổ tay ngữ pháp" ở khu Tiếng Anh. Câu thuộc chủ điểm nhiều bài
+mở đúng bài của nó. Giao diện Giáng sinh đổi từ nền đêm sang ngày tuyết sáng, đèn LED nhiều màu vẫn nhấp nháy.
+Nội dung sổ tay đọc thẳng từ assets, không đổi database.
+
+Đã kiểm tra trên máy tính: 185 unit test (gồm mọi chủ điểm có bài, mọi câu của chủ điểm nhiều bài được gắn đúng bài,
+hình vẽ có số liệu hợp lệ), build bản release. Chưa chạy lint cho phần giao diện Giáng sinh mới.
+
+Đã cài đè `Kotori-2.3.apk` lên Redmi Note 14 (ngày 04/12/2026): app mở được, log không có lỗi thoát; đã xem sổ tay,
+các bài Hiện tại hoàn thành, Bị động, Giới từ nơi chốn, Hòa hợp chủ ngữ, và giao diện Giáng sinh mới. Người dùng
+xác nhận ổn.
+
+Còn giới hạn: nội dung bài do Claude soạn, chưa có lượt rà độc lập.
