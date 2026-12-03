@@ -8,11 +8,12 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.DrawScope
+import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.unit.dp
 import kotlin.math.cos
 import kotlin.math.sin
 
-// Cảnh đứng yên của giao diện Giáng sinh: trời đêm (lớp xa), rừng thông phủ tuyết (lớp giữa) và đồ vật.
+// Cảnh đứng yên của giao diện Giáng sinh: trời tuyết (lớp xa), rừng thông phủ tuyết (lớp giữa) và đồ vật.
 // Tuyết rơi và đèn nhấp nháy (lớp trước) ở ChristmasEffects.kt.
 
 /** Màu quả châu treo cây, xen kẽ đỏ, vàng, kem. */
@@ -22,9 +23,9 @@ internal fun baubleColor(index: Int): Color = when (Math.floorMod(index, 3)) {
     else -> Xmas.Cream
 }
 
-/** Trời đêm xanh sâu, sáng dần về chân trời, có trăng và sao. [stars] tắt khi đang học. */
+/** Trời tuyết xanh nhạt, sáng dần về chân trời, có mặt trời mùa đông. [stars] tắt khi đang học. */
 internal fun DrawScope.winterSky(scenery: Scenery, stars: Boolean) {
-    drawRect(Brush.verticalGradient(listOf(scenery.skyTop, Xmas.Midnight, Color(0xFF24486C))))
+    drawRect(Brush.verticalGradient(listOf(scenery.skyTop, scenery.skyBottom)))
     if (!stars) return
     val moon = Offset(size.width * 0.84f, size.height * 0.12f)
     val radius = 17.dp.toPx()
@@ -34,6 +35,7 @@ internal fun DrawScope.winterSky(scenery: Scenery, stars: Boolean) {
         moon,
     )
     drawCircle(scenery.orb, radius, moon)
+    if (!scenery.night) return
     listOf(Triple(-0.3f, -0.2f, 0.2f), Triple(0.35f, 0.25f, 0.15f), Triple(-0.1f, 0.45f, 0.1f))
         .forEach { (x, y, r) ->
             drawCircle(Color(0xFFE5CD8E), radius * r, moon + Offset(x * radius, y * radius), alpha = 0.6f)
@@ -187,8 +189,12 @@ internal fun DrawScope.cabin(scenery: Scenery, x: Float, base: Float, height: Fl
 /** Người tuyết đội mũ, quàng khăn đỏ; chân ở ([x], [base]). */
 internal fun DrawScope.snowman(scenery: Scenery, x: Float, base: Float, height: Float, alpha: Float) {
     val head = Offset(x, base - height * 0.74f)
-    drawCircle(scenery.snow, height * 0.3f, Offset(x, base - height * 0.3f), alpha = alpha)
+    val body = Offset(x, base - height * 0.3f)
+    drawCircle(scenery.snow, height * 0.3f, body, alpha = alpha)
     drawCircle(scenery.snow, height * 0.21f, head, alpha = alpha)
+    val rim = Stroke(height * 0.02f)
+    drawCircle(Xmas.Ice, height * 0.3f, body, alpha = alpha * 0.7f, style = rim)
+    drawCircle(Xmas.Ice, height * 0.21f, head, alpha = alpha * 0.7f, style = rim)
     val neck = base - height * 0.55f
     drawLine(scenery.sakura, Offset(x - height * 0.2f, neck), Offset(x + height * 0.2f, neck), height * 0.09f, alpha = alpha)
     drawLine(
@@ -199,12 +205,12 @@ internal fun DrawScope.snowman(scenery: Scenery, x: Float, base: Float, height: 
         alpha = alpha,
     )
     listOf(-0.07f, 0.07f).forEach {
-        drawCircle(scenery.skyTop, height * 0.028f, head + Offset(it * height, -height * 0.04f), alpha = alpha)
+        drawCircle(Xmas.Coal, height * 0.028f, head + Offset(it * height, -height * 0.04f), alpha = alpha)
     }
     drawLine(Color(0xFFE88A3C), head, head + Offset(height * 0.17f, height * 0.03f), height * 0.05f, alpha = alpha)
     val brim = head.y - height * 0.18f
-    drawLine(scenery.skyTop, Offset(x - height * 0.19f, brim), Offset(x + height * 0.19f, brim), height * 0.055f, alpha = alpha)
-    drawRect(scenery.skyTop, Offset(x - height * 0.11f, brim - height * 0.17f), Size(height * 0.22f, height * 0.17f), alpha = alpha)
+    drawLine(Xmas.Coal, Offset(x - height * 0.19f, brim), Offset(x + height * 0.19f, brim), height * 0.055f, alpha = alpha)
+    drawRect(Xmas.Coal, Offset(x - height * 0.11f, brim - height * 0.17f), Size(height * 0.22f, height * 0.17f), alpha = alpha)
 }
 
 /** Nhánh holly: hai lá xanh và ba quả đỏ quanh [center]. */

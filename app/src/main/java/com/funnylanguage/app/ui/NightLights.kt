@@ -23,10 +23,14 @@ internal fun Scenery.bulbs(): List<Color> = if (festive) FESTIVE_BULBS else BULB
 private val WIRE = Color(0xFF7C8F86)
 private val FIREFLY = Color(0xFFF1FF9E)
 
-/** Lớp hiệu ứng ban đêm; ban ngày không vẽ gì. [draw] nhận thời gian chạy lặp từ 0 đến 1. */
+/**
+ * Lớp đèn và hiệu ứng: chạy ban đêm và ở giao diện Giáng sinh; ban ngày thường không vẽ gì.
+ * [draw] nhận thời gian chạy lặp từ 0 đến 1.
+ */
 @Composable
 fun NightLayer(modifier: Modifier, draw: DrawScope.(Float) -> Unit) {
-    if (!LocalExtraColors.current.scenery.night) return
+    val scenery = LocalExtraColors.current.scenery
+    if (!scenery.night && !scenery.festive) return
     val time = loop(9_000)
     Canvas(modifier.graphicsLayer()) { draw(time.value) }
 }

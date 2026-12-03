@@ -26,8 +26,8 @@ import kotlin.math.sin
 // Chuyển động của giao diện Giáng sinh. Mọi hiệu ứng lặp chạy theo nhịp chung của [MotionBeat]: khoảng
 // 20 khung mỗi giây, dừng khi app không ở trước mặt hoặc lâu không chạm, đứng yên khi máy tắt chuyển động.
 
-/** Đèn ấm: vàng, kem và đỏ nhạt. */
-internal val FESTIVE_BULBS = listOf(Xmas.Gold, Color(0xFFFFF0C2), Color(0xFFF0737B), Color(0xFFFFD27A))
+/** Đèn LED nhiều màu, đủ đậm để sáng rõ trên nền tuyết: vàng, đỏ, xanh lá, xanh dương. */
+internal val FESTIVE_BULBS = listOf(Color(0xFFFFB81C), Color(0xFFE8343F), Color(0xFF22A45D), Color(0xFF2F86E8))
 
 /**
  * Tuyết rơi: [count] bông ba cỡ, cứ mười một bông có một bông sáu cánh. [t] chạy lặp từ 0 đến 1,
@@ -47,10 +47,13 @@ internal fun DrawScope.snowfall(color: Color, t: Float, count: Int = 48, strengt
         )
         if (index % 11 == 4) {
             val radius = (4f + index % 3).dp.toPx()
-            rotate(progress * 360f, pivot = at) { snowflake(color, at, radius, 0.7f * strength) }
+            rotate(progress * 360f, pivot = at) { snowflake(Xmas.Ice, at, radius, 0.8f * strength) }
         } else {
             val radius = (1f + index % 3 * 0.7f).dp.toPx()
-            drawCircle(color, radius, at, alpha = (0.35f + index % 3 * 0.18f) * strength)
+            val alpha = (0.35f + index % 3 * 0.18f) * strength
+            // Bóng xanh băng giúp bông tuyết trắng còn thấy trên nền sáng.
+            drawCircle(Xmas.Ice, radius * 1.5f, at, alpha = alpha * 0.45f)
+            drawCircle(color, radius, at, alpha = alpha)
         }
     }
 }
@@ -78,7 +81,7 @@ internal fun DrawScope.twinkles(t: Float, strength: Float = 1f) {
         val bright = swell * swell * swell * swell
         if (bright > 0.05f) {
             val radius = (3.5f + index % 3 * 1.5f).dp.toPx() * (0.5f + 0.5f * bright)
-            val color = if (index % 2 == 0) Xmas.Gold else Xmas.Cream
+            val color = if (index % 2 == 0) Xmas.Gold else Color(0xFF6FA8DC)
             sparkle(color, Offset(size.width * x, size.height * y), radius, bright * strength)
         }
     }
@@ -146,7 +149,7 @@ internal fun Modifier.ledSwag(): Modifier {
             val t = time.value
             bulbs.forEachIndexed { index, at ->
                 val bright = 0.55f + 0.45f * (wave(t - index * 0.11f) + 1) / 2
-                glow(FESTIVE_BULBS[index % FESTIVE_BULBS.size], at, 2.1.dp.toPx(), bright)
+                glow(FESTIVE_BULBS[index % FESTIVE_BULBS.size], at, 2.4.dp.toPx(), bright)
             }
         }
     }
@@ -179,7 +182,7 @@ internal fun DrawScope.burst(t: Float) {
         rotate(t * 160f + index * 20f, pivot = at) {
             when (index % 3) {
                 0 -> star(Xmas.Gold, at, radius * 1.2f, fade)
-                1 -> snowflake(Xmas.Cream, at, radius, fade)
+                1 -> snowflake(Xmas.Ice, at, radius, fade)
                 else -> drawCircle(baubleColor(0), radius * 0.55f, at, alpha = fade)
             }
         }
@@ -241,7 +244,7 @@ internal fun Modifier.snowyBlock(charm: BlockCharm): Modifier {
         BLOCK_LIGHTS.forEachIndexed { index, (x, y) ->
             val bright = 0.25f + 0.65f * (wave(lights.value + shift + index * 0.23f, 1 + index % 2) + 1) / 2
             val color = FESTIVE_BULBS[index % FESTIVE_BULBS.size]
-            glow(color, Offset(w * x, h * y), 1.8.dp.toPx(), bright)
+            glow(color, Offset(w * x, h * y), 2.2.dp.toPx(), bright)
         }
         clipRect { snowfall(scenery.snow, (snow.value + shift) % 1f, count = 26, strength = 0.75f) }
     }

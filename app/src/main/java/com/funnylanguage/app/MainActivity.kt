@@ -35,8 +35,8 @@ class MainActivity : ComponentActivity() {
             // Chờ đọc xong cài đặt để không chớp từ chế độ sáng sang tối.
             val loaded by container.settings.settings.collectAsState(null)
             val settings: Settings = loaded ?: return@setContent
-            // Giáng sinh là cảnh đêm nên dùng chữ sáng như chế độ tối.
-            val dark = settings.christmas || (settings.darkMode ?: isSystemInDarkTheme())
+            // Giáng sinh là cảnh tuyết ban ngày nên dùng chữ tối như chế độ sáng.
+            val dark = !settings.christmas && (settings.darkMode ?: isSystemInDarkTheme())
             // Màu chữ trên thanh trạng thái theo chế độ đang dùng trong app, không theo máy.
             LaunchedEffect(dark) {
                 val bars = SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT) { dark }

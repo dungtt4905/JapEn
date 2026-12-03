@@ -1,80 +1,87 @@
 package com.funnylanguage.app.ui
 
-import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.lightColorScheme
 import androidx.compose.ui.graphics.Color
 
-// Bảng màu của giao diện Giáng sinh. Phần vẽ cảnh ở ChristmasScene.kt, đèn và chuyển động ở ChristmasEffects.kt.
+// Bảng màu của giao diện Giáng sinh: ngày tuyết sáng, thẻ trắng kem, đầu thẻ đỏ và xanh thông.
+// Phần vẽ cảnh ở ChristmasScene.kt, đèn và chuyển động ở ChristmasEffects.kt.
 
-/** Năm màu gốc; các sắc đậm nhạt khác trong file này đều pha từ chúng. */
+/** Các màu gốc; các sắc đậm nhạt khác trong file này đều pha từ chúng. */
 internal object Xmas {
-    val Midnight = Color(0xFF142B45)
-    val Pine = Color(0xFF174E43)
     val Berry = Color(0xFFB93642)
-    val Gold = Color(0xFFE8B957)
-    val Cream = Color(0xFFF3EBDD)
+    val Pine = Color(0xFF1F6B50)
+    val Gold = Color(0xFFE8B23A)
+    val Cream = Color(0xFFFFF8EE)
+    /** Trắng tuyết của thẻ. */
+    val Snow = Color(0xFFFFFCF7)
+    /** Xanh băng, dùng tô bóng cho tuyết để còn thấy trên nền sáng. */
+    val Ice = Color(0xFF8DB0CF)
+    /** Mũ, mắt người tuyết. */
+    val Coal = Color(0xFF26313D)
+    val Ink = Color(0xFF1B2733)
 }
 
-internal val ChristmasScenery = NightScenery.copy(
+internal val ChristmasScenery = DayScenery.copy(
     festive = true,
-    skyTop = Color(0xFF0E2139),
-    skyBottom = Color(0xFF28507A),
-    orb = Color(0xFFFBE8B4),
-    // Đồi tuyết trong bóng đêm: đủ đậm để chữ màu kem đè lên vẫn đọc được.
-    farHill = Color(0xFF3B6186),
-    farTree = Color(0xFF28596A),
-    nearTree = Color(0xFF0F3D36),
-    ground = Color(0xFFD5E2EE),
-    branch = Color(0xFF6E4A34),
-    leaf = Color(0xFF2A7A5E),
-    text = Xmas.Cream,
+    skyTop = Color(0xFFC6DDF0),
+    skyBottom = Color(0xFFF1F6FB),
+    orb = Color(0xFFFFE6A0),
+    farHill = Color(0xFFDCE8F3),
+    farTree = Color(0xFF8FB5A6),
+    nearTree = Color(0xFF2E6A54),
+    // Tuyết dưới chân: trắng ngả xanh băng để còn tách khỏi nền thẻ.
+    ground = Color(0xFFE6EFF7),
+    branch = Color(0xFF7A5232),
+    leaf = Color(0xFF2E7D55),
+    text = Xmas.Ink,
     // Màu "sakura" thành màu đỏ quả holly.
     sakura = Xmas.Berry,
-    mountain = Color(0xFF4C7098),
-    snow = Xmas.Cream,
-    water = Color(0xFF3F6F90),
-    wood = Color(0xFF8F2C37),
+    mountain = Color(0xFF9DB4CF),
+    snow = Color(0xFFFFFFFF),
+    water = Color(0xFF9CCBE3),
+    wood = Xmas.Berry,
     onWood = Xmas.Cream,
-    grain = Color(0xFFAB414A),
+    grain = Color(0xFFC94F5A),
 )
 
-internal val ChristmasColors = darkColorScheme(
-    primary = Xmas.Gold,
-    onPrimary = Color(0xFF332300),
-    primaryContainer = Color(0xFF8F2C37),
-    onPrimaryContainer = Xmas.Cream,
-    secondary = Color(0xFFF2B8B5),
-    onSecondary = Color(0xFF561318),
-    secondaryContainer = Color(0xFF7C2A33),
-    onSecondaryContainer = Xmas.Cream,
-    tertiary = Color(0xFFB4D0E8),
-    onTertiary = Color(0xFF0C2F4A),
-    tertiaryContainer = Color(0xFF2A4C6E),
-    onTertiaryContainer = Xmas.Cream,
-    background = Xmas.Midnight,
-    onBackground = Xmas.Cream,
-    surface = Xmas.Midnight,
-    onSurface = Xmas.Cream,
-    surfaceVariant = Color(0xFF29574D),
-    onSurfaceVariant = Color(0xFFD3DBCF),
-    surfaceContainerLowest = Color(0xFF0E2139),
-    surfaceContainerLow = Xmas.Pine,
-    // Ô số liệu lõm xuống so với mặt thẻ.
-    surfaceContainer = Color(0xFF113F36),
-    surfaceContainerHigh = Color(0xFF1D5A4D),
-    // Rãnh thanh tiến độ, đậm để vạch vàng nổi rõ.
-    surfaceContainerHighest = Color(0xFF0B2E27),
-    outline = Color(0xFF9DB8AD),
-    outlineVariant = Color(0xFF8A7440),
-    error = Color(0xFFFFB4AB),
-    onError = Color(0xFF690005),
-    errorContainer = Color(0xFF8C1D18),
-    onErrorContainer = Color(0xFFFFDAD6),
+internal val ChristmasColors = lightColorScheme(
+    primary = Color(0xFFA62F3A),
+    onPrimary = Color.White,
+    primaryContainer = Color(0xFFFADADC),
+    onPrimaryContainer = Color(0xFF410008),
+    secondary = Xmas.Pine,
+    onSecondary = Color.White,
+    secondaryContainer = Color(0xFFCDEBDD),
+    onSecondaryContainer = Color(0xFF002117),
+    tertiary = Color(0xFF2F6690),
+    onTertiary = Color.White,
+    tertiaryContainer = Color(0xFFD3E6F5),
+    onTertiaryContainer = Color(0xFF001E31),
+    background = Color(0xFFEDF3F9),
+    onBackground = Xmas.Ink,
+    surface = Color(0xFFEDF3F9),
+    onSurface = Xmas.Ink,
+    surfaceVariant = Color(0xFFDCE5EE),
+    onSurfaceVariant = Color(0xFF46525E),
+    surfaceContainerLowest = Color(0xFFF7FAFD),
+    surfaceContainerLow = Xmas.Snow,
+    // Ô số liệu hơi ngả kem so với mặt thẻ.
+    surfaceContainer = Color(0xFFF4ECDF),
+    surfaceContainerHigh = Color(0xFFF0E6D6),
+    // Rãnh thanh tiến độ.
+    surfaceContainerHighest = Color(0xFFE5D9C6),
+    outline = Color(0xFF7D8793),
+    outlineVariant = Color(0xFFD8BD7E),
+    error = Color(0xFFBA1A1A),
+    onError = Color.White,
+    errorContainer = Color(0xFFFFDAD6),
+    onErrorContainer = Color(0xFF410002),
 )
 
 internal val ChristmasExtra = ExtraColors(
-    // Hai khu khác nhau ở màu đầu thẻ (đỏ quả mọng, xanh thông); tiến độ và nút đều màu vàng.
-    japanese = Accent(Xmas.Gold, Color(0xFF332300), Xmas.Berry, Color(0xFFFFFAF0)),
-    english = Accent(Xmas.Gold, Color(0xFF332300), Color(0xFF23735A), Color(0xFFFFFAF0)),
-    success = Accent(Color(0xFF9FDBAE), Color(0xFF00391B), Color(0xFF1F6B45), Color(0xFFEFFBF0)),
+    // Hai khu khác nhau ở màu đầu thẻ (đỏ quả mọng, xanh thông), nút và tiến độ cùng màu đó.
+    japanese = Accent(Color(0xFFA62F3A), Color.White, Xmas.Berry, Xmas.Cream),
+    english = Accent(Xmas.Pine, Color.White, Color(0xFF23735A), Xmas.Cream),
+    success = Accent(Color(0xFF1E6E36), Color.White, Color(0xFFA9E3B0), Color(0xFF00210B)),
     scenery = ChristmasScenery,
 )
