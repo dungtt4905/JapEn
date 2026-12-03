@@ -32,6 +32,8 @@ import com.funnylanguage.app.domain.AnswerContext
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.CopyText
 import com.funnylanguage.app.domain.Furigana
+import com.funnylanguage.app.domain.SpeechLanguage
+import com.funnylanguage.app.platform.Speaker
 import com.funnylanguage.app.ui.AppCard
 import com.funnylanguage.app.ui.FuriganaToggle
 import com.funnylanguage.app.ui.LoadingBird
@@ -99,7 +101,7 @@ fun GrammarRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
 
             is GrammarScreenState.Lesson -> {
                 Header("Mẫu mới", state.position, state.total)
-                PatternCard(state.pattern, furigana)
+                PatternCard(state.pattern, furigana, container.speaker)
                 PatternActions(container, state.pattern) { model.editMeaning(state.pattern, it) }
             }
 
@@ -131,7 +133,7 @@ fun GrammarRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
                         }
                     }
                     state.pattern?.let { pattern ->
-                        PatternCard(pattern, furigana)
+                        PatternCard(pattern, furigana, container.speaker)
                         PatternActions(container, pattern) { model.editMeaning(pattern, it) }
                     }
                 }
@@ -166,7 +168,7 @@ private fun Label(text: String) {
 
 /** Bài học một mẫu ngữ pháp. */
 @Composable
-fun PatternCard(pattern: GrammarPatternEntity, showFurigana: Boolean) {
+fun PatternCard(pattern: GrammarPatternEntity, showFurigana: Boolean, speaker: Speaker) {
     val body = MaterialTheme.typography.bodyLarge
     val accent = Area.JA.accent
     Surface(
@@ -192,7 +194,9 @@ fun PatternCard(pattern: GrammarPatternEntity, showFurigana: Boolean) {
     }
     AppCard(tree = 2) {
         Label("Ví dụ")
-        pattern.examples.forEach { ExampleBlock(it.text, it.target, it.translation, showFurigana) }
+        pattern.examples.forEach {
+            ExampleBlock(it.text, it.target, it.translation, showFurigana, speaker, SpeechLanguage.JA)
+        }
     }
     AppCard(tree = 3) {
         Label("Mẫu dễ nhầm")

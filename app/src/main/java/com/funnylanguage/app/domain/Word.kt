@@ -2,6 +2,9 @@ package com.funnylanguage.app.domain
 
 data class WordExample(val text: String, val translation: String, val target: String)
 
+/** Ngôn ngữ của giọng đọc. */
+enum class SpeechLanguage(val label: String) { EN("tiếng Anh"), JA("tiếng Nhật") }
+
 /** Một từ vựng của một trong hai khu, đã áp nghĩa người dùng sửa. */
 data class Word(
     val id: String,
@@ -22,6 +25,17 @@ data class Word(
     val level: JlptLevel? = null,
 ) {
     val area: Area get() = ContentType.fromId(id).area
+
+    /** Giọng đọc của từ và ví dụ; null với từ tự import không rõ ngôn ngữ. */
+    val speech: SpeechLanguage?
+        get() = when {
+            area == Area.EN || format == VocabFormat.ENGLISH -> SpeechLanguage.EN
+            area == Area.JA || format == VocabFormat.JAPANESE -> SpeechLanguage.JA
+            else -> null
+        }
+
+    /** Chữ đưa cho bộ đọc; từ tiếng Nhật đọc theo kana để không đọc sai kanji. */
+    val spoken: String get() = if (speech == SpeechLanguage.JA) kana ?: Furigana.spoken(headword) else headword
 
     /** Từ đầu mục kèm furigana (khu Nhật). */
     val ruby: String

@@ -22,6 +22,12 @@ class FuriganaTest {
     }
 
     @Test
+    fun spokenUsesReadings() {
+        assertEquals("へやの電気", Furigana.spoken("部屋{へや}の電気"))
+        assertEquals("Hello", Furigana.spoken("Hello"))
+    }
+
+    @Test
     fun annotateSplitsOkurigana() {
         assertEquals("引{ひ}っ掛{か}かる", Furigana.annotate("引っ掛かる", "ひっかかる"))
         assertEquals("作者{さくしゃ}", Furigana.annotate("作者", "さくしゃ"))

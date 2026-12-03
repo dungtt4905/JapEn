@@ -10,6 +10,8 @@
    - Ngữ pháp: `content-src/ja/grammar-NNN.json`, `content-src/en/grammar-NNN.json` (đáp án đúng ghi đầu tiên)
    - Câu TOEIC nên viết dạng gọn `content-src/en/grammar-NNN.txt` (xem `parseToeicText` trong `rules.mjs`)
    - Từ bỏ qua: thêm vào `skipped.txt` kèm lý do
+   - Từ TOEIC mới cần phiên âm: `node tools/content/prepare-ipa.mjs <en_US.txt>` ghi lại `content-src/en/ipa.tsv`
+     (từ không có trong nguồn thì thêm vào `MANUAL` trong script)
 4. Tăng `content-src/version.txt`, rồi chạy `node tools/content/build.mjs --jmdict <JMdict_e>`.
    Phải 0 lỗi; đọc các cảnh báo.
 5. Xem mẫu 5% ở `docs/mau/`. Chạy `gradlew testDebugUnitTest`.
@@ -17,6 +19,7 @@
 ## Nguồn cần tải để tạo lại danh sách ứng viên (không lưu trong dự án)
 
 - JMdict_e: http://ftp.edrdg.org/pub/Nihongo/JMdict_e.gz
+- en_US.txt (phiên âm): https://github.com/open-dict-data/ipa-dict (data/en_US.txt)
 - bnc_coca_25k.csv: https://github.com/antdurrant/word.lists (data-raw/list_bnc_coca/)
 
 ## Lọc từ

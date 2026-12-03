@@ -76,7 +76,7 @@ class StudyRepository(
             content.enWords().map {
                 Word(
                     it.id, it.word, null, it.pos, null, it.meaningVi, it.meaningEn,
-                    it.examples.map(::example), it.collocations, it.synonyms, it.wordFamily,
+                    it.examples.map(::example), it.collocations, it.synonyms, it.wordFamily, phonetic = it.ipa,
                 )
             }
         }

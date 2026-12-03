@@ -47,6 +47,15 @@ const en = load('content-src/en', parseEnLine, checkEnWord);
 for (const w of ja) if (!candidateIds.has(w.id)) errors.push(`${w.id}: không có trong danh sách N2 đã đối chiếu JMdict`);
 for (const w of en) if (!englishList.has(w.word)) errors.push(`${w.id}: không có trong TSL 1.2 hoặc BSL 1.2`);
 
+// Phiên âm do prepare-ipa.mjs tạo; thêm từ mới thì chạy lại script đó.
+const ipa = new Map(read('content-src/en/ipa.tsv').split(/\r?\n/)
+  .filter((l) => l && !l.startsWith('#')).map((l) => l.split('\t')));
+en.forEach((w, i) => {
+  if (!ipa.has(w.word)) errors.push(`${w.id}: chưa có phiên âm trong content-src/en/ipa.tsv`);
+  const { id, word, pos, ...rest } = w;
+  en[i] = { id, word, ipa: ipa.get(w.word), pos, ...rest };
+});
+
 for (const [name, items] of [['Nhật', ja], ['Anh', en]]) {
   const ids = new Set();
   const meanings = new Map();
@@ -214,7 +223,7 @@ const sample = (items) => [...items]
   .slice(0, Math.ceil(items.length * 0.05));
 function hash(s) { return createHash('sha1').update(s).digest('hex'); }
 const show = (w) => [
-  `### ${w.word}${w.kana && w.kana !== w.word ? `（${w.kana}）` : ''} — ${w.pos}`,
+  `### ${w.word}${w.kana && w.kana !== w.word ? `（${w.kana}）` : ''}${w.ipa ? ` ${w.ipa}` : ''} — ${w.pos}`,
   w.hanViet ? `- Hán Việt: ${w.hanViet}` : null,
   `- Nghĩa: ${w.meaningVi}`,
   `- English: ${w.meaningEn}`,

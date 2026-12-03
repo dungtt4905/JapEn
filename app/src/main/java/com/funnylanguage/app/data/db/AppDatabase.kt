@@ -35,11 +35,13 @@ import androidx.sqlite.driver.AndroidSQLiteDriver
         CustomQuestionEntity::class,
         ItemMarkEntity::class,
     ],
-    version = 4,
+    version = 5,
     exportSchema = true,
-    // Bản 2 thêm bảng chủ đề tự import; bản 3 thêm cột cho từ và mẫu tiếng Nhật; bản 4 thêm bảng đánh dấu sao.
+    // Bản 2 thêm bảng chủ đề tự import; bản 3 thêm cột cho từ và mẫu tiếng Nhật; bản 4 thêm bảng đánh dấu sao;
+    // bản 5 thêm cột phiên âm cho từ tiếng Anh.
     autoMigrations = [
         AutoMigration(from = 1, to = 2), AutoMigration(from = 2, to = 3), AutoMigration(from = 3, to = 4),
+        AutoMigration(from = 4, to = 5),
     ],
 )
 @ColumnTypeConverters(Converters::class)

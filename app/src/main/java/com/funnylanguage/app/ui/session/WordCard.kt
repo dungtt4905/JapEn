@@ -3,9 +3,16 @@ package com.funnylanguage.app.ui.session
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import android.widget.Toast
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
@@ -16,20 +23,26 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.intl.LocaleList
 import androidx.compose.ui.unit.dp
 import com.funnylanguage.app.data.study.StudyRepository
 import com.funnylanguage.app.domain.Area
+import com.funnylanguage.app.domain.Furigana
+import com.funnylanguage.app.domain.SpeechLanguage
 import com.funnylanguage.app.domain.Word
+import com.funnylanguage.app.platform.Speaker
 import com.funnylanguage.app.ui.AppCard
+import com.funnylanguage.app.ui.AppIcons
 import com.funnylanguage.app.ui.RubyText
 import com.funnylanguage.app.ui.accent
 
-/** Đầy đủ chi tiết một từ. */
+/** Đầy đủ chi tiết một từ; có [speaker] thì từ đọc được có nút nghe phát âm. */
 @Composable
-fun WordDetail(word: Word, showFurigana: Boolean) {
+fun WordDetail(word: Word, showFurigana: Boolean, speaker: Speaker? = null) {
     val accent = word.area.accent
     Surface(
         Modifier.fillMaxWidth(),
@@ -44,7 +57,13 @@ fun WordDetail(word: Word, showFurigana: Boolean) {
             } else {
                 Text(word.headword, style = headline)
             }
-            word.phonetic?.let { Text(it, style = MaterialTheme.typography.titleMedium) }
+            val speech = word.speech?.takeIf { speaker != null }
+            if (word.phonetic != null || speech != null) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    word.phonetic?.let { Text(it, style = MaterialTheme.typography.titleMedium) }
+                    if (speaker != null && speech != null) SpeakButton(word.spoken, speech, speaker)
+                }
+            }
             Text(word.meaningVi, style = MaterialTheme.typography.titleLarge)
             if (word.meaningEn.isNotBlank()) Text(word.meaningEn, style = MaterialTheme.typography.bodyLarge)
         }
@@ -66,27 +85,67 @@ fun WordDetail(word: Word, showFurigana: Boolean) {
     if (word.examples.isNotEmpty()) {
         AppCard(tree = 2) {
             Text("Ví dụ", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
-            word.examples.forEach { ExampleBlock(it.text, it.target, it.translation, showFurigana) }
+            val speech = word.speech
+            word.examples.forEach {
+                ExampleBlock(
+                    it.text, it.target, it.translation, showFurigana,
+                    speaker = speaker?.takeIf { speech != null }, speech = speech,
+                )
+            }
         }
+    }
+}
+
+/** Nút loa đọc [text]; máy không có giọng đọc của [language] thì báo cách cài. */
+@Composable
+fun SpeakButton(text: String, language: SpeechLanguage, speaker: Speaker, description: String = "Nghe phát âm") {
+    val context = LocalContext.current
+    IconButton({
+        speaker.speak(Furigana.spoken(text), language) { ok ->
+            if (!ok) {
+                val hint = "Máy chưa có giọng đọc ${language.label}. " +
+                    "Cài trong Cài đặt › Chuyển văn bản thành giọng nói."
+                Toast.makeText(context, hint, Toast.LENGTH_LONG).show()
+            }
+        }
+    }) {
+        Icon(AppIcons.VolumeUp, description, Modifier.size(28.dp))
     }
 }
 
 /** Một câu ví dụ kèm bản dịch, đặt trong khung riêng. */
 @Composable
-fun ExampleBlock(text: String, target: String, translation: String, showFurigana: Boolean) {
+fun ExampleBlock(
+    text: String,
+    target: String,
+    translation: String,
+    showFurigana: Boolean,
+    speaker: Speaker? = null,
+    speech: SpeechLanguage? = null,
+) {
     Surface(
         Modifier.fillMaxWidth(),
         shape = MaterialTheme.shapes.small,
         color = MaterialTheme.colorScheme.surfaceContainer,
     ) {
-        Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            RubyText(text, showFurigana, style = MaterialTheme.typography.bodyLarge, highlight = target)
-            if (translation.isNotBlank()) {
-                Text(
-                    translation,
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
+        Row(Modifier.padding(start = 12.dp, top = 4.dp, bottom = 4.dp)) {
+            Column(
+                Modifier.weight(1f).padding(vertical = 8.dp),
+                verticalArrangement = Arrangement.spacedBy(4.dp),
+            ) {
+                RubyText(text, showFurigana, style = MaterialTheme.typography.bodyLarge, highlight = target)
+                if (translation.isNotBlank()) {
+                    Text(
+                        translation,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
+            if (speaker != null && speech != null) {
+                SpeakButton(text, speech, speaker, description = "Nghe câu ví dụ")
+            } else {
+                Spacer(Modifier.width(12.dp))
             }
         }
     }

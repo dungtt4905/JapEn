@@ -3,6 +3,7 @@ package com.funnylanguage.app.ui.session
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -34,6 +35,9 @@ import com.funnylanguage.app.data.settings.Settings
 import com.funnylanguage.app.domain.AnswerContext
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.CopyText
+import com.funnylanguage.app.domain.SpeechLanguage
+import com.funnylanguage.app.domain.Word
+import com.funnylanguage.app.platform.Speaker
 import com.funnylanguage.app.ui.BigButton
 import com.funnylanguage.app.ui.Bird
 import com.funnylanguage.app.ui.FuriganaToggle
@@ -125,9 +129,9 @@ private fun VocabSessionScreen(container: AppContainer, model: SessionViewModel,
             is SessionScreenState.Preview -> {
                 Header("Từ mới", state.position, state.total)
                 if (state.revealed) {
-                    WordDetail(state.word, furigana)
+                    WordDetail(state.word, furigana, container.speaker)
                 } else {
-                    FlashcardFront(area, state.word.headword)
+                    FlashcardFront(area, state.word, container.speaker)
                 }
                 CopyButton { copy(CopyText.word(state.word, state.revealed)) }
                 WordActions(state.word, container.study, canEdit = true) { vi, en ->
@@ -138,7 +142,11 @@ private fun VocabSessionScreen(container: AppContainer, model: SessionViewModel,
             is SessionScreenState.Recall -> {
                 Header("Ôn bằng flashcard", state.position, state.total)
                 UnstarPrompt(state.word.id, container.progress)
-                if (state.revealed) WordDetail(state.word, furigana) else FlashcardFront(area, state.word.headword)
+                if (state.revealed) {
+                    WordDetail(state.word, furigana, container.speaker)
+                } else {
+                    FlashcardFront(area, state.word, container.speaker)
+                }
                 CopyButton { copy(CopyText.word(state.word, state.revealed)) }
                 WordActions(state.word, container.study, canEdit = state.revealed) { vi, en ->
                     model.editMeaning(state.word, vi, en)
@@ -169,7 +177,7 @@ private fun VocabSessionScreen(container: AppContainer, model: SessionViewModel,
                 if (state.selected != null) Verdict(state.selected == state.question.answerIndex)
                 UnstarPrompt(state.word.id, container.progress)
                 CopyButton { copy(CopyText.build(state.question, state.selected)) }
-                if (state.selected != null) WordDetail(state.word, furigana)
+                if (state.selected != null) WordDetail(state.word, furigana, container.speaker)
                 WordActions(state.word, container.study, canEdit = state.selected != null) { vi, en ->
                     model.editMeaning(state.word, vi, en)
                 }
@@ -238,9 +246,12 @@ private fun TwoButtons(secondary: String, onSecondary: () -> Unit, primary: @Com
     }
 }
 
-/** Mặt trước chỉ có từ, không furigana, để người học tự nhớ. Thẻ là tấm bảng khung gỗ có chim đậu. */
+/**
+ * Mặt trước chỉ có từ, không furigana, để người học tự nhớ; từ tiếng Anh kèm phiên âm, kèm nút loa.
+ * Thẻ là tấm bảng khung gỗ có chim đậu.
+ */
 @Composable
-private fun FlashcardFront(area: Area, headword: String) {
+private fun FlashcardFront(area: Area, word: Word, speaker: Speaker) {
     val accent = area.accent
     val scenery = LocalExtraColors.current.scenery
     val scene = area.scene
@@ -271,13 +282,24 @@ private fun FlashcardFront(area: Area, headword: String) {
                 }.padding(horizontal = 16.dp, vertical = 40.dp),
                 contentAlignment = Alignment.Center,
             ) {
-                RubyText(
-                    headword,
-                    showReading = false,
-                    modifier = Modifier.fillMaxWidth(),
-                    style = MaterialTheme.typography.displayMedium.copy(color = accent.onSoft),
-                    centered = true,
-                )
+                Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                    RubyText(
+                        word.headword,
+                        showReading = false,
+                        modifier = Modifier.fillMaxWidth(),
+                        style = MaterialTheme.typography.displayMedium.copy(color = accent.onSoft),
+                        centered = true,
+                    )
+                    word.speech?.let { speech ->
+                        Row(Modifier.padding(top = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+                            // Phiên âm của từ tiếng Nhật tự import là kana, phải ẩn ở mặt trước.
+                            word.phonetic?.takeIf { speech == SpeechLanguage.EN }?.let {
+                                Text(it, style = MaterialTheme.typography.titleLarge)
+                            }
+                            SpeakButton(word.spoken, speech, speaker)
+                        }
+                    }
+                }
             }
         }
         Bird(LocalScene.current.mascot, Modifier.size(52.dp), sings = true)

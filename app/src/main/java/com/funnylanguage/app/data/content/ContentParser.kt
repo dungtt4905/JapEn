@@ -101,7 +101,7 @@ class ContentParser(private val source: ContentSource) {
             enWords = en.mapIndexed { i, w ->
                 EnWordEntity(
                     w.id, w.word, w.pos, w.meaningVi, w.meaningEn,
-                    w.collocations, w.synonyms, w.wordFamily, w.examples, i,
+                    w.collocations, w.synonyms, w.wordFamily, w.examples, i, ipa = w.ipa,
                 )
             },
             patterns = patterns.mapIndexed { i, p ->

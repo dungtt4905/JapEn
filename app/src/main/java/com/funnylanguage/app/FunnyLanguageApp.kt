@@ -19,6 +19,7 @@ import com.funnylanguage.app.domain.StudyPresence
 import com.funnylanguage.app.platform.AndroidTimerAlarm
 import com.funnylanguage.app.platform.AndroidTimerNotifier
 import com.funnylanguage.app.platform.BirdSounds
+import com.funnylanguage.app.platform.Speaker
 import com.funnylanguage.app.platform.MusicController
 import com.funnylanguage.app.platform.NightNag
 import com.funnylanguage.app.platform.ReminderScheduler
@@ -59,6 +60,7 @@ class AppContainer(private val context: Context) {
     val nightNag by lazy { NightNag(context, LocalClock) }
     val presence = StudyPresence()
     val sounds by lazy { BirdSounds(context) }
+    val speaker by lazy { Speaker(context) }
     val music by lazy { MusicRepository(context.musicStore) }
     val contentImporter by lazy {
         ContentImporter(database) { path ->

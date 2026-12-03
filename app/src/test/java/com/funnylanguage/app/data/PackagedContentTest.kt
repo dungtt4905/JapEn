@@ -59,6 +59,12 @@ class PackagedContentTest {
     }
 
     @Test
+    fun everyEnglishWordHasIpa() {
+        val bad = bundle().enWords.filterNot { w -> w.ipa?.let { it.length > 2 && it.startsWith("/") && it.endsWith("/") } == true }
+        assertEquals(emptyList<String>(), bad.map { it.word })
+    }
+
+    @Test
     fun idsAreStableKeysWithoutMarkup() {
         val bundle = bundle()
         val ids = bundle.jaWords.map { it.id } + bundle.enWords.map { it.id } + bundle.patterns.map { it.id } +

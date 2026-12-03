@@ -47,6 +47,8 @@ data class EnWordEntity(
     val examples: List<Example>,
     val sortOrder: Int,
     val retired: Boolean = false,
+    /** Phiên âm IPA giọng Mỹ, có dấu gạch chéo. */
+    val ipa: String? = null,
 )
 
 @Entity(tableName = "grammar_pattern")

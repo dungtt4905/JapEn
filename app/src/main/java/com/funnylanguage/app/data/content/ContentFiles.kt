@@ -52,6 +52,7 @@ data class EnWordJson(
     val synonyms: List<String>,
     val wordFamily: List<String>,
     val examples: List<Example>,
+    val ipa: String? = null,
 )
 
 @Serializable

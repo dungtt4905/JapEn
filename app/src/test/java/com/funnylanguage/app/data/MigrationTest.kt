@@ -75,6 +75,18 @@ class MigrationTest {
         db.close()
     }
 
+    /** Bản 2.1 → bản có phiên âm: từ tiếng Anh cũ chưa có phiên âm, tiến độ giữ nguyên. */
+    @Test
+    fun upgradingFromVersion4AddsIpaColumn() = runBlocking<Unit> {
+        create(4, "v4.db") {
+            execSQL("INSERT INTO en_word VALUES ('e:a', 'a', 'n', 'nghĩa', 'en', '[]', '[]', '[]', '[]', 0, 0)")
+        }
+        val db = AppDatabase.open(context, "v4.db")
+        assertEquals(null, db.contentDao().enWords().single().ipa)
+        assertEquals(3, db.progressDao().progress("j:a:a")!!.level)
+        db.close()
+    }
+
     /** Bản 1.7 → 1.8:từ và mẫu đang có là N2, tiến độ giữ nguyên. */
     @Test
     fun upgradingFromVersion2MarksExistingContentAsN2() = runBlocking<Unit> {

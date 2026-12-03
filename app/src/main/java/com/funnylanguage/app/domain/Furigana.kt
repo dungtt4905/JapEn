@@ -26,6 +26,10 @@ object Furigana {
     /** Văn bản thuần: bỏ phần đọc và mọi dấu { }. */
     fun plain(text: String): String = parse(text).joinToString("") { it.base }.replace("{", "").replace("}", "")
 
+    /** Chữ đưa cho bộ đọc: kanji có furigana thay bằng cách đọc để không bị đọc sai. */
+    fun spoken(text: String): String =
+        parse(text).joinToString("") { it.reading ?: it.base }.replace("{", "").replace("}", "")
+
     /** Ghép furigana cho từ đầu mục, tách phần kana đi kèm: (引っ掛かる, ひっかかる) → 引{ひ}っ掛{か}かる. */
     fun annotate(word: String, kana: String): String {
         val runs = kanjiRun.findAll(word).toList()

@@ -14,6 +14,9 @@ Giấy phép dưới đây áp dụng cho **dữ liệu** trong `app/src/main/as
   https://www.newgeneralservicelist.com/toeic-service-list. Đã chọn lọc từ nâng cao.
 - **Business Service List 1.2** by Browne, C. and Culligan, B., licensed under CC BY-SA 4.0.
   https://www.newgeneralservicelist.com/business-service-list. Đã chọn lọc từ nâng cao.
+- **Phiên âm IPA tiếng Anh:** ipa-dict (https://github.com/open-dict-data/ipa-dict, `data/en_US.txt`),
+  Copyright (c) 2016 dohliam, MIT License. Đã đổi ký hiệu sang dạng từ điển (l, r, ɚ, ʌ) và sửa tay một số từ
+  theo từ loại (`tools/content/prepare-ipa.mjs`); có thể còn sai trọng âm ở từ có hai cách đọc.
 - **BNC/COCA word list** (bản dữ liệu trong https://github.com/antdurrant/word.lists): chỉ dùng để loại các từ quá phổ biến.
 
 ## Nội dung soạn riêng
