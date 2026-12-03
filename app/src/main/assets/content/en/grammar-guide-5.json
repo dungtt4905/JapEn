@@ -1,0 +1,224 @@
+{
+"groups": [
+  {"topicId": "g:topic:verb-vocab", "title": "Chọn động từ theo nghĩa", "lessons": ["verb-vocab"]},
+  {"topicId": "g:topic:noun-vocab", "title": "Chọn danh từ theo nghĩa", "lessons": ["noun-vocab"]},
+  {"topicId": "g:topic:adj-vocab", "title": "Chọn tính từ theo nghĩa", "lessons": ["adj-vocab"]},
+  {"topicId": "g:topic:adverb-vocab", "title": "Chọn trạng từ theo nghĩa", "lessons": ["adverb-vocab"]},
+  {"topicId": "g:topic:phrasal-verb", "title": "Cụm động từ thường gặp", "lessons": ["phrasal-verb"]},
+  {"topicId": "g:topic:collocation", "title": "Kết hợp từ: make, do, take, give", "lessons": ["collocation"]},
+  {"topicId": "g:topic:confusing-words", "title": "Cặp từ dễ nhầm", "lessons": ["confusing-words"]}
+],
+"lessons": [
+
+{
+  "id": "verb-vocab", "topicId": "g:topic:verb-vocab",
+  "title": "Chọn động từ theo nghĩa", "english": "Verb Vocabulary",
+  "summary": "Ở dạng câu này, bốn đáp án cùng là động từ và cùng dạng, nên ngữ pháp không giúp loại đáp án. Cần dựa vào nghĩa và nhất là vào TÂN NGỮ hoặc giới từ đi sau, vì động từ trong TOEIC thường đi theo cụm cố định.",
+  "blocks": [
+    {"type": "list", "title": "Cách làm", "items": [
+      "Đọc tân ngữ ngay sau chỗ trống (___ a meeting, ___ an offer) và nghĩ xem động từ nào hay đi với nó.",
+      "Để ý giới từ theo sau: comply WITH, come INTO effect, compensate FOR.",
+      "Phân biệt động từ cần tân ngữ (ngoại động từ) và không cần tân ngữ (nội động từ): rise (không tân ngữ) / raise (có tân ngữ).",
+      "Không chắc thì loại đáp án sai rõ nghĩa trước."
+    ]},
+    {"type": "formula", "title": "Cụm động từ + danh từ hay gặp", "rows": [
+      {"label": "hold", "value": "hold a meeting / a conference / an event", "example": "The board will hold a meeting."},
+      {"label": "extend", "value": "extend an offer / an invitation / a deadline", "example": "We will extend an offer to the top candidate."},
+      {"label": "assume", "value": "assume responsibility / a role / control", "example": "She will assume responsibility for the budget."},
+      {"label": "express", "value": "express appreciation / gratitude / concern", "example": "We would like to express our appreciation."},
+      {"label": "cut / reduce", "value": "cut costs / reduce expenses", "example": "We need to cut costs."},
+      {"label": "come / go / take", "value": "come into effect / take effect / go into effect", "example": "The new law will come into effect on April 1."},
+      {"label": "ensure / make sure", "value": "ensure that + mệnh đề", "example": "Please ensure that all fields are completed."},
+      {"label": "review / submit / approve", "value": "review the invoice / submit a report / approve a request", "example": "Please review the attached invoice."},
+      {"label": "compensate (for)", "value": "bồi thường cho", "example": "The airline will compensate passengers for the delay."},
+      {"label": "accommodate", "value": "chứa được, đáp ứng", "example": "The hall can accommodate 200 guests."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The board will hold a meeting to discuss the merger.", "translation": "Hội đồng quản trị sẽ họp bàn về việc sáp nhập.", "target": "hold"},
+      {"text": "The new law will come into effect on April 1.", "translation": "Luật mới có hiệu lực từ ngày 1 tháng 4.", "target": "come"},
+      {"text": "Please ensure that all fields are completed before submitting.", "translation": "Vui lòng đảm bảo điền đủ các mục trước khi gửi.", "target": "ensure"}
+    ]},
+    {"type": "tip", "title": "Mẹo", "items": [
+      "Học động từ theo cụm có tân ngữ, đừng học từ đơn lẻ.",
+      "Sổ từ vựng TOEIC trong app có mục \"Kết hợp từ\" cho mỗi từ; xem phần đó khi ôn."
+    ]}
+  ]
+},
+
+{
+  "id": "noun-vocab", "topicId": "g:topic:noun-vocab",
+  "title": "Chọn danh từ theo nghĩa", "english": "Noun Vocabulary",
+  "summary": "Bốn đáp án đều là danh từ. Hãy dựa vào từ đứng ngay trước và sau chỗ trống để tìm cụm danh từ quen thuộc (danh từ ghép, tính từ + danh từ) trong ngữ cảnh văn phòng, mua bán.",
+  "blocks": [
+    {"type": "formula", "title": "Cụm danh từ hay gặp", "rows": [
+      {"label": "Mua bán", "value": "receipt, refund, invoice, price quote, discount, warranty", "example": "Please keep your receipt as proof of purchase."},
+      {"label": "Tuyển dụng", "value": "application, applicant, candidate, reference, qualification, job opening", "example": "The application period closes on Friday."},
+      {"label": "Nhân sự", "value": "benefits package, employee satisfaction, performance review, promotion", "example": "The company offers a generous benefits package."},
+      {"label": "Sự kiện", "value": "admission fee, participant, registration, venue, attendance", "example": "The museum charges no admission fee on Sundays."},
+      {"label": "Hợp đồng", "value": "renewal, terms, agreement, expiration, signature", "example": "The contract is up for renewal next month."},
+      {"label": "Sản xuất", "value": "quality control, shipment, inventory, supplier, demonstration", "example": "The factory has a strict quality control process."}
+    ]},
+    {"type": "list", "title": "Cách làm", "items": [
+      "Tìm cụm cố định: business hours, admission fee, quality control, price quote.",
+      "Phân biệt người và việc: participant (người tham gia) / participation (sự tham gia).",
+      "Danh từ số ít / số nhiều phải hợp với động từ và từ hạn định đi kèm."
+    ]},
+    {"type": "examples", "items": [
+      {"text": "Please keep your receipt as proof of purchase.", "translation": "Vui lòng giữ hóa đơn làm bằng chứng mua hàng.", "target": "receipt"},
+      {"text": "Our office is open during regular business hours.", "translation": "Văn phòng mở cửa trong giờ hành chính.", "target": "hours"},
+      {"text": "Please accept our apologies for the inconvenience.", "translation": "Mong quý khách thông cảm vì sự bất tiện.", "target": "apologies"}
+    ]},
+    {"type": "tip", "title": "Mẹo", "items": [
+      "\"Please accept our apologies for the inconvenience\" và \"as proof of purchase\" là câu mẫu xuất hiện liên tục trong thư từ TOEIC.",
+      "Khi hai đáp án nghĩa gần giống nhau, chọn từ hay đi với từ đứng cạnh chỗ trống."
+    ]}
+  ]
+},
+
+{
+  "id": "adj-vocab", "topicId": "g:topic:adj-vocab",
+  "title": "Chọn tính từ theo nghĩa", "english": "Adjective Vocabulary",
+  "summary": "Bốn đáp án đều là tính từ. Nghĩa của danh từ được bổ nghĩa và giới từ theo sau (eligible FOR, compatible WITH, subject TO) thường quyết định đáp án.",
+  "blocks": [
+    {"type": "formula", "title": "Tính từ + giới từ / danh từ hay gặp", "rows": [
+      {"label": "valid", "value": "còn hiệu lực: a valid license / passport / ticket", "example": "Applicants must have a valid driver's license."},
+      {"label": "eligible for / to V", "value": "đủ điều kiện", "example": "Employees are eligible for a bonus."},
+      {"label": "subject to", "value": "có thể bị, tùy thuộc", "example": "All flights are subject to delays."},
+      {"label": "compatible with", "value": "tương thích", "example": "The software is not compatible with older systems."},
+      {"label": "confidential", "value": "bí mật", "example": "Keep customer information strictly confidential."},
+      {"label": "competitive", "value": "cạnh tranh (giá, lương)", "example": "We offer competitive prices."},
+      {"label": "comprehensive", "value": "toàn diện, đầy đủ", "example": "a comprehensive analysis"},
+      {"label": "experienced / qualified", "value": "có kinh nghiệm / đủ trình độ", "example": "a highly experienced accountant"},
+      {"label": "considerable / substantial", "value": "đáng kể", "example": "a considerable increase"},
+      {"label": "energy-efficient / cost-effective", "value": "tiết kiệm năng lượng / hiệu quả chi phí", "example": "The new model is more energy-efficient."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "Employees are eligible for a bonus after one year of service.", "translation": "Nhân viên đủ điều kiện nhận thưởng sau một năm làm việc.", "target": "eligible"},
+      {"text": "Due to the storm, all flights are subject to delays.", "translation": "Do bão, mọi chuyến bay đều có thể bị chậm.", "target": "subject"},
+      {"text": "This software is not compatible with older operating systems.", "translation": "Phần mềm này không tương thích với hệ điều hành cũ.", "target": "compatible"}
+    ]},
+    {"type": "tip", "title": "Mẹo", "items": [
+      "Nhìn giới từ sau chỗ trống trước tiên: for → eligible/responsible; to → subject/similar; with → compatible/satisfied.",
+      "highly + experienced/qualified/recommended là cụm rất hay gặp."
+    ]}
+  ]
+},
+
+{
+  "id": "adverb-vocab", "topicId": "g:topic:adverb-vocab",
+  "title": "Chọn trạng từ theo nghĩa", "english": "Adverb Vocabulary",
+  "summary": "Bốn đáp án đều là trạng từ. Hãy dựa vào thì của động từ (just/yet/already đi với hoàn thành), dấu hiệu tần suất, hoặc nghĩa của tính từ/động từ được bổ nghĩa.",
+  "blocks": [
+    {"type": "formula", "title": "Nhóm trạng từ hay gặp", "rows": [
+      {"label": "Thời gian, hoàn thành", "value": "just, already, yet (phủ định/nghi vấn), recently, shortly (sau đó không lâu)", "example": "We have not received the payment yet."},
+      {"label": "Tần suất", "value": "usually, regularly, frequently, occasionally, rarely", "example": "The software is updated regularly."},
+      {"label": "Mức độ", "value": "almost, nearly, rather, fairly, extremely, highly", "example": "The report is almost finished."},
+      {"label": "Cách thức", "value": "thoroughly, carefully, successfully, steadily, simultaneously", "example": "Prices have risen steadily."},
+      {"label": "Chắc chắn", "value": "definitely, certainly, probably, possibly", "example": "The room is definitely large enough."},
+      {"label": "Nhấn mạnh", "value": "only, even, just, especially, particularly", "example": "Only members may enter."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The new manager has just started, so she is still learning the system.", "translation": "Quản lý mới vừa bắt đầu làm nên vẫn đang làm quen hệ thống.", "target": "just"},
+      {"text": "We have not received the payment yet.", "translation": "Chúng tôi chưa nhận được thanh toán.", "target": "yet"},
+      {"text": "The tickets sold out shortly after going on sale.", "translation": "Vé bán hết ngay sau khi mở bán.", "target": "shortly"},
+      {"text": "The two reports were released simultaneously.", "translation": "Hai báo cáo được công bố cùng lúc.", "target": "simultaneously"}
+    ]},
+    {"type": "tip", "title": "Mẹo", "items": [
+      "yet đứng cuối câu phủ định; already trong câu khẳng định; still = vẫn còn.",
+      "shortly after/before = ngay sau/trước; recently đi với hoàn thành hoặc quá khứ đơn.",
+      "Có dấu hiệu lặp lại (each month, every day) → regularly/usually."
+    ]}
+  ]
+},
+
+{
+  "id": "phrasal-verb", "topicId": "g:topic:phrasal-verb",
+  "title": "Cụm động từ thường gặp", "english": "Phrasal Verbs",
+  "summary": "Cụm động từ là động từ + tiểu từ (up, out, off, over...) và mang nghĩa mới. Đề có thể hỏi phần động từ hoặc phần tiểu từ. Cách tốt nhất là học thuộc các cụm hay gặp trong môi trường công sở.",
+  "blocks": [
+    {"type": "formula", "title": "Cụm động từ công sở", "rows": [
+      {"label": "put off / postpone", "value": "hoãn lại", "example": "The meeting has been put off until Monday."},
+      {"label": "call off / cancel", "value": "hủy", "example": "The airline called off the flight."},
+      {"label": "fill out / fill in", "value": "điền (mẫu đơn)", "example": "Please fill out this form."},
+      {"label": "run out of", "value": "hết (cái gì)", "example": "Our printer has run out of ink."},
+      {"label": "look forward to + V-ing", "value": "mong đợi", "example": "We look forward to meeting you."},
+      {"label": "turn down", "value": "từ chối", "example": "They turned down the offer."},
+      {"label": "take over", "value": "tiếp quản", "example": "Ms. Rossi will take over the project."},
+      {"label": "look over / go over", "value": "xem qua, kiểm tra", "example": "Could you look over these figures?"},
+      {"label": "figure out", "value": "tìm ra, hiểu ra", "example": "We are trying to figure out the cause."},
+      {"label": "call back", "value": "gọi lại", "example": "I will call you back this afternoon."},
+      {"label": "set up", "value": "thành lập, lắp đặt", "example": "The firm plans to set up a new office."},
+      {"label": "pick up", "value": "tăng lên; đón; lấy", "example": "Sales will pick up during the holidays."},
+      {"label": "carry out / follow up", "value": "tiến hành / theo dõi tiếp", "example": "We will carry out a survey."},
+      {"label": "hand in / turn in", "value": "nộp", "example": "Please hand in your report by Friday."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The meeting has been put off until next Monday.", "translation": "Cuộc họp đã được hoãn đến thứ Hai tới.", "target": "put"},
+      {"text": "Please fill out this form and return it to the front desk.", "translation": "Vui lòng điền mẫu này và nộp lại ở quầy lễ tân.", "target": "fill"},
+      {"text": "The technician is trying to figure out why the system crashed.", "translation": "Kỹ thuật viên đang tìm nguyên nhân hệ thống bị sập.", "target": "figure"}
+    ]},
+    {"type": "tip", "title": "Mẹo", "items": [
+      "Nhiều cụm động từ có từ đồng nghĩa một chữ (put off = postpone): học theo cặp.",
+      "Đề hay cho sẵn tiểu từ và hỏi động từ (___ off, ___ out): nhớ cả cụm."
+    ]}
+  ]
+},
+
+{
+  "id": "collocation", "topicId": "g:topic:collocation",
+  "title": "Kết hợp từ: make, do, take, give", "english": "Collocations",
+  "summary": "Bốn động từ make, do, take, give rất hay đi với danh từ theo cụm cố định mà không suy ra được từ nghĩa. Mẹo chung: make thường là tạo ra một thứ mới; do là thực hiện công việc hay nhiệm vụ.",
+  "blocks": [
+    {"type": "formula", "title": "Các cụm cố định", "rows": [
+      {"label": "make", "value": "a decision, a profit, an effort, an appointment, a reservation, a mistake, progress, a request, a change", "example": "Please make an appointment before visiting."},
+      {"label": "do", "value": "research, business, a favor, a job, work, damage, one's best", "example": "Our firm has done business with them for ten years."},
+      {"label": "take", "value": "a break, part in, note of, place, action, advantage of, responsibility, a look", "example": "All visitors must take part in the safety briefing."},
+      {"label": "give", "value": "a call, a speech, a presentation, advice, permission, a discount, priority", "example": "The manager will give a speech at the dinner."},
+      {"label": "pay", "value": "attention, a visit, a compliment", "example": "Please pay attention to the instructions."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "We need to make a decision by Friday.", "translation": "Chúng ta cần quyết định trước thứ Sáu.", "target": "make"},
+      {"text": "The team will do research on customer habits.", "translation": "Nhóm sẽ nghiên cứu thói quen khách hàng.", "target": "do"},
+      {"text": "Please take note of the new opening hours.", "translation": "Xin lưu ý giờ mở cửa mới.", "target": "take"},
+      {"text": "Please give me a call when you arrive.", "translation": "Hãy gọi cho tôi khi bạn đến.", "target": "give"}
+    ]},
+    {"type": "tip", "title": "Mẹo", "items": [
+      "make every effort (cố gắng hết sức), take place (diễn ra), do someone a favor (giúp ai) là ba cụm gặp nhiều nhất.",
+      "Nhớ chia đúng dạng động từ: has done business, was made."
+    ]}
+  ]
+},
+
+{
+  "id": "confusing-words", "topicId": "g:topic:confusing-words",
+  "title": "Cặp từ dễ nhầm", "english": "Commonly Confused Words",
+  "summary": "Nhiều cặp từ có hình thức hoặc nghĩa gần nhau nhưng khác từ loại hoặc khác cách dùng. Bảng dưới gom các cặp TOEIC hay dùng làm bẫy.",
+  "blocks": [
+    {"type": "formula", "title": "Các cặp hay gặp", "rows": [
+      {"label": "affect / effect", "value": "affect (động từ): ảnh hưởng đến / effect (danh từ): tác động", "example": "The tax will affect small businesses. / a positive effect on morale"},
+      {"label": "lend / borrow", "value": "cho mượn / mượn của ai", "example": "The bank will lend you money. / May I borrow your stapler?"},
+      {"label": "rise / raise", "value": "tăng (không tân ngữ, rose–risen) / nâng, tăng cái gì (có tân ngữ)", "example": "Prices have risen. / raise the rent"},
+      {"label": "remind / remember", "value": "nhắc ai / tự nhớ", "example": "Please remind me to send the invoice."},
+      {"label": "advice / advise", "value": "lời khuyên (danh từ) / khuyên (động từ)", "example": "useful advice / We advise you to back up your files."},
+      {"label": "principal / principle", "value": "chính, chủ yếu / nguyên tắc", "example": "The principal reason was a shortage of parts."},
+      {"label": "accommodate / accompany", "value": "chứa được / đi cùng", "example": "The room can accommodate twelve people."},
+      {"label": "lie / lay", "value": "nằm (không tân ngữ) / đặt (có tân ngữ)", "example": "Lay the documents on the desk."},
+      {"label": "economic / economical", "value": "thuộc kinh tế / tiết kiệm", "example": "economic growth / an economical car"},
+      {"label": "personal / personnel", "value": "cá nhân / nhân sự", "example": "the personnel department"},
+      {"label": "complement / compliment", "value": "bổ sung / lời khen", "example": "The colors complement each other."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The new tax will affect small businesses the most.", "translation": "Thuế mới ảnh hưởng nhiều nhất đến doanh nghiệp nhỏ.", "target": "affect"},
+      {"text": "Prices have risen sharply since January.", "translation": "Giá đã tăng mạnh từ tháng Một.", "target": "risen"},
+      {"text": "We strongly advise you to back up your files.", "translation": "Chúng tôi khuyên bạn nên sao lưu tệp.", "target": "advise"},
+      {"text": "All visitors must be accompanied by a staff member.", "translation": "Mọi khách đến phải có nhân viên đi cùng.", "target": "accompanied"}
+    ]},
+    {"type": "tip", "title": "Mẹo", "items": [
+      "Xem chỗ trống cần loại từ nào trước (động từ hay danh từ), sau đó mới xét nghĩa.",
+      "Có tân ngữ sau chỗ trống → raise/lay; không có → rise/lie."
+    ]}
+  ]
+}
+
+]
+}

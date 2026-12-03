@@ -2,6 +2,7 @@ package com.funnylanguage.app.ui
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -20,6 +21,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.FilledTonalIconButton
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
@@ -29,6 +31,9 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
@@ -38,6 +43,7 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.text.style.TextAlign
@@ -79,6 +85,7 @@ fun AreaScreen(
     onVocab: (extra: Boolean) -> Unit,
     onGrammar: (extra: Boolean) -> Unit,
     onTimer: () -> Unit,
+    onGuide: () -> Unit = {},
 ) {
     val settings by container.settings.settings.collectAsState(Settings())
     val chosen = settings.area(area)
@@ -94,6 +101,9 @@ fun AreaScreen(
     }
     val starred = rememberOnResume(reload.intValue) { container.study.starred(area) }
     val scope = rememberCoroutineScope()
+    val guide = if (area == Area.EN) rememberGrammarGuide(container) else null
+    var guideLesson by rememberSaveable { mutableStateOf<String?>(null) }
+    val openTopic = { topicId: String -> guide?.lessonFor(topicId)?.let { lesson -> { guideLesson = lesson.id } } }
 
     AppScreen(
         scene = area.scene,
@@ -132,7 +142,10 @@ fun AreaScreen(
                 },
             )
         }
-        if (toeic != null) ToeicCard(toeic, onGrammar)
+        if (toeic != null) {
+            ToeicCard(toeic, onGrammar)
+            GuideCard(onGuide)
+        }
 
         LevelCard(area, chosen, overview) { level, custom ->
             scope.launch {
@@ -185,13 +198,13 @@ fun AreaScreen(
             SectionCard("Chủ điểm ngữ pháp yếu", tree = 6) {
                 if (toeic.weak.isEmpty()) EmptyNote("Chưa có chủ điểm nào trả lời sai.")
                 toeic.weak.forEach {
-                    LabeledValue(it.topic.name, "đúng ${it.accuracy}%")
+                    TopicValue(it.topic.name, "đúng ${it.accuracy}%", openTopic(it.topic.id))
                     RoundedProgress(it.accuracy / 100f, color = area.accent.strong)
                 }
             }
             SectionCard("Đúng/sai theo chủ điểm", tree = 7) {
                 if (toeic.stats.isEmpty()) EmptyNote("Chưa làm câu nào.")
-                toeic.stats.forEach { LabeledValue(it.topic.name, "${it.correct} đúng · ${it.wrong} sai") }
+                toeic.stats.forEach { TopicValue(it.topic.name, "${it.correct} đúng · ${it.wrong} sai", openTopic(it.topic.id)) }
             }
         }
 
@@ -212,6 +225,49 @@ fun AreaScreen(
                 }
             }
         }
+    }
+    val open = guideLesson
+    if (open != null && guide != null) {
+        GrammarGuideSheet(guide, open, container.speaker) { guideLesson = null }
+    }
+}
+
+/** Dòng chủ điểm; có bài giải thích thì bấm vào để mở. */
+@Composable
+private fun TopicValue(name: String, value: String, onOpen: (() -> Unit)?) {
+    if (onOpen == null) {
+        LabeledValue(name, value)
+        return
+    }
+    Row(
+        Modifier.fillMaxWidth().clip(MaterialTheme.shapes.small).clickable(role = Role.Button, onClick = onOpen)
+            .heightIn(min = 40.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        Icon(AppIcons.Book, "Xem bài giải thích", Modifier.size(18.dp), tint = MaterialTheme.colorScheme.primary)
+        Text(
+            name,
+            Modifier.weight(1f),
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.primary,
+        )
+        Text(value, style = MaterialTheme.typography.titleSmall)
+    }
+}
+
+@Composable
+private fun GuideCard(onGuide: () -> Unit) {
+    SectionCard(
+        "Sổ tay ngữ pháp",
+        art = { Icon(AppIcons.Book, null, Modifier.size(32.dp), tint = Area.EN.accent.strong) },
+    ) {
+        Muted("Giải thích chi tiết từng chủ điểm, có công thức, hình minh họa và bẫy thường gặp trong TOEIC.")
+        OutlinedButton(
+            onGuide,
+            Modifier.fillMaxWidth().heightIn(min = 52.dp),
+            shape = MaterialTheme.shapes.medium,
+        ) { Text("Mở sổ tay") }
     }
 }
 

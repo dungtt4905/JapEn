@@ -1,0 +1,1100 @@
+{
+"groups": [
+  {"topicId": "g:topic:verb-tense", "title": "Thì của động từ", "lessons": [
+    "tense-present-simple", "tense-present-continuous", "tense-present-perfect", "tense-present-perfect-continuous",
+    "tense-past-simple", "tense-past-continuous", "tense-past-perfect", "tense-past-perfect-continuous",
+    "tense-future-simple", "tense-future-continuous", "tense-future-perfect", "tense-future-perfect-continuous"
+  ]},
+  {"topicId": "g:topic:conditional", "title": "Câu điều kiện", "lessons": [
+    "cond-zero", "cond-first", "cond-second", "cond-third", "cond-mixed", "cond-inversion", "cond-alternatives"
+  ]},
+  {"topicId": "g:topic:passive", "title": "Câu bị động", "lessons": [
+    "passive-basic", "passive-tenses", "passive-modal", "passive-special"
+  ]},
+  {"topicId": "g:topic:comparison", "title": "So sánh", "lessons": [
+    "comparison-equal", "comparison-comparative", "comparison-superlative", "comparison-double"
+  ]}
+],
+"lessons": [
+
+{
+  "id": "tense-present-simple", "topicId": "g:topic:verb-tense",
+  "title": "Hiện tại đơn", "english": "Present Simple",
+  "summary": "Diễn tả thói quen, việc lặp đi lặp lại, sự thật luôn đúng và lịch trình cố định. Thì này không gắn với một lúc cụ thể mà nói về điều \"thường như vậy\".",
+  "blocks": [
+    {"type": "timeline", "caption": "Hành động lặp lại đều đặn: trước đây, bây giờ và sau này vẫn vậy.",
+     "events": [{"kind": "repeat", "from": -0.9, "to": 0.9, "label": "mỗi ngày đều mở cửa lúc 9 giờ"}]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Khẳng định", "value": "S + V(s/es)", "example": "She works in sales."},
+      {"label": "Phủ định", "value": "S + do/does + not + V", "example": "He does not (doesn't) drive to work."},
+      {"label": "Nghi vấn", "value": "Do/Does + S + V?", "example": "Does the store open on Sundays?"},
+      {"label": "Với to be", "value": "S + am/is/are ...", "example": "The office is on the third floor."}
+    ]},
+    {"type": "list", "title": "Khi nào dùng", "items": [
+      "Thói quen, việc lặp lại: Mr. Silva usually takes the train to work.",
+      "Sự thật, điều luôn đúng: The sun rises in the east.",
+      "Lịch trình, thời gian biểu cố định, kể cả khi nói về tương lai: The train leaves at 8 A.M. tomorrow.",
+      "Trong mệnh đề thời gian và điều kiện nói về tương lai (sau when, before, after, as soon as, if): Call me when you arrive."
+    ]},
+    {"type": "list", "title": "Dấu hiệu nhận biết", "items": [
+      "always, usually, often, frequently, sometimes, rarely, seldom, never",
+      "every day / every week / every year, each month",
+      "once a week, twice a month, three times a year",
+      "on Mondays, in the morning, at weekends",
+      "as a rule, generally, normally, regularly"
+    ]},
+    {"type": "text", "title": "Thêm -s / -es khi nào", "body": "Chủ ngữ ngôi thứ ba số ít (he, she, it, một người, một vật, tên công ty, the team) thì động từ thêm -s: works, opens.\nĐộng từ tận cùng -o, -s, -x, -ch, -sh, -z thêm -es: goes, watches, fixes.\nPhụ âm + y đổi thành -ies: study → studies; nguyên âm + y giữ nguyên: play → plays.\nĐặc biệt: have → has."},
+    {"type": "examples", "items": [
+      {"text": "The museum opens its doors to visitors at 9 A.M. every day.", "translation": "Bảo tàng mở cửa đón khách lúc 9 giờ sáng mỗi ngày.", "target": "opens"},
+      {"text": "Mr. Silva usually takes the train to work.", "translation": "Ông Silva thường đi tàu đi làm.", "target": "takes"},
+      {"text": "Our shuttle bus leaves the hotel every thirty minutes.", "translation": "Xe đưa đón của chúng tôi rời khách sạn mỗi 30 phút.", "target": "leaves"},
+      {"text": "The conference starts at 10 A.M. tomorrow.", "translation": "Hội nghị bắt đầu lúc 10 giờ sáng mai (theo lịch).", "target": "starts"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Chủ ngữ là công ty, cửa hàng, bộ phận (The company, Our store, The team) là số ít nên động từ phải thêm -s.",
+      "Câu có every day, usually, each week mà đáp án có cả V-ing, V-ed thì chọn hiện tại đơn.",
+      "Động từ open/close nói về giờ hoạt động dùng chủ động: \"The store opens at 9\", không dùng \"is opened by\"."
+    ]}
+  ]
+},
+
+{
+  "id": "tense-present-continuous", "topicId": "g:topic:verb-tense",
+  "title": "Hiện tại tiếp diễn", "english": "Present Continuous",
+  "summary": "Diễn tả việc đang diễn ra ngay lúc nói hoặc trong giai đoạn hiện tại và mang tính tạm thời. Thì này cũng dùng cho kế hoạch đã sắp xếp trong tương lai gần.",
+  "blocks": [
+    {"type": "timeline", "caption": "Hành động đang diễn ra quanh thời điểm hiện tại, đã bắt đầu và chưa kết thúc.",
+     "events": [{"kind": "wave", "from": -0.3, "to": 0.3, "label": "đang phỏng vấn khách hàng", "open": true}]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Khẳng định", "value": "S + am/is/are + V-ing", "example": "He is interviewing a client."},
+      {"label": "Phủ định", "value": "S + am/is/are + not + V-ing", "example": "They are not working today."},
+      {"label": "Nghi vấn", "value": "Am/Is/Are + S + V-ing?", "example": "Is she preparing the report?"}
+    ]},
+    {"type": "list", "title": "Khi nào dùng", "items": [
+      "Việc đang xảy ra lúc nói: Ms. Park is preparing the budget report right now.",
+      "Việc diễn ra trong giai đoạn này, không nhất thiết đúng lúc nói: The team is working on a new app this month.",
+      "Kế hoạch đã sắp xếp cho tương lai gần: We are meeting the client on Friday.",
+      "Thay đổi, xu hướng đang diễn ra: Prices are rising."
+    ]},
+    {"type": "list", "title": "Dấu hiệu nhận biết", "items": [
+      "now, right now, at the moment, at present, currently",
+      "this week / this month / today",
+      "Look!, Listen!, Be quiet!",
+      "still (vẫn đang)"
+    ]},
+    {"type": "text", "title": "Động từ không chia tiếp diễn", "body": "Động từ chỉ trạng thái, suy nghĩ, sở hữu thường không dùng dạng V-ing: know, believe, understand, want, need, prefer, belong, own, seem, contain, consist of.\nVí dụ: \"I need the file now\", không nói \"I am needing the file\"."},
+    {"type": "examples", "items": [
+      {"text": "Please do not disturb Mr. Cole; he is interviewing a client at the moment.", "translation": "Xin đừng làm phiền ông Cole, lúc này ông ấy đang phỏng vấn một khách hàng.", "target": "is interviewing"},
+      {"text": "Currently, the team is working on a new mobile application.", "translation": "Hiện tại nhóm đang phát triển một ứng dụng di động mới.", "target": "is working"},
+      {"text": "We are sorry for the noise. Workers are replacing the windows this week.", "translation": "Xin lỗi vì tiếng ồn. Tuần này thợ đang thay cửa sổ.", "target": "are replacing"},
+      {"text": "We are holding a staff meeting on Friday afternoon.", "translation": "Chúng tôi sẽ họp nhân viên vào chiều thứ Sáu (đã lên lịch).", "target": "are holding"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Thấy currently, at the moment, right now thì chọn am/is/are + V-ing.",
+      "Đáp án chỉ có V-ing mà thiếu be (ví dụ chỉ có \"interviewing\") là sai.",
+      "Phân biệt \"usually takes\" (thói quen, hiện tại đơn) với \"is taking\" (đang làm, tạm thời)."
+    ]}
+  ]
+},
+
+{
+  "id": "tense-present-perfect", "topicId": "g:topic:verb-tense",
+  "title": "Hiện tại hoàn thành", "english": "Present Perfect",
+  "summary": "Nối quá khứ với hiện tại. Dùng cho việc bắt đầu trong quá khứ và còn kéo dài đến nay, hoặc việc đã xảy ra (không nói rõ lúc nào) mà kết quả vẫn liên quan đến bây giờ.",
+  "blocks": [
+    {"type": "timeline", "caption": "Kéo dài từ một mốc trong quá khứ đến hiện tại và có thể còn tiếp tục.",
+     "marks": [{"at": -0.7, "label": "since 2019"}],
+     "events": [{"kind": "span", "from": -0.7, "to": 0, "label": "đã làm ở công ty (đến nay)"}]},
+    {"type": "timeline", "caption": "Đã xảy ra một số lần tính đến nay; không nói rõ thời điểm, chỉ quan tâm kết quả.",
+     "marks": [{"at": -0.8, "label": "since January"}],
+     "events": [
+       {"kind": "point", "from": -0.55, "label": "lần 1"},
+       {"kind": "point", "from": -0.2, "label": "lần 2"}
+     ]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Khẳng định", "value": "S + have/has + V3", "example": "She has worked here since 2019."},
+      {"label": "Phủ định", "value": "S + have/has + not + V3", "example": "We have not received the invoice yet."},
+      {"label": "Nghi vấn", "value": "Have/Has + S + V3?", "example": "Have you signed the contract?"}
+    ]},
+    {"type": "list", "title": "Khi nào dùng", "items": [
+      "Việc kéo dài từ quá khứ đến nay: He has lived in Hanoi for ten years.",
+      "Số lần, số lượng tính đến nay: We have received 200 orders so far this week.",
+      "Đã xảy ra, không nói thời điểm, kết quả còn ở hiện tại: I have lost my key (giờ vẫn chưa có chìa).",
+      "Vừa mới xảy ra: The shipment has just arrived."
+    ]},
+    {"type": "list", "title": "Dấu hiệu nhận biết", "items": [
+      "since + mốc (since 2019, since January, since then, since he joined)",
+      "for + khoảng thời gian (for five years, for two months)",
+      "so far, up to now, until now, to date",
+      "already, just, yet, recently, lately, ever, never",
+      "this week / this year (khi chưa hết), It is the first time ..."
+    ]},
+    {"type": "text", "title": "since hay for", "body": "since + một mốc thời điểm: since Monday, since 2018, since the merger.\nfor + một khoảng thời gian: for three months, for a long time.\nSau since có thể là mệnh đề quá khứ đơn: \"He has worked here since he graduated.\""},
+    {"type": "examples", "items": [
+      {"text": "Ms. Tran has worked for the company since 2019.", "translation": "Cô Trần làm việc cho công ty từ năm 2019 (đến nay).", "target": "has worked"},
+      {"text": "We have received more than 200 orders so far this week.", "translation": "Tính đến giờ tuần này chúng tôi đã nhận hơn 200 đơn hàng.", "target": "have received"},
+      {"text": "The company has raised its prices twice since January.", "translation": "Công ty đã tăng giá hai lần kể từ tháng Một.", "target": "has raised"},
+      {"text": "Mr. Chen joined us in 2018. Since then, he has managed three major projects.", "translation": "Ông Chen vào công ty năm 2018. Từ đó đến nay ông đã quản lý ba dự án lớn.", "target": "has managed"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Có mốc quá khứ đã chấm dứt (yesterday, last month, in 2018, two days ago) thì KHÔNG dùng hiện tại hoàn thành mà dùng quá khứ đơn.",
+      "since, since then, so far, for + khoảng thời gian (đến nay) là dấu hiệu gần như chắc chắn.",
+      "Sau have/has luôn là V3: \"has prepare\", \"has interview\" đều sai."
+    ]}
+  ]
+},
+
+{
+  "id": "tense-present-perfect-continuous", "topicId": "g:topic:verb-tense",
+  "title": "Hiện tại hoàn thành tiếp diễn", "english": "Present Perfect Continuous",
+  "summary": "Nhấn mạnh quá trình liên tục của một việc bắt đầu trong quá khứ và vẫn đang tiếp diễn, hoặc vừa dừng nhưng còn để lại dấu vết.",
+  "blocks": [
+    {"type": "timeline", "caption": "Bắt đầu trong quá khứ, diễn ra liên tục đến bây giờ và vẫn đang tiếp tục.",
+     "marks": [{"at": -0.7, "label": "since Monday"}],
+     "events": [{"kind": "wave", "from": -0.7, "to": 0.1, "label": "đang soạn đề xuất (liên tục)", "open": true}]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Khẳng định", "value": "S + have/has + been + V-ing", "example": "She has been working on it since Monday."},
+      {"label": "Phủ định", "value": "S + have/has + not + been + V-ing", "example": "They have not been waiting long."},
+      {"label": "Nghi vấn", "value": "Have/Has + S + been + V-ing?", "example": "How long have you been waiting?"}
+    ]},
+    {"type": "list", "title": "Khi nào dùng", "items": [
+      "Nhấn mạnh thời gian kéo dài: We have been discussing this issue all morning.",
+      "Việc vừa dừng còn để lại dấu vết: She is tired because she has been working all night.",
+      "Xu hướng kéo dài đến nay: Our sales have been increasing steadily."
+    ]},
+    {"type": "list", "title": "Dấu hiệu nhận biết", "items": [
+      "for + khoảng, since + mốc",
+      "all day / all morning / all week",
+      "How long ...?",
+      "recently, lately, over the past year"
+    ]},
+    {"type": "formula", "title": "So với hiện tại hoàn thành", "rows": [
+      {"label": "Hiện tại hoàn thành", "value": "Nhấn mạnh KẾT QUẢ, số lượng", "example": "We have sent 50 invoices."},
+      {"label": "HTHT tiếp diễn", "value": "Nhấn mạnh QUÁ TRÌNH, thời lượng", "example": "We have been sending invoices all morning."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "Ms. Ito has been working on the proposal since Monday.", "translation": "Cô Ito đã làm bản đề xuất từ thứ Hai đến giờ (và vẫn đang làm).", "target": "has been working"},
+      {"text": "How long have you been waiting for the shuttle?", "translation": "Bạn đã đợi xe đưa đón bao lâu rồi?", "target": "have you been waiting"},
+      {"text": "Our sales have been increasing steadily over the past year.", "translation": "Doanh số của chúng tôi tăng đều suốt năm qua.", "target": "have been increasing"}
+    ]},
+    {"type": "tip", "title": "Lưu ý", "items": [
+      "Có con số, số lần (three reports, twice) thì dùng hiện tại hoàn thành, không dùng dạng tiếp diễn.",
+      "Động từ trạng thái (know, own, believe) không chia tiếp diễn: \"I have known him for years\".",
+      "Trong đề TOEIC hai thì này hiếm khi cùng xuất hiện trong các đáp án; thấy since/for thì nghĩ đến nhóm hoàn thành trước."
+    ]}
+  ]
+},
+
+{
+  "id": "tense-past-simple", "topicId": "g:topic:verb-tense",
+  "title": "Quá khứ đơn", "english": "Past Simple",
+  "summary": "Diễn tả việc đã xảy ra và kết thúc tại một thời điểm xác định trong quá khứ. Việc đó không còn kéo dài đến hiện tại.",
+  "blocks": [
+    {"type": "timeline", "caption": "Một việc đã xong tại thời điểm xác định trong quá khứ, tách hẳn khỏi hiện tại.",
+     "marks": [{"at": -0.55, "label": "last month"}],
+     "events": [{"kind": "point", "from": -0.55, "label": "chuyển đến văn phòng Osaka"}]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Khẳng định", "value": "S + V2 / V-ed", "example": "He moved to Osaka last month."},
+      {"label": "Phủ định", "value": "S + did not + V", "example": "She did not (didn't) attend the meeting."},
+      {"label": "Nghi vấn", "value": "Did + S + V?", "example": "Did they approve the budget?"},
+      {"label": "Với to be", "value": "S + was/were ...", "example": "The flight was late."}
+    ]},
+    {"type": "list", "title": "Khi nào dùng", "items": [
+      "Việc đã xong tại thời điểm xác định: The report came out last Friday.",
+      "Chuỗi việc nối tiếp nhau trong quá khứ: He arrived, checked in and went to the meeting.",
+      "Thói quen trong quá khứ (nay không còn): She used to work in Seoul."
+    ]},
+    {"type": "list", "title": "Dấu hiệu nhận biết", "items": [
+      "yesterday, the day before yesterday",
+      "last week / last month / last year",
+      "... ago (two days ago, a year ago)",
+      "in 2018, on Monday (đã qua), at that time",
+      "when + mệnh đề quá khứ"
+    ]},
+    {"type": "formula", "title": "Động từ bất quy tắc hay gặp", "rows": [
+      {"label": "come", "value": "came – come"}, {"label": "leave", "value": "left – left"},
+      {"label": "send", "value": "sent – sent"}, {"label": "take", "value": "took – taken"},
+      {"label": "hold", "value": "held – held"}, {"label": "begin", "value": "began – begun"},
+      {"label": "buy", "value": "bought – bought"}, {"label": "choose", "value": "chose – chosen"},
+      {"label": "rise", "value": "rose – risen"}, {"label": "write", "value": "wrote – written"}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The marketing team presented the new campaign at yesterday's meeting.", "translation": "Nhóm marketing đã trình bày chiến dịch mới tại cuộc họp hôm qua.", "target": "presented"},
+      {"text": "Mr. Lee moved to the Osaka office last month.", "translation": "Ông Lee đã chuyển đến văn phòng Osaka tháng trước.", "target": "moved"},
+      {"text": "The annual report came out last Friday.", "translation": "Báo cáo thường niên đã được phát hành thứ Sáu tuần trước.", "target": "came out"},
+      {"text": "Thank you for your order. It was shipped yesterday and should arrive within two days.", "translation": "Cảm ơn bạn đã đặt hàng. Hàng đã được gửi hôm qua và sẽ đến trong hai ngày.", "target": "was shipped"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Thấy yesterday, last ..., ago, in + năm đã qua thì chọn quá khứ đơn, loại ngay đáp án has/have + V3.",
+      "Chủ ngữ là vật chịu tác động (the order, the package) thì dùng bị động quá khứ: was/were + V3.",
+      "Sau did/didn't động từ trở về nguyên mẫu: \"didn't sent\" là sai."
+    ]}
+  ]
+},
+
+{
+  "id": "tense-past-continuous", "topicId": "g:topic:verb-tense",
+  "title": "Quá khứ tiếp diễn", "english": "Past Continuous",
+  "summary": "Diễn tả việc đang diễn ra tại một thời điểm trong quá khứ. Thì này thường làm \"nền\" cho một việc ngắn khác xen vào (dùng quá khứ đơn).",
+  "blocks": [
+    {"type": "timeline", "caption": "Cuộc họp đang diễn ra (việc dài) thì chuông báo cháy reo (việc ngắn xen vào).",
+     "events": [
+       {"kind": "wave", "from": -0.85, "to": -0.25, "label": "were holding a meeting"},
+       {"kind": "point", "from": -0.55, "label": "the alarm rang", "lane": 1}
+     ]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Khẳng định", "value": "S + was/were + V-ing", "example": "The staff were holding a meeting."},
+      {"label": "Phủ định", "value": "S + was/were + not + V-ing", "example": "I was not listening."},
+      {"label": "Nghi vấn", "value": "Was/Were + S + V-ing?", "example": "Were you working at 9 P.M.?"}
+    ]},
+    {"type": "list", "title": "Khi nào dùng", "items": [
+      "Đang xảy ra tại thời điểm xác định trong quá khứ: At 3 P.M. yesterday, I was writing the report.",
+      "Việc dài bị việc ngắn xen vào: When + quá khứ đơn, quá khứ tiếp diễn; While + quá khứ tiếp diễn, quá khứ đơn.",
+      "Hai việc song song: While she was typing, he was making calls."
+    ]},
+    {"type": "list", "title": "Dấu hiệu nhận biết", "items": [
+      "at that time, at this time yesterday",
+      "at + giờ + thời điểm quá khứ (at 10 A.M. yesterday)",
+      "when / while",
+      "all morning yesterday, the whole day"
+    ]},
+    {"type": "examples", "items": [
+      {"text": "When the fire alarm rang, the staff were holding a meeting.", "translation": "Khi chuông báo cháy reo, nhân viên đang họp.", "target": "were holding"},
+      {"text": "At 10 A.M. yesterday, Mr. Ford was speaking with an investor.", "translation": "Lúc 10 giờ sáng hôm qua, ông Ford đang nói chuyện với một nhà đầu tư.", "target": "was speaking"},
+      {"text": "While we were reviewing the contract, the client called.", "translation": "Trong lúc chúng tôi đang xem lại hợp đồng thì khách hàng gọi đến.", "target": "were reviewing"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "When + việc ngắn (quá khứ đơn), việc đang diễn ra thì dùng was/were + V-ing.",
+      "While thường đi với dạng tiếp diễn.",
+      "staff là danh từ tập hợp chỉ nhiều người nên thường đi với were."
+    ]}
+  ]
+},
+
+{
+  "id": "tense-past-perfect", "topicId": "g:topic:verb-tense",
+  "title": "Quá khứ hoàn thành", "english": "Past Perfect",
+  "summary": "Diễn tả việc đã xảy ra hoặc đã xong TRƯỚC một mốc hay một việc khác trong quá khứ, tức là \"quá khứ của quá khứ\".",
+  "blocks": [
+    {"type": "timeline", "caption": "Máy bay cất cánh (xảy ra trước) rồi chúng tôi mới tới sân bay (xảy ra sau). Cả hai đều ở quá khứ.",
+     "marks": [{"at": -0.3, "label": "we reached the airport"}],
+     "events": [{"kind": "point", "from": -0.7, "label": "the flight had left"}]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Khẳng định", "value": "S + had + V3", "example": "The flight had left."},
+      {"label": "Phủ định", "value": "S + had not + V3", "example": "We had not finished the report."},
+      {"label": "Nghi vấn", "value": "Had + S + V3?", "example": "Had they signed the contract?"}
+    ]},
+    {"type": "list", "title": "Khi nào dùng", "items": [
+      "Xảy ra trước một việc khác trong quá khứ: The flight had left before we reached the airport.",
+      "Xong trước một mốc quá khứ: By the end of last year, we had opened five branches.",
+      "Kéo dài đến một mốc quá khứ: She had worked there for five years before she became manager."
+    ]},
+    {"type": "list", "title": "Dấu hiệu nhận biết", "items": [
+      "before / after + mệnh đề quá khứ đơn",
+      "by the time + quá khứ đơn",
+      "by then, by + mốc quá khứ (by last Friday, by 2020)",
+      "already, just, never ... before"
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The flight had left before we reached the airport.", "translation": "Máy bay đã cất cánh trước khi chúng tôi đến sân bay.", "target": "had left"},
+      {"text": "She had worked for the firm for five years before she became manager.", "translation": "Cô ấy đã làm cho công ty năm năm trước khi trở thành quản lý.", "target": "had worked"},
+      {"text": "The survey closed on Sunday. By then, over 500 people had responded.", "translation": "Khảo sát đóng vào Chủ nhật. Đến lúc đó đã có hơn 500 người trả lời.", "target": "had responded"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "By the time + QUÁ KHỨ đơn thì vế kia dùng had + V3.",
+      "By the time + HIỆN TẠI đơn thì vế kia dùng will have + V3 (tương lai hoàn thành).",
+      "Đừng nhầm had left với has left: has left gắn với hiện tại, còn had left gắn với một mốc quá khứ."
+    ]}
+  ]
+},
+
+{
+  "id": "tense-past-perfect-continuous", "topicId": "g:topic:verb-tense",
+  "title": "Quá khứ hoàn thành tiếp diễn", "english": "Past Perfect Continuous",
+  "summary": "Nhấn mạnh quá trình kéo dài liên tục cho đến một mốc trong quá khứ.",
+  "blocks": [
+    {"type": "timeline", "caption": "Việc thử nghiệm diễn ra liên tục nhiều tuần, kéo dài đến lúc phần mềm ra mắt.",
+     "marks": [{"at": -0.3, "label": "it was launched"}],
+     "events": [{"kind": "wave", "from": -0.9, "to": -0.3, "label": "had been testing (nhiều tuần)"}]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Khẳng định", "value": "S + had been + V-ing", "example": "They had been testing it for weeks."},
+      {"label": "Phủ định", "value": "S + had not been + V-ing", "example": "She had not been sleeping well."},
+      {"label": "Nghi vấn", "value": "Had + S + been + V-ing?", "example": "How long had you been waiting?"}
+    ]},
+    {"type": "list", "title": "Khi nào dùng", "items": [
+      "Nhấn mạnh thời lượng trước một mốc quá khứ: She had been waiting for an hour when the bus arrived.",
+      "Giải thích nguyên nhân của một tình trạng trong quá khứ: He was tired because he had been driving all day."
+    ]},
+    {"type": "list", "title": "Dấu hiệu nhận biết", "items": [
+      "for / since + ... before / when / by the time + quá khứ đơn",
+      "all day, all night (trước một việc quá khứ)"
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The team had been testing the software for weeks before it was launched.", "translation": "Nhóm đã thử nghiệm phần mềm suốt nhiều tuần trước khi nó ra mắt.", "target": "had been testing"},
+      {"text": "She had been waiting for an hour when the bus finally arrived.", "translation": "Cô ấy đã đợi suốt một tiếng thì xe buýt mới tới.", "target": "had been waiting"}
+    ]},
+    {"type": "tip", "title": "Lưu ý", "items": [
+      "Thì này ít xuất hiện trong TOEIC; nếu câu có số lượng (had written three reports) thì dùng quá khứ hoàn thành.",
+      "Mốc trong mệnh đề còn lại luôn ở quá khứ đơn."
+    ]}
+  ]
+},
+
+{
+  "id": "tense-future-simple", "topicId": "g:topic:verb-tense",
+  "title": "Tương lai đơn (will / be going to)", "english": "Future Simple",
+  "summary": "Diễn tả việc sẽ xảy ra trong tương lai: dự đoán, quyết định ngay lúc nói, lời hứa, đề nghị. Be going to dùng cho dự định có từ trước và dự đoán có căn cứ.",
+  "blocks": [
+    {"type": "timeline", "caption": "Việc sẽ xảy ra tại một thời điểm sau hiện tại.",
+     "marks": [{"at": 0.6, "label": "next spring"}],
+     "events": [{"kind": "point", "from": 0.6, "label": "chi nhánh mới khai trương"}]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Khẳng định", "value": "S + will + V", "example": "The new branch will open next spring."},
+      {"label": "Phủ định", "value": "S + will not (won't) + V", "example": "The store won't be open on Monday."},
+      {"label": "Nghi vấn", "value": "Will + S + V?", "example": "Will you attend the seminar?"},
+      {"label": "be going to", "value": "S + am/is/are + going to + V", "example": "We are going to launch it in May."},
+      {"label": "Bị động", "value": "S + will be + V3", "example": "The results will be announced on Monday."}
+    ]},
+    {"type": "formula", "title": "will hay be going to", "rows": [
+      {"label": "will", "value": "Quyết định ngay lúc nói, lời hứa, đề nghị, dự đoán chung", "example": "I will send you the file right away."},
+      {"label": "be going to", "value": "Kế hoạch đã định từ trước, dự đoán có dấu hiệu", "example": "Look at the clouds. It is going to rain."}
+    ]},
+    {"type": "list", "title": "Dấu hiệu nhận biết", "items": [
+      "tomorrow, next week / next month / next year",
+      "soon, in the future, in two days, later this year",
+      "starting next Monday, from next month",
+      "I think / I'm sure / probably + will"
+    ]},
+    {"type": "text", "title": "Mệnh đề thời gian không dùng will", "body": "Sau when, as soon as, before, after, until, once, if, unless, động từ chia hiện tại đơn dù nói về tương lai. Will chỉ đứng ở mệnh đề chính.\nĐúng: \"I will send you the file as soon as I get back.\" Sai: \"as soon as I will get back\"."},
+    {"type": "examples", "items": [
+      {"text": "The new branch will open next spring.", "translation": "Chi nhánh mới sẽ khai trương vào mùa xuân tới.", "target": "will open"},
+      {"text": "I will send you the file as soon as I get back to my desk.", "translation": "Tôi sẽ gửi bạn tệp ngay khi tôi về chỗ ngồi.", "target": "will send"},
+      {"text": "Our office is moving. Starting next Monday, we will be located on the fourth floor.", "translation": "Văn phòng chúng tôi chuyển chỗ. Từ thứ Hai tới chúng tôi sẽ ở tầng bốn.", "target": "will be located"},
+      {"text": "We are going to launch the product in May.", "translation": "Chúng tôi dự định ra mắt sản phẩm vào tháng Năm.", "target": "are going to launch"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Thấy next ..., tomorrow, starting next ... thì chọn will + V.",
+      "Câu có as soon as / when + hiện tại đơn thì mệnh đề chính dùng will.",
+      "Chủ ngữ là vật (the office, the results, the bridge) thường đi với will be + V3."
+    ]}
+  ]
+},
+
+{
+  "id": "tense-future-continuous", "topicId": "g:topic:verb-tense",
+  "title": "Tương lai tiếp diễn", "english": "Future Continuous",
+  "summary": "Diễn tả việc sẽ đang diễn ra tại một thời điểm xác định trong tương lai.",
+  "blocks": [
+    {"type": "timeline", "caption": "Vào đúng giờ này ngày mai, chuyến bay đang diễn ra.",
+     "marks": [{"at": 0.5, "label": "this time tomorrow"}],
+     "events": [{"kind": "wave", "from": 0.25, "to": 0.75, "label": "will be flying to Singapore"}]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Khẳng định", "value": "S + will be + V-ing", "example": "We will be flying to Singapore."},
+      {"label": "Phủ định", "value": "S + will not be + V-ing", "example": "I won't be working tomorrow."},
+      {"label": "Nghi vấn", "value": "Will + S + be + V-ing?", "example": "Will you be using the room at 3?"}
+    ]},
+    {"type": "list", "title": "Khi nào dùng", "items": [
+      "Đang diễn ra tại một thời điểm tương lai: At 3 P.M. on Friday, she will be presenting the results.",
+      "Việc theo lịch, diễn ra như thường lệ: We will be serving lunch from noon.",
+      "Hỏi kế hoạch một cách lịch sự: Will you be joining us for dinner?"
+    ]},
+    {"type": "list", "title": "Dấu hiệu nhận biết", "items": [
+      "this time tomorrow / this time next week",
+      "at + giờ + thời điểm tương lai (at 10 A.M. tomorrow)",
+      "all day tomorrow",
+      "when + hiện tại đơn (việc ngắn xen vào)"
+    ]},
+    {"type": "examples", "items": [
+      {"text": "This time tomorrow, we will be flying to Singapore.", "translation": "Giờ này ngày mai chúng tôi đang bay tới Singapore.", "target": "will be flying"},
+      {"text": "At 3 P.M. on Friday, Ms. Lopez will be presenting the results.", "translation": "Lúc 3 giờ chiều thứ Sáu, cô Lopez sẽ đang trình bày kết quả.", "target": "will be presenting"},
+      {"text": "Please don't call at noon; I will be meeting a client.", "translation": "Đừng gọi lúc trưa nhé, khi đó tôi đang gặp khách hàng.", "target": "will be meeting"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "This time tomorrow / at + giờ + ngày tương lai thì chọn will be + V-ing.",
+      "Đừng nhầm với \"will have flown\" (đã xong trước mốc): tiếp diễn là đang làm dở tại mốc."
+    ]}
+  ]
+},
+
+{
+  "id": "tense-future-perfect", "topicId": "g:topic:verb-tense",
+  "title": "Tương lai hoàn thành", "english": "Future Perfect",
+  "summary": "Diễn tả việc sẽ đã hoàn tất TRƯỚC một mốc trong tương lai.",
+  "blocks": [
+    {"type": "timeline", "caption": "Báo cáo sẽ xong trước khi giám đốc đến. Mốc ở tương lai, việc hoàn tất trước mốc đó.",
+     "marks": [{"at": 0.65, "label": "the director arrives"}],
+     "events": [{"kind": "span", "from": 0.05, "to": 0.5, "label": "làm xong báo cáo"}]},
+    {"type": "timeline", "caption": "Tính tổng thời gian đến một mốc tương lai: đến tháng Sáu tới sẽ tròn mười năm.",
+     "marks": [{"at": -0.8, "label": "bắt đầu làm"}, {"at": 0.6, "label": "by next June"}],
+     "events": [{"kind": "span", "from": -0.8, "to": 0.6, "label": "will have worked here for ten years"}]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Khẳng định", "value": "S + will have + V3", "example": "We will have finished the report."},
+      {"label": "Phủ định", "value": "S + will not have + V3", "example": "They won't have arrived by noon."},
+      {"label": "Nghi vấn", "value": "Will + S + have + V3?", "example": "Will you have finished by Friday?"},
+      {"label": "Bị động", "value": "S + will have been + V3", "example": "The hall will have been renovated by May."}
+    ]},
+    {"type": "list", "title": "Dấu hiệu nhận biết", "items": [
+      "by + mốc tương lai (by next June, by the end of this year, by 5 P.M. tomorrow)",
+      "by the time + hiện tại đơn",
+      "before + mốc tương lai",
+      "in + khoảng thời gian (in two years' time) kèm số lượng"
+    ]},
+    {"type": "examples", "items": [
+      {"text": "By the time the director arrives, we will have finished the report.", "translation": "Trước lúc giám đốc đến, chúng tôi sẽ làm xong báo cáo.", "target": "will have finished"},
+      {"text": "By next June, Ms. Ito will have worked here for ten years.", "translation": "Đến tháng Sáu tới, cô Ito sẽ làm ở đây được mười năm.", "target": "will have worked"},
+      {"text": "The construction will have been completed by the end of the year.", "translation": "Công trình sẽ được hoàn thành trước cuối năm.", "target": "will have been completed"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "By the time + HIỆN TẠI đơn (arrives) thì vế chính dùng will have + V3.",
+      "Không dùng will trong mệnh đề by the time: \"by the time he will arrive\" là sai.",
+      "By next ... / by the end of next ... là dấu hiệu mạnh của thì này."
+    ]}
+  ]
+},
+
+{
+  "id": "tense-future-perfect-continuous", "topicId": "g:topic:verb-tense",
+  "title": "Tương lai hoàn thành tiếp diễn", "english": "Future Perfect Continuous",
+  "summary": "Nhấn mạnh quá trình kéo dài liên tục cho đến một mốc trong tương lai.",
+  "blocks": [
+    {"type": "timeline", "caption": "Việc đã bắt đầu, vẫn tiếp diễn và sẽ kéo dài liên tục đến mốc tương lai.",
+     "marks": [{"at": 0.6, "label": "by 6 P.M."}],
+     "events": [{"kind": "wave", "from": -0.4, "to": 0.6, "label": "will have been setting up the hall"}]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Khẳng định", "value": "S + will have been + V-ing", "example": "She will have been working here for ten years."},
+      {"label": "Phủ định", "value": "S + will not have been + V-ing", "example": "They won't have been waiting long."}
+    ]},
+    {"type": "list", "title": "Dấu hiệu nhận biết", "items": [
+      "by + mốc tương lai + for + khoảng thời gian",
+      "by the time + hiện tại đơn + for ..."
+    ]},
+    {"type": "examples", "items": [
+      {"text": "By next June, Ms. Ito will have been working here for ten years.", "translation": "Đến tháng Sáu tới, cô Ito sẽ làm việc ở đây liên tục được mười năm.", "target": "will have been working"},
+      {"text": "By 6 P.M., the volunteers will have been setting up the hall for eight hours.", "translation": "Đến 6 giờ chiều, tình nguyện viên sẽ dựng hội trường suốt tám tiếng.", "target": "will have been setting up"}
+    ]},
+    {"type": "tip", "title": "Lưu ý", "items": [
+      "Thường cả \"will have worked\" và \"will have been working\" đều đúng nghĩa; đề TOEIC hay dùng will have + V3.",
+      "Đáp án \"has been working since\" khi câu nói về mốc tương lai (By next June) là sai thì."
+    ]}
+  ]
+},
+
+{
+  "id": "cond-zero", "topicId": "g:topic:conditional",
+  "title": "Câu điều kiện loại 0", "english": "Zero Conditional",
+  "summary": "Diễn tả sự thật, quy luật, hướng dẫn: hễ điều kiện xảy ra thì kết quả luôn xảy ra. Cả hai vế đều chia hiện tại đơn (vế kết quả có thể là câu mệnh lệnh).",
+  "blocks": [
+    {"type": "bars", "caption": "Mức độ có thật của điều kiện trong các loại câu điều kiện.",
+     "items": [
+       {"label": "Loại 0", "value": 1.0, "note": "luôn đúng", "highlight": true},
+       {"label": "Loại 1", "value": 0.7, "note": "có thể xảy ra"},
+       {"label": "Loại 2", "value": 0.2, "note": "trái hiện tại"},
+       {"label": "Loại 3", "value": 0.03, "note": "trái quá khứ"}
+     ]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Quy luật", "value": "If + S + V(hiện tại), S + V(hiện tại)", "example": "If it gets too hot, the system shuts down."},
+      {"label": "Hướng dẫn", "value": "If + S + V(hiện tại), V(mệnh lệnh)", "example": "If you forget your password, click \"Reset.\""}
+    ]},
+    {"type": "list", "title": "Khi nào dùng", "items": [
+      "Sự thật khoa học, quy luật: If you heat ice, it melts.",
+      "Quy trình, cách hoạt động của máy móc, hệ thống.",
+      "Hướng dẫn, chỉ dẫn trong thông báo: If you have questions, call the front desk.",
+      "If có thể thay bằng when mà nghĩa gần như không đổi."
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The system shuts down if it gets too hot.", "translation": "Hệ thống tự tắt nếu quá nóng.", "target": "gets"},
+      {"text": "If you forget your password, click \"Reset.\"", "translation": "Nếu bạn quên mật khẩu, hãy bấm \"Reset\".", "target": "forget"},
+      {"text": "If you heat ice, it melts.", "translation": "Nếu làm nóng nước đá, nó sẽ tan.", "target": "heat"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Vế if không bao giờ dùng will.",
+      "Vế chính là câu mệnh lệnh (click, please call, contact) thì vế if chia hiện tại đơn."
+    ]}
+  ]
+},
+
+{
+  "id": "cond-first", "topicId": "g:topic:conditional",
+  "title": "Câu điều kiện loại 1", "english": "First Conditional",
+  "summary": "Diễn tả điều kiện có thể xảy ra ở hiện tại hoặc tương lai, kèm kết quả nếu nó xảy ra.",
+  "blocks": [
+    {"type": "timeline", "caption": "Nếu trời mưa (có thể xảy ra trong tương lai) thì sự kiện sẽ chuyển vào trong nhà.",
+     "events": [
+       {"kind": "point", "from": 0.35, "label": "if it rains"},
+       {"kind": "point", "from": 0.65, "label": "will be moved indoors", "lane": 1}
+     ]},
+    {"type": "bars", "caption": "Mức độ có thật của điều kiện.",
+     "items": [
+       {"label": "Loại 0", "value": 1.0, "note": "luôn đúng"},
+       {"label": "Loại 1", "value": 0.7, "note": "có thể xảy ra", "highlight": true},
+       {"label": "Loại 2", "value": 0.2, "note": "trái hiện tại"},
+       {"label": "Loại 3", "value": 0.03, "note": "trái quá khứ"}
+     ]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Cơ bản", "value": "If + S + V(hiện tại đơn), S + will + V", "example": "If it rains, the event will be moved indoors."},
+      {"label": "Khả năng / cho phép", "value": "If + hiện tại đơn, S + can/may/should + V", "example": "If you finish early, you may leave."},
+      {"label": "Mệnh lệnh", "value": "If + hiện tại đơn, (please) + V", "example": "If you need help, please call us."}
+    ]},
+    {"type": "list", "title": "Lưu ý", "items": [
+      "Hai vế đổi chỗ được: khi if đứng đầu thì có dấu phẩy, khi if đứng giữa câu thì không.",
+      "when, as soon as, unless, provided that cũng chia hiện tại đơn như vế if."
+    ]},
+    {"type": "examples", "items": [
+      {"text": "If the shipment arrives today, we will process it immediately.", "translation": "Nếu hàng đến hôm nay, chúng tôi sẽ xử lý ngay.", "target": "arrives"},
+      {"text": "The event will be moved indoors if it rains.", "translation": "Sự kiện sẽ được chuyển vào trong nhà nếu trời mưa.", "target": "rains"},
+      {"text": "If it rains, the concert will be moved indoors.", "translation": "Nếu trời mưa, buổi hòa nhạc sẽ chuyển vào trong nhà.", "target": "If"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Vế if KHÔNG dùng will: \"if it will rain\" là sai.",
+      "Thấy vế chính có will + V thì vế if chia hiện tại đơn; thấy vế if hiện tại đơn thì vế chính chọn will.",
+      "Chỗ trống đứng đầu câu, sau nó là mệnh đề: chọn liên từ If, không chọn Despite/During (vì chúng đi với danh từ)."
+    ]}
+  ]
+},
+
+{
+  "id": "cond-second", "topicId": "g:topic:conditional",
+  "title": "Câu điều kiện loại 2", "english": "Second Conditional",
+  "summary": "Diễn tả giả định trái với thực tế ở hiện tại, hoặc điều khó xảy ra trong tương lai. Động từ lùi về quá khứ nhưng nghĩa vẫn là hiện tại.",
+  "blocks": [
+    {"type": "bars", "caption": "Mức độ có thật của điều kiện.",
+     "items": [
+       {"label": "Loại 0", "value": 1.0, "note": "luôn đúng"},
+       {"label": "Loại 1", "value": 0.7, "note": "có thể xảy ra"},
+       {"label": "Loại 2", "value": 0.2, "note": "trái hiện tại", "highlight": true},
+       {"label": "Loại 3", "value": 0.03, "note": "trái quá khứ"}
+     ]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Cơ bản", "value": "If + S + V2/V-ed, S + would + V", "example": "If we had more capital, we would expand."},
+      {"label": "Khả năng", "value": "If + quá khứ, S + could/might + V", "example": "If I had time, I could help."},
+      {"label": "To be", "value": "If + S + were ..., S + would + V", "example": "If I were you, I would accept."}
+    ]},
+    {"type": "text", "title": "Thực tế ngược lại", "body": "\"If I were in charge of the budget, I would invest more in training.\"\nThực tế: tôi không phụ trách ngân sách, nên đây chỉ là giả định.\n\"We would expand overseas if we had more capital.\"\nThực tế: hiện chúng tôi không đủ vốn."},
+    {"type": "examples", "items": [
+      {"text": "If I were in charge of the budget, I would invest more in training.", "translation": "Nếu tôi phụ trách ngân sách, tôi sẽ đầu tư nhiều hơn cho đào tạo.", "target": "were"},
+      {"text": "We would expand overseas if we had more capital.", "translation": "Chúng tôi sẽ mở rộng ra nước ngoài nếu có thêm vốn.", "target": "had"},
+      {"text": "If the price were lower, more people would buy it.", "translation": "Nếu giá thấp hơn, sẽ có nhiều người mua hơn.", "target": "would buy"},
+      {"text": "If I were you, I would accept the offer.", "translation": "Nếu tôi là bạn, tôi sẽ nhận lời đề nghị.", "target": "were"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Vế chính có would + V thì vế if chia quá khứ (had, were, V-ed).",
+      "were dùng cho mọi ngôi (I were, he were) trong văn trang trọng; TOEIC luôn chọn were.",
+      "Không đặt would vào vế if: \"if we would have\" là sai."
+    ]}
+  ]
+},
+
+{
+  "id": "cond-third", "topicId": "g:topic:conditional",
+  "title": "Câu điều kiện loại 3", "english": "Third Conditional",
+  "summary": "Diễn tả giả định trái với sự thật trong quá khứ, tức là điều đã không xảy ra. Thường dùng để tiếc nuối hoặc giải thích.",
+  "blocks": [
+    {"type": "timeline", "caption": "Thực tế trong quá khứ: nhận hóa đơn muộn nên trả muộn. Câu loại 3 tưởng tượng điều ngược lại, nhưng quá khứ không đổi được nữa.",
+     "events": [
+       {"kind": "point", "from": -0.7, "label": "nhận hóa đơn muộn (thực tế)"},
+       {"kind": "point", "from": -0.35, "label": "trả tiền trễ hạn (thực tế)", "lane": 1}
+     ]},
+    {"type": "bars", "caption": "Mức độ có thật của điều kiện.",
+     "items": [
+       {"label": "Loại 0", "value": 1.0, "note": "luôn đúng"},
+       {"label": "Loại 1", "value": 0.7, "note": "có thể xảy ra"},
+       {"label": "Loại 2", "value": 0.2, "note": "trái hiện tại"},
+       {"label": "Loại 3", "value": 0.03, "note": "trái quá khứ", "highlight": true}
+     ]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Cơ bản", "value": "If + S + had + V3, S + would have + V3", "example": "If we had received it earlier, we would have paid on time."},
+      {"label": "Khả năng", "value": "If + had V3, S + could/might have + V3", "example": "If the venue had been larger, more guests could have attended."}
+    ]},
+    {"type": "text", "title": "Thực tế ngược lại", "body": "\"If we had received the invoice earlier, we would have paid it on time.\"\nThực tế: chúng tôi nhận hóa đơn muộn và đã trả trễ."},
+    {"type": "examples", "items": [
+      {"text": "If we had received the invoice earlier, we would have paid it on time.", "translation": "Nếu nhận hóa đơn sớm hơn, chúng tôi đã trả đúng hạn.", "target": "would have paid"},
+      {"text": "If the venue had been larger, more guests could have attended.", "translation": "Nếu địa điểm rộng hơn, nhiều khách hơn đã có thể tham dự.", "target": "could have"},
+      {"text": "If the team had started earlier, it would have met the deadline.", "translation": "Nếu nhóm bắt đầu sớm hơn, họ đã kịp hạn chót.", "target": "would have met"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "had + V3 đi với would/could/might have + V3.",
+      "\"will have\" là sai vì câu đang nói về quá khứ chứ không phải tương lai.",
+      "Vế chính có have + V3 thì vế if là had + V3, không phải \"had have\"."
+    ]}
+  ]
+},
+
+{
+  "id": "cond-mixed", "topicId": "g:topic:conditional",
+  "title": "Câu điều kiện hỗn hợp", "english": "Mixed Conditional",
+  "summary": "Kết hợp hai mốc thời gian: điều kiện ở quá khứ dẫn tới kết quả ở hiện tại, hoặc một đặc điểm hiện tại giải thích điều đã xảy ra trong quá khứ.",
+  "blocks": [
+    {"type": "timeline", "caption": "Quá khứ → hiện tại: nếu khi đó nhận lời mời (quá khứ) thì bây giờ đang làm ở Tokyo.",
+     "events": [
+       {"kind": "point", "from": -0.6, "label": "had accepted the offer"},
+       {"kind": "wave", "from": -0.15, "to": 0.15, "label": "would be working in Tokyo now", "lane": 1}
+     ]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Quá khứ → hiện tại", "value": "If + S + had + V3, S + would + V (now)", "example": "If I had accepted the offer, I would be in Tokyo now."},
+      {"label": "Hiện tại → quá khứ", "value": "If + S + V2/were, S + would have + V3", "example": "If she were more careful, she would have noticed the error."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "If I had accepted the offer, I would be working in Tokyo now.", "translation": "Nếu hồi đó tôi nhận lời, giờ tôi đang làm ở Tokyo.", "target": "would be working"},
+      {"text": "If she were more organized, she would have finished the report yesterday.", "translation": "Nếu cô ấy ngăn nắp hơn (vốn tính vậy), cô ấy đã xong báo cáo hôm qua.", "target": "would have finished"},
+      {"text": "If we had booked earlier, we would have better seats today.", "translation": "Nếu đặt sớm hơn thì hôm nay chúng tôi đã có chỗ tốt hơn.", "target": "would have"}
+    ]},
+    {"type": "tip", "title": "Cách làm bài", "items": [
+      "Nhìn trạng từ thời gian ở từng vế: now, today, still đi với would + V; yesterday, last year đi với would have + V3.",
+      "Loại này ít gặp trong TOEIC hơn loại 1, 2, 3 nhưng giúp hiểu đúng nghĩa câu dài trong Part 6 và Part 7."
+    ]}
+  ]
+},
+
+{
+  "id": "cond-inversion", "topicId": "g:topic:conditional",
+  "title": "Đảo ngữ câu điều kiện", "english": "Conditional Inversion",
+  "summary": "Bỏ if và đưa Should, Were hoặc Had lên đầu câu. Cách viết này trang trọng và rất hay gặp trong thư từ, thông báo của TOEIC.",
+  "blocks": [
+    {"type": "transform", "caption": "Bỏ If, đưa trợ động từ had lên trước chủ ngữ; nghĩa không đổi.",
+     "fromLabel": "Câu thường", "toLabel": "Đảo ngữ",
+     "from": ["If", "we", "had", "known"], "to": ["Had", "we", "known"],
+     "links": [[1, 1], [2, 0], [3, 2]]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Loại 1", "value": "Should + S + V, ...", "example": "Should you have any questions, please call us."},
+      {"label": "Loại 2", "value": "Were + S + to V / N / adj, ...", "example": "Were the price lower, more people would buy it."},
+      {"label": "Loại 3", "value": "Had + S + V3, ...", "example": "Had we known, we would have changed our plans."},
+      {"label": "Phủ định", "value": "Had + S + not + V3 / Should + S + not + V", "example": "Had it not been for the delay, we would have arrived by noon."}
+    ]},
+    {"type": "list", "title": "Nhận ra loại nào cần dùng", "items": [
+      "Vế sau là please + V / will + V thì dùng Should (loại 1).",
+      "Vế sau là would + V thì dùng Were (loại 2).",
+      "Vế sau là would/could have + V3 thì dùng Had (loại 3).",
+      "Had it not been for + N = Were it not for + N = Nếu không có ..."
+    ]},
+    {"type": "examples", "items": [
+      {"text": "Should you have any questions, please contact our help desk.", "translation": "Nếu có thắc mắc, xin liên hệ bàn hỗ trợ.", "target": "Should"},
+      {"text": "Had we known about the delay, we would have changed our plans.", "translation": "Nếu biết trước về sự chậm trễ, chúng tôi đã đổi kế hoạch.", "target": "Had"},
+      {"text": "Should you require a receipt, please ask the cashier.", "translation": "Nếu cần hóa đơn, vui lòng hỏi thu ngân.", "target": "Should"},
+      {"text": "Had it not been for the delay, we would have arrived by noon.", "translation": "Nếu không bị trễ, chúng tôi đã đến trước buổi trưa.", "target": "Had it not been"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Câu bắt đầu bằng chỗ trống + chủ ngữ + động từ nguyên mẫu, vế sau là please/will: chọn Should.",
+      "Không dùng If cùng lúc với đảo ngữ: \"If had we known\" là sai.",
+      "Phủ định không viết tắt: Had it not been (đúng), Hadn't it been (sai)."
+    ]}
+  ]
+},
+
+{
+  "id": "cond-alternatives", "topicId": "g:topic:conditional",
+  "title": "Thay thế if: unless, provided that, as long as", "english": "If Alternatives",
+  "summary": "Một số liên từ khác cũng mở đầu mệnh đề điều kiện. Chúng đi với một mệnh đề (S + V) và chia thì như câu loại 1.",
+  "blocks": [
+    {"type": "formula", "title": "Các liên từ điều kiện", "rows": [
+      {"label": "unless", "value": "= if ... not (trừ khi)", "example": "You won't get a refund unless you show the receipt."},
+      {"label": "provided (that) / providing (that)", "value": "với điều kiện là", "example": "Provided that you order by noon, it ships today."},
+      {"label": "as long as / so long as", "value": "miễn là", "example": "You may leave early as long as you finish the report."},
+      {"label": "in case", "value": "phòng khi", "example": "Bring an umbrella in case it rains."},
+      {"label": "otherwise", "value": "nếu không thì (trạng từ, mở đầu vế sau)", "example": "Submit it today; otherwise, it will be late."},
+      {"label": "in case of / in the event of + N", "value": "trong trường hợp có (giới từ + danh từ)", "example": "In case of fire, use the stairs."}
+    ]},
+    {"type": "text", "title": "Liên từ hay giới từ", "body": "Sau unless, provided that, as long as, in case là một MỆNH ĐỀ (có chủ ngữ và động từ).\nSau in case of, in the event of, despite, during, owing to là DANH TỪ hoặc cụm danh từ.\nNhìn phía sau chỗ trống để loại đáp án."},
+    {"type": "examples", "items": [
+      {"text": "You will not receive a refund unless you present the receipt.", "translation": "Bạn sẽ không được hoàn tiền trừ khi xuất trình hóa đơn.", "target": "unless"},
+      {"text": "Provided that the order is placed before noon, it will be shipped the same day.", "translation": "Với điều kiện đặt trước buổi trưa, đơn hàng sẽ được gửi ngay trong ngày.", "target": "Provided that"},
+      {"text": "You may take the day off as long as you finish the report today.", "translation": "Bạn có thể nghỉ một ngày miễn là hôm nay làm xong báo cáo.", "target": "as long as"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "unless đã mang nghĩa phủ định, nên không thêm not phía sau.",
+      "Vế chính phủ định (will not receive) + điều kiện bắt buộc thì thường chọn unless.",
+      "Sau chỗ trống là mệnh đề thì loại Despite, In case of, Owing to."
+    ]}
+  ]
+},
+
+{
+  "id": "passive-basic", "topicId": "g:topic:passive",
+  "title": "Bị động: cấu trúc và cách nhận biết", "english": "Passive Voice",
+  "summary": "Câu bị động dùng khi muốn nhấn mạnh đối tượng chịu tác động hơn là người làm. Cấu trúc gốc là be + V3 (quá khứ phân từ).",
+  "blocks": [
+    {"type": "transform", "caption": "Tân ngữ của câu chủ động lên làm chủ ngữ, động từ thành be + V3, người làm (nếu cần) đứng sau by.",
+     "fromLabel": "Chủ động", "toLabel": "Bị động",
+     "from": ["The manager", "signed", "the contract"], "to": ["The contract", "was signed", "by the manager"],
+     "links": [[2, 0], [1, 1], [0, 2]]},
+    {"type": "formula", "title": "Các bước chuyển sang bị động", "rows": [
+      {"label": "Bước 1", "value": "Lấy tân ngữ làm chủ ngữ mới", "example": "the contract → The contract"},
+      {"label": "Bước 2", "value": "Chia be theo thì của câu gốc + V3", "example": "signed (quá khứ) → was signed"},
+      {"label": "Bước 3", "value": "Thêm by + người làm, hoặc bỏ nếu không quan trọng", "example": "by the manager / (by someone) bỏ đi"}
+    ]},
+    {"type": "list", "title": "Nhận ra khi nào cần bị động", "items": [
+      "Chủ ngữ là vật hoặc việc không tự làm được hành động: the schedule, the package, the error.",
+      "Sau chỗ trống KHÔNG có tân ngữ, thường là by, giới từ, trạng từ hoặc dấu chấm.",
+      "Động từ cần tân ngữ (send, use, discover, attend) mà phía sau không có tân ngữ thì là bị động."
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The revised schedule was sent to all staff yesterday.", "translation": "Lịch đã sửa đã được gửi cho toàn bộ nhân viên hôm qua.", "target": "was sent"},
+      {"text": "The meeting room was used by the marketing team yesterday.", "translation": "Phòng họp đã được nhóm marketing sử dụng hôm qua.", "target": "was used"},
+      {"text": "The error was discovered by an intern.", "translation": "Lỗi được một thực tập sinh phát hiện.", "target": "discovered"},
+      {"text": "The annual fair was attended by over 5,000 people last year.", "translation": "Năm ngoái hội chợ thường niên có hơn 5.000 người tham dự.", "target": "was attended"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Sau chỗ trống có tân ngữ (the report, a bonus) thì thường là chủ động; không có tân ngữ thì là bị động.",
+      "\"sent\" (chủ động) cần tân ngữ phía sau; \"was sent\" thì không cần.",
+      "Nội động từ (arrive, happen, occur, rise, take place) không có bị động: \"was happened\" là sai."
+    ]}
+  ]
+},
+
+{
+  "id": "passive-tenses", "topicId": "g:topic:passive",
+  "title": "Bị động theo thì", "english": "Passive in Different Tenses",
+  "summary": "Thì của câu bị động nằm ở \"be\", còn V3 luôn giữ nguyên. Chỉ cần chia be cho đúng thì.",
+  "blocks": [
+    {"type": "timeline", "caption": "Cùng một khuôn be + V3, chỉ đổi be theo thời điểm.",
+     "events": [
+       {"kind": "point", "from": -0.7, "label": "was sent"},
+       {"kind": "span", "from": -0.45, "to": 0, "label": "have been received", "lane": 1},
+       {"kind": "wave", "from": -0.12, "to": 0.18, "label": "is being renovated"},
+       {"kind": "point", "from": 0.65, "label": "will be completed", "lane": 1}
+     ]},
+    {"type": "formula", "title": "Bảng bị động theo thì", "rows": [
+      {"label": "Hiện tại đơn", "value": "am/is/are + V3", "example": "Invoices are sent monthly."},
+      {"label": "Hiện tại tiếp diễn", "value": "am/is/are + being + V3", "example": "The lobby is being renovated."},
+      {"label": "Hiện tại hoàn thành", "value": "have/has + been + V3", "example": "Complaints have been received."},
+      {"label": "Quá khứ đơn", "value": "was/were + V3", "example": "The receipt was sent yesterday."},
+      {"label": "Quá khứ tiếp diễn", "value": "was/were + being + V3", "example": "The road was being repaired."},
+      {"label": "Quá khứ hoàn thành", "value": "had + been + V3", "example": "It had been postponed twice."},
+      {"label": "Tương lai đơn", "value": "will + be + V3", "example": "The bridge will be completed next year."},
+      {"label": "Tương lai hoàn thành", "value": "will have + been + V3", "example": "It will have been finished by May."}
+    ]},
+    {"type": "list", "title": "Mẹo: nhìn từ đứng trước chỗ trống", "items": [
+      "am/is/are/was/were + ___ + V3 → being (đang được làm)",
+      "have/has/had + ___ + V3 → been",
+      "will/must/can/should/to + ___ + V3 → be",
+      "Sau being/been/be mà còn chỗ trống → V3"
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The lobby is currently being renovated, so please use the side entrance.", "translation": "Sảnh đang được sửa chữa, vui lòng đi cửa bên.", "target": "being renovated"},
+      {"text": "Several complaints have been received about the new parking policy.", "translation": "Đã có một số phàn nàn về chính sách đỗ xe mới.", "target": "been received"},
+      {"text": "The conference had been postponed twice before it finally took place.", "translation": "Hội nghị đã bị hoãn hai lần trước khi được tổ chức.", "target": "postponed"},
+      {"text": "Your request will be processed within three working days.", "translation": "Yêu cầu của bạn sẽ được xử lý trong ba ngày làm việc.", "target": "will be processed"},
+      {"text": "New equipment is being installed this week.", "translation": "Thiết bị mới đang được lắp đặt trong tuần này.", "target": "is being"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "been luôn đứng sau have/has/had; being đứng sau am/is/are/was/were; be đứng sau will, động từ khuyết thiếu và to.",
+      "Dạng đề rất hay gặp: chỉ thiếu đúng một từ be, been hoặc being.",
+      "Câu có currently, at the moment, this week và chủ ngữ là vật thì nghĩ đến is/are being + V3."
+    ]}
+  ]
+},
+
+{
+  "id": "passive-modal", "topicId": "g:topic:passive",
+  "title": "Bị động với động từ khuyết thiếu", "english": "Passive with Modals",
+  "summary": "Sau động từ khuyết thiếu (must, should, can, may...) luôn là động từ nguyên mẫu, nên bị động có dạng modal + be + V3.",
+  "blocks": [
+    {"type": "transform", "caption": "Giữ nguyên must, đổi động từ thành be + V3.",
+     "fromLabel": "Chủ động", "toLabel": "Bị động",
+     "from": ["Workers", "must wear", "helmets"], "to": ["Helmets", "must be worn"],
+     "links": [[2, 0], [1, 1]]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Bắt buộc", "value": "must be + V3 / have to be + V3", "example": "Helmets must be worn at all times."},
+      {"label": "Nên", "value": "should be + V3", "example": "Documents should be kept in a safe place."},
+      {"label": "Có thể", "value": "can / could / may / might be + V3", "example": "Tickets can be purchased online."},
+      {"label": "Quá khứ", "value": "modal + have been + V3", "example": "The report should have been sent yesterday."}
+    ]},
+    {"type": "list", "title": "Hay gặp trong thông báo, quy định", "items": [
+      "must be submitted / must be signed / must be approved",
+      "should be returned / should be kept / should be reported",
+      "can be found / can be downloaded / may be used"
+    ]},
+    {"type": "examples", "items": [
+      {"text": "All safety equipment must be inspected before use.", "translation": "Mọi thiết bị an toàn phải được kiểm tra trước khi dùng.", "target": "be inspected"},
+      {"text": "All applications must be submitted by Friday.", "translation": "Mọi đơn đăng ký phải được nộp trước thứ Sáu.", "target": "be submitted"},
+      {"text": "For your safety, helmets must be worn at all times on the site.", "translation": "Vì an toàn của bạn, phải đội mũ bảo hộ mọi lúc tại công trường.", "target": "must be worn"},
+      {"text": "The report should have been sent yesterday.", "translation": "Lẽ ra báo cáo phải được gửi từ hôm qua.", "target": "should have been sent"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Sau must/should/can + chỗ trống, mà phía sau không có tân ngữ: chọn be + V3.",
+      "\"must be wore\" là sai vì V3 của wear là worn; nhớ đúng dạng V3 của động từ bất quy tắc.",
+      "Nếu phía sau có tân ngữ (must wear helmets) thì là chủ động."
+    ]}
+  ]
+},
+
+{
+  "id": "passive-special", "topicId": "g:topic:passive",
+  "title": "Cấu trúc bị động thường gặp", "english": "Common Passive Patterns",
+  "summary": "Nhiều cụm be + V3 trong TOEIC đã thành cụm cố định nên nên học thuộc như từ vựng. Bài này cũng nói cách chuyển bị động với động từ có hai tân ngữ.",
+  "blocks": [
+    {"type": "transform", "caption": "Động từ có hai tân ngữ (give, send, offer, award): tân ngữ chỉ người lên làm chủ ngữ, tân ngữ còn lại giữ nguyên sau động từ.",
+     "fromLabel": "Chủ động", "toLabel": "Bị động",
+     "from": ["The company", "gives", "employees", "a bonus"], "to": ["Employees", "are given", "a bonus"],
+     "links": [[2, 0], [1, 1], [3, 2]]},
+    {"type": "formula", "title": "Cụm bị động cố định", "rows": [
+      {"label": "be asked / required to V", "value": "được yêu cầu / bắt buộc phải", "example": "Participants are asked to arrive early."},
+      {"label": "be expected to V", "value": "được dự kiến, được kỳ vọng", "example": "Sales are expected to rise."},
+      {"label": "be scheduled to V / for + N", "value": "được lên lịch", "example": "The meeting is scheduled for Monday."},
+      {"label": "be pleased to V", "value": "vui mừng", "example": "We are pleased to announce ..."},
+      {"label": "be based in / be located in", "value": "có trụ sở ở / nằm ở", "example": "The company is based in Seoul."},
+      {"label": "be permitted / allowed", "value": "được phép", "example": "Smoking is not permitted."},
+      {"label": "be familiarized with", "value": "được làm quen với", "example": "Staff should be familiarized with the rules."},
+      {"label": "be interested in / satisfied with", "value": "quan tâm / hài lòng", "example": "Customers were satisfied with the service."},
+      {"label": "be involved in / committed to", "value": "tham gia / cam kết", "example": "We are committed to improving quality."},
+      {"label": "be entitled to", "value": "được hưởng (quyền lợi)", "example": "Members are entitled to a discount."}
+    ]},
+    {"type": "text", "title": "V3 hay V-ing làm tính từ", "body": "V3 chỉ người CẢM THẤY: pleased, interested, satisfied, surprised.\nV-ing chỉ thứ GÂY RA cảm xúc: pleasing, interesting, satisfying, surprising.\n\"We are pleased to announce...\" (chúng tôi cảm thấy vui) chứ không phải \"pleasing\"."},
+    {"type": "examples", "items": [
+      {"text": "Participants are asked to arrive fifteen minutes early.", "translation": "Người tham gia được yêu cầu đến sớm 15 phút.", "target": "are asked"},
+      {"text": "Employees are given a bonus at the end of the year.", "translation": "Nhân viên được thưởng vào cuối năm.", "target": "are given"},
+      {"text": "We are pleased to announce a new partnership.", "translation": "Chúng tôi vui mừng thông báo một quan hệ đối tác mới.", "target": "pleased"},
+      {"text": "The company is based in Seoul.", "translation": "Công ty có trụ sở tại Seoul.", "target": "based"},
+      {"text": "Smoking is not permitted anywhere in the building.", "translation": "Không được hút thuốc ở bất cứ đâu trong tòa nhà.", "target": "permitted"},
+      {"text": "New staff should be familiarized with the safety rules.", "translation": "Nhân viên mới cần được làm quen với các quy tắc an toàn.", "target": "familiarized"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "\"are given a bonus\": sau động từ vẫn có danh từ nhưng đây vẫn là bị động (động từ hai tân ngữ), đừng loại đáp án này.",
+      "be + chỗ trống + to V / giới từ (in, with, to): thường là V3 trong cụm cố định.",
+      "familiar là tính từ (be familiar with); familiarize là động từ (be familiarized with)."
+    ]}
+  ]
+},
+
+{
+  "id": "comparison-equal", "topicId": "g:topic:comparison",
+  "title": "So sánh bằng", "english": "As ... as",
+  "summary": "Diễn tả hai đối tượng ngang nhau về một đặc điểm: as + tính từ hoặc trạng từ ở dạng nguyên + as.",
+  "blocks": [
+    {"type": "bars", "caption": "as reliable as: hai đối tượng ngang nhau.",
+     "items": [
+       {"label": "Máy in mới", "value": 0.7, "highlight": true},
+       {"label": "Máy in cũ", "value": 0.7}
+     ]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Bằng", "value": "as + adj/adv + as", "example": "The new printer is as reliable as the old one."},
+      {"label": "Không bằng", "value": "not as/so + adj/adv + as", "example": "Our costs are not as high as we expected."},
+      {"label": "Gấp nhiều lần", "value": "twice / three times / half + as ... as", "example": "It costs twice as much as the basic one."},
+      {"label": "Với danh từ", "value": "as much + N (không đếm được) + as / as many + N (số nhiều) + as", "example": "We hired as many people as last year."},
+      {"label": "Càng ... càng tốt", "value": "as + adj/adv + as possible", "example": "Please reply as soon as possible."}
+    ]},
+    {"type": "list", "title": "Chọn tính từ hay trạng từ giữa as ... as", "items": [
+      "Trước as là be hoặc động từ nối (is, seem, look) → tính từ: as reliable as.",
+      "Trước as là động từ thường (perform, reply, work) → trạng từ: as efficiently as.",
+      "Bỏ phần \"as ... as\" đi rồi đọc lại câu để thấy cần tính từ hay trạng từ."
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The new printer is just as reliable as the old one.", "translation": "Máy in mới cũng đáng tin cậy y như máy cũ.", "target": "reliable"},
+      {"text": "Please reply as soon as possible.", "translation": "Vui lòng trả lời càng sớm càng tốt.", "target": "soon"},
+      {"text": "No other branch performs as efficiently as the downtown office.", "translation": "Không chi nhánh nào hoạt động hiệu quả bằng văn phòng trung tâm.", "target": "efficiently"},
+      {"text": "The upgraded model costs twice as much as the basic one.", "translation": "Mẫu nâng cấp đắt gấp đôi mẫu cơ bản.", "target": "much"},
+      {"text": "Our costs are not as high as we expected.", "translation": "Chi phí của chúng tôi không cao như dự tính.", "target": "as"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Giữa as ... as là dạng nguyên: không dùng -er, more hay most.",
+      "cost đi với much (lượng tiền), không đi với many.",
+      "Đã có as ở vế trước thì vế sau cũng là as, không phải than."
+    ]}
+  ]
+},
+
+{
+  "id": "comparison-comparative", "topicId": "g:topic:comparison",
+  "title": "So sánh hơn", "english": "Comparatives",
+  "summary": "So sánh giữa hai đối tượng. Tính từ hoặc trạng từ ngắn thêm -er, từ dài dùng more đứng trước, và theo sau là than.",
+  "blocks": [
+    {"type": "bars", "caption": "This year's budget is larger than last year's.",
+     "items": [
+       {"label": "Năm nay", "value": 0.85, "highlight": true},
+       {"label": "Năm ngoái", "value": 0.55}
+     ]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Từ ngắn", "value": "adj/adv-er + than", "example": "larger, faster, shorter than"},
+      {"label": "Từ dài", "value": "more + adj/adv + than", "example": "more reliable, more efficiently than"},
+      {"label": "Kém hơn", "value": "less + adj/adv + than", "example": "less expensive than"},
+      {"label": "Bất quy tắc", "value": "good/well → better; bad/badly → worse; far → farther/further; much/many → more; little → less", "example": "The second quarter was worse than the first."}
+    ]},
+    {"type": "list", "title": "Từ nhấn mạnh trước so sánh hơn", "items": [
+      "much, far, a lot, even, still: much easier, far shorter, even worse",
+      "considerably, significantly, substantially: considerably larger",
+      "slightly, a little, a bit: slightly higher",
+      "KHÔNG dùng very hoặc too trước so sánh hơn."
+    ]},
+    {"type": "text", "title": "Quy tắc thêm -er", "body": "large → larger; big → bigger (gấp đôi phụ âm cuối); easy → easier; early → earlier.\nfast → faster (không có \"more fastly\").\nKhông dùng kép: \"more shorter\", \"more bad\" đều sai.\nSo sánh trong nhóm hai đối tượng: of the two ..., the + so sánh hơn (the better)."},
+    {"type": "examples", "items": [
+      {"text": "This year's budget is considerably larger than last year's.", "translation": "Ngân sách năm nay lớn hơn đáng kể so với năm ngoái.", "target": "larger"},
+      {"text": "Our delivery times are now far shorter than our competitors'.", "translation": "Thời gian giao hàng của chúng tôi giờ ngắn hơn hẳn đối thủ.", "target": "far"},
+      {"text": "The revised manual is much easier to follow than the original.", "translation": "Bản hướng dẫn đã sửa dễ làm theo hơn nhiều so với bản gốc.", "target": "much"},
+      {"text": "Of the two designs, the second one is the better.", "translation": "Trong hai mẫu thiết kế, mẫu thứ hai tốt hơn.", "target": "better"},
+      {"text": "She types faster than anyone else in the office.", "translation": "Cô ấy gõ phím nhanh hơn bất kỳ ai trong văn phòng.", "target": "faster"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Thấy than thì chọn dạng so sánh hơn.",
+      "Chọn từ nhấn mạnh trước so sánh hơn: much, far, even, considerably; loại very, so, more.",
+      "\"Of the two\" dùng so sánh hơn có the (the better), không dùng the best."
+    ]}
+  ]
+},
+
+{
+  "id": "comparison-superlative", "topicId": "g:topic:comparison",
+  "title": "So sánh nhất", "english": "Superlatives",
+  "summary": "Diễn tả một đối tượng vượt trội nhất trong nhóm từ ba trở lên: the + adj-est hoặc the most + adj.",
+  "blocks": [
+    {"type": "bars", "caption": "Sales in March were the highest of any month.",
+     "items": [
+       {"label": "Tháng 1", "value": 0.45},
+       {"label": "Tháng 2", "value": 0.6},
+       {"label": "Tháng 3", "value": 0.95, "note": "cao nhất", "highlight": true},
+       {"label": "Tháng 4", "value": 0.5}
+     ]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Từ ngắn", "value": "the + adj/adv-est", "example": "the highest, the fastest"},
+      {"label": "Từ dài", "value": "the most + adj/adv", "example": "the most qualified"},
+      {"label": "Kém nhất", "value": "the least + adj", "example": "the least expensive"},
+      {"label": "Bất quy tắc", "value": "the best, the worst, the most, the least, the farthest/furthest", "example": "one of the best salespeople"},
+      {"label": "Một trong những", "value": "one of the + so sánh nhất + N số nhiều", "example": "one of the largest firms"}
+    ]},
+    {"type": "list", "title": "Dấu hiệu nhận biết", "items": [
+      "of all ..., of any ..., among ...",
+      "in + nhóm/nơi chốn (in the company, in the region)",
+      "ever (the best we have ever had)",
+      "one of the ..."
+    ]},
+    {"type": "examples", "items": [
+      {"text": "Of all the applicants, Mr. Diaz is the most qualified.", "translation": "Trong số các ứng viên, ông Diaz có trình độ phù hợp nhất.", "target": "most"},
+      {"text": "Sales in March were the highest of any month this year.", "translation": "Doanh số tháng Ba cao nhất trong các tháng năm nay.", "target": "highest"},
+      {"text": "This is the most comfortable hotel we have ever visited.", "translation": "Đây là khách sạn thoải mái nhất chúng tôi từng đến.", "target": "comfortable"},
+      {"text": "He is one of the best salespeople in the company.", "translation": "Anh ấy là một trong những nhân viên bán hàng giỏi nhất công ty.", "target": "salespeople"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "one of the + so sánh nhất + danh từ SỐ NHIỀU (salespeople, không phải salesperson).",
+      "the + chỗ trống + of all / in / ever: chọn so sánh nhất.",
+      "Nhấn mạnh so sánh nhất: by far the best, the very best."
+    ]}
+  ]
+},
+
+{
+  "id": "comparison-double", "topicId": "g:topic:comparison",
+  "title": "So sánh kép và tăng dần", "english": "The more ..., the more ...",
+  "summary": "Cấu trúc The + so sánh hơn ..., the + so sánh hơn ... mang nghĩa \"càng ... thì càng ...\". Ngoài ra còn cách nói tăng dần \"ngày càng ...\".",
+  "blocks": [
+    {"type": "bars", "caption": "Prices are getting higher and higher: ngày càng tăng.",
+     "items": [
+       {"label": "Quý 1", "value": 0.3},
+       {"label": "Quý 2", "value": 0.5},
+       {"label": "Quý 3", "value": 0.7},
+       {"label": "Quý 4", "value": 0.9, "highlight": true}
+     ]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Càng ... càng", "value": "The + so sánh hơn + S + V, the + so sánh hơn + S + V", "example": "The sooner we receive it, the earlier we can ship it."},
+      {"label": "Với more", "value": "The more + (N) + S + V, the more ...", "example": "The more you practice, the more confident you become."},
+      {"label": "Rút gọn", "value": "The + so sánh hơn, the better.", "example": "The shorter the meeting is, the better."},
+      {"label": "Tăng dần", "value": "adj-er and adj-er / more and more + adj", "example": "higher and higher, more and more popular"}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The sooner we receive the order, the earlier we can ship it.", "translation": "Chúng tôi nhận đơn càng sớm thì càng giao được sớm.", "target": "earlier"},
+      {"text": "The shorter the meeting is, the better.", "translation": "Cuộc họp càng ngắn càng tốt.", "target": "shorter"},
+      {"text": "The more you practice, the more confident you become.", "translation": "Bạn càng luyện tập thì càng tự tin.", "target": "more"},
+      {"text": "Prices are getting higher and higher.", "translation": "Giá cả ngày càng tăng.", "target": "higher and higher"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Hai vế đều là so sánh HƠN: the earlier (đúng), the earliest (sai).",
+      "Thấy \"The ___ ..., the ...\" ở đầu câu thì chọn dạng -er hoặc more.",
+      "\"more early\" là sai; early → earlier."
+    ]}
+  ]
+}
+
+],
+"questions": {
+  "g:tense-01": "tense-present-perfect",
+  "g:tense-02": "tense-future-perfect",
+  "g:tense-03": "tense-past-simple",
+  "g:tense-04": "tense-present-continuous",
+  "g:tense-05": "tense-present-simple",
+  "g:verb-tense-06": "tense-present-continuous",
+  "g:verb-tense-07": "tense-present-simple",
+  "g:verb-tense-08": "tense-past-simple",
+  "g:verb-tense-09": "tense-present-perfect",
+  "g:verb-tense-10": "tense-future-simple",
+  "g:verb-tense-11": "tense-past-continuous",
+  "g:verb-tense-12": "tense-present-perfect",
+  "g:verb-tense-13": "tense-future-perfect",
+  "g:verb-tense-14": "tense-past-perfect",
+  "g:verb-tense-15": "tense-present-simple",
+  "g:verb-tense-16": "tense-future-continuous",
+  "g:verb-tense-17": "tense-past-perfect",
+  "g:verb-tense-18": "tense-present-continuous",
+  "g:verb-tense-19": "tense-past-simple",
+  "g:verb-tense-20": "tense-future-simple",
+  "g:verb-tense-21": "tense-past-simple",
+  "g:verb-tense-22": "tense-future-simple",
+  "g:verb-tense-23": "tense-present-perfect",
+  "g:verb-tense-24": "tense-present-continuous",
+  "g:verb-tense-25": "tense-past-perfect",
+
+  "g:cnd-01": "cond-first",
+  "g:cnd-02": "cond-third",
+  "g:cnd-03": "cond-second",
+  "g:cnd-04": "cond-inversion",
+  "g:cnd-05": "cond-inversion",
+  "g:cnd-06": "cond-first",
+  "g:cnd-07": "cond-alternatives",
+  "g:cnd-08": "cond-alternatives",
+  "g:cnd-09": "cond-third",
+  "g:cnd-10": "cond-second",
+  "g:conditional-11": "cond-zero",
+  "g:conditional-12": "cond-second",
+  "g:conditional-13": "cond-third",
+  "g:conditional-14": "cond-first",
+  "g:conditional-15": "cond-zero",
+  "g:conditional-16": "cond-second",
+  "g:conditional-17": "cond-inversion",
+  "g:conditional-18": "cond-alternatives",
+  "g:conditional-19": "cond-second",
+  "g:conditional-20": "cond-inversion",
+
+  "g:pass-01": "passive-basic",
+  "g:pass-02": "passive-modal",
+  "g:pass-03": "passive-tenses",
+  "g:pass-04": "passive-tenses",
+  "g:pass-05": "passive-special",
+  "g:passive-06": "passive-tenses",
+  "g:passive-07": "passive-tenses",
+  "g:passive-08": "passive-basic",
+  "g:passive-09": "passive-modal",
+  "g:passive-10": "passive-tenses",
+  "g:passive-11": "passive-tenses",
+  "g:passive-12": "passive-special",
+  "g:passive-13": "passive-basic",
+  "g:passive-14": "passive-special",
+  "g:passive-15": "passive-special",
+  "g:passive-16": "passive-basic",
+  "g:passive-17": "passive-special",
+  "g:passive-18": "passive-tenses",
+  "g:passive-19": "passive-special",
+  "g:passive-20": "passive-tenses",
+  "g:passive-21": "passive-tenses",
+  "g:passive-22": "passive-tenses",
+  "g:passive-23": "passive-basic",
+  "g:passive-24": "passive-modal",
+  "g:passive-25": "passive-basic",
+
+  "g:cmp-01": "comparison-comparative",
+  "g:cmp-02": "comparison-superlative",
+  "g:cmp-03": "comparison-equal",
+  "g:cmp-04": "comparison-double",
+  "g:cmp-05": "comparison-comparative",
+  "g:cmp-06": "comparison-equal",
+  "g:cmp-07": "comparison-superlative",
+  "g:cmp-08": "comparison-comparative",
+  "g:cmp-09": "comparison-equal",
+  "g:cmp-10": "comparison-equal",
+  "g:comparison-11": "comparison-comparative",
+  "g:comparison-12": "comparison-comparative",
+  "g:comparison-13": "comparison-comparative",
+  "g:comparison-14": "comparison-comparative",
+  "g:comparison-15": "comparison-superlative",
+  "g:comparison-16": "comparison-equal",
+  "g:comparison-17": "comparison-double",
+  "g:comparison-18": "comparison-comparative",
+  "g:comparison-19": "comparison-superlative",
+  "g:comparison-20": "comparison-comparative"
+}
+}

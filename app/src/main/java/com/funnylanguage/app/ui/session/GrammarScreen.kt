@@ -36,6 +36,9 @@ import com.funnylanguage.app.domain.SpeechLanguage
 import com.funnylanguage.app.platform.Speaker
 import com.funnylanguage.app.ui.AppCard
 import com.funnylanguage.app.ui.FuriganaToggle
+import com.funnylanguage.app.ui.GrammarGuideSheet
+import com.funnylanguage.app.ui.GuideLink
+import com.funnylanguage.app.ui.rememberGrammarGuide
 import com.funnylanguage.app.ui.LoadingBird
 import com.funnylanguage.app.ui.RubyText
 import com.funnylanguage.app.ui.StarButton
@@ -60,6 +63,9 @@ fun GrammarRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
     val furigana = settings.showFurigana
     val scope = rememberCoroutineScope()
     val state = model.state
+    val guide = if (area == Area.EN) rememberGrammarGuide(container) else null
+    // Bài giải thích đang mở, null khi đóng.
+    var guideLesson by rememberSaveable { mutableStateOf<String?>(null) }
 
     val step = when (state) {
         is GrammarScreenState.Lesson -> "l${state.position}"
@@ -124,7 +130,8 @@ fun GrammarRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
                         state.toeic?.let { q ->
                             state.topicName?.let {
                                 Label("Chủ điểm")
-                                Text(it)
+                                val lesson = guide?.lessonFor(q.topicId, q.id)
+                                if (lesson != null) GuideLink(it, lesson) { guideLesson = lesson.id } else Text(it)
                             }
                             Label("Cấu trúc")
                             Text(q.structure, style = MaterialTheme.typography.titleMedium)
@@ -153,6 +160,10 @@ fun GrammarRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
                 ) { Text("Xong") }
             }
         }
+    }
+    val open = guideLesson
+    if (open != null && guide != null) {
+        GrammarGuideSheet(guide, open, container.speaker) { guideLesson = null }
     }
 }
 

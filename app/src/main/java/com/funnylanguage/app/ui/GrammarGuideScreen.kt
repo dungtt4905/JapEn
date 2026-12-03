@@ -1,0 +1,53 @@
+package com.funnylanguage.app.ui
+
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import com.funnylanguage.app.AppContainer
+import com.funnylanguage.app.domain.Area
+
+/** Sổ tay ngữ pháp tiếng Anh: mọi bài theo chủ điểm, bấm vào để đọc. */
+@Composable
+fun GrammarGuideScreen(container: AppContainer, onBack: () -> Unit) {
+    val guide = rememberGrammarGuide(container)
+    var open by rememberSaveable { mutableStateOf<String?>(null) }
+
+    AppScreen(title = "Sổ tay ngữ pháp", onBack = onBack, scene = Area.EN.scene) {
+        if (guide == null) {
+            LoadingBird(Modifier)
+            return@AppScreen
+        }
+        Text(
+            "Mỗi chủ điểm lớn được tách thành từng bài nhỏ. Khi làm câu ngữ pháp, bấm vào tên chủ điểm " +
+                "trong phần giải thích để mở đúng bài của câu đó.",
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        guide.groups.forEachIndexed { index, group ->
+            val lessons = group.lessons.mapNotNull(guide::lesson)
+            SectionCard("${group.title} (${lessons.size} bài)", tree = index % 8 + 1) {
+                lessons.forEachIndexed { i, lesson ->
+                    if (i > 0) HorizontalDivider(thickness = 0.5.dp)
+                    GuideLessonRow(lesson) { open = lesson.id }
+                }
+            }
+        }
+        Text(
+            "Các chủ điểm khác sẽ được bổ sung dần.",
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+    }
+
+    val lesson = open
+    if (lesson != null && guide != null) {
+        GrammarGuideSheet(guide, lesson, container.speaker) { open = null }
+    }
+}

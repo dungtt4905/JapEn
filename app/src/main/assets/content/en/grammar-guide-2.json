@@ -1,0 +1,582 @@
+{
+"groups": [
+  {"topicId": "g:topic:word-form", "title": "Từ loại", "lessons": ["wf-noun", "wf-adjective", "wf-adverb", "wf-verb"]},
+  {"topicId": "g:topic:relative", "title": "Đại từ và mệnh đề quan hệ", "lessons": ["rel-basic", "rel-whose-where", "rel-nonrestrictive"]},
+  {"topicId": "g:topic:conjunction", "title": "Liên từ và giới từ", "lessons": ["conj-vs-prep", "conj-coordinating", "conj-subordinating"]},
+  {"topicId": "g:topic:pronoun", "title": "Đại từ", "lessons": ["pron-personal", "pron-reflexive", "pron-indefinite"]},
+  {"topicId": "g:topic:gerund-infinitive", "title": "Danh động từ và động từ nguyên mẫu", "lessons": ["gi-gerund", "gi-infinitive", "gi-meaning-change"]}
+],
+"lessons": [
+
+{
+  "id": "wf-noun", "topicId": "g:topic:word-form",
+  "title": "Vị trí của danh từ", "english": "Nouns",
+  "summary": "Dạng câu hỏi từ loại chiếm nhiều điểm nhất ở Part 5. Cách làm: nhìn từ đứng trước và sau chỗ trống để biết cần loại từ nào, rồi chọn đúng đuôi. Danh từ đứng sau mạo từ, tính từ, sở hữu và giới từ.",
+  "blocks": [
+    {"type": "parts", "caption": "Danh từ (clarity) đứng sau the và đứng trước giới từ of.",
+     "items": [
+       {"text": "We were impressed by", "tag": ""},
+       {"text": "the", "tag": "mạo từ"},
+       {"text": "clarity", "tag": "danh từ"},
+       {"text": "of", "tag": "giới từ"},
+       {"text": "the presentation.", "tag": ""}
+     ]},
+    {"type": "formula", "title": "Danh từ đứng ở đâu", "rows": [
+      {"label": "Sau mạo từ, từ hạn định", "value": "a / an / the / this / each / some + N", "example": "the introduction of the new policy"},
+      {"label": "Sau tính từ sở hữu", "value": "my / your / his / her / its / our / their + N", "example": "her approval, our goal"},
+      {"label": "Sau tính từ", "value": "adj + N", "example": "great enthusiasm, a valid badge"},
+      {"label": "Sau giới từ", "value": "in / of / for / with / by + N", "example": "with great enthusiasm"},
+      {"label": "Làm chủ ngữ, tân ngữ", "value": "N + V / V + N", "example": "Attention to detail is important."},
+      {"label": "Danh từ ghép", "value": "N + N", "example": "safety training, customer satisfaction"}
+    ]},
+    {"type": "formula", "title": "Đuôi danh từ thường gặp", "rows": [
+      {"label": "-tion / -sion", "value": "introduction, decision, attention"},
+      {"label": "-ment", "value": "development, agreement, management"},
+      {"label": "-ness / -ity", "value": "awareness, clarity, ability"},
+      {"label": "-ance / -ence", "value": "performance, assistance, experience"},
+      {"label": "-al / -ure", "value": "approval, proposal, procedure"},
+      {"label": "-er / -or / -ee / -ant", "value": "(chỉ người) manager, supervisor, employee, applicant"},
+      {"label": "-sm / -ship", "value": "enthusiasm, leadership, partnership"}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "We were impressed by the clarity of the sales presentation.", "translation": "Chúng tôi ấn tượng với sự rõ ràng của bài thuyết trình.", "target": "clarity"},
+      {"text": "The introduction of the new policy surprised many employees.", "translation": "Việc áp dụng chính sách mới khiến nhiều nhân viên ngạc nhiên.", "target": "introduction"},
+      {"text": "Mr. Adams is known for his attention to detail.", "translation": "Ông Adams nổi tiếng chú ý đến từng chi tiết.", "target": "attention"},
+      {"text": "The hotel staff responded with great enthusiasm.", "translation": "Nhân viên khách sạn hưởng ứng rất nhiệt tình.", "target": "enthusiasm"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Giữa the/his/our và giới từ là danh từ: the ___ of → danh từ.",
+      "Chú ý danh từ chỉ người (applicant) và chỉ việc (application): đọc nghĩa câu để chọn.",
+      "Sau a/an/each/every là danh từ số ít; sau many/several/these là danh từ số nhiều."
+    ]}
+  ]
+},
+
+{
+  "id": "wf-adjective", "topicId": "g:topic:word-form",
+  "title": "Vị trí của tính từ", "english": "Adjectives",
+  "summary": "Tính từ bổ nghĩa cho danh từ. Nó đứng trước danh từ hoặc đứng sau động từ to be và động từ nối (become, remain, seem).",
+  "blocks": [
+    {"type": "parts", "caption": "Tính từ đứng giữa mạo từ và danh từ.",
+     "items": [
+       {"text": "All visitors must wear", "tag": ""},
+       {"text": "a", "tag": "mạo từ"},
+       {"text": "valid", "tag": "tính từ"},
+       {"text": "badge.", "tag": "danh từ"}
+     ]},
+    {"type": "formula", "title": "Tính từ đứng ở đâu", "rows": [
+      {"label": "Trước danh từ", "value": "(a/the/our) + adj + N", "example": "a sincere apology, practical suggestions"},
+      {"label": "Sau to be", "value": "be + adj", "example": "Feedback has been overwhelmingly positive."},
+      {"label": "Sau động từ nối", "value": "become / remain / seem / look / sound / feel + adj", "example": "The instructions seem clear."},
+      {"label": "Sau trạng từ chỉ mức độ", "value": "very / more / so / too / extremely + adj", "example": "a more effective way"},
+      {"label": "make / keep / find + O + adj", "value": "khiến / giữ / thấy cái gì như thế nào", "example": "We found the course rewarding."}
+    ]},
+    {"type": "formula", "title": "Đuôi tính từ thường gặp", "rows": [
+      {"label": "-ful / -less", "value": "useful, careful, careless"},
+      {"label": "-ive", "value": "effective, competitive, positive"},
+      {"label": "-able / -ible", "value": "valuable, reliable, flexible"},
+      {"label": "-al / -ic", "value": "practical, financial, economic"},
+      {"label": "-ous / -ent / -ant", "value": "various, efficient, relevant"},
+      {"label": "-ing / -ed", "value": "rewarding, interested (xem bài Phân từ)"}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "Please accept our sincere apology for the error.", "translation": "Xin nhận lời xin lỗi chân thành của chúng tôi vì sai sót này.", "target": "sincere"},
+      {"text": "Customer feedback has been overwhelmingly positive.", "translation": "Phản hồi của khách hàng rất tích cực.", "target": "positive"},
+      {"text": "We need a more effective way to handle complaints.", "translation": "Chúng ta cần cách xử lý phàn nàn hiệu quả hơn.", "target": "effective"},
+      {"text": "The instructions were not clear enough for new users.", "translation": "Hướng dẫn chưa đủ rõ ràng cho người dùng mới.", "target": "clear"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Có trạng từ (overwhelmingly, very) đứng trước chỗ trống thì chỗ trống thường là tính từ, vì trạng từ bổ nghĩa cho tính từ.",
+      "Sau be không chọn trạng từ: \"The feedback is positively\" là sai.",
+      "a/an + ___ + danh từ → tính từ."
+    ]}
+  ]
+},
+
+{
+  "id": "wf-adverb", "topicId": "g:topic:word-form",
+  "title": "Vị trí của trạng từ", "english": "Adverbs",
+  "summary": "Trạng từ (thường có đuôi -ly) bổ nghĩa cho động từ, tính từ, trạng từ khác hoặc cả câu. Nếu câu đã đủ thành phần mà vẫn còn chỗ trống, chỗ trống thường là trạng từ.",
+  "blocks": [
+    {"type": "parts", "caption": "Câu đã đủ chủ ngữ, động từ, tân ngữ; chỗ thêm vào cuối là trạng từ.",
+     "items": [
+       {"text": "The new software", "tag": "chủ ngữ"},
+       {"text": "has improved", "tag": "động từ"},
+       {"text": "productivity", "tag": "tân ngữ"},
+       {"text": "significantly.", "tag": "trạng từ"}
+     ]},
+    {"type": "formula", "title": "Trạng từ đứng ở đâu", "rows": [
+      {"label": "Sau động từ / cuối câu", "value": "V (+ O) + adv", "example": "The team worked diligently."},
+      {"label": "Giữa trợ động từ và V", "value": "be / have / will + adv + V", "example": "The product is currently available."},
+      {"label": "Trước tính từ", "value": "adv + adj", "example": "extremely detailed, overwhelmingly positive"},
+      {"label": "Trước so sánh hơn", "value": "adv + adj-er / more adj", "example": "noticeably simpler"},
+      {"label": "Đầu câu (bổ nghĩa cả câu)", "value": "Adv, S + V", "example": "Fortunately, no one was injured."},
+      {"label": "Giữa be và V3 trong bị động", "value": "be + adv + V3", "example": "The instructions were clearly written."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The new software has improved productivity significantly.", "translation": "Phần mềm mới đã cải thiện năng suất đáng kể.", "target": "significantly"},
+      {"text": "The team worked diligently to finish the project on time.", "translation": "Nhóm làm việc chăm chỉ để xong dự án đúng hạn.", "target": "diligently"},
+      {"text": "The product is currently available in selected stores.", "translation": "Sản phẩm hiện có ở một số cửa hàng.", "target": "currently"},
+      {"text": "The repairs were completed quickly and at low cost.", "translation": "Việc sửa chữa xong nhanh với chi phí thấp.", "target": "quickly"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Bỏ chỗ trống đi mà câu vẫn đúng ngữ pháp → gần như chắc chắn là trạng từ.",
+      "Một số từ có đuôi -ly nhưng là tính từ: friendly, costly, timely, likely.",
+      "has ___ grown, is ___ available, were ___ written: chỗ giữa trợ động từ và động từ chính là trạng từ."
+    ]}
+  ]
+},
+
+{
+  "id": "wf-verb", "topicId": "g:topic:word-form",
+  "title": "Vị trí của động từ", "english": "Verbs",
+  "summary": "Mỗi mệnh đề cần một động từ chính được chia thì. Sau động từ khuyết thiếu và to là động từ nguyên mẫu.",
+  "blocks": [
+    {"type": "parts", "caption": "Sau will là động từ nguyên mẫu.",
+     "items": [
+       {"text": "The consultant", "tag": "chủ ngữ"},
+       {"text": "will", "tag": "khuyết thiếu"},
+       {"text": "analyze", "tag": "động từ"},
+       {"text": "the current workflow.", "tag": "tân ngữ"}
+     ]},
+    {"type": "formula", "title": "Động từ đứng ở đâu", "rows": [
+      {"label": "Sau động từ khuyết thiếu", "value": "will / must / can / should + V", "example": "All employees must comply with the rules."},
+      {"label": "Sau to", "value": "to + V", "example": "Our goal is to improve quality."},
+      {"label": "Câu mệnh lệnh", "value": "(Please) + V", "example": "Please verify your answers."},
+      {"label": "Sau chủ ngữ", "value": "S + V (chia thì)", "example": "The company provides training."}
+    ]},
+    {"type": "formula", "title": "Đuôi động từ thường gặp", "rows": [
+      {"label": "-ize / -ise", "value": "analyze, organize, finalize"},
+      {"label": "-ify", "value": "verify, clarify, notify"},
+      {"label": "-ate", "value": "evaluate, communicate, facilitate"},
+      {"label": "-en", "value": "strengthen, widen, shorten"},
+      {"label": "en- / re-", "value": "enable, ensure, renew"}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The consultant will analyze the current workflow before making suggestions.", "translation": "Chuyên gia sẽ phân tích quy trình hiện tại trước khi đề xuất.", "target": "analyze"},
+      {"text": "Our goal is to improve the quality of our service.", "translation": "Mục tiêu của chúng tôi là nâng cao chất lượng dịch vụ.", "target": "improve"},
+      {"text": "All employees must comply with the safety rules.", "translation": "Mọi nhân viên phải tuân thủ quy tắc an toàn.", "target": "comply"},
+      {"text": "Please verify your answers before submitting the test.", "translation": "Vui lòng kiểm tra lại câu trả lời trước khi nộp bài.", "target": "verify"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Sau must/will/to luôn là nguyên mẫu, không phải danh từ (\"must compliance\" sai).",
+      "Câu chưa có động từ chính thì chỗ trống phải là động từ chia thì, không chọn V-ing hay to V."
+    ]}
+  ]
+},
+
+{
+  "id": "rel-basic", "topicId": "g:topic:relative",
+  "title": "Đại từ quan hệ who, whom, which, that, what", "english": "Relative Pronouns",
+  "summary": "Mệnh đề quan hệ bổ sung thông tin cho danh từ đứng ngay trước nó. Chọn đại từ dựa vào hai điều: danh từ đó là người hay vật, và đại từ làm chủ ngữ hay tân ngữ trong mệnh đề.",
+  "blocks": [
+    {"type": "transform", "caption": "Gộp hai câu: She ở câu sau được thay bằng who và đặt ngay sau danh từ mà nó nói tới.",
+     "fromLabel": "Hai câu", "toLabel": "Một câu có mệnh đề quan hệ",
+     "from": ["The woman", "is our new director.", "She", "spoke at the seminar."],
+     "to": ["The woman", "who", "spoke at the seminar", "is our new director."],
+     "links": [[0, 0], [2, 1], [3, 2], [1, 3]]},
+    {"type": "formula", "title": "Chọn đại từ quan hệ", "rows": [
+      {"label": "who", "value": "người, làm chủ ngữ (who + V)", "example": "The engineer who designed the system ..."},
+      {"label": "whom", "value": "người, làm tân ngữ (whom + S + V), hay đứng sau giới từ", "example": "the client whom we met"},
+      {"label": "which", "value": "vật, làm chủ ngữ hoặc tân ngữ", "example": "the report which was attached"},
+      {"label": "that", "value": "người hoặc vật, thay who/which trong mệnh đề không có dấu phẩy", "example": "the software that we use"},
+      {"label": "what", "value": "= the thing(s) that; KHÔNG có danh từ đứng trước", "example": "We received what we had ordered."},
+      {"label": "whoever / whatever", "value": "bất cứ ai / bất cứ thứ gì", "example": "Whoever arrives first should unlock the door."}
+    ]},
+    {"type": "list", "title": "Mẹo chọn nhanh", "items": [
+      "Sau chỗ trống là động từ → đại từ làm chủ ngữ: who (người) / which, that (vật).",
+      "Sau chỗ trống là chủ ngữ + động từ → đại từ làm tân ngữ: whom / which / that (có thể lược bỏ).",
+      "Trước chỗ trống không có danh từ, mà mệnh đề thiếu tân ngữ → what.",
+      "Sau the only, the first, the best, all, everything → thường dùng that."
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The engineer who designed the system will lead the training session.", "translation": "Kỹ sư thiết kế hệ thống sẽ dẫn buổi đào tạo.", "target": "who"},
+      {"text": "This is the software that we use for payroll.", "translation": "Đây là phần mềm chúng tôi dùng để tính lương.", "target": "that"},
+      {"text": "Ms. Roy is the only person who knows the password.", "translation": "Cô Roy là người duy nhất biết mật khẩu.", "target": "who"},
+      {"text": "We finally received what we had ordered.", "translation": "Cuối cùng chúng tôi đã nhận được thứ mình đặt.", "target": "what"},
+      {"text": "Whoever arrives first should unlock the door.", "translation": "Ai đến đầu tiên thì mở cửa.", "target": "Whoever"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "what không đứng sau danh từ: \"the thing what\" là sai.",
+      "that không đứng sau dấu phẩy và không đứng sau giới từ.",
+      "who + động từ; whom + chủ ngữ + động từ."
+    ]}
+  ]
+},
+
+{
+  "id": "rel-whose-where", "topicId": "g:topic:relative",
+  "title": "whose và where, when, why", "english": "Whose and Relative Adverbs",
+  "summary": "whose chỉ sự sở hữu (của người/vật đó) và luôn đi kèm một danh từ. where, when, why thay cho nơi chốn, thời gian, lý do; sau chúng là một mệnh đề đầy đủ.",
+  "blocks": [
+    {"type": "parts", "caption": "whose đứng giữa hai danh từ: ứng viên (candidate) có kinh nghiệm (experience).",
+     "items": [
+       {"text": "a candidate", "tag": "người sở hữu"},
+       {"text": "whose", "tag": "whose"},
+       {"text": "experience", "tag": "vật được sở hữu"},
+       {"text": "includes project management", "tag": ""}
+     ]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "whose", "value": "N + whose + N + V", "example": "Customers whose orders are delayed will receive a discount."},
+      {"label": "where", "value": "nơi chốn + where + S + V (đầy đủ)", "example": "The hotel where the conference will take place ..."},
+      {"label": "when", "value": "thời gian + when + S + V", "example": "Monday is the day when the new rules take effect."},
+      {"label": "why", "value": "the reason + why + S + V", "example": "the reason why the order was canceled"},
+      {"label": "where = in/at which", "value": "giới từ + which thay được cho where", "example": "the city in which I grew up"}
+    ]},
+    {"type": "list", "title": "where hay which", "items": [
+      "Sau chỗ trống là mệnh đề ĐẦY ĐỦ (có chủ ngữ, có tân ngữ) → where/when.",
+      "Sau chỗ trống là mệnh đề THIẾU chủ ngữ hoặc tân ngữ → which/that.",
+      "The hotel where we stayed (stay không cần tân ngữ) / The hotel which we booked (book thiếu tân ngữ)."
+    ]},
+    {"type": "examples", "items": [
+      {"text": "We are seeking a candidate whose experience includes project management.", "translation": "Chúng tôi tìm ứng viên có kinh nghiệm quản lý dự án.", "target": "whose"},
+      {"text": "The hotel where the conference will take place is near the airport.", "translation": "Khách sạn nơi diễn ra hội nghị nằm gần sân bay.", "target": "where"},
+      {"text": "Monday is the day when the new rules take effect.", "translation": "Thứ Hai là ngày quy định mới có hiệu lực.", "target": "when"},
+      {"text": "Please tell me the reason why the order was canceled.", "translation": "Vui lòng cho tôi biết lý do đơn hàng bị hủy.", "target": "why"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Sau chỗ trống là danh từ không có mạo từ (___ orders, ___ experience) → whose.",
+      "Sau nơi chốn chưa chắc đã là where: kiểm tra mệnh đề sau còn thiếu tân ngữ hay không."
+    ]}
+  ]
+},
+
+{
+  "id": "rel-nonrestrictive", "topicId": "g:topic:relative",
+  "title": "Giới từ + whom/which và mệnh đề có dấu phẩy", "english": "Prepositions and Non-defining Clauses",
+  "summary": "Mệnh đề quan hệ đặt giữa hai dấu phẩy chỉ thêm thông tin phụ, nên chỉ dùng who/which (không dùng that). Khi giới từ đưa lên trước đại từ quan hệ thì dùng whom (người) hoặc which (vật).",
+  "blocks": [
+    {"type": "transform", "caption": "Giới từ to có thể đi theo whom lên trước mệnh đề.",
+     "fromLabel": "Giới từ ở cuối", "toLabel": "Giới từ đưa lên trước",
+     "from": ["the client", "whom", "the invoice was sent", "to"],
+     "to": ["the client", "to", "whom", "the invoice was sent"],
+     "links": [[0, 0], [3, 1], [1, 2], [2, 3]]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Giới từ + whom", "value": "người: to / with / for + whom", "example": "The supplier with whom we work is reliable."},
+      {"label": "Giới từ + which", "value": "vật: in / to / on + which", "example": "The office to which she was transferred ..."},
+      {"label": "Mệnh đề có dấu phẩy", "value": "N, which / who + V ..., ...", "example": "The warehouse, which was built last year, ..."},
+      {"label": "Số lượng + of whom/which", "value": "some / both / three / most + of whom (người) / of which (vật)", "example": "two interns, both of whom speak French"}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The client to whom the invoice was sent has not replied yet.", "translation": "Khách hàng được gửi hóa đơn vẫn chưa trả lời.", "target": "whom"},
+      {"text": "The warehouse, which was built last year, can store twice as much stock.", "translation": "Nhà kho, được xây năm ngoái, chứa được gấp đôi lượng hàng.", "target": "which"},
+      {"text": "We hired two interns, both of whom speak French.", "translation": "Chúng tôi tuyển hai thực tập sinh, cả hai đều nói tiếng Pháp.", "target": "whom"},
+      {"text": "The firm owns five hotels, three of which are in Hanoi.", "translation": "Công ty sở hữu năm khách sạn, ba trong số đó ở Hà Nội.", "target": "which"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Sau dấu phẩy và sau giới từ không bao giờ là that.",
+      "Sau giới từ chỉ người: whom, không phải who.",
+      "\"both of them\" là sai khi nối hai mệnh đề mà không có liên từ; phải dùng \"both of whom\"."
+    ]}
+  ]
+},
+
+{
+  "id": "conj-vs-prep", "topicId": "g:topic:conjunction",
+  "title": "Liên từ hay giới từ: although/despite, because/because of", "english": "Conjunctions vs. Prepositions",
+  "summary": "Hai từ cùng nghĩa nhưng khác loại: liên từ đi với MỆNH ĐỀ (S + V), giới từ đi với DANH TỪ hoặc V-ing. Đây là dạng câu rất hay gặp trong Part 5.",
+  "blocks": [
+    {"type": "parts", "caption": "Although + mệnh đề (có chủ ngữ và động từ); Despite + cụm danh từ.",
+     "items": [
+       {"text": "Although", "tag": "liên từ"},
+       {"text": "the budget was limited,", "tag": "mệnh đề"},
+       {"text": "Despite", "tag": "giới từ"},
+       {"text": "the heavy rain,", "tag": "cụm danh từ"}
+     ]},
+    {"type": "formula", "title": "Các cặp cùng nghĩa", "rows": [
+      {"label": "Tương phản (mặc dù)", "value": "although / though / even though + S + V  ↔  despite / in spite of + N", "example": "Although she was busy ... / Despite her busy schedule ..."},
+      {"label": "Nguyên nhân (vì)", "value": "because / since / as + S + V  ↔  because of / due to / owing to + N", "example": "because it was raining / because of the rain"},
+      {"label": "Thời gian (trong khi)", "value": "while + S + V  ↔  during + N", "example": "while the work is in progress / during the work"},
+      {"label": "Tương phản đối lập", "value": "while / whereas + S + V", "example": "Sales rose in Asia, whereas they fell in Europe."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "Despite the heavy rain, the outdoor event attracted a large crowd.", "translation": "Dù mưa to, sự kiện ngoài trời vẫn thu hút đông người.", "target": "Despite"},
+      {"text": "Although the budget was limited, the team completed the project successfully.", "translation": "Dù ngân sách hạn chế, nhóm vẫn hoàn thành dự án.", "target": "Although"},
+      {"text": "The flight was delayed because of a mechanical problem.", "translation": "Chuyến bay bị hoãn vì sự cố kỹ thuật.", "target": "because of"},
+      {"text": "Since it is a holiday, the banks are closed.", "translation": "Vì hôm nay là ngày lễ nên ngân hàng đóng cửa.", "target": "Since"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Bước 1: nhìn sau chỗ trống có động từ chia thì không. Có → liên từ; không → giới từ.",
+      "Bước 2: chọn nghĩa (tương phản, nguyên nhân, thời gian).",
+      "\"Despite of\" là sai; dùng despite hoặc in spite of."
+    ]}
+  ]
+},
+
+{
+  "id": "conj-coordinating", "topicId": "g:topic:conjunction",
+  "title": "Liên từ nối hai vế: and, but, or, so, whereas", "english": "Coordinating Conjunctions",
+  "summary": "Các liên từ đẳng lập nối hai từ, cụm hoặc mệnh đề ngang hàng. Chọn theo quan hệ nghĩa giữa hai vế.",
+  "blocks": [
+    {"type": "formula", "title": "Chọn theo nghĩa", "rows": [
+      {"label": "and", "value": "thêm vào, cùng chiều", "example": "fast and reliable"},
+      {"label": "but / yet", "value": "trái ngược", "example": "The design is attractive but expensive."},
+      {"label": "or", "value": "lựa chọn", "example": "You can pay online or at the counter."},
+      {"label": "so", "value": "kết quả (nên, vì vậy)", "example": "The shop was crowded, so we went elsewhere."},
+      {"label": "for", "value": "lý do (văn trang trọng)", "example": "We left early, for it was late."},
+      {"label": "whereas / while", "value": "đối lập giữa hai sự việc", "example": "Sales rose in Asia, whereas they fell in Europe."}
+    ]},
+    {"type": "list", "title": "Cách làm", "items": [
+      "Đọc vế trước và vế sau, xác định quan hệ: kết quả → so; trái ngược → but; chọn lựa → or.",
+      "so nối mệnh đề, đứng sau dấu phẩy; so that mang nghĩa mục đích (để mà)."
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The shop was crowded, so we went elsewhere.", "translation": "Cửa hàng đông quá nên chúng tôi đi chỗ khác.", "target": "so"},
+      {"text": "You can pay online or at the counter.", "translation": "Bạn có thể trả trực tuyến hoặc tại quầy.", "target": "or"},
+      {"text": "The design is attractive but expensive.", "translation": "Thiết kế đẹp nhưng đắt.", "target": "but"},
+      {"text": "Sales rose in Asia, whereas they fell in Europe.", "translation": "Doanh số ở châu Á tăng, trong khi ở châu Âu lại giảm.", "target": "whereas"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Hai vế kết quả – nguyên nhân dễ nhầm so và because: \"A, so B\" thì A là nguyên nhân.",
+      "Các đáp án therefore, however là trạng từ, không nối được hai mệnh đề chỉ bằng dấu phẩy (xem bài Trạng từ liên kết)."
+    ]}
+  ]
+},
+
+{
+  "id": "conj-subordinating", "topicId": "g:topic:conjunction",
+  "title": "Liên từ thời gian, điều kiện, mục đích", "english": "Subordinating Conjunctions",
+  "summary": "Các liên từ phụ thuộc mở đầu một mệnh đề phụ: thời gian (before, until, once, while), điều kiện (if, unless, provided that, in case), mục đích (so that).",
+  "blocks": [
+    {"type": "timeline", "caption": "before, until, once (ngay khi) đặt hai việc theo thứ tự thời gian.",
+     "marks": [{"at": 0.2, "label": "your name is called"}],
+     "events": [
+       {"kind": "span", "from": -0.6, "to": 0.2, "label": "wait until ..."},
+       {"kind": "point", "from": 0.55, "label": "once ... you may begin", "lane": 1}
+     ]},
+    {"type": "formula", "title": "Nhóm liên từ", "rows": [
+      {"label": "Thời gian", "value": "when, while, before, after, until, once, as soon as, since", "example": "Wait in the lobby until your name is called."},
+      {"label": "Điều kiện", "value": "if, unless, provided that, as long as, in case", "example": "Keep the receipt in case you need to return the item."},
+      {"label": "Mục đích", "value": "so that, in order that + S + can/will", "example": "She checked twice so that there would be no errors."},
+      {"label": "Nguyên nhân", "value": "because, since, as, now that", "example": "Now that the plan is approved, we can start."}
+    ]},
+    {"type": "list", "title": "Lưu ý về thì", "items": [
+      "Mệnh đề thời gian/điều kiện nói về tương lai chia hiện tại đơn: Once you have signed / Until your name is called.",
+      "unless = if ... not."
+    ]},
+    {"type": "examples", "items": [
+      {"text": "Please back up your files before the system is updated tonight.", "translation": "Hãy sao lưu tệp trước khi hệ thống được cập nhật tối nay.", "target": "before"},
+      {"text": "Once you have signed the form, you may begin work.", "translation": "Ngay khi ký xong mẫu đơn, bạn có thể bắt đầu làm việc.", "target": "Once"},
+      {"text": "Unless the manager approves the plan, we cannot proceed.", "translation": "Nếu quản lý không duyệt kế hoạch thì chúng ta không thể tiếp tục.", "target": "Unless"},
+      {"text": "Keep the receipt in case you need to return the item.", "translation": "Giữ hóa đơn phòng khi bạn cần trả hàng.", "target": "in case"},
+      {"text": "She checked the figures twice so that there would be no errors.", "translation": "Cô ấy kiểm tra số liệu hai lần để không có sai sót.", "target": "so that"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "in case (phòng khi) khác if (nếu): \"Bring an umbrella in case it rains\" – mang theo trước dù chưa mưa.",
+      "until = kéo dài đến lúc; by = trước hạn (giới từ). Xem thêm bài Giới từ thời gian."
+    ]}
+  ]
+},
+
+{
+  "id": "pron-personal", "topicId": "g:topic:pronoun",
+  "title": "Đại từ nhân xưng và sở hữu", "english": "Personal and Possessive Pronouns",
+  "summary": "Chọn dạng đại từ theo VỊ TRÍ trong câu: làm chủ ngữ, làm tân ngữ, đứng trước danh từ (tính từ sở hữu) hay đứng một mình thay cho cụm sở hữu (đại từ sở hữu).",
+  "blocks": [
+    {"type": "formula", "title": "Bảng đại từ", "rows": [
+      {"label": "Chủ ngữ", "value": "I, you, he, she, it, we, they", "example": "They will arrive at noon."},
+      {"label": "Tân ngữ", "value": "me, you, him, her, it, us, them", "example": "Please give him this envelope."},
+      {"label": "Tính từ sở hữu + N", "value": "my, your, his, her, its, our, their", "example": "their identification cards"},
+      {"label": "Đại từ sở hữu (đứng một mình)", "value": "mine, yours, his, hers, ours, theirs", "example": "It must be yours."},
+      {"label": "Phản thân", "value": "myself, yourself, himself, herself, itself, ourselves, themselves", "example": "Xem bài Đại từ phản thân."}
+    ]},
+    {"type": "list", "title": "Chọn theo vị trí", "items": [
+      "Trước động từ → chủ ngữ (they).",
+      "Sau động từ hoặc giới từ → tân ngữ (contact me, give him).",
+      "Trước danh từ → tính từ sở hữu (their cards, its record).",
+      "Không có danh từ theo sau, thay cho \"their figures\" → đại từ sở hữu (theirs)."
+    ]},
+    {"type": "examples", "items": [
+      {"text": "Employees should keep their identification cards visible at all times.", "translation": "Nhân viên nên đeo thẻ nhân viên ở chỗ dễ thấy mọi lúc.", "target": "their"},
+      {"text": "Please contact Ms. Reyes or me directly.", "translation": "Vui lòng liên hệ trực tiếp cô Reyes hoặc tôi.", "target": "me"},
+      {"text": "This laptop is not mine; it must be yours.", "translation": "Máy tính này không phải của tôi, chắc là của bạn.", "target": "yours"},
+      {"text": "The company is proud of its environmental record.", "translation": "Công ty tự hào về thành tích bảo vệ môi trường của mình.", "target": "its"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "its (của nó) khác it's (= it is). Công ty, tổ chức dùng its, không dùng their trong văn chuẩn.",
+      "Sau and/or trong vai tân ngữ vẫn dùng dạng tân ngữ: \"contact Ms. Reyes or me\" (không phải I).",
+      "Each employee ... his or her own; everyone ... their (văn hiện đại chấp nhận)."
+    ]}
+  ]
+},
+
+{
+  "id": "pron-reflexive", "topicId": "g:topic:pronoun",
+  "title": "Đại từ phản thân", "english": "Reflexive Pronouns",
+  "summary": "Đại từ phản thân (-self / -selves) dùng khi chủ ngữ và tân ngữ là một, hoặc để nhấn mạnh \"tự mình\". Cụm by + phản thân nghĩa là một mình, không có ai giúp.",
+  "blocks": [
+    {"type": "formula", "title": "Cách dùng", "rows": [
+      {"label": "Tân ngữ trùng chủ ngữ", "value": "S + V + oneself", "example": "Those who wish to attend should register themselves."},
+      {"label": "Nhấn mạnh", "value": "S + (V ...) + oneself", "example": "We prepared all the materials ourselves."},
+      {"label": "by + oneself", "value": "một mình, tự làm", "example": "She finished the whole design by herself."}
+    ]},
+    {"type": "formula", "title": "Bảng phản thân", "rows": [
+      {"label": "I / you (số ít)", "value": "myself / yourself"},
+      {"label": "he / she / it", "value": "himself / herself / itself"},
+      {"label": "we / you (số nhiều) / they", "value": "ourselves / yourselves / themselves"}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "Mr. Park completed the entire translation by himself.", "translation": "Ông Park tự mình hoàn thành toàn bộ bản dịch.", "target": "himself"},
+      {"text": "We prepared all the materials ourselves.", "translation": "Chúng tôi tự chuẩn bị toàn bộ tài liệu.", "target": "ourselves"},
+      {"text": "She finished the whole design by herself.", "translation": "Cô ấy tự làm xong toàn bộ thiết kế.", "target": "herself"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Sau by mà nghĩa là \"tự mình\" → phản thân (by himself), không chọn him/his.",
+      "Câu đã đủ thành phần, chỗ trống ở cuối nhấn mạnh người làm → phản thân.",
+      "Không có \"theirselves\", \"hisself\"."
+    ]}
+  ]
+},
+
+{
+  "id": "pron-indefinite", "topicId": "g:topic:pronoun",
+  "title": "Đại từ chỉ định và bất định", "english": "Demonstrative and Indefinite Pronouns",
+  "summary": "Các đại từ that/those (thay danh từ đã nhắc), another/the other/others, each other, either/neither/none, anyone/everyone thường được hỏi trong TOEIC.",
+  "blocks": [
+    {"type": "formula", "title": "Bảng cách dùng", "rows": [
+      {"label": "that of / those of", "value": "thay danh từ số ít / số nhiều đã nhắc khi so sánh", "example": "Our products are better than those of our competitors."},
+      {"label": "one ... the other", "value": "hai vật: một cái ... cái còn lại", "example": "One is new and the other is old."},
+      {"label": "another / others / the others", "value": "một cái khác / những cái khác / số còn lại", "example": "Some prefer tea, while others prefer coffee."},
+      {"label": "each other / one another", "value": "lẫn nhau", "example": "The partners help each other."},
+      {"label": "either / neither (2 vật)", "value": "một trong hai / không cái nào trong hai", "example": "You may use either."},
+      {"label": "none / all (từ 3 trở lên)", "value": "không ai / tất cả", "example": "None of the new staff has finished the training."},
+      {"label": "anyone / everyone / someone", "value": "+ động từ số ít", "example": "Anyone interested should contact Ms. Bell."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "Our products are better than those of our competitors.", "translation": "Sản phẩm của chúng tôi tốt hơn sản phẩm của đối thủ.", "target": "those"},
+      {"text": "The climate here is milder than that of the north.", "translation": "Khí hậu ở đây ôn hòa hơn khí hậu miền bắc.", "target": "that"},
+      {"text": "I have two phones; one is new and the other is old.", "translation": "Tôi có hai điện thoại, một cái mới và cái còn lại cũ.", "target": "the other"},
+      {"text": "The partners help each other during busy periods.", "translation": "Các đối tác giúp đỡ lẫn nhau lúc bận rộn.", "target": "each other"},
+      {"text": "Anyone interested in volunteering should contact Ms. Bell.", "translation": "Ai muốn làm tình nguyện thì liên hệ cô Bell.", "target": "Anyone"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "So sánh với danh từ số nhiều (products) → those of; số ít (climate) → that of.",
+      "Có hai vật → the other; nhiều vật → another (thêm một) / the others (phần còn lại).",
+      "Anyone + tính từ/V-ing đứng ngay sau: \"Anyone interested\" = Anyone who is interested."
+    ]}
+  ]
+},
+
+{
+  "id": "gi-gerund", "topicId": "g:topic:gerund-infinitive",
+  "title": "Danh động từ V-ing", "english": "Gerunds",
+  "summary": "V-ing làm danh từ. Nó đứng sau giới từ và sau một số động từ nhất định (enjoy, avoid, suggest...). Cần học thuộc nhóm động từ này.",
+  "blocks": [
+    {"type": "formula", "title": "Khi nào dùng V-ing", "rows": [
+      {"label": "Sau giới từ", "value": "for / of / about / in / by / before / after + V-ing", "example": "Thank you for completing the survey."},
+      {"label": "Sau to là GIỚI TỪ", "value": "look forward to / be used to / be committed to / object to + V-ing", "example": "We look forward to working with you."},
+      {"label": "Làm chủ ngữ", "value": "V-ing + V(số ít)", "example": "Exercising regularly improves health."},
+      {"label": "Sau một số động từ", "value": "V + V-ing", "example": "We should avoid sending files by e-mail."}
+    ]},
+    {"type": "list", "title": "Động từ + V-ing", "items": [
+      "enjoy, finish, avoid, consider, suggest, recommend, mind, keep",
+      "postpone, delay, deny, risk, practice, imagine, involve, include",
+      "can't help, it's worth, there's no point (in)"
+    ]},
+    {"type": "examples", "items": [
+      {"text": "We should avoid sending confidential files by e-mail.", "translation": "Chúng ta nên tránh gửi tài liệu mật qua e-mail.", "target": "sending"},
+      {"text": "Thank you for completing the survey so promptly.", "translation": "Cảm ơn bạn đã hoàn thành khảo sát nhanh như vậy.", "target": "completing"},
+      {"text": "The marketing team looks forward to working with you.", "translation": "Nhóm marketing mong được làm việc với bạn.", "target": "working"},
+      {"text": "The intern is not yet used to addressing large audiences.", "translation": "Thực tập sinh chưa quen nói trước đông người.", "target": "addressing"},
+      {"text": "Ms. Kaur suggested moving the meeting to a larger room.", "translation": "Cô Kaur đề nghị chuyển cuộc họp sang phòng lớn hơn.", "target": "moving"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "look forward to + V-ing (không phải to + V nguyên mẫu) vì to ở đây là giới từ.",
+      "be used to + V-ing (quen với) khác used to + V (đã từng).",
+      "suggest/recommend + V-ing, không dùng to V."
+    ]}
+  ]
+},
+
+{
+  "id": "gi-infinitive", "topicId": "g:topic:gerund-infinitive",
+  "title": "Động từ nguyên mẫu có to", "english": "Infinitives",
+  "summary": "to V đứng sau một số động từ chỉ dự định, quyết định (decide, plan, agree...), sau tính từ, sau tân ngữ của một số động từ và để chỉ mục đích.",
+  "blocks": [
+    {"type": "formula", "title": "Khi nào dùng to V", "rows": [
+      {"label": "Sau một số động từ", "value": "V + to V", "example": "The committee decided to postpone the launch."},
+      {"label": "V + O + to V", "value": "ask, encourage, allow, require, invite, remind + O + to V", "example": "Staff are encouraged to participate."},
+      {"label": "Sau tính từ", "value": "It is + adj + to V / be + adj + to V", "example": "It is important to change your password."},
+      {"label": "Chỉ mục đích", "value": "(in order) to V / so as to V", "example": "In order to reduce costs, the firm will relocate."}
+    ]},
+    {"type": "list", "title": "Động từ + to V", "items": [
+      "decide, plan, agree, expect, hope, want, wish, intend",
+      "fail, refuse, manage, afford, offer, promise, aim, tend",
+      "need, seem, appear, arrange, choose, hesitate"
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The committee decided to postpone the product launch until June.", "translation": "Ủy ban quyết định hoãn ra mắt sản phẩm đến tháng Sáu.", "target": "to postpone"},
+      {"text": "The supplier failed to deliver the materials on schedule.", "translation": "Nhà cung cấp không giao vật liệu đúng tiến độ.", "target": "to deliver"},
+      {"text": "All staff are encouraged to participate in the wellness program.", "translation": "Toàn bộ nhân viên được khuyến khích tham gia chương trình sức khỏe.", "target": "to participate"},
+      {"text": "In order to reduce costs, the firm will relocate its warehouse.", "translation": "Để giảm chi phí, công ty sẽ dời kho hàng.", "target": "In order to"},
+      {"text": "We cannot afford to lose any more time.", "translation": "Chúng ta không thể để mất thêm thời gian.", "target": "to lose"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "fail/manage/refuse/afford + to V hay bị bẫy bằng đáp án V-ing.",
+      "be encouraged/asked/required + to V (bị động của V + O + to V).",
+      "Đầu câu chỉ mục đích: To V / In order to V, ... (không dùng For + V)."
+    ]}
+  ]
+},
+
+{
+  "id": "gi-meaning-change", "topicId": "g:topic:gerund-infinitive",
+  "title": "Động từ đi được với cả hai, khác nghĩa", "english": "Remember, Stop, Try ...",
+  "summary": "Một số động từ đi được với cả to V và V-ing nhưng nghĩa khác nhau. Mẹo: to V hướng về việc sắp làm; V-ing nói về việc đã làm hoặc đang làm.",
+  "blocks": [
+    {"type": "timeline", "caption": "remember to turn off = nhớ (bây giờ) để tắt (sau đó); remember turning off = nhớ là đã tắt (trước đó).",
+     "events": [
+       {"kind": "point", "from": 0.5, "label": "to turn off (việc sắp làm)"},
+       {"kind": "point", "from": -0.5, "label": "turning off (việc đã làm)", "lane": 1}
+     ]},
+    {"type": "formula", "title": "Các cặp khác nghĩa", "rows": [
+      {"label": "remember / forget", "value": "+ to V: nhớ/quên phải làm; + V-ing: nhớ/quên đã làm", "example": "Remember to turn off the lights."},
+      {"label": "stop", "value": "+ to V: dừng lại để làm việc khác; + V-ing: thôi không làm nữa", "example": "He stopped smoking. / He stopped to rest."},
+      {"label": "try", "value": "+ to V: cố gắng; + V-ing: thử làm", "example": "Try restarting the computer."},
+      {"label": "regret", "value": "+ to V: lấy làm tiếc phải (thông báo); + V-ing: hối tiếc đã làm", "example": "We regret to inform you ..."},
+      {"label": "begin / start / continue / like", "value": "cả hai, nghĩa gần như không đổi", "example": "It started raining / to rain."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "Remember to turn off the lights before you leave.", "translation": "Nhớ tắt đèn trước khi về.", "target": "to turn"},
+      {"text": "We regret to inform you that the position has been filled.", "translation": "Chúng tôi rất tiếc phải báo rằng vị trí đã có người.", "target": "to inform"},
+      {"text": "If the printer stops working, try restarting it.", "translation": "Nếu máy in ngừng chạy, hãy thử khởi động lại.", "target": "restarting"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Câu nhắc nhở (Remember / Don't forget ___ before you leave) → to V.",
+      "Thư từ chối: \"We regret to inform you\" là cụm cố định."
+    ]}
+  ]
+}
+
+],
+"questions": {
+  "g:form-01": "wf-adverb", "g:form-02": "wf-noun", "g:form-03": "wf-adjective", "g:form-04": "wf-adjective", "g:form-05": "wf-verb",
+  "g:word-form-06": "wf-adverb", "g:word-form-07": "wf-adjective", "g:word-form-08": "wf-noun", "g:word-form-09": "wf-verb", "g:word-form-10": "wf-adjective",
+  "g:word-form-11": "wf-noun", "g:word-form-12": "wf-adverb", "g:word-form-13": "wf-adjective", "g:word-form-14": "wf-verb", "g:word-form-15": "wf-noun",
+  "g:word-form-16": "wf-adverb", "g:word-form-17": "wf-adjective", "g:word-form-18": "wf-verb", "g:word-form-19": "wf-noun", "g:word-form-20": "wf-adverb",
+  "g:word-form-21": "wf-noun", "g:word-form-22": "wf-adjective", "g:word-form-23": "wf-adverb", "g:word-form-24": "wf-adjective", "g:word-form-25": "wf-noun",
+
+  "g:rel-01": "rel-basic", "g:rel-02": "rel-whose-where", "g:rel-03": "rel-nonrestrictive", "g:rel-04": "rel-whose-where", "g:rel-05": "rel-nonrestrictive",
+  "g:relative-06": "rel-basic", "g:relative-07": "rel-basic", "g:relative-08": "rel-whose-where", "g:relative-09": "rel-whose-where", "g:relative-10": "rel-whose-where",
+  "g:relative-11": "rel-nonrestrictive", "g:relative-12": "rel-nonrestrictive", "g:relative-13": "rel-whose-where", "g:relative-14": "rel-nonrestrictive", "g:relative-15": "rel-nonrestrictive",
+  "g:relative-16": "rel-basic", "g:relative-17": "rel-basic", "g:relative-18": "rel-basic", "g:relative-19": "rel-basic", "g:relative-20": "rel-nonrestrictive",
+  "g:relative-21": "rel-basic", "g:relative-22": "rel-whose-where", "g:relative-23": "rel-whose-where", "g:relative-24": "rel-nonrestrictive", "g:relative-25": "rel-basic",
+
+  "g:conj-01": "conj-vs-prep", "g:conj-02": "conj-vs-prep", "g:conj-03": "conj-vs-prep", "g:conj-04": "conj-subordinating", "g:conj-05": "conj-subordinating",
+  "g:conjunction-06": "conj-vs-prep", "g:conjunction-07": "conj-vs-prep", "g:conjunction-08": "conj-subordinating", "g:conjunction-09": "conj-coordinating", "g:conjunction-10": "conj-coordinating",
+  "g:conjunction-11": "conj-subordinating", "g:conjunction-12": "conj-coordinating", "g:conjunction-13": "conj-subordinating", "g:conjunction-14": "conj-subordinating", "g:conjunction-15": "conj-coordinating",
+  "g:conjunction-16": "conj-vs-prep", "g:conjunction-17": "conj-subordinating", "g:conjunction-18": "conj-subordinating", "g:conjunction-19": "conj-vs-prep", "g:conjunction-20": "conj-subordinating",
+  "g:conjunction-21": "conj-subordinating", "g:conjunction-22": "conj-subordinating", "g:conjunction-23": "conj-coordinating", "g:conjunction-24": "conj-subordinating", "g:conjunction-25": "conj-vs-prep",
+
+  "g:pron-01": "pron-personal", "g:pron-02": "pron-reflexive", "g:pron-03": "pron-personal", "g:pron-04": "pron-personal", "g:pron-05": "pron-personal",
+  "g:pronoun-06": "pron-personal", "g:pronoun-07": "pron-personal", "g:pronoun-08": "pron-personal", "g:pronoun-09": "pron-reflexive", "g:pronoun-10": "pron-personal",
+  "g:pronoun-11": "pron-personal", "g:pronoun-12": "pron-reflexive", "g:pronoun-13": "pron-indefinite", "g:pronoun-14": "pron-indefinite", "g:pronoun-15": "pron-indefinite",
+  "g:pronoun-16": "pron-indefinite", "g:pronoun-17": "pron-indefinite", "g:pronoun-18": "pron-indefinite", "g:pronoun-19": "pron-reflexive", "g:pronoun-20": "pron-indefinite",
+  "g:pronoun-21": "pron-personal", "g:pronoun-22": "pron-personal", "g:pronoun-23": "pron-personal", "g:pronoun-24": "pron-personal", "g:pronoun-25": "pron-personal",
+
+  "g:gi-01": "gi-infinitive", "g:gi-02": "gi-gerund", "g:gi-03": "gi-gerund", "g:gi-04": "gi-infinitive", "g:gi-05": "gi-gerund",
+  "g:gi-06": "gi-infinitive", "g:gi-07": "gi-gerund", "g:gi-08": "gi-infinitive", "g:gi-09": "gi-infinitive", "g:gi-10": "gi-gerund",
+  "g:gerund-infinitive-11": "gi-infinitive", "g:gerund-infinitive-12": "gi-gerund", "g:gerund-infinitive-13": "gi-infinitive", "g:gerund-infinitive-14": "gi-gerund", "g:gerund-infinitive-15": "gi-infinitive",
+  "g:gerund-infinitive-16": "gi-gerund", "g:gerund-infinitive-17": "gi-infinitive", "g:gerund-infinitive-18": "gi-gerund", "g:gerund-infinitive-19": "gi-meaning-change", "g:gerund-infinitive-20": "gi-gerund"
+}
+}

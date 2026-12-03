@@ -1,0 +1,530 @@
+{
+"groups": [
+  {"topicId": "g:topic:modal", "title": "Động từ khuyết thiếu", "lessons": ["modal-ability", "modal-obligation", "modal-deduction"]},
+  {"topicId": "g:topic:prep-time", "title": "Giới từ thời gian", "lessons": ["pt-point", "pt-span"]},
+  {"topicId": "g:topic:prep-place", "title": "Giới từ nơi chốn và chuyển động", "lessons": ["prep-place"]},
+  {"topicId": "g:topic:prep-collocation", "title": "Giới từ đi theo từ", "lessons": ["prep-collocation"]},
+  {"topicId": "g:topic:complex-prep", "title": "Cụm giới từ", "lessons": ["complex-prep"]},
+  {"topicId": "g:topic:determiner", "title": "Mạo từ và từ hạn định", "lessons": ["det-articles", "det-quantity"]},
+  {"topicId": "g:topic:adj-adv", "title": "Tính từ và trạng từ", "lessons": ["aa-position", "aa-tricky"]},
+  {"topicId": "g:topic:participle", "title": "Phân từ", "lessons": ["ptc-adjective", "ptc-reduced"]}
+],
+"lessons": [
+
+{
+  "id": "modal-ability", "topicId": "g:topic:modal",
+  "title": "Khả năng, xin phép, đề nghị, thói quen", "english": "Can, Could, May, Would, Will",
+  "summary": "Động từ khuyết thiếu đứng trước động từ nguyên mẫu (không to) và không chia theo chủ ngữ. Bài này nói về can/could (khả năng), may/can (xin phép, cho phép), could/would (đề nghị lịch sự) và used to (thói quen cũ).",
+  "blocks": [
+    {"type": "formula", "title": "Công thức chung", "rows": [
+      {"label": "Khẳng định", "value": "S + modal + V (nguyên mẫu)", "example": "The technician will be able to fix it."},
+      {"label": "Phủ định", "value": "S + modal + not + V", "example": "Customers may not return items without a receipt."},
+      {"label": "Nghi vấn", "value": "Modal + S + V?", "example": "Could you send me the price list?"}
+    ]},
+    {"type": "formula", "title": "Nghĩa và cách dùng", "rows": [
+      {"label": "can / could / be able to", "value": "khả năng (could: quá khứ; will be able to: tương lai)", "example": "Our old system could process only 100 orders a day."},
+      {"label": "may / can", "value": "cho phép; may not = không được phép", "example": "Employees may use the parking lot free of charge."},
+      {"label": "May I / Could I", "value": "xin phép lịch sự", "example": "May I take your coat?"},
+      {"label": "Could you / Would you", "value": "nhờ, đề nghị lịch sự", "example": "Could you please send me the file?"},
+      {"label": "would like (to V)", "value": "muốn (lịch sự)", "example": "We would like to meet on Thursday."},
+      {"label": "would rather + V (than V)", "value": "thích ... hơn", "example": "We would rather postpone than release it unfinished."},
+      {"label": "used to + V", "value": "đã từng (thói quen trước đây, nay không còn)", "example": "We used to send invoices by mail."},
+      {"label": "will", "value": "sẽ, cam kết, hứa", "example": "We will notify you by e-mail."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "Could you please send me the latest price list?", "translation": "Bạn có thể gửi tôi bảng giá mới nhất được không?", "target": "Could"},
+      {"text": "Employees may use the parking lot free of charge.", "translation": "Nhân viên được đỗ xe miễn phí.", "target": "may"},
+      {"text": "If possible, we would like to meet on Thursday.", "translation": "Nếu được, chúng tôi muốn gặp vào thứ Năm.", "target": "would"},
+      {"text": "We would rather postpone the launch than release an unfinished product.", "translation": "Chúng tôi thà hoãn ra mắt còn hơn tung ra sản phẩm chưa hoàn thiện.", "target": "would"},
+      {"text": "We used to send invoices by mail.", "translation": "Trước đây chúng tôi gửi hóa đơn qua bưu điện.", "target": "used"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Sau modal luôn là V nguyên mẫu: \"can processes\", \"will to fix\" đều sai.",
+      "Không ghép hai modal: \"will can\" sai → will be able to.",
+      "used to + V (đã từng) khác be used to + V-ing (quen với)."
+    ]}
+  ]
+},
+
+{
+  "id": "modal-obligation", "topicId": "g:topic:modal",
+  "title": "Bắt buộc, cần thiết và lời khuyên", "english": "Must, Have to, Should, Need",
+  "summary": "Nhóm này diễn tả mức độ bắt buộc, từ mạnh đến nhẹ: must / have to / be required to (bắt buộc), should / ought to / had better (nên), need not (không cần).",
+  "blocks": [
+    {"type": "bars", "caption": "Mức độ bắt buộc từ mạnh đến nhẹ.",
+     "items": [
+       {"label": "must", "value": 1.0, "note": "bắt buộc", "highlight": true},
+       {"label": "have to", "value": 0.9, "note": "phải (quy định)"},
+       {"label": "had better", "value": 0.7, "note": "tốt hơn nên"},
+       {"label": "should", "value": 0.55, "note": "nên"},
+       {"label": "need not", "value": 0.1, "note": "không cần"}
+     ]},
+    {"type": "formula", "title": "Cách dùng", "rows": [
+      {"label": "must", "value": "bắt buộc, quy định nghiêm", "example": "All visitors must sign in at the front desk."},
+      {"label": "have to / has to", "value": "phải (do hoàn cảnh, quy định); chia được thì", "example": "The meeting room has to be booked in advance."},
+      {"label": "be required to V", "value": "bắt buộc phải (trang trọng)", "example": "Applicants are required to provide two references."},
+      {"label": "should / ought to", "value": "nên (ought TO + V)", "example": "You ought to review the contract before signing it."},
+      {"label": "had better + V", "value": "tốt hơn hết là (nếu không sẽ có hậu quả)", "example": "You had better back up your data."},
+      {"label": "need not / don't have to", "value": "không cần", "example": "You need not submit the form today."},
+      {"label": "must not", "value": "cấm (khác need not)", "example": "You must not smoke here."},
+      {"label": "would do well to V", "value": "nên (lời khuyên lịch sự)", "example": "Members would do well to check the schedule."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "All visitors must sign in at the front desk.", "translation": "Mọi khách đến phải đăng ký ở quầy lễ tân.", "target": "must"},
+      {"text": "You need not submit the form today; the deadline is next week.", "translation": "Bạn không cần nộp hôm nay, hạn là tuần sau.", "target": "need"},
+      {"text": "You had better back up your data before the update.", "translation": "Bạn nên sao lưu dữ liệu trước khi cập nhật.", "target": "better"},
+      {"text": "Applicants are required to provide two references.", "translation": "Ứng viên phải cung cấp hai người giới thiệu.", "target": "are required"},
+      {"text": "Employees should use the stairs between 8 and 10 A.M.", "translation": "Nhân viên nên đi cầu thang bộ từ 8 đến 10 giờ sáng.", "target": "should"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "must not (cấm) khác need not / don't have to (không cần).",
+      "ought đi với to; had better KHÔNG có to: \"had better to back up\" sai.",
+      "Sau insist/request/recommend that + S + (should) V nguyên mẫu (xem bài Thức giả định)."
+    ]}
+  ]
+},
+
+{
+  "id": "modal-deduction", "topicId": "g:topic:modal",
+  "title": "Suy đoán và modal + have V3", "english": "Deduction and Modal Perfect",
+  "summary": "Modal còn dùng để suy đoán mức chắc chắn: must (chắc hẳn), may/might (có lẽ), cannot (không thể nào). Thêm have + V3 để nói về quá khứ, hoặc điều lẽ ra đã nên làm.",
+  "blocks": [
+    {"type": "bars", "caption": "Mức độ chắc chắn khi suy đoán.",
+     "items": [
+       {"label": "must", "value": 0.95, "note": "chắc hẳn", "highlight": true},
+       {"label": "should", "value": 0.75, "note": "hẳn là (theo dự tính)"},
+       {"label": "may / might", "value": 0.5, "note": "có lẽ"},
+       {"label": "cannot", "value": 0.05, "note": "không thể nào"}
+     ]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Suy đoán hiện tại", "value": "must / may / might / cannot + be / V", "example": "There must be a mistake."},
+      {"label": "Suy đoán quá khứ", "value": "must / may / cannot + have + V3", "example": "Everyone must have gone home."},
+      {"label": "Lẽ ra nên", "value": "should have + V3", "example": "The package should have arrived by now."},
+      {"label": "Lẽ ra đã (nhưng không)", "value": "would / could + have + V3", "example": "I would have called you earlier, but my phone was dead."},
+      {"label": "Bị động", "value": "may / must + be + V3", "example": "The shipment may be delayed."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The lights are off, so everyone must have gone home.", "translation": "Đèn tắt rồi, chắc mọi người đã về hết.", "target": "must"},
+      {"text": "The package should have arrived by now; it was sent a week ago.", "translation": "Lẽ ra gói hàng phải đến rồi, nó được gửi từ tuần trước.", "target": "should"},
+      {"text": "She cannot have attended the meeting; she was on vacation.", "translation": "Cô ấy không thể đã dự họp, cô ấy đang nghỉ phép.", "target": "have"},
+      {"text": "The shipment may be delayed because of the storm.", "translation": "Lô hàng có thể bị chậm vì bão.", "target": "be"},
+      {"text": "There must be a mistake; the total does not match the receipt.", "translation": "Chắc chắn có sai sót, tổng tiền không khớp hóa đơn.", "target": "must"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Có dấu hiệu quá khứ (yesterday, was on vacation, a week ago) → modal + have + V3.",
+      "Sau modal + have luôn là V3: \"must have go\" sai.",
+      "can't have + V3 = chắc chắn đã không; must have + V3 = chắc chắn đã."
+    ]}
+  ]
+},
+
+{
+  "id": "pt-point", "topicId": "g:topic:prep-time",
+  "title": "Mốc thời gian: at, on, in, from ... to", "english": "At, On, In",
+  "summary": "at, on, in chỉ MỐC thời gian, đi từ nhỏ đến lớn: at + giờ, on + ngày, in + tháng/năm/mùa. Ngoài ra in + khoảng thời gian còn có nghĩa là \"sau ... nữa\".",
+  "blocks": [
+    {"type": "bars", "caption": "at → on → in: khoảng thời gian càng lớn thì càng dùng giới từ \"rộng\" hơn.",
+     "items": [
+       {"label": "at", "value": 0.15, "note": "giờ, thời điểm"},
+       {"label": "on", "value": 0.45, "note": "ngày, thứ"},
+       {"label": "in", "value": 0.95, "note": "tháng, năm, mùa", "highlight": true}
+     ]},
+    {"type": "formula", "title": "Cách dùng", "rows": [
+      {"label": "at", "value": "giờ, thời điểm: at 7:45, at noon, at night, at the beginning/end of", "example": "The train leaves at exactly 7:45."},
+      {"label": "on", "value": "ngày, thứ, ngày cụ thể: on Monday, on March 14, on the first Sunday", "example": "The conference will be held on March 14."},
+      {"label": "in", "value": "tháng, năm, mùa, buổi: in 2005, in December, in the morning", "example": "Our company was founded in 2005."},
+      {"label": "in + khoảng", "value": "sau ... nữa (tính từ bây giờ)", "example": "A representative will be with you in a few minutes."},
+      {"label": "from ... to / until", "value": "từ ... đến", "example": "The seminar runs from 1 P.M. to 4 P.M."},
+      {"label": "for + ngày (lịch hẹn)", "value": "be scheduled for + thời điểm", "example": "The meeting is scheduled for Tuesday morning."},
+      {"label": "starting / beginning", "value": "bắt đầu từ", "example": "Starting next Monday, the office opens at 8."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The annual conference will be held on March 14.", "translation": "Hội nghị thường niên được tổ chức vào ngày 14 tháng 3.", "target": "on"},
+      {"text": "Our company was founded in 2005.", "translation": "Công ty chúng tôi thành lập năm 2005.", "target": "in"},
+      {"text": "The train leaves at exactly 7:45.", "translation": "Tàu khởi hành đúng 7 giờ 45.", "target": "at"},
+      {"text": "The museum is free on the first Sunday of each month.", "translation": "Bảo tàng miễn phí vào Chủ nhật đầu tiên mỗi tháng.", "target": "on"},
+      {"text": "The sale starts at the beginning of next month.", "translation": "Đợt giảm giá bắt đầu vào đầu tháng tới.", "target": "at"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "in the morning nhưng on Monday morning (có ngày cụ thể thì dùng on).",
+      "Không dùng giới từ trước next, last, this, every: next Monday (không có on).",
+      "at the beginning of / at the end of, nhưng in the end = cuối cùng thì."
+    ]}
+  ]
+},
+
+{
+  "id": "pt-span", "topicId": "g:topic:prep-time",
+  "title": "Khoảng thời gian và hạn chót: by, until, within, during, for, since", "english": "By, Until, Within, During",
+  "summary": "Nhóm giới từ này nói về khoảng thời gian và hạn chót. Cặp dễ nhầm nhất là by (xong trước hạn) và until (kéo dài liên tục đến lúc đó).",
+  "blocks": [
+    {"type": "timeline", "caption": "by Friday: xong vào lúc nào đó TRƯỚC thứ Sáu. until Friday: kéo dài LIÊN TỤC đến thứ Sáu.",
+     "marks": [{"at": 0.5, "label": "Friday"}],
+     "events": [
+       {"kind": "point", "from": 0.2, "label": "by: nộp trước hạn"},
+       {"kind": "span", "from": -0.3, "to": 0.5, "label": "until: đóng cửa đến lúc đó", "lane": 1}
+     ]},
+    {"type": "formula", "title": "Cách dùng", "rows": [
+      {"label": "by / no later than", "value": "hạn chót: xong trước hoặc đúng lúc", "example": "Reports must be submitted by Friday."},
+      {"label": "until / till", "value": "kéo dài liên tục đến", "example": "The cafeteria will remain closed until the end of the month."},
+      {"label": "within", "value": "trong vòng (không quá)", "example": "Your order will be shipped within three business days."},
+      {"label": "during / over", "value": "trong suốt (+ danh từ sự kiện, khoảng)", "example": "Phones should be off during the seminar."},
+      {"label": "throughout", "value": "suốt từ đầu đến cuối", "example": "The museum is open throughout the year."},
+      {"label": "for", "value": "+ khoảng thời gian (bao lâu)", "example": "Ms. Wu has worked here for three years."},
+      {"label": "since", "value": "+ mốc thời gian (từ khi), đi với hoàn thành", "example": "We have not heard from them since last Monday."},
+      {"label": "before / prior to", "value": "trước", "example": "Please arrive before 9 A.M."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "All expense reports must be submitted by Friday at the latest.", "translation": "Báo cáo chi phí phải nộp chậm nhất là thứ Sáu.", "target": "by"},
+      {"text": "The cafeteria will remain closed until the end of the month.", "translation": "Căng tin sẽ đóng cửa đến hết tháng.", "target": "until"},
+      {"text": "Please reply within 48 hours.", "translation": "Vui lòng trả lời trong vòng 48 giờ.", "target": "within"},
+      {"text": "No phone calls are allowed during the examination.", "translation": "Không được gọi điện trong suốt giờ thi.", "target": "during"},
+      {"text": "The office will be closed over the holiday weekend.", "translation": "Văn phòng đóng cửa suốt kỳ nghỉ cuối tuần.", "target": "over"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Động từ hoàn tất (submit, finish, complete) + by; động từ kéo dài (remain, stay open, wait) + until.",
+      "during + danh từ (during the seminar); for + số lượng thời gian (for three years).",
+      "within + khoảng thời gian, không đi với mốc: within 3 days (đúng), within Friday (sai)."
+    ]}
+  ]
+},
+
+{
+  "id": "prep-place", "topicId": "g:topic:prep-place",
+  "title": "Giới từ nơi chốn và chuyển động", "english": "Prepositions of Place and Movement",
+  "summary": "Giới từ nơi chốn cho biết vật ở đâu so với vật mốc; giới từ chuyển động cho biết hướng đi. Trong hình dưới đây, hộp là vật mốc, chấm tròn là người hoặc vật đang được nói tới, mũi tên là hướng chuyển động.",
+  "blocks": [
+    {"type": "places", "caption": "Vị trí đứng yên.",
+     "items": [
+       {"kind": "in", "label": "in"}, {"kind": "on", "label": "on"}, {"kind": "at", "label": "at"},
+       {"kind": "under", "label": "under / below"}, {"kind": "above", "label": "above / over"}, {"kind": "next_to", "label": "next to / beside"},
+       {"kind": "between", "label": "between"}
+     ]},
+    {"type": "places", "caption": "Chuyển động.",
+     "items": [
+       {"kind": "through", "label": "through"}, {"kind": "across", "label": "across"}, {"kind": "along", "label": "along"},
+       {"kind": "into", "label": "into"}, {"kind": "out_of", "label": "out of"}, {"kind": "toward", "label": "toward"}
+     ]},
+    {"type": "formula", "title": "at, on, in chỉ nơi chốn", "rows": [
+      {"label": "at", "value": "một điểm, địa chỉ cụ thể, nơi diễn ra hoạt động", "example": "at the reception desk, at 25 Main Street, at the airport"},
+      {"label": "on", "value": "bề mặt, tầng, đường phố", "example": "on the third floor, on Main Street, on the wall"},
+      {"label": "in", "value": "trong không gian kín, thành phố, quốc gia", "example": "in the cabinet, in Osaka, in Vietnam"}
+    ]},
+    {"type": "formula", "title": "Chuyển động", "rows": [
+      {"label": "through", "value": "xuyên qua (bên trong)", "example": "The truck drove through the tunnel."},
+      {"label": "across", "value": "băng qua, ở bên kia", "example": "There is a store across the street."},
+      {"label": "along", "value": "dọc theo", "example": "Trees are planted along the road."},
+      {"label": "into / out of", "value": "vào trong / ra khỏi", "example": "Visitors walked into the hall."},
+      {"label": "from ... to / into", "value": "từ ... đến", "example": "They walked from the lobby into the conference hall."},
+      {"label": "toward(s)", "value": "về phía", "example": "He walked toward the exit."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The accounting department is located on the third floor.", "translation": "Phòng kế toán ở tầng ba.", "target": "on"},
+      {"text": "Please wait at the reception desk until your name is called.", "translation": "Vui lòng đợi ở quầy lễ tân đến khi được gọi tên.", "target": "at"},
+      {"text": "The delivery truck drove through the tunnel without stopping.", "translation": "Xe giao hàng chạy xuyên qua đường hầm không dừng lại.", "target": "through"},
+      {"text": "There is a convenience store directly across the street from our office.", "translation": "Có một cửa hàng tiện lợi ngay bên kia đường đối diện văn phòng.", "target": "across"},
+      {"text": "The parking lot is situated between the library and the post office.", "translation": "Bãi đỗ xe nằm giữa thư viện và bưu điện.", "target": "between"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Tầng nhà luôn dùng on: on the third floor.",
+      "between A and B (hai vật); among (nhiều vật, lẫn trong nhóm).",
+      "across the street from = đối diện bên kia đường; through = xuyên bên trong (tunnel, door, city)."
+    ]}
+  ]
+},
+
+{
+  "id": "prep-collocation", "topicId": "g:topic:prep-collocation",
+  "title": "Giới từ đi theo từ", "english": "Dependent Prepositions",
+  "summary": "Nhiều động từ, tính từ và danh từ luôn đi với một giới từ cố định. Không có quy tắc chung nên phải học theo cụm. Bảng dưới đây là các cụm hay gặp nhất trong TOEIC.",
+  "blocks": [
+    {"type": "formula", "title": "Động từ + giới từ", "rows": [
+      {"label": "comply with / deal with", "value": "tuân thủ / giải quyết"},
+      {"label": "depend on / rely on / focus on", "value": "phụ thuộc / dựa vào / tập trung vào"},
+      {"label": "specialize in / participate in / invest in", "value": "chuyên về / tham gia / đầu tư vào"},
+      {"label": "apply for / account for / pay for", "value": "nộp đơn / chiếm (tỉ lệ), giải thích / trả tiền cho"},
+      {"label": "respond to / refer to / contribute to", "value": "phản hồi / tham khảo / đóng góp vào"},
+      {"label": "consist of / approve of", "value": "gồm có / tán thành"}
+    ]},
+    {"type": "formula", "title": "Tính từ + giới từ", "rows": [
+      {"label": "responsible for / eligible for", "value": "chịu trách nhiệm / đủ điều kiện"},
+      {"label": "subject to / similar to / familiar to", "value": "có thể bị / giống với / quen thuộc với (ai)"},
+      {"label": "satisfied with / familiar with / compatible with", "value": "hài lòng / quen với / tương thích"},
+      {"label": "interested in / involved in", "value": "quan tâm / tham gia"},
+      {"label": "aware of / capable of / proud of", "value": "biết / có khả năng / tự hào"}
+    ]},
+    {"type": "formula", "title": "Danh từ + giới từ", "rows": [
+      {"label": "increase in / decrease in / rise in", "value": "tăng / giảm (về cái gì)"},
+      {"label": "demand for / need for / request for", "value": "nhu cầu / sự cần / yêu cầu"},
+      {"label": "access to / solution to / approach to", "value": "quyền truy cập / giải pháp / cách tiếp cận"},
+      {"label": "effect on / impact on / emphasis on", "value": "ảnh hưởng / tác động / nhấn mạnh"}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The manager is responsible for training new employees.", "translation": "Quản lý chịu trách nhiệm đào tạo nhân viên mới.", "target": "for"},
+      {"text": "Our prices are subject to change without notice.", "translation": "Giá có thể thay đổi mà không báo trước.", "target": "to"},
+      {"text": "The firm specializes in commercial real estate.", "translation": "Công ty chuyên về bất động sản thương mại.", "target": "in"},
+      {"text": "There has been a sharp increase in online orders.", "translation": "Đơn hàng trực tuyến tăng mạnh.", "target": "in"}
+    ]},
+    {"type": "tip", "title": "Mẹo học", "items": [
+      "Học cả cụm, ví dụ \"responsible for\" chứ không học riêng \"responsible\".",
+      "increase IN + thứ tăng (an increase in sales); increase BY + mức tăng (increased by 10%).",
+      "Sau giới từ là danh từ hoặc V-ing: responsible for training."
+    ]}
+  ]
+},
+
+{
+  "id": "complex-prep", "topicId": "g:topic:complex-prep",
+  "title": "Cụm giới từ", "english": "Complex Prepositions",
+  "summary": "Cụm giới từ gồm hai hoặc ba từ nhưng có vai trò như một giới từ: theo sau là danh từ hoặc V-ing, không phải mệnh đề.",
+  "blocks": [
+    {"type": "formula", "title": "Cụm giới từ hay gặp", "rows": [
+      {"label": "due to / owing to / because of", "value": "vì, do", "example": "The road was closed due to flooding."},
+      {"label": "despite / in spite of", "value": "mặc dù", "example": "Despite the heavy rain, the game continued."},
+      {"label": "according to", "value": "theo (nguồn tin)", "example": "According to our records, ..."},
+      {"label": "in addition to", "value": "ngoài ... ra", "example": "In addition to a salary, the job offers housing."},
+      {"label": "instead of", "value": "thay vì", "example": "Use the stairs instead of the elevator."},
+      {"label": "except (for)", "value": "ngoại trừ", "example": "All staff attended except for Mr. Wu."},
+      {"label": "in case of / in the event of", "value": "trong trường hợp", "example": "The event will be held indoors in case of rain."},
+      {"label": "in light of / in view of", "value": "xét đến, vì", "example": "In light of the delay, we offer a discount."},
+      {"label": "on behalf of", "value": "thay mặt", "example": "I am writing on behalf of the committee."},
+      {"label": "regardless of / prior to / as a result of", "value": "bất kể / trước khi / do kết quả của", "example": "Prior to the meeting, read the report."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The road was closed due to flooding.", "translation": "Đường bị đóng do ngập lụt.", "target": "due to"},
+      {"text": "According to our records, your payment was received on May 3.", "translation": "Theo hồ sơ của chúng tôi, khoản thanh toán của bạn đã nhận ngày 3 tháng 5.", "target": "According"},
+      {"text": "Please use the stairs instead of the elevator during the drill.", "translation": "Vui lòng đi cầu thang bộ thay vì thang máy khi diễn tập.", "target": "instead"},
+      {"text": "In light of the delay, we are offering a 10 percent discount.", "translation": "Vì sự chậm trễ, chúng tôi giảm giá 10%.", "target": "light"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Sau chỗ trống là danh từ → cụm giới từ; là mệnh đề → liên từ (because, although).",
+      "Đề hay cho sẵn một phần của cụm (In ___ of, ___ to our records): nhớ trọn cụm.",
+      "except for / apart from = ngoại trừ; in addition to / besides = ngoài ra còn."
+    ]}
+  ]
+},
+
+{
+  "id": "det-articles", "topicId": "g:topic:determiner",
+  "title": "Mạo từ a, an, the", "english": "Articles",
+  "summary": "a/an dùng cho danh từ đếm được số ít, nhắc đến lần đầu hoặc không xác định. the dùng khi người nghe biết rõ là cái nào. Chọn a hay an theo ÂM đầu, không theo chữ cái đầu.",
+  "blocks": [
+    {"type": "formula", "title": "Cách dùng", "rows": [
+      {"label": "a", "value": "trước âm phụ âm", "example": "a university (/juː/), a European firm"},
+      {"label": "an", "value": "trước âm nguyên âm", "example": "an engineer, an hour (h câm), an MBA"},
+      {"label": "the", "value": "đã xác định, duy nhất, đã nhắc tới", "example": "Please close the door behind you."},
+      {"label": "the + so sánh nhất / số thứ tự", "value": "the largest, the first, the only", "example": "one of the largest suppliers"},
+      {"label": "a = mỗi", "value": "số lần + a + đơn vị thời gian", "example": "seven days a week, twice a month"},
+      {"label": "Không mạo từ", "value": "danh từ số nhiều / không đếm được nói chung", "example": "Information is important. Employees must ..."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "She is an engineer at a software company.", "translation": "Cô ấy là kỹ sư ở một công ty phần mềm.", "target": "an"},
+      {"text": "He has worked here for an hour already.", "translation": "Anh ấy đã làm ở đây được một tiếng rồi.", "target": "an"},
+      {"text": "She holds a university degree in economics.", "translation": "Cô ấy có bằng đại học kinh tế.", "target": "a"},
+      {"text": "Our firm is one of the largest suppliers in the region.", "translation": "Công ty chúng tôi là một trong những nhà cung cấp lớn nhất khu vực.", "target": "the"},
+      {"text": "The store is open seven days a week.", "translation": "Cửa hàng mở cửa bảy ngày một tuần.", "target": "a"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "an hour, an honor (h câm); a university, a uniform (âm /j/).",
+      "a/an không đi với danh từ không đếm được: \"an information\" sai.",
+      "Danh từ đếm được số ít không đứng một mình: phải có a/the/my/this ..."
+    ]}
+  ]
+},
+
+{
+  "id": "det-quantity", "topicId": "g:topic:determiner",
+  "title": "Từ hạn định: this/these, some/any, each, the other", "english": "Determiners",
+  "summary": "Từ hạn định đứng trước danh từ và phải hợp với danh từ đó: số ít hay số nhiều, đếm được hay không đếm được.",
+  "blocks": [
+    {"type": "formula", "title": "Chọn theo danh từ đi sau", "rows": [
+      {"label": "this / that + số ít", "value": "these / those + số nhiều", "example": "These documents need your signature."},
+      {"label": "some / any", "value": "some: câu khẳng định, lời mời; any: phủ định, nghi vấn", "example": "We do not have any information."},
+      {"label": "no + N", "value": "không có (= not any)", "example": "There is no reason to worry."},
+      {"label": "a few / few + số nhiều", "value": "một vài / rất ít", "example": "We need a few more volunteers."},
+      {"label": "a little / little + không đếm được", "value": "một chút / rất ít", "example": "Could you give me a little more time?"},
+      {"label": "each / every + số ít", "value": "mỗi", "example": "Each one of the rooms has a projector."},
+      {"label": "the other / others / another", "value": "cái còn lại / những cái khác / một cái khác", "example": "Some prefer tea, while others prefer coffee."},
+      {"label": "a number of + số nhiều", "value": "nhiều (động từ số nhiều)", "example": "We have received a number of complaints."},
+      {"label": "an amount of + không đếm được", "value": "một lượng", "example": "A large amount of money was invested."},
+      {"label": "whichever / whatever + N", "value": "bất cứ ... nào", "example": "Take whichever day off you wish."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "These documents on the desk need your signature.", "translation": "Những tài liệu trên bàn này cần chữ ký của bạn.", "target": "These"},
+      {"text": "We do not have any information about the delay.", "translation": "Chúng tôi không có thông tin gì về sự chậm trễ.", "target": "any"},
+      {"text": "We need a few more volunteers for the event.", "translation": "Chúng tôi cần thêm vài tình nguyện viên.", "target": "a few"},
+      {"text": "Some of the information in this report is outdated.", "translation": "Một phần thông tin trong báo cáo đã lỗi thời.", "target": "Some"},
+      {"text": "A large amount of money was invested in the project.", "translation": "Một khoản tiền lớn đã được đầu tư vào dự án.", "target": "amount"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Nhìn danh từ sau chỗ trống: số nhiều (documents) → these/those/a few; không đếm được (time, money) → a little/an amount of.",
+      "a number of + N số nhiều + V số nhiều; the number of + N số nhiều + V số ít.",
+      "Thư gửi khách: \"enjoyed your visit\" dùng tính từ sở hữu your."
+    ]}
+  ]
+},
+
+{
+  "id": "aa-position", "topicId": "g:topic:adj-adv",
+  "title": "Chọn tính từ hay trạng từ", "english": "Adjective or Adverb?",
+  "summary": "Tính từ bổ nghĩa cho DANH TỪ. Trạng từ bổ nghĩa cho ĐỘNG TỪ, TÍNH TỪ, trạng từ khác hoặc cả câu. Hãy tìm xem chỗ trống đang bổ nghĩa cho từ nào.",
+  "blocks": [
+    {"type": "parts", "caption": "extremely (trạng từ) bổ nghĩa cho detailed (tính từ); promptly (trạng từ) bổ nghĩa cho responded (động từ).",
+     "items": [
+       {"text": "extremely", "tag": "trạng từ"},
+       {"text": "detailed", "tag": "tính từ"},
+       {"text": "responded", "tag": "động từ"},
+       {"text": "promptly", "tag": "trạng từ"},
+       {"text": "a substantial", "tag": "tính từ"},
+       {"text": "profit", "tag": "danh từ"}
+     ]},
+    {"type": "formula", "title": "Bổ nghĩa cho gì", "rows": [
+      {"label": "Tính từ + danh từ", "value": "a substantial profit, a wonderful opportunity", "example": "The company made a substantial profit."},
+      {"label": "be + tính từ", "value": "is very approachable", "example": "Our new manager is very approachable."},
+      {"label": "Động từ + trạng từ", "value": "responded promptly, handle carefully", "example": "Please handle the equipment carefully."},
+      {"label": "Trạng từ + tính từ", "value": "extremely detailed, surprisingly short", "example": "The meeting was surprisingly short."},
+      {"label": "Trạng từ + so sánh hơn", "value": "noticeably simpler, considerably larger", "example": "The procedure is noticeably simpler."},
+      {"label": "Trạng từ đầu câu", "value": "Fortunately, ... / Unfortunately, ...", "example": "Fortunately, no one was injured."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The staff responded promptly to the customer's complaint.", "translation": "Nhân viên phản hồi nhanh chóng lời phàn nàn của khách.", "target": "promptly"},
+      {"text": "The report was extremely detailed.", "translation": "Báo cáo cực kỳ chi tiết.", "target": "extremely"},
+      {"text": "Demand for the product has risen dramatically.", "translation": "Nhu cầu với sản phẩm tăng vọt.", "target": "dramatically"},
+      {"text": "We take every comment seriously.", "translation": "Chúng tôi xem xét nghiêm túc mọi ý kiến.", "target": "seriously"},
+      {"text": "Fortunately, no one was injured in the accident.", "translation": "May mắn là không ai bị thương trong vụ tai nạn.", "target": "Fortunately"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Trước tính từ / V3 / so sánh hơn mà có chỗ trống → trạng từ.",
+      "take/treat + O + adv: \"take every comment seriously\" (bổ nghĩa động từ take).",
+      "Đầu câu, trước dấu phẩy → trạng từ bổ nghĩa cả câu."
+    ]}
+  ]
+},
+
+{
+  "id": "aa-tricky", "topicId": "g:topic:adj-adv",
+  "title": "Động từ nối và trạng từ dễ nhầm", "english": "Linking Verbs and Tricky Adverbs",
+  "summary": "Sau động từ nối (look, smell, seem, remain, become...) là tính từ chứ không phải trạng từ. Một số từ có hai dạng trạng từ, mỗi dạng một nghĩa khác nhau (hard/hardly, late/lately...).",
+  "blocks": [
+    {"type": "formula", "title": "Động từ nối + tính từ", "rows": [
+      {"label": "be, become, get", "value": "+ adj", "example": "Prices became stable."},
+      {"label": "seem, appear, look, sound", "value": "+ adj", "example": "The plan sounds reasonable."},
+      {"label": "smell, taste, feel", "value": "+ adj", "example": "The soup smells delicious."},
+      {"label": "remain, stay, keep", "value": "+ adj", "example": "Employees should remain calm during the drill."},
+      {"label": "find / make / keep + O + adj", "value": "thấy / khiến / giữ cái gì như thế nào", "example": "We found the training very useful."}
+    ]},
+    {"type": "formula", "title": "Cặp trạng từ dễ nhầm", "rows": [
+      {"label": "hard / hardly", "value": "chăm chỉ / hầu như không", "example": "Mr. Tanaka works very hard."},
+      {"label": "late / lately", "value": "muộn / gần đây", "example": "We have received many orders lately."},
+      {"label": "high / highly", "value": "cao (vị trí) / rất, đánh giá cao", "example": "The manager spoke highly of the team."},
+      {"label": "near / nearly", "value": "gần / gần như", "example": "The two designs are nearly identical."},
+      {"label": "close / closely", "value": "gần (con số, vị trí) / sát sao, kỹ", "example": "The final cost was close to our estimate."},
+      {"label": "wide / widely", "value": "rộng (tính từ) / rộng rãi", "example": "a wide selection; widely used"}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The soup smells delicious.", "translation": "Món súp có mùi thơm ngon.", "target": "delicious"},
+      {"text": "Employees should remain calm during the drill.", "translation": "Nhân viên cần giữ bình tĩnh khi diễn tập.", "target": "calm"},
+      {"text": "The train arrived late, so we missed the connection.", "translation": "Tàu đến muộn nên chúng tôi lỡ chuyến nối.", "target": "late"},
+      {"text": "The manager spoke highly about the team's efforts.", "translation": "Quản lý đánh giá cao nỗ lực của nhóm.", "target": "highly"},
+      {"text": "It offers a wide selection of hot meals and salads.", "translation": "Nơi này có nhiều lựa chọn món nóng và salad.", "target": "wide"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "\"works hardly\" nghĩa là hầu như không làm, không phải làm chăm chỉ.",
+      "Có \"have/has + V3\" và nghĩa \"gần đây\" → lately.",
+      "close to + số liệu (gần bằng); closely + động từ (monitor closely)."
+    ]}
+  ]
+},
+
+{
+  "id": "ptc-adjective", "topicId": "g:topic:participle",
+  "title": "Tính từ đuôi -ing và -ed", "english": "Participle Adjectives",
+  "summary": "Hiện tại phân từ (V-ing) và quá khứ phân từ (V3/-ed) có thể làm tính từ. V-ing mang nghĩa CHỦ ĐỘNG (gây ra, đang diễn ra). V3 mang nghĩa BỊ ĐỘNG (cảm thấy, đã bị tác động).",
+  "blocks": [
+    {"type": "transform", "caption": "Tin tức gây ngạc nhiên (surprising) → mọi người cảm thấy ngạc nhiên (surprised).",
+     "fromLabel": "Vật gây ra cảm xúc (-ing)", "toLabel": "Người cảm thấy (-ed)",
+     "from": ["The news", "was", "surprising"], "to": ["Everyone", "was", "surprised"],
+     "links": [[1, 1], [2, 2]]},
+    {"type": "formula", "title": "Cách chọn", "rows": [
+      {"label": "V-ing: gây ra cảm xúc", "value": "interesting, surprising, encouraging, confusing", "example": "The sales figures are very encouraging."},
+      {"label": "V3: người cảm thấy", "value": "interested, surprised, delighted, confused", "example": "Employees were confused about the schedule."},
+      {"label": "V-ing: đang diễn ra", "value": "growing demand, rising costs, existing customers", "example": "We have a growing demand for skilled workers."},
+      {"label": "V3: đã bị tác động", "value": "damaged parts, revised prices, attached files", "example": "All damaged parts will be replaced."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "We were delighted to hear about your promotion.", "translation": "Chúng tôi rất vui khi nghe tin bạn được thăng chức.", "target": "delighted"},
+      {"text": "The sales figures for the last quarter are very encouraging.", "translation": "Doanh số quý trước rất đáng khích lệ.", "target": "encouraging"},
+      {"text": "The revised prices will take effect next month.", "translation": "Giá đã điều chỉnh sẽ áp dụng từ tháng sau.", "target": "revised"},
+      {"text": "The workshop was long but interesting.", "translation": "Buổi hội thảo dài nhưng thú vị.", "target": "interesting"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Chủ ngữ là người + be + cảm xúc → -ed (I was interested); chủ ngữ là vật/sự việc → -ing.",
+      "Danh từ chịu tác động (files được đính kèm, parts bị hỏng) → V3.",
+      "competitive (mức lương cạnh tranh) là tính từ đuôi -ive chứ không phải phân từ; đừng chọn competing."
+    ]}
+  ]
+},
+
+{
+  "id": "ptc-reduced", "topicId": "g:topic:participle",
+  "title": "Rút gọn mệnh đề bằng phân từ", "english": "Participle Phrases",
+  "summary": "Mệnh đề quan hệ và mệnh đề trạng ngữ có thể rút gọn: bỏ đại từ quan hệ (và be), giữ lại V-ing nếu chủ động, V3 nếu bị động.",
+  "blocks": [
+    {"type": "transform", "caption": "Bỏ \"which are\", giữ lại attached (V3 vì tài liệu ĐƯỢC đính kèm).",
+     "fromLabel": "Mệnh đề quan hệ", "toLabel": "Rút gọn",
+     "from": ["The documents", "which are", "attached to this e-mail", "are confidential."],
+     "to": ["The documents", "attached to this e-mail", "are confidential."],
+     "links": [[0, 0], [2, 1], [3, 2]]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Chủ động → V-ing", "value": "N + who/which + V → N + V-ing", "example": "Passengers traveling on Flight 208 ..."},
+      {"label": "Bị động → V3", "value": "N + who/which + be + V3 → N + V3", "example": "Items purchased online can be returned."},
+      {"label": "Đầu câu, chủ động", "value": "V-ing ..., S + V", "example": "Following the instructions, you will avoid errors."},
+      {"label": "Đầu câu, bị động", "value": "V3 ..., S + V", "example": "Founded in 1985, the company now employs 800 people."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "Passengers traveling on Flight 208 should proceed to Gate 5.", "translation": "Hành khách đi chuyến bay 208 vui lòng đến cổng 5.", "target": "traveling"},
+      {"text": "Founded in 1985, the company now employs over 800 people.", "translation": "Thành lập năm 1985, công ty nay có hơn 800 nhân viên.", "target": "Founded"},
+      {"text": "Please use the form provided below to submit your request.", "translation": "Vui lòng dùng mẫu đơn bên dưới để gửi yêu cầu.", "target": "provided"},
+      {"text": "Anyone wishing to attend must register by Monday.", "translation": "Ai muốn tham dự phải đăng ký trước thứ Hai.", "target": "wishing"},
+      {"text": "The report containing the new findings was published today.", "translation": "Báo cáo chứa các phát hiện mới được công bố hôm nay.", "target": "containing"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Danh từ tự làm hành động (passengers travel) → V-ing; danh từ bị tác động (items are purchased) → V3.",
+      "Có tân ngữ sau chỗ trống (containing the findings) → thường V-ing; có by/giới từ thay tân ngữ → thường V3.",
+      "Câu đã có động từ chính thì chỗ trống sau danh từ không thể là động từ chia thì."
+    ]}
+  ]
+}
+
+],
+"questions": {
+  "g:modal-01": "modal-obligation", "g:modal-02": "modal-obligation", "g:modal-03": "modal-deduction", "g:modal-04": "modal-ability", "g:modal-05": "modal-ability",
+  "g:modal-06": "modal-deduction", "g:modal-07": "modal-ability", "g:modal-08": "modal-obligation", "g:modal-09": "modal-ability", "g:modal-10": "modal-obligation",
+  "g:modal-11": "modal-ability", "g:modal-12": "modal-ability", "g:modal-13": "modal-deduction", "g:modal-14": "modal-obligation", "g:modal-15": "modal-obligation",
+  "g:modal-16": "modal-ability", "g:modal-17": "modal-ability", "g:modal-18": "modal-deduction", "g:modal-19": "modal-deduction", "g:modal-20": "modal-ability",
+  "g:modal-21": "modal-obligation", "g:modal-22": "modal-obligation", "g:modal-23": "modal-deduction", "g:modal-24": "modal-obligation", "g:modal-25": "modal-ability",
+
+  "g:prep-01": "pt-span", "g:prep-02": "pt-span", "g:prep-03": "pt-span", "g:prep-04": "pt-span", "g:prep-05": "pt-point",
+  "g:prep-time-06": "pt-span", "g:prep-time-07": "pt-point", "g:prep-time-08": "pt-point", "g:prep-time-09": "pt-point", "g:prep-time-10": "pt-span",
+  "g:prep-time-11": "pt-span", "g:prep-time-12": "pt-span", "g:prep-time-13": "pt-span", "g:prep-time-14": "pt-point", "g:prep-time-15": "pt-span",
+  "g:prep-time-16": "pt-point", "g:prep-time-17": "pt-span", "g:prep-time-18": "pt-point", "g:prep-time-19": "pt-point", "g:prep-time-20": "pt-span",
+  "g:prep-time-21": "pt-point", "g:prep-time-22": "pt-span", "g:prep-time-23": "pt-span", "g:prep-time-24": "pt-point", "g:prep-time-25": "pt-span",
+
+  "g:determiner-01": "det-articles", "g:determiner-02": "det-articles", "g:determiner-03": "det-quantity", "g:determiner-04": "det-quantity", "g:determiner-05": "det-quantity",
+  "g:determiner-06": "det-quantity", "g:determiner-07": "det-articles", "g:determiner-08": "det-articles", "g:determiner-09": "det-quantity", "g:determiner-10": "det-articles",
+  "g:determiner-11": "det-quantity", "g:determiner-12": "det-quantity", "g:determiner-13": "det-quantity", "g:determiner-14": "det-quantity", "g:determiner-15": "det-articles",
+  "g:determiner-16": "det-quantity", "g:determiner-17": "det-quantity", "g:determiner-18": "det-quantity", "g:determiner-19": "det-quantity", "g:determiner-20": "det-quantity",
+  "g:determiner-21": "det-quantity", "g:determiner-22": "det-quantity", "g:determiner-23": "det-quantity", "g:determiner-24": "det-quantity", "g:determiner-25": "det-quantity",
+
+  "g:adj-adv-01": "aa-position", "g:adj-adv-02": "aa-position", "g:adj-adv-03": "aa-position", "g:adj-adv-04": "aa-position", "g:adj-adv-05": "aa-position",
+  "g:adj-adv-06": "aa-position", "g:adj-adv-07": "aa-tricky", "g:adj-adv-08": "aa-tricky", "g:adj-adv-09": "aa-tricky", "g:adj-adv-10": "aa-tricky",
+  "g:adj-adv-11": "aa-tricky", "g:adj-adv-12": "aa-position", "g:adj-adv-13": "aa-tricky", "g:adj-adv-14": "aa-position", "g:adj-adv-15": "aa-position",
+  "g:adj-adv-16": "aa-position", "g:adj-adv-17": "aa-position", "g:adj-adv-18": "aa-position", "g:adj-adv-19": "aa-tricky", "g:adj-adv-20": "aa-tricky",
+  "g:adj-adv-21": "aa-position", "g:adj-adv-22": "aa-tricky", "g:adj-adv-23": "aa-position", "g:adj-adv-24": "aa-position", "g:adj-adv-25": "aa-tricky",
+
+  "g:ptc-01": "ptc-reduced", "g:ptc-02": "ptc-reduced", "g:ptc-03": "ptc-adjective", "g:ptc-04": "ptc-adjective", "g:ptc-05": "ptc-reduced",
+  "g:ptc-06": "ptc-reduced", "g:ptc-07": "ptc-reduced", "g:ptc-08": "ptc-adjective", "g:ptc-09": "ptc-reduced", "g:ptc-10": "ptc-adjective",
+  "g:participle-11": "ptc-reduced", "g:participle-12": "ptc-reduced", "g:participle-13": "ptc-adjective", "g:participle-14": "ptc-adjective", "g:participle-15": "ptc-adjective",
+  "g:participle-16": "ptc-adjective", "g:participle-17": "ptc-reduced", "g:participle-18": "ptc-reduced", "g:participle-19": "ptc-adjective", "g:participle-20": "ptc-adjective"
+}
+}

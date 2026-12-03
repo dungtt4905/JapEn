@@ -1,0 +1,542 @@
+{
+"groups": [
+  {"topicId": "g:topic:agreement", "title": "Hòa hợp chủ ngữ và động từ", "lessons": ["agreement"]},
+  {"topicId": "g:topic:countable", "title": "Danh từ đếm được và không đếm được", "lessons": ["countable"]},
+  {"topicId": "g:topic:quantifier", "title": "Lượng từ", "lessons": ["quantifier"]},
+  {"topicId": "g:topic:noun-clause", "title": "Mệnh đề danh ngữ", "lessons": ["noun-clause"]},
+  {"topicId": "g:topic:indirect-question", "title": "Câu hỏi gián tiếp", "lessons": ["indirect-question"]},
+  {"topicId": "g:topic:reported-speech", "title": "Câu tường thuật", "lessons": ["reported-speech"]},
+  {"topicId": "g:topic:subjunctive", "title": "Thức giả định sau yêu cầu, đề nghị", "lessons": ["subjunctive"]},
+  {"topicId": "g:topic:time-clause", "title": "Thì trong mệnh đề thời gian và điều kiện", "lessons": ["time-clause"]},
+  {"topicId": "g:topic:reduced-clause", "title": "Mệnh đề trạng ngữ rút gọn", "lessons": ["reduced-clause"]},
+  {"topicId": "g:topic:purpose", "title": "Mệnh đề và cụm chỉ mục đích", "lessons": ["purpose"]},
+  {"topicId": "g:topic:transition", "title": "Trạng từ liên kết", "lessons": ["transition"]},
+  {"topicId": "g:topic:correlative", "title": "Liên từ tương quan", "lessons": ["correlative"]},
+  {"topicId": "g:topic:parallel", "title": "Cấu trúc song song", "lessons": ["parallel"]},
+  {"topicId": "g:topic:causative", "title": "Cấu trúc sai khiến", "lessons": ["causative"]},
+  {"topicId": "g:topic:degree", "title": "too, enough, so, such", "lessons": ["degree"]},
+  {"topicId": "g:topic:inversion", "title": "Đảo ngữ", "lessons": ["inversion"]}
+],
+"lessons": [
+
+{
+  "id": "agreement", "topicId": "g:topic:agreement",
+  "title": "Hòa hợp chủ ngữ và động từ", "english": "Subject-Verb Agreement",
+  "summary": "Động từ chia theo DANH TỪ CHÍNH của chủ ngữ. Cụm giới từ hay mệnh đề chen ở giữa không làm thay đổi số ít/số nhiều của động từ. Bước quan trọng nhất là tìm đúng danh từ chính.",
+  "blocks": [
+    {"type": "parts", "caption": "Danh từ chính là list (số ít); \"of approved suppliers\" chỉ bổ nghĩa nên bỏ qua.",
+     "items": [
+       {"text": "The list", "tag": "chủ ngữ chính"},
+       {"text": "of approved suppliers", "tag": "cụm bổ nghĩa (bỏ qua)"},
+       {"text": "is", "tag": "động từ số ít"},
+       {"text": "updated every quarter.", "tag": ""}
+     ]},
+    {"type": "formula", "title": "Các quy tắc hay gặp", "rows": [
+      {"label": "N + giới từ + N", "value": "chia theo danh từ đầu", "example": "The equipment in these labs is inspected annually."},
+      {"label": "each / every / every one of", "value": "+ động từ số ít", "example": "Each of the applicants is required to ..."},
+      {"label": "A and B / Both A and B", "value": "+ động từ số nhiều", "example": "Both the printer and the scanner need repair."},
+      {"label": "Either A or B / Neither A nor B", "value": "chia theo B (danh từ gần động từ)", "example": "Neither the manager nor the assistants were aware."},
+      {"label": "a number of + N số nhiều", "value": "+ động từ số nhiều", "example": "A number of employees have asked ..."},
+      {"label": "the number of + N số nhiều", "value": "+ động từ số ít", "example": "The number of visitors is increasing."},
+      {"label": "Danh từ không đếm được", "value": "+ động từ số ít", "example": "The information is accurate."},
+      {"label": "V-ing / mệnh đề làm chủ ngữ", "value": "+ động từ số ít", "example": "Hiring new staff takes time."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The list of approved suppliers is updated every quarter.", "translation": "Danh sách nhà cung cấp được duyệt cập nhật mỗi quý.", "target": "is"},
+      {"text": "Each of the applicants is required to submit two references.", "translation": "Mỗi ứng viên phải nộp hai thư giới thiệu.", "target": "is"},
+      {"text": "A number of employees have asked for flexible working hours.", "translation": "Nhiều nhân viên đã đề nghị giờ làm linh hoạt.", "target": "have"},
+      {"text": "Neither the manager nor the assistants were aware of the change.", "translation": "Cả quản lý lẫn các trợ lý đều không biết về thay đổi.", "target": "were"},
+      {"text": "Either the supervisor or the clerk locks the door at six.", "translation": "Hoặc giám sát hoặc nhân viên sẽ khóa cửa lúc sáu giờ.", "target": "locks"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Gạch bỏ cụm \"of ...\", \"in ...\", \"with ...\" rồi mới chia động từ.",
+      "Danh từ đứng sát động từ (laboratories) hay đánh lừa; hãy tìm danh từ đứng đầu (equipment).",
+      "equipment, information, furniture, advice luôn số ít."
+    ]}
+  ]
+},
+
+{
+  "id": "countable", "topicId": "g:topic:countable",
+  "title": "Danh từ đếm được và không đếm được", "english": "Countable and Uncountable Nouns",
+  "summary": "Danh từ đếm được có số ít và số nhiều, đi với a/an, many, few. Danh từ không đếm được không có số nhiều, không đi với a/an, và đi với much, little. TOEIC hay hỏi những danh từ mà tiếng Việt đếm được nhưng tiếng Anh thì không.",
+  "blocks": [
+    {"type": "formula", "title": "Danh từ không đếm được hay gặp", "rows": [
+      {"label": "Thông tin, lời khuyên", "value": "information, advice, feedback, knowledge, news"},
+      {"label": "Đồ vật chung", "value": "equipment, furniture, luggage, baggage, machinery, merchandise"},
+      {"label": "Công việc, tiến bộ", "value": "work, progress, research, assistance, permission"},
+      {"label": "Tiền, thời gian", "value": "money, cash, time (khoảng thời gian), traffic"}
+    ]},
+    {"type": "formula", "title": "Đi kèm với gì", "rows": [
+      {"label": "Đếm được", "value": "a/an, many, few, a few, several, a number of, these", "example": "How many employees work here?"},
+      {"label": "Không đếm được", "value": "much, little, a little, an amount of, a great deal of", "example": "How much luggage may I bring?"},
+      {"label": "Cả hai", "value": "some, any, a lot of, lots of, plenty of, most, all", "example": "some useful advice"},
+      {"label": "Đếm đơn vị", "value": "a piece of / an item of + N không đếm được", "example": "a piece of equipment, an item of furniture"}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The consultant gave us some useful advice.", "translation": "Chuyên gia cho chúng tôi vài lời khuyên hữu ích.", "target": "advice"},
+      {"text": "All laboratory equipment must be cleaned daily.", "translation": "Mọi thiết bị phòng thí nghiệm phải được lau chùi hằng ngày.", "target": "equipment"},
+      {"text": "How much luggage may I bring on board?", "translation": "Tôi được mang bao nhiêu hành lý lên máy bay?", "target": "much"},
+      {"text": "There are several job openings in the sales department.", "translation": "Phòng kinh doanh có vài vị trí đang tuyển.", "target": "openings"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Không thêm -s: \"advices\", \"equipments\", \"informations\" đều sai.",
+      "Không dùng a/an: \"an advice\" sai → a piece of advice.",
+      "Trước chỗ trống có several/many/these → danh từ số nhiều đếm được (openings)."
+    ]}
+  ]
+},
+
+{
+  "id": "quantifier", "topicId": "g:topic:quantifier",
+  "title": "Lượng từ", "english": "Quantifiers",
+  "summary": "Lượng từ cho biết số lượng. Chọn đúng lượng từ dựa vào danh từ đi sau: số ít, số nhiều hay không đếm được.",
+  "blocks": [
+    {"type": "bars", "caption": "few (rất ít, gần như không đủ) khác a few (một vài, đủ dùng).",
+     "items": [
+       {"label": "few", "value": 0.12, "note": "rất ít (tiêu cực)"},
+       {"label": "a few", "value": 0.35, "note": "một vài"},
+       {"label": "several", "value": 0.5, "note": "vài, một số"},
+       {"label": "many / numerous", "value": 0.85, "note": "nhiều", "highlight": true}
+     ]},
+    {"type": "formula", "title": "Bảng lượng từ", "rows": [
+      {"label": "+ N số ít", "value": "each, every, another, either, neither", "example": "Every employee is required to wear a badge."},
+      {"label": "+ N số nhiều", "value": "many, few, a few, several, numerous, both, a number of", "example": "The company received numerous applications."},
+      {"label": "+ không đếm được", "value": "much, little, a little, less, a great deal of, an amount of", "example": "There is very little information."},
+      {"label": "+ cả hai", "value": "some, any, most, all, a lot of, plenty of, more", "example": "Most of the staff have completed the training."},
+      {"label": "of + the/these/our + N", "value": "most of the / some of our / each of the", "example": "Each of the rooms has a projector."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "Every employee is required to wear an identification badge.", "translation": "Mọi nhân viên phải đeo thẻ nhân viên.", "target": "Every"},
+      {"text": "There is very little information about the new policy.", "translation": "Có rất ít thông tin về chính sách mới.", "target": "little"},
+      {"text": "Only a few seats remain for the workshop.", "translation": "Chỉ còn vài chỗ cho buổi hội thảo.", "target": "few"},
+      {"text": "Neither of the two proposals was approved, so a new one is needed.", "translation": "Không đề xuất nào trong hai cái được duyệt nên cần cái mới.", "target": "Neither"},
+      {"text": "The new system requires less maintenance than the old one.", "translation": "Hệ thống mới cần bảo trì ít hơn hệ thống cũ.", "target": "less"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Most + N (chung chung) nhưng most of + the/our + N: \"most of staff\" sai.",
+      "fewer + số nhiều, less + không đếm được.",
+      "Only a few (vẫn còn vài) – \"Only few\" ít gặp trong văn chuẩn."
+    ]}
+  ]
+},
+
+{
+  "id": "noun-clause", "topicId": "g:topic:noun-clause",
+  "title": "Mệnh đề danh ngữ", "english": "Noun Clauses",
+  "summary": "Mệnh đề danh ngữ là cả một mệnh đề (S + V) đóng vai trò danh từ: làm chủ ngữ, tân ngữ hoặc đứng sau giới từ. Nó mở đầu bằng that, whether/if, what, hoặc một từ để hỏi.",
+  "blocks": [
+    {"type": "parts", "caption": "Cả mệnh đề \"What the company needs most\" làm chủ ngữ, động từ is chia số ít.",
+     "items": [
+       {"text": "What the company needs most", "tag": "mệnh đề danh ngữ (chủ ngữ)"},
+       {"text": "is", "tag": "động từ"},
+       {"text": "an experienced accountant.", "tag": ""}
+     ]},
+    {"type": "formula", "title": "Từ mở đầu", "rows": [
+      {"label": "that", "value": "rằng (mệnh đề đầy đủ, nêu sự thật)", "example": "The report confirms that sales rose."},
+      {"label": "whether / if", "value": "liệu ... có hay không", "example": "We have not decided whether we will hire more staff."},
+      {"label": "what", "value": "cái mà (mệnh đề sau thiếu chủ ngữ/tân ngữ)", "example": "What the company needs is an accountant."},
+      {"label": "who / where / when / how / why", "value": "ai / ở đâu / khi nào / thế nào / tại sao", "example": "Ms. Chen explained how the software works."}
+    ]},
+    {"type": "list", "title": "Phân biệt nhanh", "items": [
+      "Mệnh đề sau đầy đủ, nghĩa \"rằng\" → that.",
+      "Mệnh đề sau đầy đủ, nghĩa \"liệu có không\" (decide, not sure, ask) → whether.",
+      "Mệnh đề sau thiếu một thành phần → what / who.",
+      "Đứng đầu câu làm chủ ngữ thì dùng Whether, không dùng If.",
+      "Trật tự trong mệnh đề danh ngữ là S + V, không đảo như câu hỏi."
+    ]},
+    {"type": "examples", "items": [
+      {"text": "What the company needs most is an experienced accountant.", "translation": "Điều công ty cần nhất là một kế toán có kinh nghiệm.", "target": "What"},
+      {"text": "The report confirms that sales rose in the second quarter.", "translation": "Báo cáo xác nhận doanh số tăng trong quý hai.", "target": "that"},
+      {"text": "We have not decided whether we will hire additional staff.", "translation": "Chúng tôi chưa quyết định có tuyển thêm người hay không.", "target": "whether"},
+      {"text": "Whether the new system will save money is still unclear.", "translation": "Liệu hệ thống mới có tiết kiệm tiền không vẫn chưa rõ.", "target": "Whether"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "what và that đều dịch là \"điều\" / \"rằng\" nhưng what thì mệnh đề sau thiếu thành phần, that thì mệnh đề sau đầy đủ.",
+      "Đầu câu làm chủ ngữ: Whether (đúng), If (sai)."
+    ]}
+  ]
+},
+
+{
+  "id": "indirect-question", "topicId": "g:topic:indirect-question",
+  "title": "Câu hỏi gián tiếp", "english": "Indirect Questions",
+  "summary": "Câu hỏi gián tiếp lồng một câu hỏi vào trong câu khác (Could you tell me..., I wonder...) để lịch sự hơn. Phần câu hỏi bên trong dùng trật tự câu kể S + V, không đảo trợ động từ.",
+  "blocks": [
+    {"type": "transform", "caption": "Câu hỏi trực tiếp đảo is lên trước. Câu gián tiếp trả is về sau chủ ngữ.",
+     "fromLabel": "Câu hỏi trực tiếp", "toLabel": "Câu hỏi gián tiếp",
+     "from": ["Where", "is", "the station?"], "to": ["Could you tell me", "where", "the station", "is?"],
+     "links": [[0, 1], [2, 2], [1, 3]]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Có từ để hỏi", "value": "... + wh- + S + V", "example": "Do you know when the shop opens?"},
+      {"label": "Câu hỏi Yes/No", "value": "... + whether / if + S + V", "example": "Please let us know whether you will attend."},
+      {"label": "Từ để hỏi là chủ ngữ", "value": "... + who / what + V", "example": "Do you know who booked the room?"},
+      {"label": "Bỏ do/does/did", "value": "chia thì vào động từ chính", "example": "She asked how much the ticket cost."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "Could you tell me where the station is?", "translation": "Bạn có thể chỉ tôi nhà ga ở đâu không?", "target": "the station is"},
+      {"text": "I do not know when the shop opens.", "translation": "Tôi không biết khi nào cửa hàng mở cửa.", "target": "opens"},
+      {"text": "She asked how much the ticket cost.", "translation": "Cô ấy hỏi vé giá bao nhiêu.", "target": "the ticket cost"},
+      {"text": "We are not sure what caused the delay.", "translation": "Chúng tôi không chắc điều gì gây ra sự chậm trễ.", "target": "caused"},
+      {"text": "I wonder if the package has arrived.", "translation": "Tôi tự hỏi không biết gói hàng đã đến chưa.", "target": "if"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Chọn đáp án có S + V (the station is), loại đáp án đảo (is the station).",
+      "Không còn do/does/did trong câu gián tiếp: \"when does the shop open\" → \"when the shop opens\"."
+    ]}
+  ]
+},
+
+{
+  "id": "reported-speech", "topicId": "g:topic:reported-speech",
+  "title": "Câu tường thuật", "english": "Reported Speech",
+  "summary": "Câu tường thuật thuật lại lời người khác. Khi động từ tường thuật ở quá khứ (said, told), động từ trong lời thuật thường lùi một thì. Ngoài ra cần nắm cấu trúc của said/told và ask/tell + O + to V.",
+  "blocks": [
+    {"type": "formula", "title": "Lùi thì", "rows": [
+      {"label": "Hiện tại đơn → quá khứ đơn", "value": "am/is → was; work → worked", "example": "\"I am busy\" → He said that he was busy."},
+      {"label": "Hiện tại tiếp diễn → quá khứ tiếp diễn", "value": "is working → was working"},
+      {"label": "HTHT / QKĐ → quá khứ hoàn thành", "value": "have improved / improved → had improved", "example": "She said that sales had improved."},
+      {"label": "will → would; can → could", "value": "may → might; must → had to", "example": "They announced that the store would close."},
+      {"label": "Trạng từ", "value": "this → that; tomorrow → the next day; next week → the following week"}
+    ]},
+    {"type": "formula", "title": "Động từ tường thuật", "rows": [
+      {"label": "say (that) + mệnh đề", "value": "không có tân ngữ người", "example": "The manager said that sales had improved."},
+      {"label": "tell + người + (that)", "value": "luôn có tân ngữ người", "example": "She told me that the meeting was canceled."},
+      {"label": "ask / tell + O + (not) to V", "value": "yêu cầu, bảo ai làm gì", "example": "He asked us to keep the doors closed."},
+      {"label": "suggest + V-ing / that S (should) V", "value": "đề nghị", "example": "Ms. Vo suggested delaying the launch."},
+      {"label": "recommend that + S + V nguyên mẫu", "value": "khuyên (giả định)", "example": "The consultant recommended that the firm lower its prices."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "Mr. Ito said that he was busy that week.", "translation": "Ông Ito nói rằng tuần đó ông bận.", "target": "was"},
+      {"text": "She told me that the meeting was canceled.", "translation": "Cô ấy bảo tôi rằng cuộc họp đã bị hủy.", "target": "told"},
+      {"text": "The sign told visitors not to touch the exhibits.", "translation": "Biển báo dặn khách không được chạm vào hiện vật.", "target": "not to touch"},
+      {"text": "They announced that the store would close the following week.", "translation": "Họ thông báo cửa hàng sẽ đóng cửa vào tuần sau đó.", "target": "would"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Sau chỗ trống là người (me, us) → told; không có người → said.",
+      "Phủ định của mệnh lệnh: tell/ask + O + NOT to V.",
+      "Điều luôn đúng hoặc vẫn còn đúng thì có thể không lùi thì."
+    ]}
+  ]
+},
+
+{
+  "id": "subjunctive", "topicId": "g:topic:subjunctive",
+  "title": "Thức giả định sau yêu cầu, đề nghị", "english": "The Subjunctive",
+  "summary": "Sau các động từ và tính từ mang nghĩa yêu cầu, đề nghị, tầm quan trọng, mệnh đề that dùng động từ NGUYÊN MẪU cho mọi chủ ngữ: không thêm -s, không chia thì, to be giữ nguyên là be.",
+  "blocks": [
+    {"type": "parts", "caption": "Chủ ngữ số ít (every employee) nhưng động từ vẫn là submit, không phải submits.",
+     "items": [
+       {"text": "The manager requested", "tag": "động từ yêu cầu"},
+       {"text": "that", "tag": ""},
+       {"text": "every employee", "tag": "chủ ngữ"},
+       {"text": "submit", "tag": "V nguyên mẫu"},
+       {"text": "the form by Friday.", "tag": ""}
+     ]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Động từ", "value": "recommend / suggest / request / require / insist / ask / demand / propose / stipulate + that + S + V", "example": "The board insisted that Mr. Ono lead the negotiations."},
+      {"label": "Tính từ", "value": "It is essential / important / necessary / vital / imperative + that + S + V", "example": "It is essential that the report be accurate."},
+      {"label": "Bị động", "value": "that + S + be + V3", "example": "We suggest that the schedule be reviewed."},
+      {"label": "Phủ định", "value": "that + S + not + V", "example": "He insisted that he not be disturbed."},
+      {"label": "Cách khác (Anh-Anh)", "value": "that + S + should + V", "example": "The manager insisted that he should not be disturbed."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The manager requested that every employee submit the form by Friday.", "translation": "Quản lý yêu cầu mọi nhân viên nộp đơn trước thứ Sáu.", "target": "submit"},
+      {"text": "It is essential that the report be accurate.", "translation": "Điều thiết yếu là báo cáo phải chính xác.", "target": "be"},
+      {"text": "Regulations require that all equipment be inspected twice a year.", "translation": "Quy định yêu cầu mọi thiết bị được kiểm tra hai lần một năm.", "target": "be"},
+      {"text": "We suggest that the schedule be reviewed before it is distributed.", "translation": "Chúng tôi đề nghị xem lại lịch trước khi phát.", "target": "be reviewed"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Thấy recommend/request/require/insist/essential + that → chọn V nguyên mẫu, loại submits/submitted/is.",
+      "Chủ ngữ là vật bị tác động → be + V3.",
+      "suggest + V-ing (không có that) là cấu trúc khác: suggest delaying."
+    ]}
+  ]
+},
+
+{
+  "id": "time-clause", "topicId": "g:topic:time-clause",
+  "title": "Thì trong mệnh đề thời gian và điều kiện", "english": "Tenses in Time Clauses",
+  "summary": "Trong mệnh đề bắt đầu bằng when, before, after, until, as soon as, once, if, unless, ta KHÔNG dùng will dù đang nói về tương lai. Dùng hiện tại đơn (hoặc hiện tại hoàn thành); will chỉ đặt ở mệnh đề chính.",
+  "blocks": [
+    {"type": "timeline", "caption": "Cả hai việc đều ở tương lai nhưng mệnh đề \"when the order arrives\" vẫn chia hiện tại đơn.",
+     "events": [
+       {"kind": "point", "from": 0.35, "label": "when the order arrives"},
+       {"kind": "point", "from": 0.6, "label": "we will call you", "lane": 1}
+     ]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Tương lai", "value": "will + V ... when / as soon as / until + hiện tại đơn", "example": "We will call you when the order arrives."},
+      {"label": "Nhấn mạnh xong trước", "value": "after / once / when + hiện tại hoàn thành", "example": "Once you have signed, you may begin."},
+      {"label": "Mệnh lệnh", "value": "Before you leave, please + V", "example": "Before you leave the office, turn off the lights."},
+      {"label": "By the time + hiện tại", "value": "→ will have + V3", "example": "By the time you arrive, we will have prepared the room."},
+      {"label": "By the time + quá khứ", "value": "→ had + V3", "example": "By the time the auditor arrived, the staff had organized the records."},
+      {"label": "While + quá khứ tiếp diễn", "value": "việc đang diễn ra thì việc khác xen vào", "example": "While Ms. Kim was talking on the phone, a visitor arrived."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "We will call you when the order arrives.", "translation": "Chúng tôi sẽ gọi bạn khi hàng đến.", "target": "arrives"},
+      {"text": "Please wait here until the manager returns.", "translation": "Vui lòng đợi ở đây đến khi quản lý quay lại.", "target": "returns"},
+      {"text": "As soon as we receive the results, we will post them.", "translation": "Ngay khi nhận kết quả, chúng tôi sẽ đăng lên.", "target": "receive"},
+      {"text": "By the time you arrive, we will have prepared the meeting room.", "translation": "Lúc bạn đến thì chúng tôi đã chuẩn bị xong phòng họp.", "target": "will have prepared"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "\"when the order will arrive\" là sai; dùng arrives.",
+      "Chủ ngữ số ít (the manager, the order) → nhớ thêm -s: returns, arrives.",
+      "Xem thêm các bài Tương lai hoàn thành và Quá khứ hoàn thành cho by the time."
+    ]}
+  ]
+},
+
+{
+  "id": "reduced-clause", "topicId": "g:topic:reduced-clause",
+  "title": "Mệnh đề trạng ngữ rút gọn", "english": "Reduced Adverbial Clauses",
+  "summary": "Khi hai mệnh đề có CÙNG chủ ngữ, mệnh đề trạng ngữ (when, while, before, after, if, unless, as...) có thể bỏ chủ ngữ và be. Giữ V-ing nếu chủ động, V3 nếu bị động.",
+  "blocks": [
+    {"type": "transform", "caption": "Hai vế cùng chủ ngữ she: bỏ she, đổi finished thành finishing.",
+     "fromLabel": "Đầy đủ", "toLabel": "Rút gọn",
+     "from": ["After", "she", "finished", "the report,", "she left."], "to": ["After", "finishing", "the report,", "she left."],
+     "links": [[0, 0], [2, 1], [3, 2], [4, 3]]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Chủ động", "value": "Liên từ + V-ing, S + V", "example": "Before submitting the report, check the figures."},
+      {"label": "Bị động", "value": "Liên từ + V3, S + V", "example": "If stored in a cool place, the product lasts a year."},
+      {"label": "Cụm cố định", "value": "unless otherwise stated / as described / as indicated / when necessary", "example": "Unless otherwise stated, all prices include tax."},
+      {"label": "So sánh", "value": "Compared with / to + N, ...", "example": "Compared with last year, sales have doubled."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "Before submitting the report, please check the figures.", "translation": "Trước khi nộp báo cáo, hãy kiểm tra số liệu.", "target": "Before submitting"},
+      {"text": "When operating the machine, wear safety glasses.", "translation": "Khi vận hành máy, hãy đeo kính bảo hộ.", "target": "operating"},
+      {"text": "If stored in a cool place, the product lasts a year.", "translation": "Nếu được bảo quản nơi mát, sản phẩm dùng được một năm.", "target": "stored"},
+      {"text": "Unless otherwise stated, all prices include tax.", "translation": "Trừ khi có ghi chú khác, mọi giá đã gồm thuế.", "target": "stated"},
+      {"text": "Compared with last year, sales have doubled.", "translation": "So với năm ngoái, doanh số đã tăng gấp đôi.", "target": "Compared"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Chủ ngữ của mệnh đề chính tự làm hành động → V-ing; chịu tác động (the product is stored) → V3.",
+      "Sau before/after/when/while thường là V-ing; sau if/unless/as/once thường gặp V3.",
+      "Sau before/after (là giới từ) không dùng to V hay V nguyên mẫu."
+    ]}
+  ]
+},
+
+{
+  "id": "purpose", "topicId": "g:topic:purpose",
+  "title": "Mệnh đề và cụm chỉ mục đích", "english": "Expressing Purpose",
+  "summary": "Để nói \"để làm gì\": dùng to V, in order to V, so as to V (cụm), hoặc so that / in order that + S + can/will/would (mệnh đề). for + V-ing / N chỉ công dụng của đồ vật.",
+  "blocks": [
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "to V / in order to V / so as to V", "value": "để (cùng chủ ngữ)", "example": "We arrived early to get good seats."},
+      {"label": "Phủ định", "value": "in order not to V / so as not to V", "example": "She saved the file twice so as not to lose it."},
+      {"label": "so that / in order that + S + can/will", "value": "để (có thể khác chủ ngữ), hiện tại", "example": "Please speak louder so that everyone can hear you."},
+      {"label": "so that + S + could/would", "value": "khi mệnh đề chính ở quá khứ", "example": "He wrote down the number so that he would not forget it."},
+      {"label": "for + V-ing / N", "value": "công dụng, mục đích của vật", "example": "This room is used for storing old files."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "We arrived early to get good seats.", "translation": "Chúng tôi đến sớm để có chỗ ngồi tốt.", "target": "to"},
+      {"text": "Please speak louder so that everyone can hear you.", "translation": "Vui lòng nói to hơn để mọi người nghe được.", "target": "so that"},
+      {"text": "The firm hired more staff in order to meet demand.", "translation": "Công ty tuyển thêm người để đáp ứng nhu cầu.", "target": "to meet"},
+      {"text": "This room is used for storing old files.", "translation": "Phòng này dùng để chứa hồ sơ cũ.", "target": "for"},
+      {"text": "She saved the file twice so as not to lose it.", "translation": "Cô ấy lưu tệp hai lần để khỏi mất.", "target": "not to"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Sau chỗ trống là S + can/will → so that; là động từ nguyên mẫu → to / in order to.",
+      "\"for + V nguyên mẫu\" sai: for get good seats ✗.",
+      "Vị trí của not: in order NOT to V."
+    ]}
+  ]
+},
+
+{
+  "id": "transition", "topicId": "g:topic:transition",
+  "title": "Trạng từ liên kết", "english": "Transition Words",
+  "summary": "Trạng từ liên kết (however, therefore, moreover...) nối ý giữa hai CÂU hoặc hai vế cách nhau bằng dấu chấm phẩy. Chúng thường được hỏi trong Part 6. Hãy chọn theo quan hệ nghĩa giữa câu trước và câu sau.",
+  "blocks": [
+    {"type": "formula", "title": "Theo quan hệ nghĩa", "rows": [
+      {"label": "Trái ngược", "value": "however, nevertheless, nonetheless, on the other hand, in contrast", "example": "The product is popular. However, it is expensive to produce."},
+      {"label": "Kết quả", "value": "therefore, consequently, as a result, thus, accordingly", "example": "Costs have risen sharply. Consequently, we must raise our prices."},
+      {"label": "Thêm ý", "value": "moreover, furthermore, in addition, additionally, besides", "example": "The new office is larger. Moreover, it is closer to the station."},
+      {"label": "Ví dụ", "value": "for example, for instance", "example": "Several departments will move. For example, the legal team ..."},
+      {"label": "Thời gian", "value": "meanwhile, in the meantime, afterward, then, subsequently", "example": "The renovation will take two weeks. Meanwhile, staff will work from home."},
+      {"label": "Điều kiện ngược", "value": "otherwise (nếu không thì)", "example": "Return the form by Friday; otherwise, your registration will be canceled."},
+      {"label": "Tóm lại / thực ra", "value": "in short, in fact, indeed, instead", "example": "We did not cancel the event. Instead, we moved it indoors."}
+    ]},
+    {"type": "parts", "caption": "Dấu câu: trạng từ liên kết đứng sau dấu chấm hoặc dấu chấm phẩy, và có dấu phẩy theo sau.",
+     "items": [
+       {"text": "The flight was canceled", "tag": "câu 1"},
+       {"text": ";", "tag": ""},
+       {"text": "therefore,", "tag": "trạng từ liên kết"},
+       {"text": "we had to reschedule.", "tag": "câu 2"}
+     ]},
+    {"type": "examples", "items": [
+      {"text": "The flight was canceled; therefore, we had to reschedule the meeting.", "translation": "Chuyến bay bị hủy, vì vậy chúng tôi phải dời cuộc họp.", "target": "therefore"},
+      {"text": "The product is popular. However, it is expensive to produce.", "translation": "Sản phẩm được ưa chuộng. Tuy nhiên chi phí sản xuất cao.", "target": "However"},
+      {"text": "The weather was terrible. Nevertheless, the event drew a large crowd.", "translation": "Thời tiết rất tệ. Dù vậy sự kiện vẫn đông người.", "target": "Nevertheless"},
+      {"text": "The renovation will take two weeks. Meanwhile, staff will work from home.", "translation": "Việc sửa chữa mất hai tuần. Trong thời gian đó nhân viên làm việc tại nhà.", "target": "Meanwhile"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Trạng từ liên kết không nối hai mệnh đề bằng dấu phẩy được: \"..., however we ...\" là sai; liên từ but thì được.",
+      "Đọc kỹ câu trước: tin xấu → kết quả xấu dùng therefore; tin xấu → kết quả tốt dùng nevertheless.",
+      "otherwise = nếu không làm vậy thì (thường đi sau một lời yêu cầu)."
+    ]}
+  ]
+},
+
+{
+  "id": "correlative", "topicId": "g:topic:correlative",
+  "title": "Liên từ tương quan", "english": "Correlative Conjunctions",
+  "summary": "Liên từ tương quan luôn đi theo CẶP cố định. Đề thường cho sẵn một nửa và hỏi nửa còn lại.",
+  "blocks": [
+    {"type": "formula", "title": "Các cặp cố định", "rows": [
+      {"label": "both A and B", "value": "cả A và B (động từ số nhiều)", "example": "Both the manager and her assistant will attend."},
+      {"label": "either A or B", "value": "hoặc A hoặc B", "example": "You may pay either by card or by bank transfer."},
+      {"label": "neither A nor B", "value": "không A cũng không B", "example": "Neither the printer nor the scanner is working."},
+      {"label": "not only A but (also) B", "value": "không những A mà còn B", "example": "The model is not only lighter but also more efficient."},
+      {"label": "whether A or B / or not", "value": "dù A hay B", "example": "Whether the economy improves or not, we will invest."},
+      {"label": "as well as / rather than", "value": "cũng như / thay vì", "example": "He speaks French as well as English."}
+    ]},
+    {"type": "list", "title": "Lưu ý", "items": [
+      "Hai vế A và B phải cùng dạng (cùng danh từ, cùng tính từ, cùng cụm giới từ): by card ... by bank transfer.",
+      "Với either/or, neither/nor: động từ chia theo B (danh từ gần động từ hơn)."
+    ]},
+    {"type": "examples", "items": [
+      {"text": "Both the manager and her assistant will attend the workshop.", "translation": "Cả quản lý và trợ lý của cô ấy sẽ dự hội thảo.", "target": "and"},
+      {"text": "Neither the printer nor the scanner is working today.", "translation": "Hôm nay cả máy in lẫn máy quét đều không chạy.", "target": "nor"},
+      {"text": "The new model is not only lighter but also more energy efficient.", "translation": "Mẫu mới không chỉ nhẹ hơn mà còn tiết kiệm điện hơn.", "target": "but also"},
+      {"text": "Applicants can submit documents either online or in person.", "translation": "Ứng viên có thể nộp hồ sơ trực tuyến hoặc trực tiếp.", "target": "either"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Thấy neither → tìm nor; thấy either → or; thấy both → and; thấy not only → but also.",
+      "\"Neither ... or\" và \"both ... or\" là sai."
+    ]}
+  ]
+},
+
+{
+  "id": "parallel", "topicId": "g:topic:parallel",
+  "title": "Cấu trúc song song", "english": "Parallel Structure",
+  "summary": "Các thành phần được nối bằng and, or, but phải CÙNG DẠNG: danh từ với danh từ, V-ing với V-ing, to V với to V, tính từ với tính từ.",
+  "blocks": [
+    {"type": "parts", "caption": "Ba việc nối bằng dấu phẩy và and đều là V-ing.",
+     "items": [
+       {"text": "The job involves", "tag": ""},
+       {"text": "answering calls,", "tag": "V-ing"},
+       {"text": "scheduling meetings,", "tag": "V-ing"},
+       {"text": "and", "tag": ""},
+       {"text": "preparing reports.", "tag": "V-ing"}
+     ]},
+    {"type": "formula", "title": "Các dạng song song", "rows": [
+      {"label": "Động từ", "value": "to increase sales and (to) reduce costs", "example": "Our goal is to increase sales and reduce costs."},
+      {"label": "V-ing", "value": "answering, scheduling, and preparing", "example": "The job involves answering calls and preparing reports."},
+      {"label": "Tính từ", "value": "punctual, organized, and reliable", "example": "The ideal candidate is punctual and reliable."},
+      {"label": "Trạng từ", "value": "quickly, quietly, and efficiently", "example": "The system works quickly and efficiently."},
+      {"label": "Danh từ", "value": "sales, marketing, and finance", "example": "positions in sales, marketing, and finance"}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The job involves answering calls, scheduling meetings, and preparing reports.", "translation": "Công việc gồm nghe điện thoại, xếp lịch họp và chuẩn bị báo cáo.", "target": "preparing"},
+      {"text": "Our goal is to increase sales and reduce costs.", "translation": "Mục tiêu của chúng tôi là tăng doanh số và giảm chi phí.", "target": "reduce"},
+      {"text": "The ideal candidate is punctual, organized, and reliable.", "translation": "Ứng viên lý tưởng đúng giờ, ngăn nắp và đáng tin cậy.", "target": "reliable"},
+      {"text": "Employees may submit forms by e-mail or bring them to the office.", "translation": "Nhân viên có thể nộp đơn qua e-mail hoặc mang đến văn phòng.", "target": "bring"}
+    ]},
+    {"type": "tip", "title": "Cách làm", "items": [
+      "Tìm từ nối (and, or, but) rồi nhìn thành phần phía trước nó, sau đó chọn đáp án cùng dạng.",
+      "Với \"may submit ... or ___\" thì chỗ trống là V nguyên mẫu (cùng đi sau may)."
+    ]}
+  ]
+},
+
+{
+  "id": "causative", "topicId": "g:topic:causative",
+  "title": "Cấu trúc sai khiến", "english": "Causatives",
+  "summary": "Cấu trúc sai khiến diễn tả việc khiến, nhờ hoặc cho phép ai làm gì, hoặc nhờ người khác làm việc gì cho mình. Mỗi động từ đi với một dạng riêng: V nguyên mẫu, to V hoặc V3.",
+  "blocks": [
+    {"type": "transform", "caption": "Chủ động: nhờ AI làm (technician check). Bị động: nhờ làm CÁI GÌ (the network checked).",
+     "fromLabel": "have + người + V", "toLabel": "have + vật + V3",
+     "from": ["We had", "a technician", "check", "the network."], "to": ["We had", "the network", "checked."],
+     "links": [[0, 0], [3, 1], [2, 2]]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "make + người + V", "value": "bắt, khiến (không to)", "example": "The manager made everyone stay late."},
+      {"label": "have + người + V", "value": "nhờ, giao ai làm", "example": "We had a technician check the network."},
+      {"label": "let + người + V", "value": "để cho, cho phép", "example": "The company lets employees work from home."},
+      {"label": "get + người + to V", "value": "thuyết phục, nhờ được ai làm", "example": "We got the supplier to lower the price."},
+      {"label": "allow / permit / enable + người + to V", "value": "cho phép / giúp có thể", "example": "The policy allows staff to choose flexible hours."},
+      {"label": "have / get + vật + V3", "value": "nhờ người khác làm cái gì (bị động)", "example": "I need to have my car serviced."},
+      {"label": "help + người + (to) V", "value": "giúp (to tùy chọn)", "example": "This tool helps us (to) save time."},
+      {"label": "make it + adj + to V", "value": "khiến việc gì trở nên ...", "example": "The noise made it hard to concentrate."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The manager made everyone stay late on Friday.", "translation": "Quản lý bắt mọi người ở lại muộn hôm thứ Sáu.", "target": "stay"},
+      {"text": "I need to have my car serviced before the trip.", "translation": "Tôi cần đem xe đi bảo dưỡng trước chuyến đi.", "target": "serviced"},
+      {"text": "The new policy allows staff to choose flexible hours.", "translation": "Chính sách mới cho phép nhân viên chọn giờ linh hoạt.", "target": "to choose"},
+      {"text": "We got the supplier to lower the price.", "translation": "Chúng tôi thuyết phục được nhà cung cấp giảm giá.", "target": "to lower"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "make / have / let + người + V nguyên mẫu (không to); get / allow + người + to V.",
+      "Sau have/get là VẬT → V3 (have the report finished).",
+      "Bị động của make: be made to V (có to): He was made to stay."
+    ]}
+  ]
+},
+
+{
+  "id": "degree", "topicId": "g:topic:degree",
+  "title": "too, enough, so, such", "english": "Too, Enough, So, Such",
+  "summary": "too = quá mức (nên không thể). enough = đủ. so/such ... that = quá ... đến nỗi. Điểm khó là vị trí của chúng so với tính từ và danh từ.",
+  "blocks": [
+    {"type": "bars", "caption": "Với mức yêu cầu (1 người nhấc được): enough = vừa đủ đạt; too = vượt quá mức chấp nhận.",
+     "items": [
+       {"label": "not enough", "value": 0.35, "note": "chưa đủ"},
+       {"label": "enough", "value": 0.6, "note": "vừa đủ"},
+       {"label": "too", "value": 0.95, "note": "quá mức", "highlight": true}
+     ]},
+    {"type": "formula", "title": "Vị trí", "rows": [
+      {"label": "too + adj/adv (+ for sb) + to V", "value": "quá ... để có thể", "example": "The box is too heavy for one person to lift."},
+      {"label": "adj/adv + enough + to V", "value": "đủ ... để (enough đứng SAU tính từ)", "example": "The room is large enough to hold fifty people."},
+      {"label": "enough + N", "value": "đủ (enough đứng TRƯỚC danh từ)", "example": "We do not have enough chairs."},
+      {"label": "so + adj/adv + that", "value": "quá ... đến nỗi", "example": "The demand was so high that the item sold out."},
+      {"label": "such + (a/an) + adj + N + that", "value": "quá ... đến nỗi (có danh từ)", "example": "It was such a successful event that we will repeat it."},
+      {"label": "so many/much/few/little + N", "value": "quá nhiều/ít ... (dùng so, không dùng such)", "example": "There were so many applicants that ..."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "The box is too heavy for one person to lift.", "translation": "Cái thùng quá nặng, một người không nhấc nổi.", "target": "too"},
+      {"text": "The room is large enough to hold fifty people.", "translation": "Phòng đủ rộng cho năm mươi người.", "target": "enough"},
+      {"text": "It was such a successful event that we plan to repeat it.", "translation": "Sự kiện thành công đến mức chúng tôi định tổ chức lại.", "target": "such"},
+      {"text": "Ms. Lee spoke so quickly that we could not take notes.", "translation": "Cô Lee nói nhanh đến nỗi chúng tôi không ghi chép kịp.", "target": "so"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Sau chỗ trống là tính từ/trạng từ đứng một mình → so; có danh từ đi kèm → such.",
+      "\"enough large\" sai → large enough; nhưng \"enough chairs\" đúng.",
+      "too mang nghĩa tiêu cực (không làm được), khác very."
+    ]}
+  ]
+},
+
+{
+  "id": "inversion", "topicId": "g:topic:inversion",
+  "title": "Đảo ngữ", "english": "Inversion",
+  "summary": "Khi một trạng từ phủ định hoặc giới hạn (never, rarely, seldom, not only, only after, under no circumstances) đứng đầu câu, trợ động từ phải đảo lên trước chủ ngữ, giống như trong câu hỏi.",
+  "blocks": [
+    {"type": "transform", "caption": "Đưa never lên đầu câu, trợ động từ have đảo lên trước I.",
+     "fromLabel": "Câu thường", "toLabel": "Đảo ngữ",
+     "from": ["I", "have", "never", "seen", "such an event."], "to": ["Never", "have", "I", "seen", "such an event."],
+     "links": [[2, 0], [1, 1], [0, 2], [3, 3], [4, 4]]},
+    {"type": "formula", "title": "Công thức", "rows": [
+      {"label": "Never / Rarely / Seldom", "value": "+ trợ động từ + S + V", "example": "Rarely do our deliveries arrive late."},
+      {"label": "Not only ... but also", "value": "Not only + trợ ĐT + S + V, but S also V", "example": "Not only did he finish on time, but he also added charts."},
+      {"label": "Only after / Only when / Only by", "value": "đảo ở MỆNH ĐỀ CHÍNH", "example": "Only after the meeting did we hear the news."},
+      {"label": "Under no circumstances / In no way", "value": "+ trợ ĐT + S + V (tuyệt đối không)", "example": "Under no circumstances should you share your password."},
+      {"label": "Hardly / No sooner", "value": "Hardly had S V3 when ... / No sooner had S V3 than ...", "example": "No sooner had we arrived than it started to rain."},
+      {"label": "Điều kiện", "value": "Should / Were / Had + S ...", "example": "Xem bài Đảo ngữ câu điều kiện."}
+    ]},
+    {"type": "examples", "items": [
+      {"text": "Never have I seen such a well-organized event.", "translation": "Tôi chưa từng thấy sự kiện nào được tổ chức tốt như vậy.", "target": "have I seen"},
+      {"text": "Rarely do our deliveries arrive late.", "translation": "Hàng của chúng tôi hiếm khi giao trễ.", "target": "do"},
+      {"text": "Only after the meeting did we hear the news.", "translation": "Mãi sau cuộc họp chúng tôi mới nghe tin.", "target": "did we hear"},
+      {"text": "Under no circumstances should you share your password.", "translation": "Tuyệt đối không được chia sẻ mật khẩu.", "target": "should you"}
+    ]},
+    {"type": "tip", "title": "Bẫy TOEIC", "items": [
+      "Câu không có trợ động từ thì mượn do/does/did, và động từ chính trở về nguyên mẫu: Rarely do they arrive.",
+      "Chủ ngữ số ít ở hiện tại → does: Seldom does the manager miss a meeting.",
+      "Only after + N/mệnh đề, rồi mới đảo ở vế chính."
+    ]}
+  ]
+}
+
+]
+}

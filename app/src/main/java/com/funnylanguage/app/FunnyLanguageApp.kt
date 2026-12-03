@@ -6,6 +6,7 @@ import androidx.datastore.preferences.preferencesDataStore
 import androidx.work.ExistingWorkPolicy
 import com.funnylanguage.app.data.backup.BackupRepository
 import com.funnylanguage.app.data.content.ContentImporter
+import com.funnylanguage.app.data.content.GrammarGuideRepository
 import com.funnylanguage.app.data.db.AppDatabase
 import com.funnylanguage.app.data.progress.ProgressRepository
 import com.funnylanguage.app.data.settings.MusicRepository
@@ -62,6 +63,9 @@ class AppContainer(private val context: Context) {
     val sounds by lazy { BirdSounds(context) }
     val speaker by lazy { Speaker(context) }
     val music by lazy { MusicRepository(context.musicStore) }
+    val guide by lazy {
+        GrammarGuideRepository { path -> context.assets.open("content/$path").bufferedReader().use { it.readText() } }
+    }
     val contentImporter by lazy {
         ContentImporter(database) { path ->
             context.assets.open("content/$path").bufferedReader().use { it.readText() }

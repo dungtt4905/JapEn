@@ -80,6 +80,7 @@ private object Routes {
     const val SETTINGS = "settings"
     const val SOURCES = "sources"
     const val TOPICS = "topics"
+    const val GUIDE = "guide"
     fun topic(id: String) = "topic/$id"
     fun topicVocab(id: String, extra: Boolean) = "topic/$id/vocab/$extra"
     fun topicQuiz(id: String, extra: Boolean) = "topic/$id/quiz/$extra"
@@ -152,6 +153,7 @@ private fun Navigation(container: AppContainer) {
                 onVocab = { entry.go(nav, Routes.vocab(area, it)) },
                 onGrammar = { entry.go(nav, Routes.grammar(area, it)) },
                 onTimer = { entry.go(nav, Routes.TIMER) },
+                onGuide = { entry.go(nav, Routes.GUIDE) },
             )
         }
         composable("vocab/{area}/{extra}") { entry ->
@@ -161,6 +163,7 @@ private fun Navigation(container: AppContainer) {
             GrammarRoute(container, entry.area(), entry.extra()) { entry.back(nav) }
         }
         composable(Routes.TIMER) { entry -> TimerScreen(container) { entry.back(nav) } }
+        composable(Routes.GUIDE) { entry -> GrammarGuideScreen(container) { entry.back(nav) } }
         composable(Routes.SETTINGS) { entry ->
             SettingsScreen(container, onBack = { entry.back(nav) }, onSources = { entry.go(nav, Routes.SOURCES) })
         }

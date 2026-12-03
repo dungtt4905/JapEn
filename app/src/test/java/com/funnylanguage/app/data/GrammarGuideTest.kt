@@ -1,0 +1,83 @@
+package com.funnylanguage.app.data
+
+import android.content.Context
+import androidx.test.core.app.ApplicationProvider
+import com.funnylanguage.app.data.content.ContentParser
+import com.funnylanguage.app.data.content.GrammarGuide
+import com.funnylanguage.app.data.content.GuideBlock
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+
+/** Sổ tay ngữ pháp đọc được và khớp với ngân hàng câu TOEIC. */
+@RunWith(RobolectricTestRunner::class)
+class GrammarGuideTest {
+    private val context: Context = ApplicationProvider.getApplicationContext()
+
+    private fun read(path: String) = context.assets.open("content/$path").bufferedReader().use { it.readText() }
+
+    private val guide = GrammarGuide.read(::read)
+    private val bundle = ContentParser(::read).let { it.parse(it.manifest()) }
+
+    @Test
+    fun groupsPointAtRealTopics() {
+        val topics = bundle.toeicTopics.map { it.id }.toSet()
+        guide.groups.forEach { assertTrue(it.topicId, it.topicId in topics) }
+        assertEquals("Mọi chủ điểm TOEIC đều có bài", topics, guide.groups.map { it.topicId }.toSet())
+        val tenses = guide.group("g:topic:verb-tense")
+        assertNotNull(tenses)
+        assertEquals("12 thì tách riêng", 12, tenses!!.lessons.size)
+    }
+
+    @Test
+    fun everyQuestionOfSplitTopicsOpensItsOwnLesson() {
+        // Chủ điểm chỉ có một bài thì không cần gắn từng câu.
+        val covered = guide.groups.filter { it.lessons.size > 1 }.map { it.topicId }.toSet()
+        val questions = bundle.toeicQuestions.filter { it.topicId in covered }
+        val mapped = guide.mappedQuestions()
+        questions.forEach { q ->
+            val lessonId = mapped[q.id]
+            assertNotNull("Câu ${q.id} chưa gắn bài", lessonId)
+            assertEquals(q.id, q.topicId, guide.lesson(lessonId!!)!!.topicId)
+            assertEquals(lessonId, guide.lessonFor(q.topicId, q.id)!!.id)
+        }
+        val ids = bundle.toeicQuestions.map { it.id }.toSet()
+        mapped.keys.forEach { assertTrue("Không có câu $it", it in ids) }
+    }
+
+    @Test
+    fun blocksAreWellFormed() {
+        guide.groups.flatMap { it.lessons }.map { guide.lesson(it)!! }.forEach { lesson ->
+            assertTrue(lesson.id, lesson.summary.isNotBlank() && lesson.blocks.isNotEmpty())
+            assertTrue("${lesson.id} thiếu ví dụ", lesson.blocks.any { it is GuideBlock.Examples })
+            lesson.blocks.forEach { block ->
+                when (block) {
+                    is GuideBlock.Examples -> block.items.forEach {
+                        assertTrue("${lesson.id}: ${it.target}", it.target in it.text)
+                    }
+                    is GuideBlock.Timeline -> {
+                        val points = block.events.flatMap { listOf(it.from, it.to) } + block.marks.map { it.at }
+                        points.forEach { assertTrue(lesson.id, it in -1f..1f) }
+                        block.events.forEach { assertTrue(lesson.id, it.from <= it.to && it.lane in 0..1) }
+                    }
+                    is GuideBlock.Bars -> block.items.forEach { assertTrue(lesson.id, it.value in 0f..1f) }
+                    is GuideBlock.Transform -> block.links.forEach {
+                        assertEquals(2, it.size)
+                        assertTrue(lesson.id, it[0] in block.from.indices && it[1] in block.to.indices)
+                    }
+                    else -> Unit
+                }
+            }
+        }
+    }
+
+    @Test
+    fun singleLessonTopicOpensItsLesson() {
+        val group = guide.groups.first { it.lessons.size == 1 }
+        assertEquals(group.lessons.single(), guide.lessonFor(group.topicId, "g:bat-ky")!!.id)
+        assertEquals(null, guide.lessonFor("g:topic:khong-co"))
+    }
+}
