@@ -133,6 +133,21 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         return best
     }
 
+    /** Kỷ lục trò "Chữ rơi" của từng khu. */
+    fun bestRain(area: Area): Flow<Int> = store.data.map { it[rainKey(area)] ?: 0 }
+
+    /** Ghi điểm "Chữ rơi" nếu cao hơn kỷ lục; trả về true khi lập kỷ lục mới. */
+    suspend fun recordRain(area: Area, score: Int): Boolean {
+        var best = false
+        store.edit {
+            if (score > (it[rainKey(area)] ?: 0)) {
+                it[rainKey(area)] = score
+                best = true
+            }
+        }
+        return best
+    }
+
     /** Xoá kỷ lục của trò "Chim vượt rừng" đã gỡ khỏi app. */
     suspend fun dropRemovedGameScores() {
         store.edit { prefs ->
@@ -234,6 +249,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
     }
 
     private fun scrambleKey(area: Area) = intPreferencesKey("scramble_best_${area.name}")
+    private fun rainKey(area: Area) = intPreferencesKey("rain_best_${area.name}")
     private fun levelKey(area: Area) = stringPreferencesKey("level_${area.name}")
     private fun wordsKey(area: Area) = intPreferencesKey("custom_words_${area.name}")
     private fun grammarKey(area: Area) = intPreferencesKey("custom_grammar_${area.name}")

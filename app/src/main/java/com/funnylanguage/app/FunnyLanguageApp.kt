@@ -14,6 +14,7 @@ import com.funnylanguage.app.data.settings.SettingsRepository
 import com.funnylanguage.app.data.study.CustomRepository
 import com.funnylanguage.app.data.study.GrammarRepository
 import com.funnylanguage.app.data.study.HabitRepository
+import com.funnylanguage.app.data.study.RainRepository
 import com.funnylanguage.app.data.study.ScrambleRepository
 import com.funnylanguage.app.data.study.SkillRepository
 import com.funnylanguage.app.data.study.StudyRepository
@@ -52,6 +53,7 @@ class AppContainer(private val context: Context) {
     val study by lazy { StudyRepository(database, progress, settings, LocalClock) }
     val habits by lazy { HabitRepository(database, LocalClock) }
     val scramble by lazy { ScrambleRepository(database, settings) }
+    val rain by lazy { RainRepository(database, study, settings, LocalClock) }
     val custom by lazy { CustomRepository(database, LocalClock) }
     val grammar by lazy { GrammarRepository(database, progress, settings, habits, study, LocalClock) }
     val skills by lazy {

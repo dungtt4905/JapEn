@@ -80,6 +80,7 @@ fun AreaScreen(
     onGuide: () -> Unit = {},
     onStarred: () -> Unit = {},
     onGame: () -> Unit = {},
+    onRain: () -> Unit = {},
 ) {
     val settings by container.settings.settings.collectAsState(Settings())
     val chosen = settings.area(area)
@@ -109,7 +110,8 @@ fun AreaScreen(
 
         VocabCard(area, overview, onVocab)
         val best by container.settings.bestScramble(area).collectAsState(0)
-        GameCard(area, best, onGame)
+        val bestRain by container.settings.bestRain(area).collectAsState(0)
+        GameCard(area, best, bestRain, onGame, onRain)
 
         if (japanese != null) {
             SkillCard(
@@ -256,21 +258,28 @@ private fun Muted(text: String) {
     Text(text, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
 }
 
-/** Trò xếp câu tốc độ: luyện trật tự câu bằng câu ví dụ của từ đã học. */
+/** Trò chơi ôn bài: xếp câu tốc độ và chữ rơi. */
 @Composable
-private fun GameCard(area: Area, best: Int, onGame: () -> Unit) {
+private fun GameCard(area: Area, bestScramble: Int, bestRain: Int, onScramble: () -> Unit, onRain: () -> Unit) {
     SectionCard(
-        "Xếp câu tốc độ",
-        subtitle = if (best > 0) "Kỷ lục: $best điểm" else "Trò chơi",
+        "Trò chơi",
+        subtitle = "Ôn từ đã học mà không chán",
         art = { Bird(area.scene.mascot, Modifier.size(40.dp), pose = Pose.HAPPY) },
         tree = 3,
     ) {
-        Muted("Đua với đồng hồ, ghép mảnh thành câu ví dụ của từ đã học. Đúng liền tay để nhân điểm, có câu vàng ×3.")
-        OutlinedButton(
-            onGame,
-            Modifier.fillMaxWidth().heightIn(min = 52.dp),
-            shape = MaterialTheme.shapes.medium,
-        ) { Text("Chơi") }
+        GameRow("Xếp câu tốc độ", "Đua với đồng hồ, ghép mảnh thành câu ví dụ.", bestScramble, onScramble)
+        GameRow("Chữ rơi", "Nghĩa rơi xuống, chạm đúng từ trước khi chạm đất.", bestRain, onRain)
+    }
+}
+
+@Composable
+private fun GameRow(title: String, description: String, best: Int, onPlay: () -> Unit) {
+    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+        Column(Modifier.weight(1f)) {
+            Text(title, style = MaterialTheme.typography.titleSmall)
+            Muted(if (best > 0) "$description Kỷ lục: $best" else description)
+        }
+        OutlinedButton(onPlay, Modifier.heightIn(min = 48.dp), shape = MaterialTheme.shapes.medium) { Text("Chơi") }
     }
 }
 
