@@ -29,6 +29,12 @@ object NightNagRules {
      * Các thói quen cần nhắc lúc [now]; rỗng nghĩa là không gửi gì.
      * [busy] là đang mở phiên học hoặc đồng hồ đọc/nghe đang chạy.
      */
-    fun pending(now: ZonedDateTime, done: Set<Habit>, busy: Boolean, from: LocalTime): List<Habit> =
-        if (busy || now.toLocalTime().isBefore(from)) emptyList() else Habit.entries.filterNot { it in done }
+    fun pending(
+        now: ZonedDateTime,
+        done: Set<Habit>,
+        busy: Boolean,
+        from: LocalTime,
+        habits: Set<Habit> = HabitRules.CORE,
+    ): List<Habit> =
+        if (busy || now.toLocalTime().isBefore(from)) emptyList() else Habit.entries.filter { it in habits && it !in done }
 }

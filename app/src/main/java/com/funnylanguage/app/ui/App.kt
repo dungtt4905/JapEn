@@ -26,7 +26,9 @@ import com.funnylanguage.app.data.settings.Settings
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.Habit
 import com.funnylanguage.app.domain.N2Skill
+import com.funnylanguage.app.domain.QuestionBank
 import com.funnylanguage.app.ui.game.AdventureRoute
+import com.funnylanguage.app.ui.game.TownRoute
 import com.funnylanguage.app.ui.game.RainRoute
 import com.funnylanguage.app.ui.game.ScrambleRoute
 import com.funnylanguage.app.ui.session.CustomQuizRoute
@@ -84,6 +86,7 @@ private object Routes {
     const val SOURCES = "sources"
     const val TOPICS = "topics"
     const val GUIDE = "guide"
+    fun guide(area: Area) = "guide/${area.name}"
     fun topic(id: String) = "topic/$id"
     fun topicVocab(id: String, extra: Boolean) = "topic/$id/vocab/$extra"
     fun topicQuiz(id: String, extra: Boolean) = "topic/$id/quiz/$extra"
@@ -96,6 +99,7 @@ private object Routes {
     fun game(area: Area) = "game/${area.name}"
     fun rain(area: Area) = "rain/${area.name}"
     fun adventure(area: Area) = "adventure/${area.name}"
+    fun town(area: Area) = "town/${area.name}"
 }
 
 private fun NavBackStackEntry.area() = Area.valueOf(arguments!!.getString("area")!!)
@@ -162,11 +166,12 @@ private fun Navigation(container: AppContainer) {
                 onVocab = { entry.go(nav, Routes.vocab(area, it)) },
                 onGrammar = { entry.go(nav, Routes.grammar(area, it)) },
                 onTimer = { entry.go(nav, Routes.TIMER) },
-                onGuide = { entry.go(nav, Routes.GUIDE) },
+                onGuide = { entry.go(nav, Routes.guide(area)) },
                 onStarred = { entry.go(nav, Routes.areaStarred(area)) },
                 onGame = { entry.go(nav, Routes.game(area)) },
                 onRain = { entry.go(nav, Routes.rain(area)) },
                 onAdventure = { entry.go(nav, Routes.adventure(area)) },
+                onTown = { entry.go(nav, Routes.town(area)) },
             )
         }
         composable("area/{area}/starred") { entry ->
@@ -196,8 +201,12 @@ private fun Navigation(container: AppContainer) {
         composable("adventure/{area}") { entry ->
             AdventureRoute(container, entry.area()) { entry.back(nav) }
         }
+        composable("town/{area}") { entry ->
+            TownRoute(container, entry.area()) { entry.back(nav) }
+        }
         composable(Routes.TIMER) { entry -> TimerScreen(container) { entry.back(nav) } }
         composable(Routes.GUIDE) { entry -> GrammarGuideScreen(container) { entry.back(nav) } }
+        composable("guide/{area}") { entry -> GrammarGuideScreen(container, entry.area()) { entry.back(nav) } }
         composable(Routes.SETTINGS) { entry ->
             SettingsScreen(container, onBack = { entry.back(nav) }, onSources = { entry.go(nav, Routes.SOURCES) })
         }
@@ -225,9 +234,12 @@ private suspend fun studyRoute(container: AppContainer, habit: Habit): String = 
             else -> Routes.area(Area.JA)
         }
     }
-    Habit.TOEIC -> when {
-        !container.study.vocabDoneToday(Area.EN) -> Routes.vocab(Area.EN, false)
-        !container.grammar.toeicOverview().doneToday -> Routes.grammar(Area.EN, false)
-        else -> Routes.area(Area.EN)
-    }
+    Habit.TOEIC -> bankRoute(container, QuestionBank.TOEIC)
+    Habit.BJT -> bankRoute(container, QuestionBank.BJT)
+}
+
+private suspend fun bankRoute(container: AppContainer, bank: QuestionBank): String = when {
+    !container.study.vocabDoneToday(bank.area) -> Routes.vocab(bank.area, false)
+    !container.grammar.toeicOverview(bank).doneToday -> Routes.grammar(bank.area, false)
+    else -> Routes.area(bank.area)
 }

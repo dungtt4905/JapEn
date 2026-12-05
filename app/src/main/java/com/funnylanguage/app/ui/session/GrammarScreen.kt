@@ -1,5 +1,7 @@
 package com.funnylanguage.app.ui.session
 
+import com.funnylanguage.app.domain.Listening
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.FlowRow
@@ -63,7 +65,7 @@ fun GrammarRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
     val furigana = settings.showFurigana
     val scope = rememberCoroutineScope()
     val state = model.state
-    val guide = if (area == Area.EN) rememberGrammarGuide(container) else null
+    val guide = if (area == Area.EN || area == Area.BJT) rememberGrammarGuide(container, area) else null
     // Bài giải thích đang mở, null khi đóng.
     var guideLesson by rememberSaveable { mutableStateOf<String?>(null) }
 
@@ -80,7 +82,7 @@ fun GrammarRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
         onClose = onClose,
         scene = area.scene,
         topEnd = {
-            if (area == Area.JA) {
+            if (area.japanese) {
                 FuriganaToggle(furigana) { scope.launch { container.settings.setShowFurigana(it) } }
             }
         },
@@ -118,7 +120,21 @@ fun GrammarRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
                     else -> "Câu hỏi"
                 }
                 Header(title, state.position, state.total)
-                QuestionBody(state.question, state.selected, furigana, onChoose = model::choose)
+                val question = state.question
+                val listen: ((Boolean) -> Unit)? = if (question.listening && question.context != null) {
+                    { slow ->
+                        container.speaker.speak(
+                            Listening.spoken(question.context),
+                            SpeechLanguage.JA,
+                            if (slow) Speaker.SLOW_RATE else Speaker.NORMAL_RATE,
+                        )
+                    }
+                } else {
+                    null
+                }
+                // Câu nghe hiểu: tự đọc hội thoại khi câu hiện ra.
+                LaunchedEffect(question.itemId, state.position) { listen?.invoke(false) }
+                QuestionBody(question, state.selected, furigana, onListen = listen, onChoose = model::choose)
                 val selected = state.selected
                 if (selected != null) Verdict(selected == state.question.answerIndex)
                 UnstarPrompt(state.pattern?.id ?: state.question.itemId, container.progress)
@@ -131,12 +147,12 @@ fun GrammarRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
                             state.topicName?.let {
                                 Label("Chủ điểm")
                                 val lesson = guide?.lessonFor(q.topicId, q.id)
-                                if (lesson != null) GuideLink(it, lesson) { guideLesson = lesson.id } else Text(it)
+                                if (lesson != null) GuideLink(it, lesson, area) { guideLesson = lesson.id } else Text(it)
                             }
-                            Label("Cấu trúc")
-                            Text(q.structure, style = MaterialTheme.typography.titleMedium)
+                            Label(if (area == Area.BJT) "Ghi nhớ" else "Cấu trúc")
+                            RubyText(q.structure, furigana, style = MaterialTheme.typography.titleMedium)
                             Label("Lưu ý")
-                            Text(q.note)
+                            RubyText(q.note, furigana)
                         }
                     }
                     state.pattern?.let { pattern ->
@@ -163,7 +179,7 @@ fun GrammarRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
     }
     val open = guideLesson
     if (open != null && guide != null) {
-        GrammarGuideSheet(guide, open, container.speaker) { guideLesson = null }
+        GrammarGuideSheet(guide, open, container.speaker, area, furigana) { guideLesson = null }
     }
 }
 

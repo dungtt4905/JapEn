@@ -14,6 +14,7 @@ import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.ContentType
 import com.funnylanguage.app.domain.GrammarPlan
 import com.funnylanguage.app.domain.GrammarPlans
+import com.funnylanguage.app.domain.QuestionBank
 import com.funnylanguage.app.domain.QuotaRules
 import java.time.Clock
 import java.time.LocalDate
@@ -66,10 +67,16 @@ class GrammarRepository(
         content.grammarQuestions().associateBy { it.id },
     )
 
-    suspend fun toeicContent() = ToeicContent(
-        content.toeicTopics().associateBy { it.id },
-        content.toeicQuestions().associateBy { it.id },
-    )
+    suspend fun toeicContent(bank: QuestionBank = QuestionBank.TOEIC) = when (bank) {
+        QuestionBank.TOEIC -> ToeicContent(
+            content.toeicTopics().associateBy { it.id },
+            content.toeicQuestions().associateBy { it.id },
+        )
+        QuestionBank.BJT -> ToeicContent(
+            content.bjtTopics().associateBy { it.id },
+            content.bjtQuestions().associateBy { it.id },
+        )
+    }
 
     suspend fun n2Plan(random: Random): GrammarPlan {
         // Mẫu mới lấy theo cấp đang học; mẫu đến hạn và mẫu luyện lại gồm mọi cấp đã học.
@@ -93,63 +100,65 @@ class GrammarRepository(
         )
     }
 
-    private suspend fun toeicQuota(): Int {
-        val chosen = settings.settings.first().area(Area.EN)
-        return QuotaRules.quota(Area.EN, chosen.level, chosen.custom).grammarQuestions
+    private suspend fun toeicQuota(bank: QuestionBank): Int {
+        val chosen = settings.settings.first().area(bank.area)
+        return QuotaRules.quota(bank.area, chosen.level, chosen.custom).grammarQuestions
     }
 
-    private suspend fun answeredToeicToday() = dao.scheduledAnswersOn(ContentType.TOEIC_QUESTION, today())
+    private suspend fun answeredToeicToday(bank: QuestionBank) = dao.scheduledAnswersOn(bank.type, today())
 
     /** [extra] là "Học thêm": thêm một lượt đúng bằng chỉ tiêu. */
-    suspend fun toeicPlan(extra: Boolean): GrammarPlan {
-        val quota = toeicQuota()
-        val remaining = if (extra) quota else QuotaRules.remainingNew(quota, answeredToeicToday())
+    suspend fun toeicPlan(extra: Boolean, bank: QuestionBank = QuestionBank.TOEIC): GrammarPlan {
+        val quota = toeicQuota(bank)
+        val remaining = if (extra) quota else QuotaRules.remainingNew(quota, answeredToeicToday(bank))
         // Lấy hết câu đến hạn; [GrammarPlans.toeic] chia chỗ giữa câu sao, câu thường và câu mới.
-        val due = progress.dueReviews(ContentType.TOEIC_QUESTION, Int.MAX_VALUE).map { it.id }
-        val starred = dao.markedIds(ContentType.TOEIC_QUESTION).toSet()
-        val started = dao.allProgress(ContentType.TOEIC_QUESTION).mapTo(HashSet()) { it.itemId }
-        val fresh = content.toeicQuestions().map { it.id }.filter { it !in started }
+        val due = progress.dueReviews(bank.type, Int.MAX_VALUE).map { it.id }
+        val starred = dao.markedIds(bank.type).toSet()
+        val started = dao.allProgress(bank.type).mapTo(HashSet()) { it.itemId }
+        val fresh = toeicContent(bank).questions.values.sortedBy { it.sortOrder }.map { it.id }.filter { it !in started }
         return GrammarPlans.toeic(remaining, due, fresh, starred)
     }
 
-    suspend fun completeToeic() {
-        habits.logToday(ActivityKind.TOEIC_GRAMMAR)
-        settleEnglish()
+    suspend fun completeToeic(bank: QuestionBank = QuestionBank.TOEIC) {
+        habits.logToday(bank.practice)
+        settle(bank)
     }
 
     suspend fun completeVocab(area: Area) {
         study.completeVocabSession(area)
-        if (area == Area.EN) settleEnglish()
+        QuestionBank.of(area)?.let { settle(it) }
     }
 
+    suspend fun settleEnglish() = settle(QuestionBank.TOEIC)
+
     /**
-     * Thói quen TOEIC cần cả từ vựng lẫn ngữ pháp. Khi một phần đã xong mà phần kia không còn gì
+     * Thói quen TOEIC và BJT cần cả từ vựng lẫn câu luyện. Khi một phần đã xong mà phần kia không còn gì
      * để học hôm nay (chỉ tiêu 0 hoặc hết nội dung) thì ghi luôn phần kia.
      */
-    suspend fun settleEnglish() {
-        val vocab = habits.doneToday(ActivityKind.EN_VOCAB)
-        val grammar = habits.doneToday(ActivityKind.TOEIC_GRAMMAR)
-        if (vocab && !grammar && toeicPlan(extra = false).isEmpty) habits.logToday(ActivityKind.TOEIC_GRAMMAR)
+    suspend fun settle(bank: QuestionBank) {
+        val vocab = habits.doneToday(bank.vocab)
+        val grammar = habits.doneToday(bank.practice)
+        if (vocab && !grammar && toeicPlan(extra = false, bank).isEmpty) habits.logToday(bank.practice)
         if (grammar && !vocab) {
-            val plan = study.plan(Area.EN, extra = false)
-            if (plan.newIds.isEmpty() && plan.reviewIds.isEmpty()) habits.logToday(ActivityKind.EN_VOCAB)
+            val plan = study.plan(bank.area, extra = false)
+            if (plan.newIds.isEmpty() && plan.reviewIds.isEmpty()) habits.logToday(bank.vocab)
         }
     }
 
-    suspend fun toeicOverview(): ToeicOverview {
-        val toeic = toeicContent()
-        val quota = toeicQuota()
-        val answered = answeredToeicToday()
-        val remaining = toeicPlan(extra = false).tasks.size
-        val logs = dao.logsOfType(ContentType.TOEIC_QUESTION).filter { it.context != AnswerContext.RETRY }
+    suspend fun toeicOverview(bank: QuestionBank = QuestionBank.TOEIC): ToeicOverview {
+        val toeic = toeicContent(bank)
+        val quota = toeicQuota(bank)
+        val answered = answeredToeicToday(bank)
+        val remaining = toeicPlan(extra = false, bank).tasks.size
+        val logs = dao.logsOfType(bank.type).filter { it.context != AnswerContext.RETRY }
         val byTopic = logs.mapNotNull { log -> toeic.questions[log.itemId]?.let { it.topicId to log.correct } }
             .groupBy({ it.first }, { it.second })
         return ToeicOverview(
             quota = quota,
             answeredToday = answered,
             remaining = remaining,
-            doneToday = habits.doneToday(ActivityKind.TOEIC_GRAMMAR),
-            hasMore = toeicPlan(extra = true).tasks.isNotEmpty(),
+            doneToday = habits.doneToday(bank.practice),
+            hasMore = toeicPlan(extra = true, bank).tasks.isNotEmpty(),
             total = toeic.questions.size,
             stats = toeic.topics.values.mapNotNull { topic ->
                 byTopic[topic.id]?.let { results ->

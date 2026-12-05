@@ -30,7 +30,7 @@ data class Word(
     val speech: SpeechLanguage?
         get() = when {
             area == Area.EN || format == VocabFormat.ENGLISH -> SpeechLanguage.EN
-            area == Area.JA || format == VocabFormat.JAPANESE -> SpeechLanguage.JA
+            area.japanese || format == VocabFormat.JAPANESE -> SpeechLanguage.JA
             else -> null
         }
 

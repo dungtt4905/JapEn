@@ -240,18 +240,6 @@ private fun MapView(
     if (showNest) NestDialog(progress.gifts) { showNest = false }
 }
 
-@Composable
-private fun PixelCard(content: @Composable () -> Unit) {
-    Surface(
-        Modifier.fillMaxWidth().hardShadow(),
-        shape = PixelShape,
-        color = MaterialTheme.colorScheme.surface,
-        border = BorderStroke(3.dp, MaterialTheme.colorScheme.onSurface.copy(alpha = 0.7f)),
-    ) {
-        Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) { content() }
-    }
-}
-
 /** Thanh tổ chim: các món đã nhặt; chạm để xem cả bộ sưu tập. */
 @Composable
 private fun NestBar(gifts: List<AdventureGift>, onOpen: () -> Unit) {
@@ -345,7 +333,7 @@ private fun PlayView(
     var version by remember { mutableIntStateOf(0) }
     val chirp = LocalChirp.current
     val voice = area.scene.mascot.voice
-    val language = if (area == Area.JA) SpeechLanguage.JA else SpeechLanguage.EN
+    val language = if (area.japanese) SpeechLanguage.JA else SpeechLanguage.EN
 
     fun advance() {
         game.next()
@@ -424,22 +412,6 @@ private fun PlayView(
         }
         if (revealing && chosen != question.answer) BigButton("Tiếp", ::advance, accent = area.accent)
         Spacer(Modifier.height(12.dp))
-    }
-}
-
-/** Năm ô vuông cho năm câu: xanh đúng, đỏ sai, xám chưa làm. */
-@Composable
-private fun StageDots(total: Int, results: List<Boolean>) {
-    val success = LocalExtraColors.current.success.strong
-    Row(horizontalArrangement = Arrangement.spacedBy(5.dp), modifier = Modifier.padding(end = 8.dp)) {
-        repeat(total) { i ->
-            val color = when (results.getOrNull(i)) {
-                true -> success
-                false -> MaterialTheme.colorScheme.error
-                null -> MaterialTheme.colorScheme.outlineVariant
-            }
-            Box(Modifier.size(14.dp).background(color, PixelShape).border(2.dp, Color(0x66000000), PixelShape))
-        }
     }
 }
 

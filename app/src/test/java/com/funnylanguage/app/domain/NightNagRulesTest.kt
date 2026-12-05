@@ -24,7 +24,7 @@ class NightNagRulesTest {
         assertEquals(at(10, 20, 37), NightNagRules.next(at(10, 20, 32), evening))
         assertEquals(at(10, 23, 57), NightNagRules.next(at(10, 23, 52), evening))
         assertEquals(at(11, 20, 32), NightNagRules.next(at(10, 23, 57), evening))
-        assertEquals(Habit.entries, NightNagRules.pending(at(10, 20, 32), emptySet(), false, evening))
+        assertEquals(Habit.entries.filter { it in HabitRules.CORE }, NightNagRules.pending(at(10, 20, 32), emptySet(), false, evening))
         assertEquals(emptyList<Habit>(), NightNagRules.pending(at(10, 20, 31), emptySet(), false, evening))
     }
 

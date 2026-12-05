@@ -17,6 +17,14 @@ object QuotaRules {
 
     fun quota(area: Area, level: StudyLevel, custom: CustomAmount = CustomAmount()): DailyQuota {
         val ja = area == Area.JA
+        // Khu BJT: nhiều từ hơn khu Anh, câu luyện như câu TOEIC.
+        if (area == Area.BJT && level != StudyLevel.CUSTOM) {
+            return when (level) {
+                StudyLevel.BUSY -> DailyQuota(3, 3, 25)
+                StudyLevel.NORMAL -> DailyQuota(5, 5, 50)
+                else -> DailyQuota(10, 8, 90)
+            }
+        }
         return when (level) {
             StudyLevel.BUSY -> DailyQuota(if (ja) 3 else 2, if (ja) 0 else 3, 20)
             StudyLevel.NORMAL -> DailyQuota(if (ja) 7 else 3, if (ja) 0 else 5, 45)

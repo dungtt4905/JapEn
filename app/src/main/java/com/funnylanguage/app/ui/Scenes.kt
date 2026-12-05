@@ -61,6 +61,7 @@ enum class Scene(val mascot: BirdKind) {
 /** Chủ đề tự import dùng chung phong cảnh (và màu) với khu tiếng Anh. */
 val Area.scene: Scene
     @Composable get() = when {
+        this == Area.BJT -> Scene.JAPAN
         this != Area.JA -> Scene.EUROPE
         LocalJlptLevel.current == JlptLevel.N1 -> Scene.MOMIJI
         else -> Scene.JAPAN
@@ -247,7 +248,7 @@ private val FALLING = listOf(
 @Composable
 fun AreaBanner(area: Area) {
     val scenery = LocalExtraColors.current.scenery
-    val japanese = area == Area.JA
+    val japanese = area.japanese
     val scene = area.scene
     BoxWithConstraints(Modifier.fillMaxWidth().height(BANNER).clip(MaterialTheme.shapes.extraLarge)) {
         val width = maxWidth

@@ -19,6 +19,7 @@ import com.funnylanguage.app.domain.GrammarSession
 import com.funnylanguage.app.domain.GrammarStep
 import com.funnylanguage.app.domain.GrammarTask
 import com.funnylanguage.app.domain.Question
+import com.funnylanguage.app.domain.QuestionBank
 import com.funnylanguage.app.domain.QuestionKind
 import com.funnylanguage.app.domain.retryQuestionId
 import kotlin.random.Random
@@ -45,7 +46,7 @@ sealed interface GrammarScreenState {
     data class Summary(val correct: Int, val wrong: Int, val nothingToStudy: Boolean) : GrammarScreenState
 }
 
-/** Buổi ngữ pháp N2 (khu Nhật) hoặc bộ câu ngữ pháp TOEIC (khu Anh). */
+/** Buổi ngữ pháp N2 (khu Nhật) hoặc bộ câu luyện theo chủ điểm (TOEIC ở khu Anh, BJT ở khu thương mại). */
 class GrammarSessionViewModel(
     private val grammar: GrammarRepository,
     private val progress: ProgressRepository,
@@ -60,6 +61,7 @@ class GrammarSessionViewModel(
 
     private var n2: N2Content? = null
     private var toeic: ToeicContent? = null
+    private val bank = QuestionBank.of(area) ?: QuestionBank.TOEIC
     private var meanings = emptyMap<String, String>()
     private lateinit var session: GrammarSession
     private var empty = false
@@ -73,8 +75,8 @@ class GrammarSessionViewModel(
                 meanings = study.patternMeanings()
                 grammar.n2Plan(random)
             } else {
-                toeic = grammar.toeicContent()
-                grammar.toeicPlan(extra)
+                toeic = grammar.toeicContent(bank)
+                grammar.toeicPlan(extra, bank)
             }
             empty = plan.isEmpty
             planned = plan.tasks.mapTo(HashSet()) { it.questionId }
@@ -128,7 +130,7 @@ class GrammarSessionViewModel(
         }
         val q = toeic!!.questions.getValue(id)
         return GrammarScreenState.Ask(
-            shuffled(id, QuestionKind.TOEIC_GRAMMAR, q.prompt, q.context, q.options, q.answerIndex),
+            shuffled(id, bank.kind, q.prompt, q.context, q.options, q.answerIndex).copy(listening = q.listening),
             null, step.position, step.total, step.task.context, q.explanation,
             toeic = q, topicName = toeic!!.topics[q.topicId]?.name,
         )
@@ -149,8 +151,8 @@ class GrammarSessionViewModel(
     private suspend fun finish(): GrammarScreenState.Summary {
         if (area == Area.JA) {
             if (!empty) skills.completeGrammar()
-        } else if (!empty || grammar.toeicOverview().answeredToday > 0) {
-            grammar.completeToeic()
+        } else if (!empty || grammar.toeicOverview(bank).answeredToday > 0) {
+            grammar.completeToeic(bank)
         }
         return GrammarScreenState.Summary(session.correctCount, session.wrongCount, empty)
     }

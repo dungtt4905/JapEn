@@ -1,5 +1,6 @@
 package com.funnylanguage.app.data.content
 
+import com.funnylanguage.app.domain.Area
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
@@ -193,17 +194,23 @@ class GrammarGuide(files: List<GuideFile>) {
         fun parse(texts: List<String>): GrammarGuide =
             GrammarGuide(texts.map { json.decodeFromString<GuideFile>(it) })
 
-        fun read(source: ContentSource): GrammarGuide = parse(PATHS.map(source::read))
+        /** Sổ tay kính ngữ của khu BJT. */
+        val BJT_PATHS = listOf("bjt/guide.json")
+
+        fun read(source: ContentSource, paths: List<String> = PATHS): GrammarGuide = parse(paths.map(source::read))
     }
 }
 
 /** Đọc sổ tay một lần rồi giữ trong bộ nhớ. */
 class GrammarGuideRepository(private val source: ContentSource) {
     private val lock = Mutex()
-    private var cached: GrammarGuide? = null
+    private val cached = HashMap<Area, GrammarGuide>()
 
-    suspend fun guide(): GrammarGuide = lock.withLock {
-        cached ?: withContext(Dispatchers.IO) { GrammarGuide.read(source) }
-            .also { cached = it }
+    /** Sổ tay ngữ pháp TOEIC (khu Anh) hoặc sổ tay kính ngữ (khu BJT). */
+    suspend fun guide(area: Area = Area.EN): GrammarGuide = lock.withLock {
+        val key = if (area == Area.BJT) Area.BJT else Area.EN
+        cached[key] ?: withContext(Dispatchers.IO) {
+            GrammarGuide.read(source, if (key == Area.BJT) GrammarGuide.BJT_PATHS else GrammarGuide.PATHS)
+        }.also { cached[key] = it }
     }
 }

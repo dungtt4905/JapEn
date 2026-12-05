@@ -1,0 +1,16 @@
+{"items":[
+{"id":"bt:topic:sonkeigo","name":"Tôn kính ngữ (尊敬語)","structure":"Nâng hành động của khách, cấp trên: いらっしゃる・おっしゃる・召し上がる・ご覧になる・なさる・ご存じだ・お〜になる・ご〜になる"},
+{"id":"bt:topic:kenjougo","name":"Khiêm nhường ngữ (謙譲語)","structure":"Hạ hành động của mình và người phía mình: 伺う・参る・申す・申し上げる・いたす・拝見する・いただく・存じる・承る・お〜する・ご〜する"},
+{"id":"bt:topic:teineigo","name":"Thể lịch sự và mỹ hóa ngữ (丁寧語・美化語)","structure":"ございます・でございます・よろしい・いかが・かしこまりました・いたしかねます・お/ご + danh từ"},
+{"id":"bt:topic:nijuu","name":"Kính ngữ sai và kính ngữ kép (二重敬語・誤用)","structure":"Không chồng hai lớp kính ngữ (おっしゃられる, お見えになられる); không gắn đuôi tôn kính vào khiêm nhường ngữ (参られる, 申される); cẩn thận \"kính ngữ làm thêm\" (〜になります, 〜からお預かりします)"},
+{"id":"bt:topic:uchisoto","name":"Trong và ngoài công ty (ウチ・ソト)","structure":"Nói với người ngoài: gọi người trong công ty mình bằng họ trơn (田中, 部長の田中), dùng khiêm nhường ngữ cho họ; tôn kính ngữ dành cho khách và đối tác"},
+{"id":"bt:topic:denwa","name":"Điện thoại công việc","structure":"Xưng tên công ty khi nghe máy; người phía mình vắng thì 席を外しております; nhận lời nhắn 承ります; gọi lại 折り返し; nhắc lại số để xác nhận 復唱"},
+{"id":"bt:topic:houmon","name":"Đến thăm và tiếp khách","structure":"Đến sớm khoảng 5 phút; xưng tên và hẹn ở quầy lễ tân; khách ngồi chỗ xa cửa (上座); danh thiếp đưa bằng hai tay, hướng chữ về phía đối phương"},
+{"id":"bt:topic:irai","name":"Nhờ vả, từ chối, xin lỗi","structure":"Nhờ: クッション言葉 + 〜ていただけないでしょうか; từ chối: あいにく・せっかくですが + 理由 + 〜かねます・見送らせていただきます; xin lỗi: 不手際 + 申し訳ございません + 今後の対策"},
+{"id":"bt:topic:meeru","name":"Email và thư từ","structure":"Mở đầu: いつもお世話になっております (ngoài) / お疲れ様です (trong); kết: 引き続きよろしくお願いいたします; tài liệu: ご査収ください; thư: 拝啓…敬具, 前略…草々"},
+{"id":"bt:topic:hourensou","name":"Báo cáo, liên lạc, trao đổi (報連相)","structure":"Báo cáo kết luận trước; sai sót báo ngay; trễ hạn thì trao đổi sớm; nhận chỉ thị thì ghi chép và nhắc lại; không tự giải quyết một mình"},
+{"id":"bt:topic:manaa","name":"Phép tắc công sở","structure":"Thứ tự chỗ ngồi (上座・下座) cả trong taxi, thang máy; danh thiếp; điện thoại di động trong họp; trang phục chỉnh tề"},
+{"id":"bt:topic:goi","name":"Từ vựng thương mại trong câu","structure":"Chọn từ đúng ngữ cảnh: 見積もり・納期・議事録・引き継ぎ・根回し・横ばい・低迷・見送り・微力・ご足労"},
+{"id":"bt:topic:dokkai","name":"Đọc hiểu văn bản công việc","structure":"Email: đọc tiêu đề và câu ngay sau 〜ですが・〜につきまして; thông báo: chú ý なお, ※; số liệu: so sánh 増加・減少・横ばい・倍"},
+{"id":"bt:topic:choukai","name":"Nghe hiểu hội thoại công sở","structure":"Nghe phần quyết định ở cuối; まず何をしますか hỏi việc làm đầu tiên; chú ý ただ・では・じゃあ đổi hướng câu chuyện"}
+]}

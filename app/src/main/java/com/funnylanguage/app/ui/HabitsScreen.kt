@@ -62,12 +62,17 @@ fun Habit.title(level: JlptLevel): String = when (this) {
     Habit.JA_VOCAB -> "Từ vựng $level"
     Habit.N2_SKILL -> "Kỹ năng $level"
     Habit.TOEIC -> "TOEIC"
+    Habit.BJT -> "BJT"
 }
 
 val Habit.label: String
     @Composable get() = title(LocalJlptLevel.current)
 
-private val Habit.area: Area get() = if (this == Habit.TOEIC) Area.EN else Area.JA
+private val Habit.area: Area get() = when (this) {
+    Habit.JA_VOCAB, Habit.N2_SKILL -> Area.JA
+    Habit.TOEIC -> Area.EN
+    Habit.BJT -> Area.BJT
+}
 
 private val ActivityKind.label: String
     get() = when (this) {
@@ -77,6 +82,8 @@ private val ActivityKind.label: String
         ActivityKind.N2_LISTENING -> "Nghe hiểu"
         ActivityKind.EN_VOCAB -> "Phiên từ vựng TOEIC"
         ActivityKind.TOEIC_GRAMMAR -> "Ngữ pháp TOEIC"
+        ActivityKind.BJT_VOCAB -> "Phiên từ vựng BJT"
+        ActivityKind.BJT_PRACTICE -> "Câu luyện BJT"
     }
 
 private val DayStatus.label: String
@@ -145,7 +152,7 @@ fun HabitsScreen(container: AppContainer, onBack: () -> Unit, onStudy: (Habit) -
         }
 
         SectionCard("Việc hôm nay") {
-            Habit.entries.forEach { habit ->
+            Habit.entries.filter { it in overview.habits }.forEach { habit ->
                 val done = habit in overview.doneToday
                 Surface(
                     onClick = { onStudy(habit) },
@@ -184,7 +191,7 @@ fun HabitsScreen(container: AppContainer, onBack: () -> Unit, onStudy: (Habit) -
         )
 
         SectionCard("Tuần này (từ thứ Hai)") {
-            Habit.entries.forEach { habit ->
+            Habit.entries.filter { it in overview.habits }.forEach { habit ->
                 val (done, goal) = overview.weekGoals.getValue(habit)
                 val count = overview.week.counts.getValue(habit)
                 Text(habit.label, style = MaterialTheme.typography.titleSmall, color = habit.area.accent.strong)
@@ -219,7 +226,7 @@ fun HabitsScreen(container: AppContainer, onBack: () -> Unit, onStudy: (Habit) -
         }
 
         SectionCard("Tháng ${overview.month.monthValue}/${overview.month.year}") {
-            Habit.entries.forEach { habit ->
+            Habit.entries.filter { it in overview.habits }.forEach { habit ->
                 val count = overview.monthStats.counts.getValue(habit)
                 LabeledValue(habit.label, "${count.percent}% (${count.done}/${count.days})")
                 RoundedProgress(count.percent / 100f, color = habit.area.accent.strong)

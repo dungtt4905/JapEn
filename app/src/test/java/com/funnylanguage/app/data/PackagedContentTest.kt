@@ -95,7 +95,8 @@ class PackagedContentTest {
         val questions = bundle.grammarQuestions.map {
             Question(it.id, QuestionKind.JA_GRAMMAR, it.prompt, it.options, it.answerIndex, context = it.context)
         } + bundle.toeicQuestions.map {
-            Question(it.id, QuestionKind.TOEIC_GRAMMAR, it.prompt, it.options, it.answerIndex, context = it.context)
+            val kind = if (it.id.startsWith("bq:")) QuestionKind.BJT else QuestionKind.TOEIC_GRAMMAR
+            Question(it.id, kind, it.prompt, it.options, it.answerIndex, context = it.context)
         }
         questions.forEach { q ->
             val text = CopyText.build(q)
@@ -103,7 +104,7 @@ class PackagedContentTest {
             val explanation = bundle.grammarQuestions.firstOrNull { it.id == q.itemId }?.explanation
                 ?: bundle.toeicQuestions.first { it.id == q.itemId }.explanation
             assertTrue(q.itemId, Furigana.plain(explanation) !in text)
-            val language = if (q.itemId.startsWith("n:")) "tiếng Nhật" else "tiếng Anh"
+            val language = if (q.itemId.startsWith("n:") || q.itemId.startsWith("bq:")) "tiếng Nhật" else "tiếng Anh"
             assertTrue(q.itemId, language in text.lineSequence().first())
         }
     }

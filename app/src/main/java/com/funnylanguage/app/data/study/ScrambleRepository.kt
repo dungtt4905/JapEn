@@ -22,7 +22,11 @@ class ScrambleRepository(
 
     /** Câu đã cắt cụm, đã xáo: câu của mục đang học trước, thiếu thì thêm câu của mục chưa học cùng cấp. */
     suspend fun sentences(area: Area, random: Random = Random.Default): List<ChunkedSentence> {
-        val sources = if (area == Area.JA) japanese() else english()
+        val sources = when (area) {
+            Area.JA -> japanese()
+            Area.BJT -> business()
+            else -> english()
+        }
         val started = buildSet {
             for (type in sourceTypes(area)) progress.allProgress(type).forEach { add(it.itemId) }
         }
@@ -34,7 +38,11 @@ class ScrambleRepository(
     }
 
     private fun sourceTypes(area: Area) =
-        if (area == Area.JA) listOf(ContentType.JA_WORD, ContentType.N2_PATTERN) else listOf(ContentType.EN_WORD)
+        when (area) {
+            Area.JA -> listOf(ContentType.JA_WORD, ContentType.N2_PATTERN)
+            Area.BJT -> listOf(ContentType.BJT_WORD)
+            else -> listOf(ContentType.EN_WORD)
+        }
 
     private suspend fun japanese(): List<ScrambleSource> {
         val level = settings.settings.first().studyLevel
@@ -45,6 +53,10 @@ class ScrambleRepository(
             pattern.examples.map { ScrambleSource(pattern.id, it.text, it.translation, it.target, SpeechLanguage.JA) }
         }
         return words + patterns
+    }
+
+    private suspend fun business(): List<ScrambleSource> = content.bjtWords().flatMap { word ->
+        word.examples.map { ScrambleSource(word.id, it.text, it.translation, it.target, SpeechLanguage.JA) }
     }
 
     private suspend fun english(): List<ScrambleSource> = content.enWords().flatMap { word ->

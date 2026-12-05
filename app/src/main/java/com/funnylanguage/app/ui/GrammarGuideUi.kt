@@ -1,5 +1,9 @@
 package com.funnylanguage.app.ui
 
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.material3.LocalTextStyle
+import androidx.compose.material3.LocalContentColor
+import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
@@ -81,17 +85,37 @@ import com.funnylanguage.app.ui.session.ExampleBlock
 import kotlin.math.PI
 import kotlin.math.sin
 
-/** Sổ tay ngữ pháp, null khi đang đọc. */
+/** Sổ tay của khu (ngữ pháp TOEIC hoặc kính ngữ BJT), null khi đang đọc. */
 @Composable
-fun rememberGrammarGuide(container: AppContainer): GrammarGuide? {
-    val guide by produceState<GrammarGuide?>(null) { value = container.guide.guide() }
+fun rememberGrammarGuide(container: AppContainer, area: Area = Area.EN): GrammarGuide? {
+    val guide by produceState<GrammarGuide?>(null, area) { value = container.guide.guide(area) }
     return guide
+}
+
+/** Cách hiện chữ trong sổ tay: sổ tay tiếng Nhật có furigana và đọc bằng giọng Nhật. */
+private data class GuideStyle(val ruby: Boolean, val speech: SpeechLanguage, val area: Area)
+
+private val LocalGuideStyle = compositionLocalOf { GuideStyle(false, SpeechLanguage.EN, Area.EN) }
+
+@Composable
+private fun GuideText(
+    text: String,
+    modifier: Modifier = Modifier,
+    style: TextStyle = LocalTextStyle.current,
+    color: Color = Color.Unspecified,
+) {
+    val guide = LocalGuideStyle.current
+    if (color == Color.Unspecified) {
+        RubyText(text, guide.ruby, modifier, style = style)
+    } else {
+        CompositionLocalProvider(LocalContentColor provides color) { RubyText(text, guide.ruby, modifier, style = style) }
+    }
 }
 
 /** Nút mở bài giải thích của một chủ điểm. */
 @Composable
-fun GuideLink(topic: String, lesson: GuideLesson, onClick: () -> Unit) {
-    val accent = Area.EN.accent
+fun GuideLink(topic: String, lesson: GuideLesson, area: Area = Area.EN, onClick: () -> Unit) {
+    val accent = area.accent
     Surface(
         onClick = onClick,
         modifier = Modifier.fillMaxWidth(),
@@ -117,7 +141,14 @@ fun GuideLink(topic: String, lesson: GuideLesson, onClick: () -> Unit) {
 /** Cửa sổ bài giải thích, có hàng chip để chuyển sang các bài khác cùng chủ điểm. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun GrammarGuideSheet(guide: GrammarGuide, startLesson: String, speaker: Speaker, onDismiss: () -> Unit) {
+fun GrammarGuideSheet(
+    guide: GrammarGuide,
+    startLesson: String,
+    speaker: Speaker,
+    area: Area = Area.EN,
+    furigana: Boolean = true,
+    onDismiss: () -> Unit,
+) {
     var lessonId by rememberSaveable(startLesson) { mutableStateOf(startLesson) }
     val lesson = guide.lesson(lessonId) ?: return
     val group = guide.groupOf(lessonId)
@@ -165,7 +196,12 @@ fun GrammarGuideSheet(guide: GrammarGuide, startLesson: String, speaker: Speaker
                             .padding(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 24.dp),
                         verticalArrangement = Arrangement.spacedBy(14.dp),
                     ) {
-                        LessonContent(lesson, speaker)
+                        val style = GuideStyle(
+                            ruby = area.japanese && furigana,
+                            speech = if (area.japanese) SpeechLanguage.JA else SpeechLanguage.EN,
+                            area = area,
+                        )
+                        CompositionLocalProvider(LocalGuideStyle provides style) { LessonContent(lesson, speaker) }
                         if (siblings.size > 1) {
                             Row(Modifier.fillMaxWidth()) {
                                 if (index > 0) {
@@ -192,10 +228,10 @@ fun GrammarGuideSheet(guide: GrammarGuide, startLesson: String, speaker: Speaker
 
 @Composable
 private fun LessonContent(lesson: GuideLesson, speaker: Speaker) {
-    val accent = Area.EN.accent
+    val accent = LocalGuideStyle.current.area.accent
     Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
         Text(lesson.title, style = MaterialTheme.typography.headlineSmall)
-        Text(
+        GuideText(
             lesson.english,
             style = MaterialTheme.typography.titleMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -207,7 +243,7 @@ private fun LessonContent(lesson: GuideLesson, speaker: Speaker) {
         color = accent.soft,
         contentColor = accent.onSoft,
     ) {
-        Text(lesson.summary, Modifier.padding(16.dp), style = MaterialTheme.typography.bodyLarge)
+        GuideText(lesson.summary, Modifier.padding(16.dp), style = MaterialTheme.typography.bodyLarge)
     }
     lesson.blocks.forEach { block -> GuideBlockView(block, speaker) }
 }
@@ -216,7 +252,7 @@ private fun LessonContent(lesson: GuideLesson, speaker: Speaker) {
 private fun GuideBlockView(block: GuideBlock, speaker: Speaker) {
     when (block) {
         is GuideBlock.Text -> BlockCard(block.title) {
-            Text(block.body, style = MaterialTheme.typography.bodyLarge)
+            GuideText(block.body, style = MaterialTheme.typography.bodyLarge)
         }
 
         is GuideBlock.Bullets -> BlockCard(block.title) {
@@ -231,10 +267,10 @@ private fun GuideBlockView(block: GuideBlock, speaker: Speaker) {
                     color = MaterialTheme.colorScheme.surfaceContainer,
                 ) {
                     Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                        Text(row.label, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
-                        Text(row.value, style = MaterialTheme.typography.titleSmall)
+                        GuideText(row.label, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+                        GuideText(row.value, style = MaterialTheme.typography.titleSmall)
                         if (row.example.isNotBlank()) {
-                            Text(
+                            GuideText(
                                 row.example,
                                 style = MaterialTheme.typography.bodyMedium.copy(fontStyle = FontStyle.Italic),
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -247,7 +283,8 @@ private fun GuideBlockView(block: GuideBlock, speaker: Speaker) {
 
         is GuideBlock.Examples -> BlockCard(block.title) {
             block.items.forEach {
-                ExampleBlock(it.text, it.target, it.translation, false, speaker, SpeechLanguage.EN)
+                val guide = LocalGuideStyle.current
+                ExampleBlock(it.text, it.target, it.translation, guide.ruby, speaker, guide.speech)
             }
         }
 
@@ -295,7 +332,7 @@ private fun DiagramCard(caption: String, diagram: @Composable () -> Unit) {
 private fun Bullet(text: String) {
     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         Text("•", style = MaterialTheme.typography.bodyLarge)
-        Text(text, Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
+        GuideText(text, Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
     }
 }
 

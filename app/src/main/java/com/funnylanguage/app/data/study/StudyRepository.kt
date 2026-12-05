@@ -58,18 +58,28 @@ class StudyRepository(
     private val content = db.contentDao()
     private val dao = db.progressDao()
 
-    private fun type(area: Area) = if (area == Area.JA) ContentType.JA_WORD else ContentType.EN_WORD
-    private fun vocabKind(area: Area) = if (area == Area.JA) ActivityKind.JA_VOCAB else ActivityKind.EN_VOCAB
+    private fun type(area: Area) = when (area) {
+        Area.JA -> ContentType.JA_WORD
+        Area.BJT -> ContentType.BJT_WORD
+        Area.EN, Area.CUSTOM -> ContentType.EN_WORD
+    }
+    private fun vocabKind(area: Area) = when (area) {
+        Area.JA -> ActivityKind.JA_VOCAB
+        Area.BJT -> ActivityKind.BJT_VOCAB
+        Area.EN, Area.CUSTOM -> ActivityKind.EN_VOCAB
+    }
     private fun today() = LocalDate.now(clock)
 
     /** Các từ đang có trong nội dung, theo thứ tự học, đã áp nghĩa người dùng sửa. */
     suspend fun words(area: Area): List<Word> {
         val overrides = dao.overrides(type(area).prefix).associateBy { it.itemId }
-        val words = if (area == Area.JA) {
-            content.jaWords().map {
+        val words = if (area.japanese) {
+            val rows = if (area == Area.BJT) content.bjtWords() else content.jaWords()
+            rows.map {
                 Word(
                     it.id, it.word, it.kana, it.pos, it.hanViet, it.meaningVi, it.meaningEn,
-                    it.examples.map(::example), it.collocations, it.synonyms, level = it.level,
+                    it.examples.map(::example), it.collocations, it.synonyms,
+                    level = it.level.takeIf { area == Area.JA },
                 )
             }
         } else {
@@ -201,10 +211,12 @@ class StudyRepository(
         if (marks.isEmpty()) return emptyList()
         val titles = HashMap<String, String>()
         words(area).forEach { titles[it.id] = "${it.headword} — ${it.meaningVi}" }
-        if (area == Area.JA) {
-            content.patterns().forEach { titles[it.id] = "${Furigana.plain(it.pattern)} — ${Furigana.plain(it.meaningVi)}" }
-        } else {
-            content.toeicQuestions().forEach { titles[it.id] = it.prompt }
+        when (area) {
+            Area.JA -> content.patterns().forEach {
+                titles[it.id] = "${Furigana.plain(it.pattern)} — ${Furigana.plain(it.meaningVi)}"
+            }
+            Area.BJT -> content.bjtQuestions().forEach { titles[it.id] = Furigana.plain(it.prompt) }
+            Area.EN, Area.CUSTOM -> content.toeicQuestions().forEach { titles[it.id] = it.prompt }
         }
         return starredItems(marks, titles, dao)
     }
@@ -214,13 +226,15 @@ class StudyRepository(
         if (reports.isEmpty()) return emptyList()
         val titles = HashMap<String, String>()
         words.values.forEach { titles[it.id] = "${it.headword} — ${it.meaningVi}" }
-        if (area == Area.JA) {
-            content.patterns().forEach { titles[it.id] = Furigana.plain(it.pattern) }
-            content.grammarQuestions().forEach {
-                titles[it.id] = "Câu hỏi ngữ pháp: ${Furigana.plain(it.prompt)}"
+        when (area) {
+            Area.JA -> {
+                content.patterns().forEach { titles[it.id] = Furigana.plain(it.pattern) }
+                content.grammarQuestions().forEach {
+                    titles[it.id] = "Câu hỏi ngữ pháp: ${Furigana.plain(it.prompt)}"
+                }
             }
-        } else {
-            content.toeicQuestions().forEach { titles[it.id] = "Câu TOEIC: ${it.prompt}" }
+            Area.BJT -> content.bjtQuestions().forEach { titles[it.id] = "Câu BJT: ${Furigana.plain(it.prompt)}" }
+            Area.EN, Area.CUSTOM -> content.toeicQuestions().forEach { titles[it.id] = "Câu TOEIC: ${it.prompt}" }
         }
         return reports.mapNotNull { report ->
             titles[report.itemId]?.let { ReportedItem(report.itemId, it, report.note, report.reportedAt) }
@@ -241,6 +255,8 @@ class StudyRepository(
             ContentType.TOEIC_QUESTION -> error("Câu TOEIC không có nghĩa để sửa")
             ContentType.CUSTOM_WORD -> db.customDao().word(itemId)!!.let { it.meaningVi to it.meaningEn }
             ContentType.CUSTOM_QUESTION -> error("Câu quiz không có nghĩa để sửa")
+            ContentType.BJT_WORD -> content.bjtWords().first { it.id == itemId }.let { it.meaningVi to it.meaningEn }
+            ContentType.BJT_QUESTION -> error("Câu BJT không có nghĩa để sửa")
         }
         val vi = meaningVi.trim().takeIf { it.isNotEmpty() && it != original.first }
         val en = meaningEn.trim().takeIf { it.isNotEmpty() && it != original.second }

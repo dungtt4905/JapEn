@@ -205,3 +205,72 @@ export function parseToeicText(text) {
   }
   return topics;
 }
+
+/**
+ * Câu luyện BJT, mỗi file một hoặc nhiều chủ điểm:
+ *   @topic|key|tên|ghi nhớ           (chủ điểm đã khai báo ở file trước chỉ cần @topic|key)
+ *   >dòng đoạn văn                    (đọc hiểu: email, thông báo; nhiều dòng liền nhau thành một đoạn)
+ *   ~Người nói：lời nói               (nghe hiểu: hội thoại được đọc to, chữ ẩn đến khi trả lời)
+ *   số|câu hỏi|đúng;sai;sai;sai|giải thích|lưu ý|ghi nhớ
+ * Đoạn văn hoặc hội thoại gắn vào câu ngay sau nó. Đáp án đúng ghi đầu tiên; app tự xáo.
+ */
+export function parseBjtText(text) {
+  const topics = [];
+  let context = [];
+  let listening = false;
+  for (const [i, line] of text.split(/\r?\n/).entries()) {
+    if (!line.trim() || line.startsWith('#')) continue;
+    if (line.startsWith('>') || line.startsWith('~')) {
+      const kind = line.startsWith('~');
+      if (context.length && kind !== listening) throw new Error(`dòng ${i + 1}: trộn đoạn văn với hội thoại`);
+      listening = kind;
+      context.push(line.slice(1).trim());
+      continue;
+    }
+    const f = line.split('|').map((s) => s.trim());
+    if (f[0] === '@topic') {
+      if (context.length) throw new Error(`dòng ${i + 1}: đoạn văn chưa có câu hỏi`);
+      topics.push({ key: f[1], name: f[2], structure: f[3], questions: [] });
+      continue;
+    }
+    if (f.length !== 6 || !/^\d+$/.test(f[0]) || !topics.length) throw new Error(`dòng ${i + 1} sai định dạng`);
+    const [number, prompt, options, explanation, note, structure] = f;
+    const topic = topics[topics.length - 1];
+    topic.questions.push({
+      key: `${topic.key}-${number.padStart(2, '0')}`,
+      ...(context.length ? { context: context.join('\n') } : {}),
+      ...(listening ? { listening: true } : {}),
+      prompt,
+      options: options.split(';').map((s) => s.trim()),
+      explanation,
+      note,
+      structure,
+    });
+    context = [];
+    listening = false;
+  }
+  if (context.length) throw new Error('đoạn văn cuối file chưa có câu hỏi');
+  return topics;
+}
+
+export function checkBjtQuestion(q) {
+  const errors = [];
+  const where = q.id;
+  if (!Array.isArray(q.options) || q.options.length !== 4 || q.options.some((o) => !o?.trim())) {
+    errors.push(`${where}: cần đúng 4 đáp án`);
+  } else if (new Set(q.options.map((o) => plain(o).trim())).size !== 4) {
+    errors.push(`${where}: đáp án trùng`);
+  }
+  if (blanks(`${q.context ?? ''} ${q.prompt ?? ''}`) > 1) errors.push(`${where}: nhiều hơn một chỗ trống`);
+  if (!VIETNAMESE.test((q.explanation ?? '').normalize('NFC'))) errors.push(`${where}: giải thích phải bằng tiếng Việt`);
+  for (const key of ['prompt', 'note', 'structure']) if (!q[key]?.trim()) errors.push(`${where}: thiếu ${key}`);
+  if (q.listening && !/[：:]/.test(q.context ?? '')) errors.push(`${where}: hội thoại cần tên người nói`);
+  // Chữ Nhật trong câu, đáp án và đoạn văn phải có furigana; giải thích và ghi chú chỉ cần đúng cú pháp.
+  for (const text of [q.prompt, q.context ?? '', ...(q.options ?? [])]) {
+    furiganaErrors(text).forEach((e) => errors.push(`${where}: ${e}`));
+  }
+  for (const text of [q.explanation, q.note, q.structure]) {
+    if (/[{}]/.test((text ?? '').replace(FURIGANA, ' '))) errors.push(`${where}: dấu { } sai cú pháp`);
+  }
+  return errors;
+}

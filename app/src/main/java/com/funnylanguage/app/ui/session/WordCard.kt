@@ -61,7 +61,7 @@ fun WordDetail(word: Word, showFurigana: Boolean, speaker: Speaker? = null) {
     ) {
         Column(Modifier.padding(18.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             val headline = MaterialTheme.typography.headlineLarge.copy(color = accent.onSoft)
-            if (word.kana != null || word.area == Area.JA) {
+            if (word.kana != null || word.area.japanese) {
                 RubyText(word.ruby, showFurigana, style = headline)
             } else {
                 Text(word.headword, style = headline)

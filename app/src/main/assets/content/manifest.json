@@ -1,5 +1,5 @@
 {
-  "version": 33,
+  "version": 34,
   "files": [
     {
       "type": "ja_word",
@@ -28,6 +28,18 @@
     {
       "type": "toeic_question",
       "path": "en/questions.json"
+    },
+    {
+      "type": "ja_word",
+      "path": "bjt/words.json"
+    },
+    {
+      "type": "toeic_topic",
+      "path": "bjt/topics.json"
+    },
+    {
+      "type": "toeic_question",
+      "path": "bjt/questions.json"
     }
   ]
 }

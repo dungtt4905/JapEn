@@ -1,14 +1,17 @@
 package com.funnylanguage.app.domain
 
 /**
- * Hai khu học dựng sẵn tách biệt hoàn toàn, cùng [CUSTOM] cho các chủ đề người dùng tự import.
- * Chuỗi ngày, thói quen và mức học chỉ áp dụng cho [builtIn].
+ * Ba khu học dựng sẵn tách biệt hoàn toàn (tiếng Nhật, tiếng Anh, tiếng Nhật thương mại BJT), cùng [CUSTOM] cho các
+ * chủ đề người dùng tự import. Chuỗi ngày, thói quen và mức học chỉ áp dụng cho [builtIn].
  */
 enum class Area {
-    JA, EN, CUSTOM;
+    JA, EN, CUSTOM, BJT;
+
+    /** Khu học bằng tiếng Nhật: có kana, furigana, giọng đọc tiếng Nhật. */
+    val japanese: Boolean get() = this == JA || this == BJT
 
     companion object {
-        val builtIn = listOf(JA, EN)
+        val builtIn = listOf(JA, EN, BJT)
     }
 }
 
@@ -19,7 +22,9 @@ enum class ContentType(val prefix: String, val area: Area) {
     N2_PATTERN("n:", Area.JA),
     TOEIC_QUESTION("g:", Area.EN),
     CUSTOM_WORD("cw:", Area.CUSTOM),
-    CUSTOM_QUESTION("cq:", Area.CUSTOM);
+    CUSTOM_QUESTION("cq:", Area.CUSTOM),
+    BJT_WORD("b:", Area.BJT),
+    BJT_QUESTION("bq:", Area.BJT);
 
     companion object {
         fun fromIdOrNull(id: String): ContentType? =

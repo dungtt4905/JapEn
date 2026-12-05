@@ -1,0 +1,53 @@
+# Nhóm 6: thị trường, số liệu, xu hướng (đọc biểu đồ)
+市場|しじょう|n|THỊ TRƯỜNG|thị trường|market|アジア【市場{しじょう}】への進出{しんしゅつ}を目指{めざ}す。|Hướng tới thâm nhập thị trường châu Á.|【市場{しじょう}】調査{ちょうさ}の結果{けっか}をまとめた。|Đã tổng hợp kết quả khảo sát thị trường.
+競合|きょうごう|n|CẠNH HỢP|cạnh tranh, đối thủ cạnh tranh|competition, competitor|【競合{きょうごう}】他社{たしゃ}の価格{かかく}を調{しら}べる。|Tìm hiểu giá của các công ty đối thủ.|この分野{ぶんや}は【競合{きょうごう}】が多{おお}い。|Lĩnh vực này có nhiều đối thủ.
+前年比|ぜんねんひ|n|TIỀN NIÊN TỶ|so với năm trước|year-on-year|売上{うりあげ}は【前年比{ぜんねんひ}】十{じゅう}パーセント増{ぞう}となった。|Doanh số tăng mười phần trăm so với năm trước.|【前年比{ぜんねんひ}】で見{み}ると、輸出{ゆしゅつ}は減{へ}っている。|Nếu so với năm trước thì xuất khẩu đang giảm.
+前月|ぜんげつ|n|TIỀN NGUYỆT|tháng trước (so sánh số liệu)|previous month|【前月{ぜんげつ}】に比{くら}べて来店者{らいてんしゃ}数{すう}が増{ふ}えた。|Số khách đến cửa hàng tăng so với tháng trước.|【前月{ぜんげつ}】比{ひ}五{ご}パーセントの減少{げんしょう}だ。|Giảm năm phần trăm so với tháng trước.
+増収|ぞうしゅう|n|TĂNG THU|tăng doanh thu|increased revenue|新製品{しんせいひん}のヒットで【増収{ぞうしゅう}】となった。|Nhờ sản phẩm mới ăn khách mà doanh thu tăng.|【増収{ぞうしゅう}】だが利益{りえき}は減{へ}った。|Doanh thu tăng nhưng lợi nhuận lại giảm.
+増益|ぞうえき|n|TĂNG ÍCH|tăng lợi nhuận|increased profit|コスト削減{さくげん}により【増益{ぞうえき}】を達成{たっせい}した。|Đã tăng lợi nhuận nhờ cắt giảm chi phí.|三期{さんき}連続{れんぞく}の【増益{ぞうえき}】となった。|Lợi nhuận tăng ba kỳ liên tiếp.
+減益|げんえき|n|GIẢM ÍCH|giảm lợi nhuận|decreased profit|原材料費{げんざいりょうひ}の上昇{じょうしょう}で【減益{げんえき}】となった。|Lợi nhuận giảm do chi phí nguyên liệu tăng.|増収{ぞうしゅう}【減益{げんえき}】の決算{けっさん}だった。|Kết quả quyết toán là doanh thu tăng, lợi nhuận giảm.
+推移|すいい|n|THÔI DI|diễn biến, sự thay đổi theo thời gian|trend, transition|過去{かこ}五年間{ごねんかん}の売上{うりあげ}の【推移{すいい}】をグラフで示{しめ}す。|Biểu đồ thể hiện diễn biến doanh số năm năm qua.|利用者{りようしゃ}数{すう}は順調{じゅんちょう}に【推移{すいい}】している。|Số người dùng đang tiến triển thuận lợi.
+横ばい|よこばい|n|HOÀNH|đi ngang, không đổi|leveling off, flat|ここ数年{すうねん}、売上{うりあげ}は【横{よこ}ばい】が続{つづ}いている。|Vài năm gần đây doanh số cứ đi ngang.|物価{ぶっか}はほぼ【横{よこ}ばい】で推移{すいい}した。|Giá cả gần như không đổi.
+下落|げらく|n|HẠ LẠC|sụt giảm (giá, chỉ số)|fall, decline (in price)|株価{かぶか}が大幅{おおはば}に【下落{げらく}】した。|Giá cổ phiếu đã sụt mạnh.|円{えん}の【下落{げらく}】で輸入品{ゆにゅうひん}が値上{ねあ}がりした。|Đồng yên giảm giá nên hàng nhập khẩu tăng giá.
+急増|きゅうぞう|n|CẤP TĂNG|tăng vọt|sharp increase|ネット通販{つうはん}の利用者{りようしゃ}が【急増{きゅうぞう}】している。|Số người mua sắm trực tuyến đang tăng vọt.|注文{ちゅうもん}の【急増{きゅうぞう}】で生産{せいさん}が追{お}いつかない。|Đơn hàng tăng vọt nên sản xuất không theo kịp.
+低迷|ていめい|n|ĐÊ MÊ|trì trệ, ì ạch|slump, stagnation|景気{けいき}の【低迷{ていめい}】が続{つづ}いている。|Kinh tế vẫn đang trì trệ.|売上{うりあげ}が【低迷{ていめい}】している原因{げんいん}を分析{ぶんせき}する。|Phân tích nguyên nhân doanh số ì ạch.
+好調|こうちょう|adj-na|HẢO ĐIỀU|thuận lợi, khả quan|favorable, going well|新商品{しんしょうひん}の売{う}れ行{ゆ}きは【好調{こうちょう}】だ。|Sản phẩm mới bán rất chạy.|海外{かいがい}事業{じぎょう}が【好調{こうちょう}】に推移{すいい}している。|Mảng kinh doanh nước ngoài đang tiến triển thuận lợi.
+不振|ふしん|adj-na|BẤT CHẤN|kém, sa sút|sluggish, slump|業績{ぎょうせき}【不振{ふしん}】のため店舗{てんぽ}を閉{と}じる。|Đóng cửa hàng vì kết quả kinh doanh kém.|販売{はんばい}が【不振{ふしん}】な商品{しょうひん}を見直{みなお}す。|Xem lại những mặt hàng bán kém.
+堅調|けんちょう|adj-na|KIÊN ĐIỀU|vững chắc, ổn định đi lên|steady, firm|国内{こくない}需要{じゅよう}は【堅調{けんちょう}】だ。|Nhu cầu trong nước vẫn vững.|株価{かぶか}は【堅調{けんちょう}】に推移{すいい}した。|Giá cổ phiếu diễn biến ổn định.
+割合|わりあい|n|CÁT HỢP|tỉ lệ|ratio, proportion|女性{じょせい}管理職{かんりしょく}の【割合{わりあい}】を増{ふ}やす。|Tăng tỉ lệ nữ giữ chức quản lý.|売上{うりあげ}に占{し}める海外{かいがい}の【割合{わりあい}】が高{たか}まった。|Tỉ lệ nước ngoài trong doanh số đã tăng lên.
+上半期|かみはんき|n|THƯỢNG BÁN KỲ|nửa đầu năm (tài chính)|first half (of fiscal year)|【上半期{かみはんき}】の売上{うりあげ}は目標{もくひょう}を上回{うわまわ}った。|Doanh số nửa đầu năm vượt chỉ tiêu.|【上半期{かみはんき}】の決算{けっさん}を発表{はっぴょう}する。|Công bố quyết toán nửa đầu năm.
+下半期|しもはんき|n|HẠ BÁN KỲ|nửa cuối năm (tài chính)|second half (of fiscal year)|【下半期{しもはんき}】は新店舗{しんてんぽ}を三{みっ}つ開{ひら}く予定{よてい}だ。|Nửa cuối năm dự kiến mở ba cửa hàng mới.|【下半期{しもはんき}】に巻{ま}き返{かえ}しを図{はか}る。|Tìm cách lấy lại phong độ trong nửa cuối năm.
+四半期|しはんき|n|TỨ BÁN KỲ|quý (ba tháng)|quarter|第{だい}三{さん}【四半期{しはんき}】の業績{ぎょうせき}が発表{はっぴょう}された。|Kết quả kinh doanh quý ba đã được công bố.|【四半期{しはんき}】ごとに目標{もくひょう}を見直{みなお}す。|Xem lại mục tiêu theo từng quý.
+期末|きまつ|n|KỲ MẠT|cuối kỳ|end of term|【期末{きまつ}】に向{む}けて営業{えいぎょう}が忙{いそが}しくなる。|Gần cuối kỳ bộ phận kinh doanh trở nên bận rộn.|【期末{きまつ}】の在庫{ざいこ}を数{かぞ}える。|Đếm hàng tồn cuối kỳ.
+今期|こんき|n|KIM KỲ|kỳ này (năm tài chính hiện tại)|this term|【今期{こんき}】の目標{もくひょう}は売上{うりあげ}十億円{じゅうおくえん}です。|Chỉ tiêu kỳ này là doanh số một tỷ yên.|【今期{こんき}】は新{あたら}しい人材{じんざい}を育{そだ}てることに力{ちから}を入{い}れる。|Kỳ này tập trung đào tạo nhân sự mới.
+来期|らいき|n|LAI KỲ|kỳ tới|next term|【来期{らいき}】の予算{よさん}を検討{けんとう}する。|Xem xét ngân sách kỳ tới.|【来期{らいき}】から新{あたら}しい制度{せいど}を導入{どうにゅう}する。|Từ kỳ tới sẽ áp dụng chế độ mới.
+達成|たっせい|n|ĐẠT THÀNH|đạt được (mục tiêu)|achievement|営業{えいぎょう}目標{もくひょう}を【達成{たっせい}】した。|Đã đạt chỉ tiêu kinh doanh.|目標{もくひょう}【達成{たっせい}】のために全力{ぜんりょく}を尽{つ}くす。|Dốc toàn lực để đạt mục tiêu.
+見通し|みとおし|n|KIẾN THÔNG|triển vọng, dự đoán|outlook, forecast|来年{らいねん}の景気{けいき}の【見通{みとお}し】は明{あか}るい。|Triển vọng kinh tế năm sau khả quan.|完成{かんせい}の【見通{みとお}し】が立{た}たない。|Chưa thấy được khi nào hoàn thành.
+伸び悩む|のびなやむ|v|THÂN NÃO|tăng trưởng chậm, chững lại|to level off, to stagnate|新商品{しんしょうひん}の売上{うりあげ}が【伸{の}び悩{なや}んで】いる。|Doanh số sản phẩm mới đang chững lại.|会員{かいいん}数{すう}が【伸{の}び悩{なや}む】原因{げんいん}を探{さぐ}る。|Tìm nguyên nhân số hội viên tăng chậm.
+頭打ち|あたまうち|n|ĐẦU ĐẢ|chạm trần, không tăng thêm được|peak, ceiling|国内{こくない}の販売{はんばい}は【頭打{あたまう}ち】の状態{じょうたい}だ。|Bán hàng trong nước đã chạm trần.|成長{せいちょう}が【頭打{あたまう}ち】になり、海外{かいがい}に目{め}を向{む}けた。|Tăng trưởng chạm trần nên chuyển hướng ra nước ngoài.
+微増|びぞう|n|VI TĂNG|tăng nhẹ|slight increase|今月{こんげつ}の売上{うりあげ}は前月{ぜんげつ}比{ひ}【微増{びぞう}】だった。|Doanh số tháng này tăng nhẹ so với tháng trước.|利用者{りようしゃ}は【微増{びぞう}】にとどまった。|Số người dùng chỉ tăng nhẹ.
+微減|びげん|n|VI GIẢM|giảm nhẹ|slight decrease|来場者{らいじょうしゃ}数{すう}は昨年{さくねん}より【微減{びげん}】した。|Số khách tham quan giảm nhẹ so với năm ngoái.|輸出{ゆしゅつ}は【微減{びげん}】、輸入{ゆにゅう}は横{よこ}ばいだった。|Xuất khẩu giảm nhẹ, nhập khẩu đi ngang.
+半減|はんげん|n|BÁN GIẢM|giảm một nửa|reduction by half|不況{ふきょう}で利益{りえき}が【半減{はんげん}】した。|Lợi nhuận giảm một nửa vì suy thoái.|新{あたら}しい機械{きかい}で作業{さぎょう}時間{じかん}が【半減{はんげん}】した。|Nhờ máy mới, thời gian làm việc giảm một nửa.
+倍増|ばいぞう|n|BỘI TĂNG|tăng gấp đôi|doubling|五年{ごねん}で売上{うりあげ}が【倍増{ばいぞう}】した。|Doanh số tăng gấp đôi trong năm năm.|海外{かいがい}からの注文{ちゅうもん}が【倍増{ばいぞう}】している。|Đơn hàng từ nước ngoài đang tăng gấp đôi.
+大幅|おおはば|adj-na|ĐẠI PHÚC|lớn, mạnh (mức thay đổi)|large, substantial|費用{ひよう}を【大幅{おおはば}】に削減{さくげん}できた。|Đã cắt giảm chi phí đáng kể.|予定{よてい}が【大幅{おおはば}】に遅{おく}れている。|Kế hoạch đang chậm đáng kể.
+需要|じゅよう|n|NHU YẾU|nhu cầu|demand|夏{なつ}はエアコンの【需要{じゅよう}】が高{たか}まる。|Mùa hè nhu cầu điều hòa tăng cao.|【需要{じゅよう}】に応{おう}じて生産量{せいさんりょう}を調整{ちょうせい}する。|Điều chỉnh sản lượng theo nhu cầu.
+供給|きょうきゅう|n|CUNG CẤP|cung cấp, nguồn cung|supply|部品{ぶひん}の【供給{きょうきゅう}】が追{お}いつかない。|Nguồn cung linh kiện không theo kịp.|安定{あんてい}した【供給{きょうきゅう}】体制{たいせい}を整{ととの}える。|Xây dựng hệ thống cung ứng ổn định.
+消費者|しょうひしゃ|n|TIÊU PHÍ GIẢ|người tiêu dùng|consumer|【消費者{しょうひしゃ}】の好{この}みは年々{ねんねん}変化{へんか}している。|Sở thích người tiêu dùng thay đổi qua từng năm.|【消費者{しょうひしゃ}】からの問{と}い合{あ}わせに答{こた}える。|Trả lời thắc mắc của người tiêu dùng.
+購入|こうにゅう|n|CẤU NHẬP|mua (hàng)|purchase|オンラインでもご【購入{こうにゅう}】いただけます。|Quý khách cũng có thể mua trực tuyến.|会社{かいしゃ}で新{あたら}しいコピー機{き}を【購入{こうにゅう}】した。|Công ty đã mua máy photo mới.
+集客|しゅうきゃく|n|TẬP KHÁCH|thu hút khách|attracting customers|SNSを使{つか}って【集客{しゅうきゃく}】する。|Thu hút khách bằng mạng xã hội.|イベントの【集客{しゅうきゃく}】に苦労{くろう}した。|Đã vất vả thu hút khách cho sự kiện.
+売れ行き|うれゆき|n|MẠI HÀNH|tình hình bán, mức tiêu thụ|sales|新製品{しんせいひん}の【売{う}れ行{ゆ}き】が予想{よそう}以上{いじょう}だ。|Sản phẩm mới bán chạy hơn dự kiến.|雨{あめ}の日{ひ}は傘{かさ}の【売{う}れ行{ゆ}き】が良{よ}い。|Ngày mưa ô bán chạy.
+売れ筋|うれすじ|n|MẠI CÂN|hàng bán chạy|best-selling line|【売{う}れ筋{すじ}】の商品{しょうひん}を店頭{てんとう}に並{なら}べる。|Bày hàng bán chạy ở mặt tiền.|今年{ことし}の【売{う}れ筋{すじ}】は小型{こがた}の家電{かでん}だ。|Hàng bán chạy năm nay là đồ điện gia dụng loại nhỏ.
+品揃え|しなぞろえ|n|PHẨM TIỄN|sự đa dạng mặt hàng|selection of goods|あの店{みせ}は【品揃{しなぞろ}え】が豊富{ほうふ}だ。|Cửa hàng đó có nhiều mặt hàng.|お客様{きゃくさま}の声{こえ}を聞{き}いて【品揃{しなぞろ}え】を見直{みなお}す。|Lắng nghe khách để xem lại các mặt hàng.
+主力商品|しゅりょくしょうひん|n|CHỦ LỰC THƯƠNG PHẨM|sản phẩm chủ lực|main product|この洗剤{せんざい}が当社{とうしゃ}の【主力商品{しゅりょくしょうひん}】です。|Loại nước giặt này là sản phẩm chủ lực của công ty.|【主力商品{しゅりょくしょうひん}】の売上{うりあげ}が落{お}ちている。|Doanh số sản phẩm chủ lực đang giảm.
+特許|とっきょ|n|ĐẶC HỨA|bằng sáng chế|patent|新{あたら}しい技術{ぎじゅつ}で【特許{とっきょ}】を取得{しゅとく}した。|Đã đăng ký được bằng sáng chế cho công nghệ mới.|他社{たしゃ}の【特許{とっきょ}】を侵害{しんがい}しないよう注意{ちゅうい}する。|Chú ý không xâm phạm bằng sáng chế của công ty khác.
+指標|しひょう|n|CHỈ TIÊU|chỉ số, thước đo|indicator|顧客{こきゃく}満足度{まんぞくど}を重要{じゅうよう}な【指標{しひょう}】としている。|Lấy độ hài lòng khách hàng làm thước đo quan trọng.|経済{けいざい}【指標{しひょう}】が発表{はっぴょう}された。|Các chỉ số kinh tế đã được công bố.
+試算|しさん|n|THÍ TOÁN|tính thử, ước tính|trial calculation|導入{どうにゅう}費用{ひよう}を【試算{しさん}】してみた。|Tôi đã thử tính chi phí áp dụng.|【試算{しさん}】によると、三年{さんねん}で元{もと}が取{と}れる。|Theo ước tính, sau ba năm sẽ hoàn vốn.
+概算|がいさん|n|KHÁI TOÁN|ước tính sơ bộ|rough estimate|【概算{がいさん}】で結構{けっこう}ですので費用{ひよう}を教{おし}えてください。|Ước tính sơ bộ cũng được, xin cho biết chi phí.|【概算{がいさん}】では百万円{ひゃくまんえん}ほどかかる。|Ước tính sơ bộ tốn khoảng một triệu yên.
+総額|そうがく|n|TỔNG NGẠCH|tổng số tiền|total amount|工事{こうじ}の【総額{そうがく}】は五千万円{ごせんまんえん}になる。|Tổng chi phí công trình là năm mươi triệu yên.|【総額{そうがく}】でいくらになりますか。|Tổng cộng hết bao nhiêu ạ?
+差額|さがく|n|SAI NGẠCH|khoản chênh lệch|difference (in amount)|【差額{さがく}】は後日{ごじつ}返金{へんきん}いたします。|Khoản chênh lệch sẽ được hoàn lại sau.|見積{みつ}もりとの【差額{さがく}】を説明{せつめい}する。|Giải thích khoản chênh lệch so với báo giá.
+割高|わりだか|adj-na|CÁT CAO|tương đối đắt|comparatively expensive|少量{しょうりょう}だと【割高{わりだか}】になります。|Mua ít thì tương đối đắt hơn.|この商品{しょうひん}は品質{ひんしつ}の割{わり}に【割高{わりだか}】だ。|Mặt hàng này đắt so với chất lượng.
+割安|わりやす|adj-na|CÁT AN|tương đối rẻ|comparatively cheap|まとめ買{が}いのほうが【割安{わりやす}】です。|Mua số lượng lớn thì rẻ hơn.|定期券{ていきけん}を使{つか}うと【割安{わりやす}】になる。|Dùng vé tháng thì rẻ hơn.
+採算|さいさん|n|THÁI TOÁN|hiệu quả kinh tế, có lời|profitability|この価格{かかく}では【採算{さいさん}】が合{あ}わない。|Với giá này thì không có lời.|【採算{さいさん}】の取{と}れない事業{じぎょう}から撤退{てったい}する。|Rút khỏi mảng kinh doanh không có lãi.
+景気|けいき|n|CẢNH KHÍ|tình hình kinh tế|economy, business conditions|【景気{けいき}】が回復{かいふく}しつつある。|Kinh tế đang dần phục hồi.|【景気{けいき}】の影響{えいきょう}で売上{うりあげ}が落{お}ちた。|Doanh số giảm do ảnh hưởng của tình hình kinh tế.
+円安|えんやす|n|VIÊN AN|đồng yên mất giá|weak yen|【円安{えんやす}】で輸出{ゆしゅつ}企業{きぎょう}の利益{りえき}が増{ふ}えた。|Đồng yên yếu làm lợi nhuận doanh nghiệp xuất khẩu tăng.|【円安{えんやす}】の影響{えいきょう}で輸入{ゆにゅう}コストが上{あ}がった。|Chi phí nhập khẩu tăng do yên mất giá.
+円高|えんだか|n|VIÊN CAO|đồng yên tăng giá|strong yen|【円高{えんだか}】で海外{かいがい}旅行{りょこう}がお得{とく}になった。|Đồng yên mạnh nên du lịch nước ngoài lợi hơn.|【円高{えんだか}】が続{つづ}き、輸出{ゆしゅつ}が伸{の}び悩{なや}んでいる。|Yên tiếp tục tăng giá khiến xuất khẩu chững lại.

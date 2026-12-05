@@ -41,6 +41,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.funnylanguage.app.AppContainer
 import com.funnylanguage.app.data.study.AreaOverview
@@ -49,6 +50,7 @@ import com.funnylanguage.app.data.study.TopicOverview
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.Cue
 import com.funnylanguage.app.domain.Habit
+import com.funnylanguage.app.domain.QuestionBank
 import com.funnylanguage.app.domain.Streak
 import com.funnylanguage.app.domain.TreeStage
 import java.time.LocalDate
@@ -73,6 +75,7 @@ private suspend fun load(container: AppContainer): HomeData {
     val areas = Area.builtIn.associateWith { container.study.overview(it) }
     val skill = container.skills.day()
     val toeic = container.grammar.toeicOverview()
+    val bjt = container.grammar.toeicOverview(QuestionBank.BJT)
     val todayActivities = habits.calendar.firstOrNull { it.date == habits.today }?.activities.orEmpty()
     return HomeData(
         today = habits.today,
@@ -87,6 +90,10 @@ private suspend fun load(container: AppContainer): HomeData {
             Area.EN to listOf(
                 Task(areas.getValue(Area.EN).doneToday, "Từ vựng"),
                 Task(toeic.doneToday, "Ngữ pháp: ${toeic.quota} câu"),
+            ),
+            Area.BJT to listOf(
+                Task(areas.getValue(Area.BJT).doneToday, "Từ vựng"),
+                Task(bjt.doneToday, "Câu luyện: ${bjt.quota} câu"),
             ),
         ),
         missedYesterday = habits.missedYesterday,
@@ -237,7 +244,7 @@ private fun AreaCardBody(area: Area, data: HomeData?, onClick: () -> Unit) {
                     if (scenery.festive) return@drawBehind
                     listOf(0.50f to 5f, 0.57f to 8f, 0.64f to 4f, 0.97f to 62f).forEachIndexed { index, (x, y) ->
                         val at = Offset(size.width * x, y.dp.toPx())
-                        if (area == Area.JA) {
+                        if (area.japanese) {
                             flora(scene, scenery, at, (if (index % 2 == 0) 7 else 10).dp.toPx(), 0.85f, index)
                         } else {
                             leaf(scenery.leaf, at, (if (index % 2 == 0) 16 else -13).dp.toPx(), 9.dp.toPx(), 0.6f)
@@ -255,7 +262,8 @@ private fun AreaCardBody(area: Area, data: HomeData?, onClick: () -> Unit) {
                     verticalArrangement = Arrangement.spacedBy(6.dp),
                 ) {
                     Column(Modifier.align(Alignment.CenterVertically)) {
-                        Text(area.title, style = MaterialTheme.typography.titleLarge)
+                        // Tên khu giữ trên một dòng; thiếu chỗ thì nhãn chuỗi ngày xuống dòng dưới.
+                        Text(area.shortTitle, style = MaterialTheme.typography.titleLarge, maxLines = 1, softWrap = false, overflow = TextOverflow.Ellipsis)
                         if (data != null && area in data.studied) {
                             Text("✓ Đã học hôm nay", style = MaterialTheme.typography.labelMedium)
                         }
@@ -274,8 +282,8 @@ private fun AreaCardBody(area: Area, data: HomeData?, onClick: () -> Unit) {
         val scenery = LocalExtraColors.current.scenery
         Column(
             // Màn chính: anh đào cổ thụ cho tiếng Nhật, cây táo cho tiếng Anh.
-            Modifier.fillMaxWidth().drawBehind { cardTree(scene, scenery, if (area == Area.JA) 0 else 4) }
-                .snowyBlock(if (area == Area.JA) BlockCharm.TORII else BlockCharm.CABIN)
+            Modifier.fillMaxWidth().drawBehind { cardTree(scene, scenery, if (area.japanese) 0 else 4) }
+                .snowyBlock(if (area.japanese) BlockCharm.TORII else BlockCharm.CABIN)
                 .padding(horizontal = 16.dp)
                 .padding(
                     top = if (scenery.festive) 16.dp else 12.dp,

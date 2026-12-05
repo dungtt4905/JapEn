@@ -51,6 +51,8 @@ import com.funnylanguage.app.data.study.RunningTimer
 import com.funnylanguage.app.data.study.ToeicOverview
 import com.funnylanguage.app.domain.AdventureProgress
 import com.funnylanguage.app.domain.Area
+import com.funnylanguage.app.domain.QuestionBank
+import com.funnylanguage.app.domain.TownState
 import com.funnylanguage.app.domain.CustomAmount
 import com.funnylanguage.app.domain.Furigana
 import com.funnylanguage.app.domain.QuotaRules
@@ -83,6 +85,7 @@ fun AreaScreen(
     onGame: () -> Unit = {},
     onRain: () -> Unit = {},
     onAdventure: () -> Unit = {},
+    onTown: () -> Unit = {},
 ) {
     val settings by container.settings.settings.collectAsState(Settings())
     val chosen = settings.area(area)
@@ -94,11 +97,11 @@ fun AreaScreen(
         JapaneseData(container.skills.day(), container.skills.runningTimer(), container.grammar.weakPatterns())
     }
     val toeic = rememberOnResume(chosen, reload.intValue) {
-        if (area == Area.EN) container.grammar.toeicOverview() else null
+        QuestionBank.of(area)?.let { container.grammar.toeicOverview(it) }
     }
     val starred = rememberOnResume(reload.intValue) { container.study.starred(area) }
     val scope = rememberCoroutineScope()
-    val guide = if (area == Area.EN) rememberGrammarGuide(container) else null
+    val guide = if (QuestionBank.of(area) != null) rememberGrammarGuide(container, area) else null
     var guideLesson by rememberSaveable { mutableStateOf<String?>(null) }
     val openTopic = { topicId: String -> guide?.lessonFor(topicId)?.let { lesson -> { guideLesson = lesson.id } } }
 
@@ -114,7 +117,8 @@ fun AreaScreen(
         val best by container.settings.bestScramble(area).collectAsState(0)
         val bestRain by container.settings.bestRain(area).collectAsState(0)
         val journey by container.settings.adventure(area).collectAsState(AdventureProgress())
-        GameCard(area, best, bestRain, journey, onGame, onRain, onAdventure)
+        val town by container.settings.town(area).collectAsState(TownState())
+        GameCard(area, best, bestRain, journey, town, onGame, onRain, onAdventure, onTown)
 
         if (japanese != null) {
             SkillCard(
@@ -139,8 +143,8 @@ fun AreaScreen(
             )
         }
         if (toeic != null) {
-            ToeicCard(toeic, onGrammar)
-            GuideCard(onGuide)
+            ToeicCard(area, toeic, onGrammar)
+            GuideCard(area, onGuide)
         }
 
         LevelCard(area, chosen, overview) { level, custom ->
@@ -174,7 +178,7 @@ fun AreaScreen(
             }
         }
         if (toeic != null) {
-            SectionCard("Chủ điểm ngữ pháp yếu", tree = 6) {
+            SectionCard(if (area == Area.BJT) "Chủ điểm còn yếu" else "Chủ điểm ngữ pháp yếu", tree = 6) {
                 if (toeic.weak.isEmpty()) EmptyNote("Chưa có chủ điểm nào trả lời sai.")
                 toeic.weak.forEach {
                     TopicValue(it.topic.name, "đúng ${it.accuracy}%", openTopic(it.topic.id))
@@ -207,7 +211,7 @@ fun AreaScreen(
     }
     val open = guideLesson
     if (open != null && guide != null) {
-        GrammarGuideSheet(guide, open, container.speaker) { guideLesson = null }
+        GrammarGuideSheet(guide, open, container.speaker, area, settings.showFurigana) { guideLesson = null }
     }
 }
 
@@ -236,12 +240,19 @@ private fun TopicValue(name: String, value: String, onOpen: (() -> Unit)?) {
 }
 
 @Composable
-private fun GuideCard(onGuide: () -> Unit) {
+private fun GuideCard(area: Area, onGuide: () -> Unit) {
+    val business = area == Area.BJT
     SectionCard(
-        "Sổ tay ngữ pháp",
-        art = { Icon(AppIcons.Book, null, Modifier.size(32.dp), tint = Area.EN.accent.strong) },
+        if (business) "Sổ tay kính ngữ" else "Sổ tay ngữ pháp",
+        art = { Icon(AppIcons.Book, null, Modifier.size(32.dp), tint = area.accent.strong) },
     ) {
-        Muted("Giải thích chi tiết từng chủ điểm, có công thức, hình minh họa và bẫy thường gặp trong TOEIC.")
+        Muted(
+            if (business) {
+                "Tôn kính ngữ, khiêm nhường ngữ, cách xưng hô trong và ngoài công ty, kèm lỗi hay gặp trong đề BJT."
+            } else {
+                "Giải thích chi tiết từng chủ điểm, có công thức, hình minh họa và bẫy thường gặp trong TOEIC."
+            },
+        )
         OutlinedButton(
             onGuide,
             Modifier.fillMaxWidth().heightIn(min = 52.dp),
@@ -268,9 +279,11 @@ private fun GameCard(
     bestScramble: Int,
     bestRain: Int,
     journey: AdventureProgress,
+    town: TownState,
     onScramble: () -> Unit,
     onRain: () -> Unit,
     onAdventure: () -> Unit,
+    onTown: () -> Unit,
 ) {
     SectionCard(
         "Trò chơi",
@@ -279,6 +292,7 @@ private fun GameCard(
         tree = 3,
     ) {
         GameRow("Hành trình", "Đưa chim qua từng chặng, nhặt đồ trang trí cho tổ.", journey.cleared.takeIf { it > 0 }?.let { "Đã qua $it chặng, " + journey.totalStars + " ⭐" }, onAdventure)
+        GameRow("Phố của chim", "Nghe khách nói rồi phục vụ: gọi món, trả tiền, chỉ đường.", town.coins.takeIf { it > 0 }?.let { "Đang có " + it + " 🪙" }, onTown)
         GameRow("Xếp câu tốc độ", "Đua với đồng hồ, ghép mảnh thành câu ví dụ.", bestScramble.takeIf { it > 0 }?.let { "Kỷ lục: $it" }, onScramble)
         GameRow("Chữ rơi", "Nghĩa rơi xuống, chạm đúng từ trước khi chạm đất.", bestRain.takeIf { it > 0 }?.let { "Kỷ lục: $it" }, onRain)
     }
@@ -333,9 +347,10 @@ private fun VocabCard(area: Area, overview: AreaOverview, onVocab: (extra: Boole
 }
 
 @Composable
-private fun ToeicCard(toeic: ToeicOverview, onGrammar: (extra: Boolean) -> Unit) {
+private fun ToeicCard(area: Area, toeic: ToeicOverview, onGrammar: (extra: Boolean) -> Unit) {
+    val business = area == Area.BJT
     SectionCard(
-        "Ngữ pháp TOEIC",
+        if (business) "Câu luyện BJT" else "Ngữ pháp TOEIC",
         subtitle = "${toeic.total} câu đang có",
         art = { Bird(BirdKind.OWL, Modifier.size(44.dp), if (toeic.doneToday) Pose.HAPPY else Pose.PERCH) },
         tree = 1,
@@ -350,11 +365,11 @@ private fun ToeicCard(toeic: ToeicOverview, onGrammar: (extra: Boolean) -> Unit)
                     shape = MaterialTheme.shapes.medium,
                 ) { Text("Học thêm") }
             }
-            toeic.quota == 0 -> Muted("Mức hiện tại đặt 0 câu ngữ pháp mỗi ngày.")
+            toeic.quota == 0 -> Muted(if (business) "Mức hiện tại đặt 0 câu luyện mỗi ngày." else "Mức hiện tại đặt 0 câu ngữ pháp mỗi ngày.")
             else -> {
                 Muted("Hôm nay: còn ${toeic.remaining} câu · đã làm ${toeic.answeredToday}/${toeic.quota}")
-                RoundedProgress(toeic.answeredToday.toFloat() / toeic.quota, color = Area.EN.accent.strong)
-                BigButton("Làm câu ngữ pháp", { onGrammar(false) }, icon = AppIcons.Play, accent = Area.EN.accent)
+                RoundedProgress(toeic.answeredToday.toFloat() / toeic.quota, color = area.accent.strong)
+                BigButton(if (business) "Làm câu luyện" else "Làm câu ngữ pháp", { onGrammar(false) }, icon = AppIcons.Play, accent = area.accent)
             }
         }
     }
@@ -381,13 +396,17 @@ private fun LevelCard(
             Stepper("Từ mới", chosen.custom.newWords) {
                 onChange(StudyLevel.CUSTOM, chosen.custom.copy(newWords = it))
             }
-            if (area == Area.EN) {
-                Stepper("Câu ngữ pháp", chosen.custom.grammarQuestions) {
+            if (QuestionBank.of(area) != null) {
+                Stepper(if (area == Area.BJT) "Câu luyện" else "Câu ngữ pháp", chosen.custom.grammarQuestions) {
                     onChange(StudyLevel.CUSTOM, chosen.custom.copy(grammarQuestions = it))
                 }
             }
         }
-        val grammar = if (area == Area.EN) " · ${overview.quota.grammarQuestions} câu ngữ pháp" else ""
+        val grammar = when (area) {
+            Area.EN -> " · ${overview.quota.grammarQuestions} câu ngữ pháp"
+            Area.BJT -> " · ${overview.quota.grammarQuestions} câu luyện"
+            else -> ""
+        }
         Text(
             "${overview.quota.newWords} từ mới mỗi ngày$grammar · ôn tối đa ${overview.quota.reviewLimit} mục mỗi phiên",
             style = MaterialTheme.typography.bodyMedium,

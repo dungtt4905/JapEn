@@ -16,6 +16,7 @@ object ReminderRules {
         Habit.JA_VOCAB to Reminder(minuteOfDay = 7 * 60 + 30),
         Habit.N2_SKILL to Reminder(minuteOfDay = 20 * 60),
         Habit.TOEIC to Reminder(minuteOfDay = 12 * 60 + 30),
+        Habit.BJT to Reminder(minuteOfDay = 18 * 60 + 30),
     )
 
     /** Lần nhắc kế tiếp sau [now]. */

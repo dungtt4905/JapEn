@@ -93,9 +93,10 @@ suspend fun AppContainer.runNightNag(now: ZonedDateTime) {
     skills.finishIfDue()
     // Đồng hồ đang tạm dừng thì không tính là đang học.
     val counting = skills.runningTimer()?.countdown?.paused == false
+    val overview = habits.overview()
     val pending = NightNagRules.pending(
-        now, habits.overview().doneToday, presence.studying || counting,
-        NightNagRules.startTime(chosen.nightNagStart),
+        now, overview.doneToday, presence.studying || counting,
+        NightNagRules.startTime(chosen.nightNagStart), overview.habits,
     )
     if (pending.isEmpty()) nightNag.dismiss() else nightNag.show(pending, chosen.studyLevel)
 }

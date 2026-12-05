@@ -54,9 +54,12 @@ class ContentParser(private val source: ContentSource) {
             }
             unique(id)
         }
+        // Từ khu BJT nằm chung loại file với từ tiếng Nhật, câu BJT chung với câu TOEIC; phân biệt bằng tiền tố ID.
+        fun oneOf(id: String, vararg types: ContentType) =
+            itemId(id, types.firstOrNull { id.startsWith(it.prefix) } ?: types.first())
 
         ja.forEach {
-            itemId(it.id, ContentType.JA_WORD)
+            oneOf(it.id, ContentType.JA_WORD, ContentType.BJT_WORD)
             filled(it.id, it.word, it.kana, it.pos, it.meaningVi, it.meaningEn)
             // Ví dụ N1 chuyển từ file Excel có câu không chứa nguyên từ nên đoạn đích được để trống.
             examples(it.id, it.examples, targetOptional = it.level == JlptLevel.N1)
@@ -78,14 +81,15 @@ class ContentParser(private val source: ContentSource) {
             }
         }
         topics.forEach {
-            require(it.id.startsWith(TOPIC_PREFIX)) { "ID chủ điểm ${it.id} phải bắt đầu bằng $TOPIC_PREFIX" }
+            require(TOPIC_PREFIXES.any(it.id::startsWith)) { "ID chủ điểm ${it.id} phải bắt đầu bằng ${TOPIC_PREFIXES.joinToString(" hoặc ")}" }
             unique(it.id)
             filled(it.id, it.name, it.structure)
         }
         val topicIds = topics.mapTo(HashSet()) { it.id }
         toeic.forEach {
-            itemId(it.id, ContentType.TOEIC_QUESTION)
-            require(!it.id.startsWith(TOPIC_PREFIX)) { "${it.id}: câu hỏi dùng tiền tố của chủ điểm" }
+            oneOf(it.id, ContentType.TOEIC_QUESTION, ContentType.BJT_QUESTION)
+            require(TOPIC_PREFIXES.none(it.id::startsWith)) { "${it.id}: câu hỏi dùng tiền tố của chủ điểm" }
+            require(it.id.startsWith("bq:") == it.topicId.startsWith("bt:")) { "${it.id}: câu và chủ điểm khác khu" }
             require(it.topicId in topicIds) { "${it.id}: không có chủ điểm ${it.topicId}" }
             question(it.id, it.prompt, it.options, it.answerIndex)
         }
@@ -119,7 +123,7 @@ class ContentParser(private val source: ContentSource) {
             toeicQuestions = toeic.mapIndexed { i, q ->
                 ToeicQuestionEntity(
                     q.id, q.topicId, q.context, q.prompt, q.options, q.answerIndex,
-                    q.explanation, q.note, q.structure, i,
+                    q.explanation, q.note, q.structure, i, listening = q.listening,
                 )
             },
         )
@@ -163,5 +167,7 @@ class ContentParser(private val source: ContentSource) {
     companion object {
         const val MANIFEST = "manifest.json"
         const val TOPIC_PREFIX = "g:topic:"
+        const val BJT_TOPIC_PREFIX = "bt:topic:"
+        val TOPIC_PREFIXES = listOf(TOPIC_PREFIX, BJT_TOPIC_PREFIX)
     }
 }

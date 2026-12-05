@@ -1,5 +1,7 @@
 package com.funnylanguage.app.ui
 
+import com.funnylanguage.app.data.settings.Settings
+import androidx.compose.runtime.collectAsState
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -15,18 +17,25 @@ import com.funnylanguage.app.domain.Area
 
 /** Sổ tay ngữ pháp tiếng Anh: mọi bài theo chủ điểm, bấm vào để đọc. */
 @Composable
-fun GrammarGuideScreen(container: AppContainer, onBack: () -> Unit) {
-    val guide = rememberGrammarGuide(container)
+fun GrammarGuideScreen(container: AppContainer, area: Area = Area.EN, onBack: () -> Unit) {
+    val guide = rememberGrammarGuide(container, area)
+    val business = area == Area.BJT
+    val furigana by container.settings.settings.collectAsState(Settings())
     var open by rememberSaveable { mutableStateOf<String?>(null) }
 
-    AppScreen(title = "Sổ tay ngữ pháp", onBack = onBack, scene = Area.EN.scene) {
+    AppScreen(title = if (business) "Sổ tay kính ngữ" else "Sổ tay ngữ pháp", onBack = onBack, scene = area.scene) {
         if (guide == null) {
             LoadingBird(Modifier)
             return@AppScreen
         }
         Text(
-            "Mỗi chủ điểm lớn được tách thành từng bài nhỏ. Khi làm câu ngữ pháp, bấm vào tên chủ điểm " +
-                "trong phần giải thích để mở đúng bài của câu đó.",
+            if (business) {
+                "Kính ngữ và phép tắc nơi công sở cho kỳ thi BJT. Khi làm câu luyện, bấm vào tên chủ điểm " +
+                    "trong phần giải thích để mở đúng bài của câu đó."
+            } else {
+                "Mỗi chủ điểm lớn được tách thành từng bài nhỏ. Khi làm câu ngữ pháp, bấm vào tên chủ điểm " +
+                    "trong phần giải thích để mở đúng bài của câu đó."
+            },
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
@@ -48,6 +57,6 @@ fun GrammarGuideScreen(container: AppContainer, onBack: () -> Unit) {
 
     val lesson = open
     if (lesson != null && guide != null) {
-        GrammarGuideSheet(guide, lesson, container.speaker) { open = null }
+        GrammarGuideSheet(guide, lesson, container.speaker, area, furigana.showFurigana) { open = null }
     }
 }

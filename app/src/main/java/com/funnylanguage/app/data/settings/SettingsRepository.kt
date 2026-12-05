@@ -19,10 +19,12 @@ import com.funnylanguage.app.domain.Reminder
 import com.funnylanguage.app.domain.ReminderRules
 import com.funnylanguage.app.domain.StudyLevel
 import com.funnylanguage.app.domain.TimerMinutes
+import com.funnylanguage.app.domain.TownState
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.Json
 
 @Serializable
 data class AreaSettings(val level: StudyLevel = StudyLevel.BUSY, val custom: CustomAmount = CustomAmount())
@@ -31,6 +33,8 @@ data class AreaSettings(val level: StudyLevel = StudyLevel.BUSY, val custom: Cus
 data class Settings(
     val japanese: AreaSettings = AreaSettings(),
     val english: AreaSettings = AreaSettings(),
+    /** Khu tiếng Nhật thương mại (BJT). */
+    val business: AreaSettings = AreaSettings(),
     val showFurigana: Boolean = true,
     /** Cấp độ tiếng Nhật; null khi người dùng chưa chọn. */
     val jaLevel: JlptLevel? = null,
@@ -56,7 +60,11 @@ data class Settings(
     val quickX: Float = 1f,
     val quickY: Float = 0.72f,
 ) {
-    fun area(area: Area) = if (area == Area.JA) japanese else english
+    fun area(area: Area) = when (area) {
+        Area.JA -> japanese
+        Area.BJT -> business
+        Area.EN, Area.CUSTOM -> english
+    }
 
     /** Cấp độ dùng khi chọn mục mới. */
     val studyLevel: JlptLevel get() = jaLevel ?: JlptLevel.DEFAULT
@@ -72,6 +80,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         Settings(
             japanese = prefs.area(Area.JA),
             english = prefs.area(Area.EN),
+            business = prefs.area(Area.BJT),
             showFurigana = prefs[FURIGANA] ?: true,
             jaLevel = JlptLevel.entries.firstOrNull { it.name == prefs[JA_LEVEL] },
             timer = TimerMinutes(
@@ -160,6 +169,21 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
     }
 
     /** Ghi kết quả một chặng; trả về tiến độ sau khi ghi. */
+    fun town(area: Area): Flow<TownState> = store.data.map { decodeTown(it[townKey(area)]) }
+
+    /** Đổi trạng thái phố một cách nguyên tử; trả về trạng thái mới. */
+    suspend fun updateTown(area: Area, change: (TownState) -> TownState): TownState {
+        var result = TownState()
+        store.edit { prefs ->
+            result = change(decodeTown(prefs[townKey(area)]))
+            prefs[townKey(area)] = Json.encodeToString(result)
+        }
+        return result
+    }
+
+    private fun decodeTown(text: String?): TownState =
+        text?.let { runCatching { Json { ignoreUnknownKeys = true }.decodeFromString<TownState>(it) }.getOrNull() } ?: TownState()
+
     suspend fun recordAdventure(area: Area, stage: Int, stars: Int, today: Long): AdventureProgress {
         var result = AdventureProgress()
         store.edit { prefs ->
@@ -281,6 +305,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
     private fun adventureStarsKey(area: Area) = stringPreferencesKey("adventure_stars_${area.name}")
     private fun adventureDayKey(area: Area) = longPreferencesKey("adventure_day_${area.name}")
     private fun adventureTodayKey(area: Area) = intPreferencesKey("adventure_today_${area.name}")
+    private fun townKey(area: Area) = stringPreferencesKey("town_${area.name}")
     private fun levelKey(area: Area) = stringPreferencesKey("level_${area.name}")
     private fun wordsKey(area: Area) = intPreferencesKey("custom_words_${area.name}")
     private fun grammarKey(area: Area) = intPreferencesKey("custom_grammar_${area.name}")

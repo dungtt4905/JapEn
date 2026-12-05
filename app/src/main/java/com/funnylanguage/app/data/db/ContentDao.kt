@@ -28,8 +28,12 @@ interface ContentDao {
     @Query("SELECT * FROM ja_word WHERE id = :id")
     suspend fun jaWord(id: String): JaWordEntity?
 
-    @Query("SELECT * FROM ja_word WHERE retired = 0 ORDER BY sortOrder")
+    // Bảng ja_word chứa cả từ khu Nhật (ID "j:") lẫn khu BJT ("b:"); bảng toeic_* chứa cả TOEIC ("g:") lẫn BJT ("bt:", "bq:").
+    @Query("SELECT * FROM ja_word WHERE retired = 0 AND id LIKE 'j:%' ORDER BY sortOrder")
     suspend fun jaWords(): List<JaWordEntity>
+
+    @Query("SELECT * FROM ja_word WHERE retired = 0 AND id LIKE 'b:%' ORDER BY sortOrder")
+    suspend fun bjtWords(): List<JaWordEntity>
 
     @Query("SELECT * FROM en_word WHERE retired = 0 ORDER BY sortOrder")
     suspend fun enWords(): List<EnWordEntity>
@@ -40,14 +44,20 @@ interface ContentDao {
     @Query("SELECT * FROM grammar_question WHERE retired = 0 ORDER BY id")
     suspend fun grammarQuestions(): List<GrammarQuestionEntity>
 
-    @Query("SELECT * FROM toeic_topic WHERE retired = 0 ORDER BY sortOrder")
+    @Query("SELECT * FROM toeic_topic WHERE retired = 0 AND id LIKE 'g:%' ORDER BY sortOrder")
     suspend fun toeicTopics(): List<ToeicTopicEntity>
 
-    @Query("SELECT * FROM toeic_question WHERE retired = 0 ORDER BY sortOrder")
+    @Query("SELECT * FROM toeic_question WHERE retired = 0 AND id LIKE 'g:%' ORDER BY sortOrder")
     suspend fun toeicQuestions(): List<ToeicQuestionEntity>
 
-    @Query("SELECT COUNT(*) FROM ja_word WHERE retired = 0") suspend fun jaWordCount(): Int
+    @Query("SELECT * FROM toeic_topic WHERE retired = 0 AND id LIKE 'bt:%' ORDER BY sortOrder")
+    suspend fun bjtTopics(): List<ToeicTopicEntity>
+
+    @Query("SELECT * FROM toeic_question WHERE retired = 0 AND id LIKE 'bq:%' ORDER BY sortOrder")
+    suspend fun bjtQuestions(): List<ToeicQuestionEntity>
+
+    @Query("SELECT COUNT(*) FROM ja_word WHERE retired = 0 AND id LIKE 'j:%'") suspend fun jaWordCount(): Int
     @Query("SELECT COUNT(*) FROM en_word WHERE retired = 0") suspend fun enWordCount(): Int
     @Query("SELECT COUNT(*) FROM grammar_pattern WHERE retired = 0") suspend fun patternCount(): Int
-    @Query("SELECT COUNT(*) FROM toeic_question WHERE retired = 0") suspend fun toeicQuestionCount(): Int
+    @Query("SELECT COUNT(*) FROM toeic_question WHERE retired = 0 AND id LIKE 'g:%'") suspend fun toeicQuestionCount(): Int
 }

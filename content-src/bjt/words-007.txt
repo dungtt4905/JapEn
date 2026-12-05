@@ -1,0 +1,54 @@
+# Nhóm 7: chiến lược, vận hành, tài chính doanh nghiệp
+戦略|せんりゃく|n|CHIẾN LƯỢC|chiến lược|strategy|海外{かいがい}販売{はんばい}の【戦略{せんりゃく}】を練{ね}り直{なお}す。|Xây dựng lại chiến lược bán hàng ở nước ngoài.|価格{かかく}【戦略{せんりゃく}】が成功{せいこう}した。|Chiến lược giá đã thành công.
+施策|しさく|n|THI SÁCH|biện pháp, chính sách thực hiện|measure, policy|売上{うりあげ}を伸{の}ばすための【施策{しさく}】を検討{けんとう}する。|Xem xét biện pháp để tăng doanh số.|新{あたら}しい【施策{しさく}】の効果{こうか}を検証{けんしょう}する。|Kiểm chứng hiệu quả của biện pháp mới.
+導入|どうにゅう|n|ĐẠO NHẬP|đưa vào áp dụng|introduction (of a system)|来月{らいげつ}から新{あたら}しい会計{かいけい}システムを【導入{どうにゅう}】します。|Từ tháng sau sẽ áp dụng hệ thống kế toán mới.|在宅勤務{ざいたくきんむ}制度{せいど}の【導入{どうにゅう}】を決{き}めた。|Đã quyết định áp dụng chế độ làm việc tại nhà.
+運用|うんよう|n|VẬN DỤNG|vận hành, sử dụng thực tế|operation, application|新{あたら}しいルールの【運用{うんよう}】を始{はじ}めた。|Đã bắt đầu vận hành quy tắc mới.|システムの【運用{うんよう}】は情報{じょうほう}システム部{ぶ}が担当{たんとう}する。|Phòng hệ thống thông tin phụ trách vận hành hệ thống.
+改善|かいぜん|n|CẢI THIỆN|cải thiện, cải tiến|improvement|業務{ぎょうむ}の流{なが}れを【改善{かいぜん}】する。|Cải tiến quy trình công việc.|お客様{きゃくさま}の声{こえ}をサービス【改善{かいぜん}】に生{い}かす。|Tận dụng ý kiến khách hàng để cải thiện dịch vụ.
+効率|こうりつ|n|HIỆU SUẤT|hiệu suất, hiệu quả|efficiency|作業{さぎょう}の【効率{こうりつ}】を上{あ}げる方法{ほうほう}を考{かんが}える。|Nghĩ cách nâng hiệu suất làm việc.|手作業{てさぎょう}は【効率{こうりつ}】が悪{わる}い。|Làm thủ công thì hiệu suất kém.
+生産性|せいさんせい|n|SINH SẢN TÍNH|năng suất|productivity|IT化{か}で【生産性{せいさんせい}】が向上{こうじょう}した。|Năng suất tăng nhờ tin học hóa.|労働{ろうどう}【生産性{せいさんせい}】を高{たか}める。|Nâng cao năng suất lao động.
+品質|ひんしつ|n|PHẨM CHẤT|chất lượng|quality|【品質{ひんしつ}】管理{かんり}を徹底{てってい}する。|Quản lý chất lượng triệt để.|価格{かかく}より【品質{ひんしつ}】を重視{じゅうし}するお客様{きゃくさま}が多{おお}い。|Nhiều khách coi trọng chất lượng hơn giá.
+不良品|ふりょうひん|n|BẤT LƯƠNG PHẨM|hàng lỗi|defective product|【不良品{ふりょうひん}】は無料{むりょう}で交換{こうかん}いたします。|Hàng lỗi sẽ được đổi miễn phí.|【不良品{ふりょうひん}】の発生{はっせい}率{りつ}を下{さ}げる。|Giảm tỉ lệ phát sinh hàng lỗi.
+検品|けんぴん|n|KIỂM PHẨM|kiểm hàng|inspection of goods|入荷{にゅうか}した商品{しょうひん}を【検品{けんぴん}】する。|Kiểm tra hàng mới về.|【検品{けんぴん}】で傷{きず}のある製品{せいひん}が見{み}つかった。|Khi kiểm hàng đã phát hiện sản phẩm bị trầy.
+物流|ぶつりゅう|n|VẬT LƯU|logistics, lưu chuyển hàng hóa|logistics|【物流{ぶつりゅう}】コストを削減{さくげん}する。|Cắt giảm chi phí logistics.|新{あたら}しい【物流{ぶつりゅう}】センターが完成{かんせい}した。|Trung tâm logistics mới đã hoàn thành.
+配送|はいそう|n|PHỐI TỐNG|giao hàng, phân phối hàng|delivery|【配送{はいそう}】日時{にちじ}をご指定{してい}いただけます。|Quý khách có thể chỉ định ngày giờ giao hàng.|大雪{おおゆき}で【配送{はいそう}】に遅{おく}れが出{で}ています。|Do tuyết lớn nên việc giao hàng bị chậm.
+発送|はっそう|n|PHÁT TỐNG|gửi đi (hàng, thư)|dispatch, shipping|ご注文{ちゅうもん}から三日{みっか}以内{いない}に【発送{はっそう}】いたします。|Chúng tôi sẽ gửi hàng trong vòng ba ngày kể từ khi đặt.|招待状{しょうたいじょう}の【発送{はっそう}】が完了{かんりょう}した。|Đã gửi xong thư mời.
+流通|りゅうつう|n|LƯU THÔNG|lưu thông, phân phối|distribution|【流通{りゅうつう}】の仕組{しく}みを見直{みなお}してコストを下{さ}げた。|Đã xem lại hệ thống phân phối để giảm chi phí.|この製品{せいひん}は国内{こくない}では【流通{りゅうつう}】していない。|Sản phẩm này không được phân phối trong nước.
+卸売|おろしうり|n|TÁ MẠI|bán buôn|wholesale|当社{とうしゃ}は食品{しょくひん}の【卸売{おろしうり}】をしています。|Công ty chúng tôi bán buôn thực phẩm.|【卸売{おろしうり}】価格{かかく}で仕入{しい}れる。|Nhập hàng với giá bán buôn.
+小売|こうり|n|TIỂU MẠI|bán lẻ|retail|【小売{こうり}】店{てん}に商品{しょうひん}を卸{おろ}す。|Phân phối hàng cho các cửa hàng bán lẻ.|【小売{こうり}】業界{ぎょうかい}は人手{ひとで}不足{ぶそく}が深刻{しんこく}だ。|Ngành bán lẻ thiếu người trầm trọng.
+販売|はんばい|n|PHIẾN MẠI|bán hàng|sales, selling|新商品{しんしょうひん}の【販売{はんばい}】を開始{かいし}しました。|Đã bắt đầu bán sản phẩm mới.|ネットでの【販売{はんばい}】に力{ちから}を入{い}れる。|Đẩy mạnh bán hàng trên mạng.
+販促|はんそく|n|PHIẾN XÚC|xúc tiến bán hàng|sales promotion|【販促{はんそく}】キャンペーンを企画{きかく}する。|Lên kế hoạch chiến dịch khuyến mãi.|【販促{はんそく}】用{よう}のポスターを作{つく}った。|Đã làm áp phích quảng bá bán hàng.
+広告|こうこく|n|QUẢNG CÁO|quảng cáo|advertisement|雑誌{ざっし}に新製品{しんせいひん}の【広告{こうこく}】を出{だ}す。|Đăng quảng cáo sản phẩm mới trên tạp chí.|【広告{こうこく}】費{ひ}を見直{みなお}す。|Xem lại chi phí quảng cáo.
+新商品|しんしょうひん|n|TÂN THƯƠNG PHẨM|sản phẩm mới|new product|【新商品{しんしょうひん}】の発表会{はっぴょうかい}を開{ひら}く。|Tổ chức buổi ra mắt sản phẩm mới.|【新商品{しんしょうひん}】のサンプルをお送{おく}りします。|Chúng tôi xin gửi mẫu sản phẩm mới.
+展示会|てんじかい|n|TRIỂN THỊ HỘI|triển lãm, hội chợ|exhibition, trade show|来月{らいげつ}の【展示会{てんじかい}】に出展{しゅってん}する。|Tháng sau sẽ tham gia trưng bày ở hội chợ.|【展示会{てんじかい}】で多{おお}くの名刺{めいし}を交換{こうかん}した。|Đã trao đổi nhiều danh thiếp ở hội chợ.
+説明会|せつめいかい|n|THUYẾT MINH HỘI|buổi giới thiệu, buổi thuyết minh|briefing session|会社{かいしゃ}【説明会{せつめいかい}】に参加{さんか}した。|Tôi đã tham gia buổi giới thiệu công ty.|新{あたら}しい制度{せいど}の【説明会{せつめいかい}】を開{ひら}く。|Tổ chức buổi thuyết minh chế độ mới.
+株主|かぶぬし|n|CHU CHỦ|cổ đông|shareholder|【株主{かぶぬし}】総会{そうかい}は六月{ろくがつ}に開{ひら}かれる。|Đại hội cổ đông được tổ chức vào tháng sáu.|【株主{かぶぬし}】に業績{ぎょうせき}を説明{せつめい}する。|Giải thích kết quả kinh doanh cho cổ đông.
+株価|かぶか|n|CHU GIÁ|giá cổ phiếu|stock price|決算{けっさん}発表{はっぴょう}の後{あと}、【株価{かぶか}】が上{あ}がった。|Sau khi công bố quyết toán, giá cổ phiếu đã tăng.|【株価{かぶか}】の動{うご}きを毎日{まいにち}チェックする。|Hằng ngày theo dõi biến động giá cổ phiếu.
+配当|はいとう|n|PHỐI ĐƯƠNG|cổ tức|dividend|今年{ことし}は【配当{はいとう}】を増{ふ}やすことにした。|Năm nay đã quyết định tăng cổ tức.|【配当{はいとう}】金{きん}が口座{こうざ}に振{ふ}り込{こ}まれた。|Tiền cổ tức đã được chuyển vào tài khoản.
+資本|しほん|n|TƯ BẢN|vốn|capital|【資本{しほん}】金{きん}一億円{いちおくえん}の会社{かいしゃ}を設立{せつりつ}した。|Đã thành lập công ty vốn điều lệ một trăm triệu yên.|外国{がいこく}【資本{しほん}】の参入{さんにゅう}が増{ふ}えている。|Vốn nước ngoài tham gia ngày càng nhiều.
+資金|しきん|n|TƯ KIM|vốn, quỹ|funds|新事業{しんじぎょう}の【資金{しきん}】を集{あつ}める。|Huy động vốn cho mảng kinh doanh mới.|【資金{しきん}】不足{ぶそく}で計画{けいかく}が止{と}まった。|Kế hoạch bị dừng vì thiếu vốn.
+資金繰り|しきんぐり|n|TƯ KIM SÀO|xoay vòng vốn|cash flow management|【資金繰{しきんぐ}り】が苦{くる}しくなっている。|Việc xoay vốn đang khó khăn.|銀行{ぎんこう}に【資金繰{しきんぐ}り】の相談{そうだん}をした。|Đã bàn với ngân hàng về xoay vòng vốn.
+投資|とうし|n|ĐẦU TƯ|đầu tư|investment|新{あたら}しい工場{こうじょう}に【投資{とうし}】する。|Đầu tư vào nhà máy mới.|人材{じんざい}への【投資{とうし}】が会社{かいしゃ}を強{つよ}くする。|Đầu tư vào con người giúp công ty mạnh lên.
+融資|ゆうし|n|DUNG TƯ|cho vay vốn|loan, financing|銀行{ぎんこう}から【融資{ゆうし}】を受{う}ける。|Nhận vốn vay từ ngân hàng.|【融資{ゆうし}】の審査{しんさ}に通{とお}った。|Đã qua vòng thẩm định cho vay.
+合併|がっぺい|n|HỢP TÍNH|sáp nhập|merger|二{ふた}つの銀行{ぎんこう}が【合併{がっぺい}】した。|Hai ngân hàng đã sáp nhập.|【合併{がっぺい}】後{ご}、社名{しゃめい}が変{か}わった。|Sau sáp nhập tên công ty đã thay đổi.
+買収|ばいしゅう|n|MÃI THU|mua lại (công ty)|acquisition|大手{おおて}企業{きぎょう}がベンチャーを【買収{ばいしゅう}】した。|Doanh nghiệp lớn đã mua lại công ty khởi nghiệp.|海外{かいがい}企業{きぎょう}の【買収{ばいしゅう}】を検討{けんとう}している。|Đang xem xét mua lại doanh nghiệp nước ngoài.
+提携|ていけい|n|ĐỀ HUỀ|hợp tác, liên kết|tie-up, partnership|地元{じもと}の企業{きぎょう}と業務{ぎょうむ}【提携{ていけい}】を結{むす}んだ。|Đã ký hợp tác kinh doanh với doanh nghiệp địa phương.|【提携{ていけい}】先{さき}のホテルが割引{わりびき}になる。|Khách sạn liên kết được giảm giá.
+撤退|てったい|n|TRIỆT THOÁI|rút lui, rút khỏi (thị trường)|withdrawal|赤字{あかじ}の事業{じぎょう}から【撤退{てったい}】する。|Rút khỏi mảng kinh doanh thua lỗ.|海外{かいがい}市場{しじょう}からの【撤退{てったい}】を決{き}めた。|Đã quyết định rút khỏi thị trường nước ngoài.
+進出|しんしゅつ|n|TIẾN XUẤT|thâm nhập, mở rộng sang|advance, expansion into|東南{とうなん}アジアへの【進出{しんしゅつ}】を計画{けいかく}している。|Đang lên kế hoạch mở rộng sang Đông Nam Á.|異業種{いぎょうしゅ}への【進出{しんしゅつ}】を果{は}たした。|Đã thâm nhập được ngành khác.
+拡大|かくだい|n|KHUẾCH ĐẠI|mở rộng|expansion|事業{じぎょう}の【拡大{かくだい}】に伴{ともな}い、社員{しゃいん}を募集{ぼしゅう}する。|Cùng với việc mở rộng kinh doanh, công ty tuyển nhân viên.|市場{しじょう}シェアの【拡大{かくだい}】を目指{めざ}す。|Hướng tới mở rộng thị phần.
+削減|さくげん|n|TƯỚC GIẢM|cắt giảm|reduction, cut|人件費{じんけんひ}の【削減{さくげん}】が課題{かだい}だ。|Cắt giảm chi phí nhân sự là vấn đề cần giải quyết.|紙{かみ}の使用量{しようりょう}を半分{はんぶん}に【削減{さくげん}】した。|Đã cắt giảm một nửa lượng giấy sử dụng.
+予測|よそく|n|DỰ TRẮC|dự báo, dự đoán|forecast, prediction|来年{らいねん}の需要{じゅよう}を【予測{よそく}】する。|Dự báo nhu cầu năm sau.|売上{うりあげ}は【予測{よそく}】を大{おお}きく上回{うわまわ}った。|Doanh số vượt xa dự đoán.
+統合|とうごう|n|THỐNG HỢP|hợp nhất|integration, merger|二{ふた}つの部署{ぶしょ}を【統合{とうごう}】した。|Đã hợp nhất hai phòng ban.|システムの【統合{とうごう}】に時間{じかん}がかかった。|Việc hợp nhất hệ thống mất nhiều thời gian.
+倒産|とうさん|n|ĐẢO SẢN|phá sản|bankruptcy|取引先{とりひきさき}が【倒産{とうさん}】して代金{だいきん}が回収{かいしゅう}できなくなった。|Đối tác phá sản nên không thu được tiền hàng.|不況{ふきょう}で【倒産{とうさん}】する会社{かいしゃ}が増{ふ}えた。|Số công ty phá sản tăng vì suy thoái.
+収支|しゅうし|n|THU CHI|thu chi|income and expenditure|今月{こんげつ}の【収支{しゅうし}】を計算{けいさん}する。|Tính thu chi tháng này.|【収支{しゅうし}】のバランスを改善{かいぜん}する。|Cải thiện cân đối thu chi.
+損失|そんしつ|n|TỔN THẤT|tổn thất, thua lỗ|loss|為替{かわせ}の変動{へんどう}で大{おお}きな【損失{そんしつ}】が出{で}た。|Biến động tỷ giá gây ra tổn thất lớn.|【損失{そんしつ}】を最小限{さいしょうげん}に抑{おさ}える。|Giảm thiểu tổn thất ở mức thấp nhất.
+売上高|うりあげだか|n|MẠI THƯỢNG CAO|doanh thu (số tiền)|net sales|今年度{こんねんど}の【売上高{うりあげだか}】は百億円{ひゃくおくえん}を超{こ}えた。|Doanh thu năm nay vượt mười tỷ yên.|【売上高{うりあげだか}】に占{し}める経費{けいひ}の割合{わりあい}を下{さ}げる。|Giảm tỷ lệ chi phí trên doanh thu.
+開催|かいさい|n|KHAI THÔI|tổ chức (sự kiện)|holding (an event)|説明会{せつめいかい}は来週{らいしゅう}水曜日{すいようび}に【開催{かいさい}】します。|Buổi giới thiệu tổ chức vào thứ tư tuần sau.|雨天{うてん}の場合{ばあい}も【開催{かいさい}】いたします。|Trời mưa vẫn tổ chức.
+実施|じっし|n|THỰC THI|thực hiện, tiến hành|implementation|社員{しゃいん}アンケートを【実施{じっし}】した。|Đã tiến hành khảo sát nhân viên.|来月{らいげつ}からキャンペーンを【実施{じっし}】する予定{よてい}です。|Dự kiến triển khai chiến dịch từ tháng sau.
+着手|ちゃくしゅ|n|TRỨ THỦ|bắt tay vào làm|starting (work)|新{あたら}しいプロジェクトに【着手{ちゃくしゅ}】した。|Đã bắt tay vào dự án mới.|承認{しょうにん}が出{で}次第{しだい}【着手{ちゃくしゅ}】します。|Ngay khi được phê duyệt tôi sẽ bắt tay làm.
+完了|かんりょう|n|HOÀN LIỄU|hoàn tất|completion|手続{てつづ}きはすべて【完了{かんりょう}】しました。|Thủ tục đã hoàn tất tất cả.|作業{さぎょう}が【完了{かんりょう}】したらご連絡{れんらく}ください。|Làm xong việc xin hãy liên lạc.
+遂行|すいこう|n|TOẠI HÀNH|thực hiện đến cùng, hoàn thành (nhiệm vụ)|execution, accomplishment|任務{にんむ}を【遂行{すいこう}】する。|Thực hiện nhiệm vụ đến cùng.|業務{ぎょうむ}【遂行{すいこう}】に必要{ひつよう}な能力{のうりょく}を身{み}につける。|Trang bị năng lực cần cho việc hoàn thành công việc.
+発足|ほっそく|n|PHÁT TÚC|ra đời, bắt đầu hoạt động (tổ chức)|launch (of an organization)|新{あたら}しいプロジェクトチームが【発足{ほっそく}】した。|Nhóm dự án mới đã bắt đầu hoạt động.|委員会{いいんかい}の【発足{ほっそく}】は四月{しがつ}の予定{よてい}だ。|Ủy ban dự kiến ra đời vào tháng tư.
+統括|とうかつ|n|THỐNG QUÁT|quản lý chung, phụ trách tổng thể|supervision, overall control|彼{かれ}はアジア地域{ちいき}を【統括{とうかつ}】している。|Ông ấy quản lý chung khu vực châu Á.|営業{えいぎょう}【統括{とうかつ}】部長{ぶちょう}に就任{しゅうにん}した。|Đã nhậm chức trưởng phòng phụ trách chung kinh doanh.
+育成|いくせい|n|DỤC THÀNH|đào tạo, bồi dưỡng|training, development|若手{わかて}社員{しゃいん}の【育成{いくせい}】に力{ちから}を入{い}れる。|Chú trọng đào tạo nhân viên trẻ.|人材{じんざい}【育成{いくせい}】には時間{じかん}がかかる。|Đào tạo nhân lực mất nhiều thời gian.
+徹底|てってい|n|TRIỆT ĐỂ|triệt để, quán triệt|thoroughness|安全{あんぜん}管理{かんり}を【徹底{てってい}】してください。|Hãy quản lý an toàn một cách triệt để.|ルールの【徹底{てってい}】を全員{ぜんいん}に呼{よ}びかけた。|Đã kêu gọi mọi người quán triệt quy tắc.
+万全|ばんぜん|adj-na|VẠN TOÀN|chu toàn, hoàn hảo|perfect, thorough|【万全{ばんぜん}】の準備{じゅんび}をして当日{とうじつ}を迎{むか}える。|Chuẩn bị chu toàn cho ngày diễn ra.|セキュリティ対策{たいさく}は【万全{ばんぜん}】です。|Biện pháp bảo mật rất chu toàn.

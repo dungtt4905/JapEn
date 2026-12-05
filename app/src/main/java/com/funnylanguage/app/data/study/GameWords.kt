@@ -23,7 +23,11 @@ class GameWords(
     private val progress = db.progressDao()
 
     suspend fun pick(area: Area, enough: Int, random: Random = Random.Default): GameWordSet {
-        val type = if (area == Area.JA) ContentType.JA_WORD else ContentType.EN_WORD
+        val type = when (area) {
+            Area.JA -> ContentType.JA_WORD
+            Area.BJT -> ContentType.BJT_WORD
+            else -> ContentType.EN_WORD
+        }
         val all = study.words(area)
         val level = if (area == Area.JA) settings.settings.first().studyLevel else null
         val current = if (level == null) all else all.filter { it.level == level }

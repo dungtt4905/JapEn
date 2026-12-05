@@ -25,7 +25,7 @@ fun FlagIcon(area: Area, modifier: Modifier = Modifier) {
         modifier.size(width = 48.dp, height = 32.dp).clip(shape)
             .border(1.dp, MaterialTheme.colorScheme.outline.copy(alpha = 0.5f), shape),
     ) {
-        if (area == Area.JA) japan() else unionJack()
+        if (area.japanese) japan() else unionJack()
     }
 }
 

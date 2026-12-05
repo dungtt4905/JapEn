@@ -20,11 +20,14 @@ class Speaker(context: Context) {
     private var current: SpeechLanguage? = null
     private var pending: Request? = null
 
-    private class Request(val text: String, val language: SpeechLanguage, val onResult: (Boolean) -> Unit)
+    private class Request(val text: String, val language: SpeechLanguage, val rate: Float, val onResult: (Boolean) -> Unit)
 
-    /** [onResult] nhận false khi máy không có bộ đọc hoặc giọng của [language]. Gọi trên luồng chính. */
-    fun speak(text: String, language: SpeechLanguage, onResult: (Boolean) -> Unit = {}) {
-        val request = Request(text, language, onResult)
+    /**
+     * [rate] 1 là tốc độ thường; mặc định chậm hơn một chút cho người học nghe rõ. [onResult] nhận false khi máy
+     * không có bộ đọc hoặc giọng của [language]. Gọi trên luồng chính.
+     */
+    fun speak(text: String, language: SpeechLanguage, rate: Float = NORMAL_RATE, onResult: (Boolean) -> Unit = {}) {
+        val request = Request(text, language, rate, onResult)
         when {
             ready -> say(request)
             starting -> pending = request
@@ -42,8 +45,6 @@ class Speaker(context: Context) {
                 starting = false
                 // Khởi động hỏng thì lần bấm sau thử lại: có thể người dùng vừa cài bộ đọc.
                 ready = status == TextToSpeech.SUCCESS
-                // Chậm hơn một chút cho người học nghe rõ.
-                if (ready) tts?.setSpeechRate(0.9f)
                 val queued = pending ?: return@post
                 pending = null
                 if (ready) say(queued) else queued.onResult(false)
@@ -57,7 +58,13 @@ class Speaker(context: Context) {
             if (engine.setLanguage(request.language.locale) < TextToSpeech.LANG_AVAILABLE) return request.onResult(false)
             current = request.language
         }
+        engine.setSpeechRate(request.rate)
         request.onResult(engine.speak(request.text, TextToSpeech.QUEUE_FLUSH, null, "say") == TextToSpeech.SUCCESS)
+    }
+
+    companion object {
+        const val NORMAL_RATE = 0.9f
+        const val SLOW_RATE = 0.6f
     }
 
     private val SpeechLanguage.locale: Locale

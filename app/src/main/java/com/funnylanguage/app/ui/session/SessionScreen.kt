@@ -123,7 +123,7 @@ private fun VocabSessionScreen(container: AppContainer, model: SessionViewModel,
         onClose = onClose,
         scene = area.scene,
         topEnd = {
-            if (area == Area.JA || (area == Area.CUSTOM && model.hasFurigana)) {
+            if (area.japanese || (area == Area.CUSTOM && model.hasFurigana)) {
                 FuriganaToggle(furigana) { scope.launch { container.settings.setShowFurigana(it) } }
                 Spacer(Modifier.width(8.dp))
             }
@@ -201,7 +201,7 @@ private fun VocabSessionScreen(container: AppContainer, model: SessionViewModel,
                         )
                     }
                 }
-                QuestionBody(state.question, state.selected, furigana, settings.showTranslation, model::choose)
+                QuestionBody(state.question, state.selected, furigana, settings.showTranslation, onChoose = model::choose)
                 if (state.selected != null) Verdict(state.selected == state.question.answerIndex)
                 UnstarPrompt(state.word.id, container.progress)
                 if (state.selected != null) WordDetail(state.word, furigana, container.speaker)
@@ -302,7 +302,7 @@ private fun FlashcardFront(area: Area, word: Word, speaker: Speaker) {
                     val corners = listOf(Offset(edge, edge), Offset(size.width - edge, size.height - edge))
                     corners.forEachIndexed { index, at ->
                         val side = if (index == 0) 1f else -1f
-                        if (area == Area.JA) {
+                        if (area.japanese) {
                             flora(scene, scenery, at, 13.dp.toPx(), index = index)
                             val small = at + Offset(side * 24.dp.toPx(), -side * 4.dp.toPx())
                             flora(scene, scenery, small, 7.dp.toPx(), index = index + 1)

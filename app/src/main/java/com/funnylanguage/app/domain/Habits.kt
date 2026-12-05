@@ -18,11 +18,17 @@ object HabitRules {
         if (ActivityKind.JA_VOCAB in kinds) add(Habit.JA_VOCAB)
         if (N2Skill.entries.any { it.kind in kinds }) add(Habit.N2_SKILL)
         if (ActivityKind.EN_VOCAB in kinds && ActivityKind.TOEIC_GRAMMAR in kinds) add(Habit.TOEIC)
+        if (ActivityKind.BJT_VOCAB in kinds && ActivityKind.BJT_PRACTICE in kinds) add(Habit.BJT)
     }
 
-    /** "Nghỉ bù": không học gì nhưng có khu dùng ngày nghỉ bù. */
-    fun status(kinds: Set<ActivityKind>, frozen: Boolean): DayStatus = when {
-        completed(kinds).size == Habit.entries.size -> DayStatus.FULL
+    /** Thói quen BJT chỉ tính khi người dùng đã từng học khu BJT. */
+    val CORE = setOf(Habit.JA_VOCAB, Habit.N2_SKILL, Habit.TOEIC)
+
+    /**
+     * "Nghỉ bù": không học gì nhưng có khu dùng ngày nghỉ bù. [habits] là các thói quen phải xong để được ngày đủ.
+     */
+    fun status(kinds: Set<ActivityKind>, frozen: Boolean, habits: Set<Habit> = CORE): DayStatus = when {
+        completed(kinds).containsAll(habits) -> DayStatus.FULL
         kinds.isNotEmpty() -> DayStatus.PARTIAL
         frozen -> DayStatus.FREEZE
         else -> DayStatus.EMPTY

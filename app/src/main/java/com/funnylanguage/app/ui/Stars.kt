@@ -116,9 +116,9 @@ fun UnstarPrompt(itemId: String, progress: ProgressRepository) {
 
 private val ContentType.group: String
     get() = when (this) {
-        ContentType.JA_WORD, ContentType.EN_WORD, ContentType.CUSTOM_WORD -> "Từ"
+        ContentType.JA_WORD, ContentType.EN_WORD, ContentType.CUSTOM_WORD, ContentType.BJT_WORD -> "Từ"
         ContentType.N2_PATTERN -> "Ngữ pháp"
-        ContentType.TOEIC_QUESTION, ContentType.CUSTOM_QUESTION -> "Câu hỏi"
+        ContentType.TOEIC_QUESTION, ContentType.CUSTOM_QUESTION, ContentType.BJT_QUESTION -> "Câu hỏi"
     }
 
 private val dayMonth = DateTimeFormatter.ofPattern("dd/MM")

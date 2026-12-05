@@ -38,9 +38,10 @@ fun TreeIcon(area: Area, stage: TreeStage, modifier: Modifier = Modifier) {
     val scenery = if (autumn) momijiScenery(current.night) else current
     val bloom = when {
         // Giáng sinh: quả châu đỏ ở khu Nhật, vàng ở khu khác.
-        current.festive && area == Area.JA -> baubleColor(0)
+        current.festive && area.japanese -> baubleColor(0)
         autumn -> scenery.sakura
         area == Area.JA -> Color(0xFFFF9DBB)
+        area == Area.BJT -> Color(0xFF8FB4FF)
         else -> Color(0xFFFFC233)
     }
     Canvas(modifier.semantics { contentDescription = stage.label }) {

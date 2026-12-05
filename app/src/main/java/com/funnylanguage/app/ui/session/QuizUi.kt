@@ -279,6 +279,8 @@ fun QuestionBody(
     selected: Int?,
     showFurigana: Boolean,
     showTranslation: Boolean = true,
+    /** Đọc to hội thoại của câu nghe hiểu; tham số là đọc chậm. */
+    onListen: ((Boolean) -> Unit)? = null,
     onChoose: (Int) -> Unit,
 ) {
     // Câu cách đọc không bao giờ hiện furigana.
@@ -289,9 +291,9 @@ fun QuestionBody(
         QuestionKind.CLOZE -> "Chọn từ điền vào chỗ trống"
         QuestionKind.READING -> "Chọn cách đọc đúng"
         QuestionKind.SYNONYM -> "Chọn từ đồng nghĩa"
-        QuestionKind.JA_GRAMMAR, QuestionKind.TOEIC_GRAMMAR, QuestionKind.CUSTOM -> "Chọn đáp án đúng"
+        QuestionKind.JA_GRAMMAR, QuestionKind.TOEIC_GRAMMAR, QuestionKind.BJT, QuestionKind.CUSTOM -> "Chọn đáp án đúng"
     }
-    val promptStyle = if (question.kind == QuestionKind.TOEIC_GRAMMAR || question.kind == QuestionKind.CUSTOM) {
+    val promptStyle = if (question.kind == QuestionKind.TOEIC_GRAMMAR || question.kind == QuestionKind.BJT || question.kind == QuestionKind.CUSTOM) {
         MaterialTheme.typography.titleLarge
     } else {
         MaterialTheme.typography.headlineSmall
@@ -302,7 +304,16 @@ fun QuestionBody(
             style = MaterialTheme.typography.labelLarge,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
-        question.context?.let { RubyText(it, ruby, style = MaterialTheme.typography.bodyLarge) }
+        if (question.listening && onListen != null) {
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                OutlinedButton({ onListen(false) }, Modifier.heightIn(min = 44.dp)) { Text("🔊 Nghe hội thoại") }
+                OutlinedButton({ onListen(true) }, Modifier.heightIn(min = 44.dp)) { Text("🐢 Chậm") }
+            }
+        }
+        // Câu nghe hiểu chỉ hiện chữ của hội thoại sau khi trả lời.
+        if (!question.listening || selected != null) {
+            question.context?.let { RubyText(it, ruby, style = MaterialTheme.typography.bodyLarge) }
+        }
         RubyText(question.prompt, ruby, style = promptStyle)
         // Tắt dịch chỉ giấu trước khi trả lời; trả lời xong thì hiện lại để đối chiếu.
         if (showTranslation || selected != null) {

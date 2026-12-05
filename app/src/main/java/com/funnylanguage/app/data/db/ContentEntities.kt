@@ -100,6 +100,8 @@ data class ToeicQuestionEntity(
     val structure: String,
     val sortOrder: Int,
     val retired: Boolean = false,
+    /** Câu nghe hiểu (khu BJT): [context] là hội thoại được đọc to, chữ ẩn đến khi trả lời. */
+    @ColumnInfo(defaultValue = "0") val listening: Boolean = false,
 )
 
 @Entity(tableName = "content_meta")

@@ -92,4 +92,5 @@ data class ToeicQuestionJson(
     val explanation: String,
     val note: String,
     val structure: String,
+    val listening: Boolean = false,
 )

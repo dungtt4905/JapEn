@@ -65,8 +65,13 @@ val Area.title: String
     get() = when (this) {
         Area.JA -> "Tiếng Nhật"
         Area.EN -> "Tiếng Anh"
+        Area.BJT -> "Tiếng Nhật thương mại"
         Area.CUSTOM -> "Chủ đề của tôi"
     }
+
+/** Tên ngắn cho thẻ ở màn hình chính, vừa một dòng kể cả khi cỡ chữ lớn. */
+val Area.shortTitle: String
+    get() = if (this == Area.BJT) "Tiếng Nhật BJT" else title
 
 /** Tải lại [load] mỗi khi màn hình hiện lại (sau phiên học, qua ngày mới) hoặc khi [key] đổi. */
 @Composable

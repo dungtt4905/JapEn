@@ -35,6 +35,8 @@ data class HabitOverview(
     /** Số ngày đã hoàn thành trong tuần này so với mục tiêu. */
     val weekGoals: Map<Habit, Pair<Int, Int>>,
     val missedYesterday: Boolean,
+    /** Thói quen đang theo: thói quen BJT chỉ có khi đã từng học khu BJT. */
+    val habits: Set<Habit> = HabitRules.CORE,
 )
 
 data class Milestone(val area: Area, val days: Int)
@@ -80,10 +82,12 @@ class HabitRepository(private val db: AppDatabase, private val clock: Clock) {
         val kinds = logs.mapValues { entry -> entry.value.mapTo(HashSet()) { it.kind } as Set<ActivityKind> }
         val streaks = Area.builtIn.associateWith { StreakRules.compute(activeDays(activities, it), today) }
         val first = logs.keys.minOrNull()
+        // Thói quen BJT chỉ tính vào ngày đủ khi đã từng học khu BJT.
+        val required = if (activities.any { it.area == Area.BJT }) HabitRules.CORE + Habit.BJT else HabitRules.CORE
         val calendar = (1..shown.lengthOfMonth()).map { number ->
             val date = shown.atDay(number)
             val status = if (first == null || date.isBefore(first) || date.isAfter(today)) null else {
-                HabitRules.status(kinds[date].orEmpty(), streaks.values.any { date in it.frozenDays })
+                HabitRules.status(kinds[date].orEmpty(), streaks.values.any { date in it.frozenDays }, required)
             }
             // Hôm nay chưa học gì thì chưa coi là bỏ trống.
             CalendarDay(date, status.takeUnless { date == today && it == DayStatus.EMPTY }, logs[date].orEmpty())
@@ -114,6 +118,7 @@ class HabitRepository(private val db: AppDatabase, private val clock: Clock) {
                 week.counts.getValue(it).done to (goals[it] ?: HabitRules.DEFAULT_WEEKLY_GOAL)
             },
             missedYesterday = HabitRules.missedYesterday(allDays, today),
+            habits = required,
         )
     }
 

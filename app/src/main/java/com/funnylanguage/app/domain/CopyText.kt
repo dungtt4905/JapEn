@@ -7,7 +7,7 @@ object CopyText {
      * không kèm cách đọc, nghĩa và ví dụ để không lộ đáp án.
      */
     fun word(word: Word, revealed: Boolean): String = buildString {
-        val japanese = word.area == Area.JA || word.format == VocabFormat.JAPANESE
+        val japanese = word.area.japanese || word.format == VocabFormat.JAPANESE
         val language = when {
             japanese -> "tiếng Nhật"
             word.area == Area.EN || word.format == VocabFormat.ENGLISH -> "tiếng Anh"
@@ -18,6 +18,7 @@ object CopyText {
         appendLine("kèm 3 câu ví dụ có bản dịch.")
         val level = word.level ?: JlptLevel.DEFAULT
         if (word.area == Area.JA) appendLine("Nêu thêm cách đọc, âm Hán Việt và cách dùng trong đề JLPT $level.")
+        else if (word.area == Area.BJT) appendLine("Nêu thêm cách đọc, âm Hán Việt và cách dùng trong công việc, trong đề BJT.")
         else if (japanese) appendLine("Nêu thêm cách đọc và âm Hán Việt.")
         appendLine()
         appendLine("Từ: ${word.headword}")
@@ -36,6 +37,7 @@ object CopyText {
     fun build(question: Question, selected: Int? = null): String = buildString {
         val language = when (question.area) {
             Area.JA -> "tiếng Nhật"
+            Area.BJT -> "tiếng Nhật thương mại"
             Area.EN -> "tiếng Anh"
             Area.CUSTOM -> "ngoại ngữ"
         }

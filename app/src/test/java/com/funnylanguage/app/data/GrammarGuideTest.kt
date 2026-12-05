@@ -24,12 +24,24 @@ class GrammarGuideTest {
 
     @Test
     fun groupsPointAtRealTopics() {
-        val topics = bundle.toeicTopics.map { it.id }.toSet()
+        val topics = bundle.toeicTopics.map { it.id }.filter { it.startsWith("g:") }.toSet()
         guide.groups.forEach { assertTrue(it.topicId, it.topicId in topics) }
         assertEquals("Mọi chủ điểm TOEIC đều có bài", topics, guide.groups.map { it.topicId }.toSet())
         val tenses = guide.group("g:topic:verb-tense")
         assertNotNull(tenses)
         assertEquals("12 thì tách riêng", 12, tenses!!.lessons.size)
+    }
+
+    @Test
+    fun businessGuidePointsAtBjtTopics() {
+        val bjt = GrammarGuide.read(::read, GrammarGuide.BJT_PATHS)
+        val topics = bundle.toeicTopics.map { it.id }.filter { it.startsWith("bt:") }.toSet()
+        assertTrue(bjt.groups.isNotEmpty())
+        bjt.groups.forEach { g ->
+            assertTrue(g.topicId, g.topicId in topics)
+            assertTrue(g.topicId, g.lessons.isNotEmpty())
+        }
+        assertNotNull(bjt.lessonFor("bt:topic:sonkeigo", "bq:sonkeigo-01"))
     }
 
     @Test

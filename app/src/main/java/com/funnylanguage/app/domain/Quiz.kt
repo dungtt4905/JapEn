@@ -13,6 +13,10 @@ enum class QuestionKind(val label: String, val explainRequest: String) {
         "Ngữ pháp TOEIC",
         "Chỉ ra dấu hiệu trong câu, cấu trúc áp dụng, lý do loại từng đáp án và bẫy thường gặp.",
     ),
+    BJT(
+        "Tiếng Nhật thương mại (BJT)",
+        "Dịch câu, giải thích vì sao đáp án đúng hợp tình huống công việc, lỗi kính ngữ hoặc phép lịch sự của từng đáp án sai.",
+    ),
 
     /** Câu hỏi người dùng tự import. */
     CUSTOM("Trắc nghiệm", "Dịch câu, giải thích vì sao từng lựa chọn đúng hoặc sai."),
@@ -28,6 +32,8 @@ data class Question(
     val hint: String? = null,
     val note: String? = null,
     val context: String? = null,
+    /** Câu nghe hiểu: [context] được đọc to và chỉ hiện chữ sau khi trả lời. */
+    val listening: Boolean = false,
 ) {
     val area: Area get() = ContentType.fromId(itemId).area
 }
@@ -82,14 +88,14 @@ object QuizGenerator {
                 question(word, kind, word.headword, kana, readingDistractors(word, pool, random), random)
             }
             QuestionKind.SYNONYM -> {
-                if (word.area == Area.JA) return null
+                if (word.area.japanese) return null
                 val correct = word.synonyms.randomOrNull(random) ?: return null
                 val forbidden = (word.synonyms + word.headword).mapTo(HashSet()) { it.lowercase() }
                 val distractors = others.flatMap { it.synonyms.shuffled(random).take(1) + it.synonyms }
                     .filter { it.lowercase() !in forbidden }
                 question(word, kind, word.headword, correct, distractors, random)
             }
-            QuestionKind.JA_GRAMMAR, QuestionKind.TOEIC_GRAMMAR, QuestionKind.CUSTOM -> null
+            QuestionKind.JA_GRAMMAR, QuestionKind.TOEIC_GRAMMAR, QuestionKind.BJT, QuestionKind.CUSTOM -> null
         }
     }
 
