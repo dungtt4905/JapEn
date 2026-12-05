@@ -119,6 +119,25 @@ class ProgressRepository(private val db: AppDatabase, private val clock: Clock) 
         }
     }
 
+    /**
+     * Hẹn ôn sớm (ngày mai) các mục đang học vừa làm sai ngoài phiên học, giữ nguyên cấp.
+     * Mục chưa học hoặc đã "Biết rồi" không bị đụng tới. Trả về số mục được kéo lịch.
+     */
+    suspend fun reviewSoon(itemIds: Collection<String>): Int {
+        val tomorrow = LocalDate.now(clock).toEpochDay() + 1
+        var moved = 0
+        db.withWriteTransaction {
+            for (id in itemIds.toSet()) {
+                val current = dao.progress(id) ?: continue
+                if (current.status == ItemStatus.LEARNING && current.dueDay > tomorrow) {
+                    dao.upsert(current.copy(dueDay = tomorrow))
+                    moved++
+                }
+            }
+        }
+        return moved
+    }
+
     /** Trả lời "còn khó": giữ sao và thôi hỏi cho đến lần đạt tiếp theo. */
     suspend fun keepStarred(itemId: String) {
         db.withWriteTransaction {

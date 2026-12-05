@@ -79,6 +79,7 @@ fun AreaScreen(
     onTimer: () -> Unit,
     onGuide: () -> Unit = {},
     onStarred: () -> Unit = {},
+    onGame: () -> Unit = {},
 ) {
     val settings by container.settings.settings.collectAsState(Settings())
     val chosen = settings.area(area)
@@ -107,6 +108,8 @@ fun AreaScreen(
         if (overview == null) return@AppScreen
 
         VocabCard(area, overview, onVocab)
+        val best by container.settings.bestScramble(area).collectAsState(0)
+        GameCard(area, best, onGame)
 
         if (japanese != null) {
             SkillCard(
@@ -251,6 +254,24 @@ private data class JapaneseData(
 @Composable
 private fun Muted(text: String) {
     Text(text, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+}
+
+/** Trò xếp câu tốc độ: luyện trật tự câu bằng câu ví dụ của từ đã học. */
+@Composable
+private fun GameCard(area: Area, best: Int, onGame: () -> Unit) {
+    SectionCard(
+        "Xếp câu tốc độ",
+        subtitle = if (best > 0) "Kỷ lục: $best điểm" else "Trò chơi",
+        art = { Bird(area.scene.mascot, Modifier.size(40.dp), pose = Pose.HAPPY) },
+        tree = 3,
+    ) {
+        Muted("Đua với đồng hồ, ghép mảnh thành câu ví dụ của từ đã học. Đúng liền tay để nhân điểm, có câu vàng ×3.")
+        OutlinedButton(
+            onGame,
+            Modifier.fillMaxWidth().heightIn(min = 52.dp),
+            shape = MaterialTheme.shapes.medium,
+        ) { Text("Chơi") }
+    }
 }
 
 /** Thẻ chính của khu học: việc từ vựng hôm nay. */

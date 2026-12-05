@@ -10,6 +10,9 @@ import com.funnylanguage.app.domain.JlptLevel
 import com.funnylanguage.app.domain.Question
 import com.funnylanguage.app.domain.QuestionKind
 import com.funnylanguage.app.domain.QuizGenerator
+import com.funnylanguage.app.domain.ScrambleSource
+import com.funnylanguage.app.domain.SentenceChunks
+import com.funnylanguage.app.domain.SpeechLanguage
 import com.funnylanguage.app.domain.Word
 import com.funnylanguage.app.domain.WordExample
 import kotlin.random.Random
@@ -157,5 +160,23 @@ class PackagedContentTest {
                 }
             }
         }
+    }
+
+    /** Trò xếp câu: ghép các cụm lại đúng nguyên câu, và đa số câu cắt được đủ cụm để chơi. */
+    @Test
+    fun scrambleChunksRebuildEverySentence() {
+        val bundle = bundle()
+        val sources = bundle.jaWords.flatMap { w -> w.examples.map { ScrambleSource(w.id, it.text, it.translation, it.target, SpeechLanguage.JA) } } +
+            bundle.patterns.flatMap { p -> p.examples.map { ScrambleSource(p.id, it.text, it.translation, it.target, SpeechLanguage.JA) } } +
+            bundle.enWords.flatMap { w -> w.examples.map { ScrambleSource(w.id, it.text, it.translation, it.target, SpeechLanguage.EN) } }
+        var playable = 0
+        for (source in sources) {
+            val split = SentenceChunks.split(source)
+            val joiner = if (source.language == SpeechLanguage.JA) "" else " "
+            assertEquals(source.text.trim(), split.chunks.joinToString(joiner) + split.tail)
+            assertTrue(split.chunks.none { it.isBlank() })
+            if (split.chunks.size >= SentenceChunks.MIN_CHUNKS) playable++
+        }
+        assertTrue("chỉ $playable/${sources.size} câu chơi được", playable > sources.size * 0.9)
     }
 }

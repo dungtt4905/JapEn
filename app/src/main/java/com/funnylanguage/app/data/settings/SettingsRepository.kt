@@ -118,6 +118,21 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         }
     }
 
+    /** Kỷ lục trò xếp câu của từng khu; không nằm trong [Settings] nên không đi theo bản sao lưu. */
+    fun bestScramble(area: Area): Flow<Int> = store.data.map { it[scrambleKey(area)] ?: 0 }
+
+    /** Ghi điểm nếu cao hơn kỷ lục; trả về true khi lập kỷ lục mới. */
+    suspend fun recordScramble(area: Area, score: Int): Boolean {
+        var best = false
+        store.edit {
+            if (score > (it[scrambleKey(area)] ?: 0)) {
+                it[scrambleKey(area)] = score
+                best = true
+            }
+        }
+        return best
+    }
+
     suspend fun setShowFurigana(show: Boolean) {
         store.edit { it[FURIGANA] = show }
     }
@@ -211,6 +226,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         )
     }
 
+    private fun scrambleKey(area: Area) = intPreferencesKey("scramble_best_${area.name}")
     private fun levelKey(area: Area) = stringPreferencesKey("level_${area.name}")
     private fun wordsKey(area: Area) = intPreferencesKey("custom_words_${area.name}")
     private fun grammarKey(area: Area) = intPreferencesKey("custom_grammar_${area.name}")
