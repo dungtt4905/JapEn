@@ -192,3 +192,25 @@ dấu sao mới và việc tự đọc.
 
 Còn giới hạn: màn sao của chủ đề có tiêu đề chung "Chủ đề", chưa hiện tên chủ đề; trên máy hẹp (khoảng 360dp) ba nút
 ở thanh trên phiên tiếng Nhật có thể chật.
+
+## Bản 2.5 (ngày 05/12/2026)
+
+File cài: `dist/Kotori-2.5.apk`. Thẻ "Trò chơi" ở khu học gom ba trò, có thêm hai trò mới:
+
+- **Hành trình**: bản đồ pixel cuộn dọc qua 5 vùng (Đồng cỏ, Rừng anh đào, Bờ biển, Núi đá, Xứ tuyết). Mỗi chặng 5
+  câu xoay vòng nghĩa → từ, từ → nghĩa, kanji → cách đọc; đúng từ 3 câu thì qua, 1–3 sao. Mỗi ngày mở 3 chặng mới,
+  chặng cũ chơi lại lấy sao. Cứ 3 chặng nhặt một món cho tổ chim (24 món).
+- **Chữ rơi**: nghĩa rơi với tốc độ không đổi, chạm đúng từ trước khi chạm đất, 3 tim, nhân điểm theo chuỗi. Khu
+  tiếng Nhật: chọn đúng kanji thì hỏi tiếp cách đọc (sai chỉ mất chuỗi). Nền pixel art; mùa lễ hội là cảnh Giáng sinh.
+
+Từ trả lời sai trong cả hai trò được hẹn ôn vào ngày mai. Tiến độ và kỷ lục lưu trong cài đặt (chưa nằm trong bản sao
+lưu). Xoá kỷ lục cũ của trò "Chim vượt rừng" đã gỡ. Không đổi database.
+
+Đã kiểm tra trên máy tính: 213 unit test, build bản release ký cùng khóa. Chưa chạy lint; chưa có test giao diện cho
+hai trò mới.
+
+Đã cài đè `Kotori-2.5.apk` lên máy (ngày 05/12/2026), máy báo đúng phiên bản 2.5. Đã chơi thử cả hai trò trên máy
+trong lúc làm; chưa được người dùng xác nhận bản cuối.
+
+Còn giới hạn: nền ban đêm (đom đóm) của Chữ rơi chưa xem trên máy; trên màn bản đồ Hành trình, uiautomator không đọc
+được giao diện vì hoạt ảnh chạy liên tục.
