@@ -175,3 +175,20 @@ các bài Hiện tại hoàn thành, Bị động, Giới từ nơi chốn, Hòa
 xác nhận ổn.
 
 Còn giới hạn: nội dung bài do Claude soạn, chưa có lượt rà độc lập.
+
+## Bản 2.4 (ngày 05/12/2026)
+
+File cài: `dist/Kotori-2.4.apk`. Phiên từ vựng có nút "Đọc" cạnh Furigana và Dịch: bật thì đọc từ ngay khi lật thẻ
+(từ mới và flashcard ôn), mặc định bật, lưu trong cài đặt và bản sao lưu. Thẻ "Đánh dấu sao" ở khu học chỉ còn tóm
+tắt (số mục theo loại, số mục đến hạn, số mục chờ hỏi bỏ sao); bấm vào mở màn danh sách riêng có lọc theo loại, ô tìm
+(từ 8 mục) và danh sách cuộn lười. Chủ đề tự import dùng cùng màn này. Bỏ thẻ "Lịch ôn" và nút Furigana ở trang khu
+tiếng Nhật (vẫn còn trong phiên học và Cài đặt). Icon loa vẽ lại bo tròn, nút loa có nền tròn nhạt. Gồm cả thanh đáy
+trang chủ (Thói quen, Cài đặt) và các chỉnh giao diện sau bản 2.3. Không đổi database.
+
+Đã kiểm tra trên máy tính: 185 unit test, build bản release ký cùng khóa. Chưa chạy lint; chưa có test cho màn đánh
+dấu sao mới và việc tự đọc.
+
+Đã cài đè `Kotori-2.4.apk` lên máy (ngày 05/12/2026), máy báo đúng phiên bản 2.4. Chưa được người dùng xác nhận.
+
+Còn giới hạn: màn sao của chủ đề có tiêu đề chung "Chủ đề", chưa hiện tên chủ đề; trên máy hẹp (khoảng 360dp) ba nút
+ở thanh trên phiên tiếng Nhật có thể chật.
