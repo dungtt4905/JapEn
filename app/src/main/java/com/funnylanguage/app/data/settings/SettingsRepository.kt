@@ -44,6 +44,8 @@ data class Settings(
     val touchSounds: Boolean = true,
     /** Dịch nghĩa gợi ý của câu hỏi khi chưa trả lời. */
     val showTranslation: Boolean = true,
+    /** Tự đọc từ sau khi lật thẻ. */
+    val autoSpeak: Boolean = true,
     /** Chế độ tối chọn trong app; null là theo máy. */
     val darkMode: Boolean? = null,
     /** Giao diện Giáng sinh; đang bật thì thay cho sáng và tối. */
@@ -85,6 +87,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
             birdSounds = prefs[BIRD_SOUNDS] ?: true,
             touchSounds = prefs[TOUCH_SOUNDS] ?: true,
             showTranslation = prefs[TRANSLATION] ?: true,
+            autoSpeak = prefs[AUTO_SPEAK] ?: true,
             darkMode = prefs[DARK_MODE],
             christmas = prefs[CHRISTMAS] ?: false,
             quickX = prefs[QUICK_X] ?: Settings().quickX,
@@ -146,6 +149,10 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         store.edit { it[TRANSLATION] = show }
     }
 
+    suspend fun setAutoSpeak(enabled: Boolean) {
+        store.edit { it[AUTO_SPEAK] = enabled }
+    }
+
     /** Chọn sáng, tối hoặc theo máy; đồng thời tắt giao diện Giáng sinh. */
     suspend fun setDarkMode(dark: Boolean?) {
         store.edit {
@@ -184,6 +191,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         setBirdSounds(settings.birdSounds)
         setTouchSounds(settings.touchSounds)
         setShowTranslation(settings.showTranslation)
+        setAutoSpeak(settings.autoSpeak)
         setDarkMode(settings.darkMode)
         setChristmas(settings.christmas)
         setQuickPosition(settings.quickX, settings.quickY)
@@ -215,6 +223,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         val BIRD_SOUNDS = booleanPreferencesKey("bird_sounds")
         val TOUCH_SOUNDS = booleanPreferencesKey("touch_sounds")
         val TRANSLATION = booleanPreferencesKey("show_translation")
+        val AUTO_SPEAK = booleanPreferencesKey("auto_speak")
         val DARK_MODE = booleanPreferencesKey("dark_mode")
         val CHRISTMAS = booleanPreferencesKey("christmas_theme")
         val QUICK_X = floatPreferencesKey("quick_x")

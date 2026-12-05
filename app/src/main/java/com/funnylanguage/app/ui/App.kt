@@ -86,6 +86,8 @@ private object Routes {
     fun topicQuiz(id: String, extra: Boolean) = "topic/$id/quiz/$extra"
     fun topicImport(id: String, kind: ImportKind) = "topic/$id/import/${kind.name}"
     fun area(area: Area) = "area/${area.name}"
+    fun areaStarred(area: Area) = "area/${area.name}/starred"
+    fun topicStarred(id: String) = "topic/$id/starred"
     fun vocab(area: Area, extra: Boolean) = "vocab/${area.name}/$extra"
     fun grammar(area: Area, extra: Boolean) = "grammar/${area.name}/$extra"
 }
@@ -123,6 +125,7 @@ private fun Navigation(container: AppContainer) {
                 onVocab = { entry.go(nav, Routes.topicVocab(id, it)) },
                 onQuiz = { entry.go(nav, Routes.topicQuiz(id, it)) },
                 onImport = { entry.go(nav, Routes.topicImport(id, it)) },
+                onStarred = { entry.go(nav, Routes.topicStarred(id)) },
             )
         }
         composable("topic/{topic}/vocab/{extra}") { entry ->
@@ -154,7 +157,20 @@ private fun Navigation(container: AppContainer) {
                 onGrammar = { entry.go(nav, Routes.grammar(area, it)) },
                 onTimer = { entry.go(nav, Routes.TIMER) },
                 onGuide = { entry.go(nav, Routes.GUIDE) },
+                onStarred = { entry.go(nav, Routes.areaStarred(area)) },
             )
+        }
+        composable("area/{area}/starred") { entry ->
+            val area = entry.area()
+            StarredScreen(area.title, area.scene, container.progress, { container.study.starred(area) }) {
+                entry.back(nav)
+            }
+        }
+        composable("topic/{topic}/starred") { entry ->
+            val id = entry.topicId()
+            StarredScreen("Chủ đề", Area.CUSTOM.scene, container.progress, { container.custom.starred(id) }) {
+                entry.back(nav)
+            }
         }
         composable("vocab/{area}/{extra}") { entry ->
             SessionRoute(container, entry.area(), entry.extra()) { entry.back(nav) }

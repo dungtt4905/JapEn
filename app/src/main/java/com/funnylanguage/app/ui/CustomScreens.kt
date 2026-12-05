@@ -156,6 +156,7 @@ fun TopicScreen(
     onVocab: (extra: Boolean) -> Unit,
     onQuiz: (extra: Boolean) -> Unit,
     onImport: (ImportKind) -> Unit,
+    onStarred: () -> Unit,
 ) {
     val reload = remember { mutableIntStateOf(0) }
     val data = rememberOnResume(reload.intValue) {
@@ -204,23 +205,7 @@ fun TopicScreen(
             }
         }
 
-        if (!empty && starred != null) {
-            StarredCard(
-                starred,
-                onUnstar = {
-                    scope.launch {
-                        container.progress.setStarred(it, false)
-                        reload.intValue++
-                    }
-                },
-                onKeep = {
-                    scope.launch {
-                        container.progress.keepStarred(it)
-                        reload.intValue++
-                    }
-                },
-            )
-        }
+        if (!empty && starred != null) StarredSummaryCard(starred, onStarred)
 
         if (data.second.isNotEmpty()) {
             ReportedCard(data.second) {

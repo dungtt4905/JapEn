@@ -15,10 +15,13 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import android.content.Context
 import android.widget.Toast
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.IconButtonDefaults
+import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.Surface
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
@@ -106,16 +109,28 @@ fun WordDetail(word: Word, showFurigana: Boolean, speaker: Speaker? = null) {
 @Composable
 fun SpeakButton(text: String, language: SpeechLanguage, speaker: Speaker, description: String = "Nghe phát âm") {
     val context = LocalContext.current
-    IconButton({
-        speaker.speak(Furigana.spoken(text), language) { ok ->
-            if (!ok) {
-                val hint = "Máy chưa có giọng đọc ${language.label}. " +
-                    "Cài trong Cài đặt › Chuyển văn bản thành giọng nói."
-                Toast.makeText(context, hint, Toast.LENGTH_LONG).show()
-            }
+    // Nền tròn nhạt theo màu chữ của khối chứa nên hợp với mọi thẻ và cả nền tối.
+    val tint = LocalContentColor.current
+    IconButton(
+        { speakAloud(context, speaker, text, language) },
+        Modifier.padding(horizontal = 4.dp),
+        colors = IconButtonDefaults.iconButtonColors(
+            containerColor = tint.copy(alpha = 0.10f),
+            contentColor = tint,
+        ),
+    ) {
+        Icon(AppIcons.VolumeUp, description, Modifier.size(22.dp))
+    }
+}
+
+/** Đọc [text]; máy không có giọng đọc của [language] thì báo cách cài. */
+fun speakAloud(context: Context, speaker: Speaker, text: String, language: SpeechLanguage) {
+    speaker.speak(Furigana.spoken(text), language) { ok ->
+        if (!ok) {
+            val hint = "Máy chưa có giọng đọc ${language.label}. " +
+                "Cài trong Cài đặt › Chuyển văn bản thành giọng nói."
+            Toast.makeText(context, hint, Toast.LENGTH_LONG).show()
         }
-    }) {
-        Icon(AppIcons.VolumeUp, description, Modifier.size(28.dp))
     }
 }
 

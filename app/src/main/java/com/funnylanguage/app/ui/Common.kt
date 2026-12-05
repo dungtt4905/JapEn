@@ -7,6 +7,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.Spacer
@@ -18,6 +19,8 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListScope
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
@@ -78,7 +81,6 @@ fun <T> rememberOnResume(vararg key: Any?, load: suspend () -> T): T? {
 }
 
 /** Khung chung của các màn hình phụ: thanh tiêu đề có nút quay lại và nội dung cuộn được. */
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun AppScreen(
     title: String,
@@ -86,6 +88,39 @@ fun AppScreen(
     actions: @Composable RowScope.() -> Unit = {},
     scene: Scene = Scene.FOREST,
     content: @Composable ColumnScope.() -> Unit,
+) = ScreenFrame(title, onBack, actions, scene) { padding ->
+    Column(
+        Modifier.padding(padding).fillMaxSize().verticalScroll(rememberScrollState())
+            .padding(start = 16.dp, end = 16.dp, top = 4.dp, bottom = 24.dp),
+        verticalArrangement = Arrangement.spacedBy(14.dp),
+        content = content,
+    )
+}
+
+/** Như [AppScreen] nhưng nội dung là danh sách cuộn lười, cho danh sách có thể rất dài. */
+@Composable
+fun LazyAppScreen(
+    title: String,
+    onBack: () -> Unit,
+    scene: Scene = Scene.FOREST,
+    content: LazyListScope.() -> Unit,
+) = ScreenFrame(title, onBack, {}, scene) { padding ->
+    LazyColumn(
+        Modifier.padding(padding).fillMaxSize(),
+        contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 4.dp, bottom = 24.dp),
+        verticalArrangement = Arrangement.spacedBy(10.dp),
+        content = content,
+    )
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun ScreenFrame(
+    title: String,
+    onBack: () -> Unit,
+    actions: @Composable RowScope.() -> Unit,
+    scene: Scene,
+    body: @Composable (PaddingValues) -> Unit,
 ) = SceneBackground(scene) {
     Scaffold(
         containerColor = Color.Transparent,
@@ -106,14 +141,8 @@ fun AppScreen(
                 colors = TopAppBarDefaults.topAppBarColors(containerColor = Color.Transparent),
             )
         },
-    ) { padding ->
-        Column(
-            Modifier.padding(padding).fillMaxSize().verticalScroll(rememberScrollState())
-                .padding(start = 16.dp, end = 16.dp, top = 4.dp, bottom = 24.dp),
-            verticalArrangement = Arrangement.spacedBy(14.dp),
-            content = content,
-        )
-    }
+        content = body,
+    )
 }
 
 @Composable
@@ -337,6 +366,19 @@ fun TranslationToggle(checked: Boolean, onChange: (Boolean) -> Unit) {
             { Icon(AppIcons.Check, null, Modifier.size(16.dp)) }
         } else {
             null
+        },
+    )
+}
+
+/** Bật tắt tự đọc từ sau khi lật thẻ; chữ ngắn để vừa thanh trên cùng với hai nút kia. */
+@Composable
+fun AutoSpeakToggle(checked: Boolean, onChange: (Boolean) -> Unit) {
+    FilterChip(
+        selected = checked,
+        onClick = { onChange(!checked) },
+        label = { Text("Đọc") },
+        leadingIcon = {
+            Icon(if (checked) AppIcons.VolumeUp else AppIcons.VolumeOff, null, Modifier.size(18.dp))
         },
     )
 }

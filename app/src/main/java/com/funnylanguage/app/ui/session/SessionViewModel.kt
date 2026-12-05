@@ -68,6 +68,10 @@ class SessionViewModel(
     var state by mutableStateOf<SessionScreenState>(SessionScreenState.Loading)
         private set
 
+    /** Có từ nào đọc thành tiếng được không. */
+    var canSpeak by mutableStateOf(false)
+        private set
+
     /** Có từ nào hiện được furigana không. */
     var hasFurigana by mutableStateOf(false)
         private set
@@ -97,6 +101,7 @@ class SessionViewModel(
 
     private suspend fun loadWords() {
         words = deck.words().associateBy { it.id }
+        canSpeak = words.values.any { it.speech != null }
         hasFurigana = words.values.any { word ->
             word.kana != null || word.examples.any { '{' in it.text }
         }

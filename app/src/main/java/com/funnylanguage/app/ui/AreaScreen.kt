@@ -1,6 +1,5 @@
 package com.funnylanguage.app.ui
 
-import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -20,7 +19,6 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.FilledTonalIconButton
 import androidx.compose.material3.FilterChip
-import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
@@ -39,10 +37,6 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.geometry.Size
-import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
@@ -62,11 +56,9 @@ import com.funnylanguage.app.domain.QuotaRules
 import com.funnylanguage.app.domain.SkillDay
 import com.funnylanguage.app.domain.StudyLevel
 import com.funnylanguage.app.domain.TreeStage
-import java.time.LocalDate
 import java.time.format.DateTimeFormatter
 import kotlinx.coroutines.launch
 
-private val shortDate = DateTimeFormatter.ofPattern("dd/MM")
 private val fullDate = DateTimeFormatter.ofPattern("dd/MM/yyyy")
 
 private val StudyLevel.label: String
@@ -86,6 +78,7 @@ fun AreaScreen(
     onGrammar: (extra: Boolean) -> Unit,
     onTimer: () -> Unit,
     onGuide: () -> Unit = {},
+    onStarred: () -> Unit = {},
 ) {
     val settings by container.settings.settings.collectAsState(Settings())
     val chosen = settings.area(area)
@@ -109,11 +102,6 @@ fun AreaScreen(
         scene = area.scene,
         title = area.title,
         onBack = onBack,
-        actions = {
-            if (area == Area.JA) {
-                FuriganaToggle(settings.showFurigana) { scope.launch { container.settings.setShowFurigana(it) } }
-            }
-        },
     ) {
         AreaBanner(area)
         if (overview == null) return@AppScreen
@@ -155,25 +143,8 @@ fun AreaScreen(
         }
 
         ProgressCard(area, overview)
-        UpcomingCard(area, overview)
 
-        if (starred != null) {
-            StarredCard(
-                starred,
-                onUnstar = {
-                    scope.launch {
-                        container.progress.setStarred(it, false)
-                        reload.intValue++
-                    }
-                },
-                onKeep = {
-                    scope.launch {
-                        container.progress.keepStarred(it)
-                        reload.intValue++
-                    }
-                },
-            )
-        }
+        if (starred != null) StarredSummaryCard(starred, onStarred)
 
         SectionCard("Từ hay sai", tree = 5) {
             if (overview.frequentWrong.isEmpty()) EmptyNote("Chưa có từ nào sai từ 2 lần.")
@@ -428,50 +399,6 @@ private fun ProgressCard(area: Area, overview: AreaOverview) {
                 }
             }
         }
-    }
-}
-
-/** Biểu đồ cột số mục đến hạn trong 7 ngày tới. */
-@Composable
-private fun UpcomingCard(area: Area, overview: AreaOverview) {
-    SectionCard("Lịch ôn", tree = 4) {
-        val tomorrow = overview.upcoming.first().second
-        Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-            StatTile("Ngày mai", "$tomorrow mục", Modifier.weight(1f))
-            StatTile("7 ngày tới", "${overview.upcoming.sumOf { it.second }} mục", Modifier.weight(1f))
-        }
-        HorizontalDivider()
-        val most = overview.upcoming.maxOf { it.second }.coerceAtLeast(1)
-        Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.Bottom) {
-            overview.upcoming.forEach { (date, count) -> Bar(area, date, count, most, Modifier.weight(1f)) }
-        }
-        if (overview.dueNow > 0) Muted("Đang đến hạn hôm nay: ${overview.dueNow} mục")
-    }
-}
-
-@Composable
-private fun Bar(area: Area, date: LocalDate, count: Int, most: Int, modifier: Modifier) {
-    val label = date.format(shortDate)
-    Column(
-        modifier.clearAndSetSemantics { contentDescription = "$label: $count mục" },
-        horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.spacedBy(4.dp),
-    ) {
-        Text("$count", style = MaterialTheme.typography.labelMedium)
-        val scenery = LocalExtraColors.current.scenery
-        val scene = area.scene
-        Canvas(Modifier.fillMaxWidth().height((8 + 60 * count / most).dp)) {
-            val crown = minOf(size.width / 2, 13.dp.toPx())
-            val base = Offset(center.x, size.height)
-            if (count > 0) {
-                drawLine(scenery.branch, base, Offset(center.x, crown), 6.dp.toPx(), StrokeCap.Round)
-                drawCircle(scenery.leaf, crown, Offset(center.x, crown))
-                if (area == Area.JA) flora(scene, scenery, Offset(center.x, crown), crown * 0.55f)
-            } else {
-                drawOval(scenery.branch, Offset(center.x - 8.dp.toPx(), size.height - 5.dp.toPx()), Size(16.dp.toPx(), 5.dp.toPx()))
-            }
-        }
-        Text(label, style = MaterialTheme.typography.labelSmall, textAlign = TextAlign.Center, maxLines = 1)
     }
 }
 

@@ -20,12 +20,14 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.lifecycle.viewmodel.initializer
@@ -38,6 +40,7 @@ import com.funnylanguage.app.domain.CopyText
 import com.funnylanguage.app.domain.SpeechLanguage
 import com.funnylanguage.app.domain.Word
 import com.funnylanguage.app.platform.Speaker
+import com.funnylanguage.app.ui.AutoSpeakToggle
 import com.funnylanguage.app.ui.BigButton
 import com.funnylanguage.app.ui.Bird
 import com.funnylanguage.app.ui.FuriganaToggle
@@ -101,6 +104,19 @@ private fun VocabSessionScreen(container: AppContainer, model: SessionViewModel,
         SessionScreenState.Loading -> "l"
     }
     StudyingEffect(container, active = state !is SessionScreenState.Summary)
+
+    // Vừa lật thẻ thì đọc từ một lần; mỗi thẻ chỉ đọc khi chuyển sang mặt sau.
+    val flipped = when (state) {
+        is SessionScreenState.Preview -> state.word.takeIf { state.revealed }
+        is SessionScreenState.Recall -> state.word.takeIf { state.revealed }
+        else -> null
+    }
+    val context = LocalContext.current
+    LaunchedEffect(step, flipped?.id) {
+        val word = flipped ?: return@LaunchedEffect
+        val speech = word.speech ?: return@LaunchedEffect
+        if (settings.autoSpeak) speakAloud(context, container.speaker, word.spoken, speech)
+    }
     SessionScaffold(
         step = step,
         finished = state is SessionScreenState.Summary,
@@ -113,6 +129,10 @@ private fun VocabSessionScreen(container: AppContainer, model: SessionViewModel,
             }
             TranslationToggle(settings.showTranslation) {
                 scope.launch { container.settings.setShowTranslation(it) }
+            }
+            if (model.canSpeak) {
+                Spacer(Modifier.width(8.dp))
+                AutoSpeakToggle(settings.autoSpeak) { scope.launch { container.settings.setAutoSpeak(it) } }
             }
         },
         bottom = bottomActions(state, model),

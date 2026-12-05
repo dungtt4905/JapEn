@@ -45,10 +45,13 @@ object AppIcons {
     val StarOutline by lazy { star(filled = false) }
     val Play by icon("M8,5v14l11,-7z")
     val Pause by icon("M6,19h4V5H6v14zM14,5v14h4V5h-4z")
-    val VolumeUp by icon(
-        "M3,9v6h4l5,5V4L7,9H3zM16.5,12c0,-1.77 -1.02,-3.29 -2.5,-4.03v8.05c1.48,-0.73 2.5,-2.25 2.5,-4.02z" +
-            "M14,3.23v2.06c2.89,0.86 5,3.54 5,6.71s-2.11,5.85 -5,6.71v2.06c4.01,-0.91 7,-4.49 7,-8.77s-2.99,-7.86 -7,-8.77z"
-    )
+    /** Loa bo tròn, hai làn sóng nét tròn đầu, hợp với các hình vẽ mềm của app. */
+    val VolumeUp by lazy {
+        speaker("M15.7,9.3C17,10.8 17,13.2 15.7,14.7", "M18.4,6.6C21.3,9.6 21.3,14.4 18.4,17.4")
+    }
+
+    /** Loa tắt tiếng: cùng thân loa, thay sóng bằng dấu chéo. */
+    val VolumeOff by lazy { speaker("M16.3,9.8L20.5,14", "M20.5,9.8L16.3,14") }
 
     /** Cuốn sách mở (menu_book). */
     val Book by icon(
@@ -58,6 +61,32 @@ object AppIcons {
             "0.25,0.05c0.25,0 0.5,-0.25 0.5,-0.5V6C22.4,5.55 21.75,5.25 21,5zM21,18.5c-1.1,-0.35 -2.3,-0.5 " +
             "-3.5,-0.5c-1.7,0 -4.15,0.65 -5.5,1.5V8c1.35,-0.85 3.8,-1.5 5.5,-1.5c1.2,0 2.4,0.15 3.5,0.5V18.5z"
     )
+
+    private fun speaker(vararg strokes: String): ImageVector {
+        val builder = ImageVector.Builder(
+            defaultWidth = 24.dp, defaultHeight = 24.dp, viewportWidth = 24f, viewportHeight = 24f,
+        ).addPath(
+            // Thân loa: hộp nhỏ bo góc nối với phễu, viền tròn khớp làm mềm các góc.
+            pathData = PathParser().parsePathString(
+                "M4.6,9.2H7.3L10.9,6.2C11.7,5.5 12.7,6.1 12.7,7.1V16.9C12.7,17.9 11.7,18.5 10.9,17.8" +
+                    "L7.3,14.8H4.6C3.8,14.8 3.2,14.2 3.2,13.4V10.6C3.2,9.8 3.8,9.2 4.6,9.2Z"
+            ).toNodes(),
+            fill = SolidColor(Color.Black),
+            stroke = SolidColor(Color.Black),
+            strokeLineWidth = 1.4f,
+            strokeLineJoin = StrokeJoin.Round,
+        )
+        strokes.forEach {
+            builder.addPath(
+                pathData = PathParser().parsePathString(it).toNodes(),
+                stroke = SolidColor(Color.Black),
+                strokeLineWidth = 2f,
+                strokeLineCap = StrokeCap.Round,
+                strokeLineJoin = StrokeJoin.Round,
+            )
+        }
+        return builder.build()
+    }
 
     private fun star(filled: Boolean): ImageVector =
         ImageVector.Builder(defaultWidth = 24.dp, defaultHeight = 24.dp, viewportWidth = 24f, viewportHeight = 24f)

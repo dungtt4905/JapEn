@@ -1,6 +1,14 @@
 package com.funnylanguage.app.ui
 
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.semantics.Role
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.FlowRow
@@ -113,7 +121,6 @@ private val ContentType.group: String
         ContentType.TOEIC_QUESTION, ContentType.CUSTOM_QUESTION -> "Câu hỏi"
     }
 
-private const val COLLAPSED = 5
 private val dayMonth = DateTimeFormatter.ofPattern("dd/MM")
 
 private fun StarredItem.schedule(today: LocalDate): String = when {
@@ -124,46 +131,171 @@ private fun StarredItem.schedule(today: LocalDate): String = when {
     else -> "Ôn ngày ${dueDate.format(dayMonth)}"
 }
 
-/** Danh sách mục đánh dấu sao, chia theo loại; dài thì thu gọn mỗi loại còn vài dòng. */
+/**
+ * Thẻ gọn trên trang khu học: chỉ đếm số mục đánh dấu sao theo loại, bấm vào thì mở màn danh sách riêng.
+ * Danh sách dài không còn đổ ra trang chính.
+ */
 @Composable
-fun StarredCard(items: List<StarredItem>, onUnstar: (String) -> Unit, onKeep: (String) -> Unit) {
-    var expanded by rememberSaveable { mutableStateOf(false) }
+fun StarredSummaryCard(items: List<StarredItem>, onOpen: () -> Unit) {
     val today = LocalDate.now()
-    SectionCard("Đánh dấu sao", tree = 4) {
-        if (items.isEmpty()) {
-            EmptyNote("Chưa có mục nào. Bấm ngôi sao khi học để mục khó được ôn dày hơn.")
+    val due = items.count { !it.known && it.dueDate != null && !it.dueDate.isAfter(today) }
+    val ask = items.count { it.askUnstar }
+    AppCard(
+        Modifier.clip(MaterialTheme.shapes.large).clickable(role = Role.Button, onClick = onOpen),
+        tree = 4,
+    ) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            Surface(shape = CircleShape, color = starColor.copy(alpha = 0.16f)) {
+                Icon(AppIcons.Star, null, Modifier.padding(10.dp).size(26.dp), tint = starColor)
+            }
+            Column(Modifier.weight(1f)) {
+                Text("Đánh dấu sao", style = MaterialTheme.typography.titleMedium)
+                Text(
+                    if (items.isEmpty()) "Chưa có mục nào"
+                    else items.groupBy { it.type.group }.entries.joinToString(" · ") { "${it.value.size} ${it.key.lowercase()}" },
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                val notes = listOfNotNull(
+                    due.takeIf { it > 0 }?.let { "$it mục đến hạn ôn" },
+                    ask.takeIf { it > 0 }?.let { "$it mục chờ hỏi bỏ sao" },
+                )
+                if (notes.isNotEmpty()) {
+                    Text(
+                        notes.joinToString(" · "),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.primary,
+                    )
+                }
+            }
+            Icon(AppIcons.ChevronRight, "Xem danh sách", tint = MaterialTheme.colorScheme.onSurfaceVariant)
         }
-        items.groupBy { it.type.group }.forEach { (group, entries) ->
-            Text(
-                "$group (${entries.size})",
-                style = MaterialTheme.typography.labelLarge,
-                color = MaterialTheme.colorScheme.primary,
-            )
-            (if (expanded) entries else entries.take(COLLAPSED)).forEach { item ->
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Column(Modifier.weight(1f)) {
-                        SelectionContainer { Text(item.title) }
-                        Text(
-                            item.schedule(today),
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        )
-                        if (item.askUnstar) {
-                            Row(verticalAlignment = Alignment.CenterVertically) {
-                                Text("Còn khó không?", style = MaterialTheme.typography.bodySmall)
-                                TextButton({ onKeep(item.itemId) }) { Text("Còn khó") }
-                            }
+    }
+}
+
+/**
+ * Màn danh sách mục đánh dấu sao của một khu học hay một chủ đề: lọc theo loại, tìm theo chữ,
+ * bỏ sao hoặc giữ sao ngay trên từng dòng. Danh sách cuộn lười nên nhiều mục vẫn mượt.
+ */
+@Composable
+fun StarredScreen(
+    title: String,
+    scene: Scene,
+    progress: ProgressRepository,
+    load: suspend () -> List<StarredItem>,
+    onBack: () -> Unit,
+) {
+    val reload = remember { mutableIntStateOf(0) }
+    val starred = rememberOnResume(reload.intValue) { load() }
+    val scope = rememberCoroutineScope()
+    var group by rememberSaveable { mutableStateOf<String?>(null) }
+    var query by rememberSaveable { mutableStateOf("") }
+    val today = LocalDate.now()
+
+    fun change(block: suspend () -> Unit) {
+        scope.launch {
+            block()
+            reload.intValue++
+        }
+    }
+
+    LazyAppScreen("Đánh dấu sao · $title", onBack, scene) {
+        if (starred == null) {
+            item { LoadingBird(Modifier.fillMaxWidth()) }
+            return@LazyAppScreen
+        }
+        if (starred.isEmpty()) {
+            item {
+                AppCard(tree = 4) {
+                    EmptyNote("Chưa có mục nào. Bấm ngôi sao khi học để mục khó được ôn dày hơn.")
+                }
+            }
+            return@LazyAppScreen
+        }
+        val groups = starred.groupBy { it.type.group }
+        item(key = "filters") {
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                if (starred.size > SEARCH_FROM) {
+                    OutlinedTextField(
+                        query,
+                        { query = it },
+                        Modifier.fillMaxWidth(),
+                        placeholder = { Text("Tìm trong ${starred.size} mục") },
+                        singleLine = true,
+                        shape = MaterialTheme.shapes.medium,
+                        trailingIcon = if (query.isEmpty()) null else {
+                            { IconButton({ query = "" }) { Icon(AppIcons.Close, "Xóa chữ tìm") } }
+                        },
+                    )
+                }
+                if (groups.size > 1) {
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        FilterChip(group == null, { group = null }, label = { Text("Tất cả (${starred.size})") })
+                        groups.forEach { (name, entries) ->
+                            FilterChip(group == name, { group = name }, label = { Text("$name (${entries.size})") })
                         }
-                    }
-                    IconButton({ onUnstar(item.itemId) }) {
-                        Icon(AppIcons.Star, "Bỏ đánh dấu sao", tint = starColor)
                     }
                 }
             }
         }
-        if (items.groupBy { it.type.group }.any { it.value.size > COLLAPSED }) {
-            TextButton({ expanded = !expanded }) {
-                Text(if (expanded) "Thu gọn" else "Xem tất cả (${items.size})")
+        val shown = starred.filter { item ->
+            (group == null || item.type.group == group) &&
+                (query.isBlank() || item.title.contains(query.trim(), ignoreCase = true))
+        }
+        if (shown.isEmpty()) {
+            item(key = "none") { EmptyNote("Không có mục nào khớp.") }
+        }
+        items(shown, key = { it.itemId }) { entry ->
+            StarredRow(
+                entry,
+                today,
+                showGroup = group == null && groups.size > 1,
+                onUnstar = { change { progress.setStarred(entry.itemId, false) } },
+                onKeep = { change { progress.keepStarred(entry.itemId) } },
+                modifier = Modifier.animateItem(),
+            )
+        }
+    }
+}
+
+/** Từ bao nhiêu mục thì hiện ô tìm. */
+private const val SEARCH_FROM = 8
+
+@Composable
+private fun StarredRow(
+    item: StarredItem,
+    today: LocalDate,
+    showGroup: Boolean,
+    onUnstar: () -> Unit,
+    onKeep: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Surface(
+        modifier.fillMaxWidth(),
+        shape = MaterialTheme.shapes.medium,
+        color = MaterialTheme.colorScheme.surfaceContainerLow,
+    ) {
+        Row(
+            Modifier.padding(start = 16.dp, top = 10.dp, bottom = 10.dp, end = 4.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                SelectionContainer { Text(item.title, style = MaterialTheme.typography.bodyLarge) }
+                Text(
+                    if (showGroup) "${item.type.group} · ${item.schedule(today)}" else item.schedule(today),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                if (item.askUnstar) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text("Còn khó không?", style = MaterialTheme.typography.bodySmall)
+                        TextButton(onKeep) { Text("Còn khó") }
+                        TextButton(onUnstar) { Text("Bỏ sao") }
+                    }
+                }
+            }
+            IconButton(onUnstar) {
+                Icon(AppIcons.Star, "Bỏ đánh dấu sao", tint = starColor)
             }
         }
     }
