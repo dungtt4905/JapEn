@@ -118,7 +118,8 @@ private val ContentType.group: String
     get() = when (this) {
         ContentType.JA_WORD, ContentType.EN_WORD, ContentType.CUSTOM_WORD, ContentType.BJT_WORD, ContentType.LOGI_WORD -> "Từ"
         ContentType.N2_PATTERN -> "Ngữ pháp"
-        ContentType.TOEIC_QUESTION, ContentType.CUSTOM_QUESTION, ContentType.BJT_QUESTION, ContentType.LOGI_QUESTION -> "Câu hỏi"
+        ContentType.TOEIC_QUESTION, ContentType.CUSTOM_QUESTION, ContentType.BJT_QUESTION, ContentType.LOGI_QUESTION,
+        ContentType.LOGI_REVIEW -> "Câu hỏi"
     }
 
 private val dayMonth = DateTimeFormatter.ofPattern("dd/MM")

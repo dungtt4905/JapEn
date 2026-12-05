@@ -28,7 +28,10 @@ enum class ContentType(val prefix: String, val area: Area) {
 
     /** Khu Logistics: thuật ngữ tiếng Anh nghĩa Việt (bảng en_word) và câu luyện theo chủ điểm (bảng toeic_*). */
     LOGI_WORD("l:", Area.LOGI),
-    LOGI_QUESTION("lq:", Area.LOGI);
+    LOGI_QUESTION("lq:", Area.LOGI),
+
+    /** Quiz cuối bài của Sổ tay Logistics: chỉ mở khi đọc bài, sau đó ôn theo lịch riêng. */
+    LOGI_REVIEW("lb:", Area.LOGI);
 
     companion object {
         fun fromIdOrNull(id: String): ContentType? =

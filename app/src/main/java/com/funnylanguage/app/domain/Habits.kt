@@ -25,6 +25,9 @@ object HabitRules {
     /** Thói quen BJT và Logistics chỉ tính khi người dùng đã từng học khu đó. */
     val CORE = setOf(Habit.JA_VOCAB, Habit.N2_SKILL, Habit.TOEIC)
 
+    /** Thói quen của các khu người dùng chọn học. */
+    fun forAreas(areas: Set<Area>): Set<Habit> = Habit.entries.filterTo(LinkedHashSet()) { it.area in areas }
+
     /**
      * "Nghỉ bù": không học gì nhưng có khu dùng ngày nghỉ bù. [habits] là các thói quen phải xong để được ngày đủ.
      */

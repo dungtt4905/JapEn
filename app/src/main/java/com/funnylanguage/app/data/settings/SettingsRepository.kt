@@ -11,6 +11,7 @@ import androidx.datastore.preferences.core.stringPreferencesKey
 import com.funnylanguage.app.domain.AdventureProgress
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.CustomAmount
+import com.funnylanguage.app.domain.GuidePlan
 import com.funnylanguage.app.domain.Habit
 import com.funnylanguage.app.domain.JlptLevel
 import com.funnylanguage.app.domain.NightNagRules
@@ -61,7 +62,12 @@ data class Settings(
     /** Vị trí nút nổi, theo tỷ lệ 0..1 chiều ngang và chiều cao vùng đặt được. */
     val quickX: Float = 1f,
     val quickY: Float = 0.72f,
+    /** Khu người dùng chọn học; null khi chưa chọn (hỏi ở lần mở app đầu tiên). */
+    val areas: Set<Area>? = null,
 ) {
+    /** Khu đang học theo thứ tự hiển thị; chưa chọn thì là mọi khu. */
+    val chosenAreas: List<Area> get() = areas?.let { chosen -> Area.builtIn.filter { it in chosen } } ?: Area.builtIn
+
     fun area(area: Area) = when (area) {
         Area.JA -> japanese
         Area.BJT -> business
@@ -107,7 +113,14 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
             christmas = prefs[CHRISTMAS] ?: false,
             quickX = prefs[QUICK_X] ?: Settings().quickX,
             quickY = prefs[QUICK_Y] ?: Settings().quickY,
+            areas = prefs[AREAS]?.let { text ->
+                text.split(',').mapNotNullTo(HashSet()) { name -> Area.builtIn.firstOrNull { it.name == name } }
+            },
         )
+    }
+
+    suspend fun setAreas(areas: Set<Area>) {
+        store.edit { it[AREAS] = Area.builtIn.filter { area -> area in areas }.joinToString(",") { area -> area.name } }
     }
 
     suspend fun setLevel(area: Area, level: StudyLevel) {
@@ -161,6 +174,17 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
             }
         }
         return best
+    }
+
+    /** Bài sổ tay đã đọc của từng khu, kèm ngày đọc (epoch day). */
+    fun guideRead(area: Area): Flow<Map<String, Long>> = store.data.map { GuidePlan.decode(it[guideReadKey(area)]) }
+
+    /** Đánh dấu đã đọc (ghi ngày [day]) hoặc bỏ đánh dấu một bài sổ tay. */
+    suspend fun markGuideRead(area: Area, lessonId: String, day: Long, read: Boolean = true) {
+        store.edit { prefs ->
+            val current = GuidePlan.decode(prefs[guideReadKey(area)])
+            prefs[guideReadKey(area)] = GuidePlan.encode(if (read) current + (lessonId to day) else current - lessonId)
+        }
     }
 
     /** Tiến độ trò "Hành trình" của từng khu. */
@@ -270,7 +294,10 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
     suspend fun restore(settings: Settings) {
         // Bản sao lưu cũ không ghi cấp độ thì giữ cấp đang chọn.
         val level = settings.jaLevel ?: this.settings.first().jaLevel
+        // Bản sao lưu cũ chưa có khu đã chọn thì giữ khu đang chọn.
+        val areas = settings.areas ?: this.settings.first().areas
         store.edit { it.clear() }
+        areas?.let { setAreas(it) }
         level?.let { setJaLevel(it) }
         Area.builtIn.forEach {
             setLevel(it, settings.area(it).level)
@@ -310,6 +337,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
     private fun adventureDayKey(area: Area) = longPreferencesKey("adventure_day_${area.name}")
     private fun adventureTodayKey(area: Area) = intPreferencesKey("adventure_today_${area.name}")
     private fun townKey(area: Area) = stringPreferencesKey("town_${area.name}")
+    private fun guideReadKey(area: Area) = stringPreferencesKey("guide_read_${area.name}")
     private fun levelKey(area: Area) = stringPreferencesKey("level_${area.name}")
     private fun wordsKey(area: Area) = intPreferencesKey("custom_words_${area.name}")
     private fun grammarKey(area: Area) = intPreferencesKey("custom_grammar_${area.name}")
@@ -327,6 +355,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         val CHRISTMAS = booleanPreferencesKey("christmas_theme")
         val QUICK_X = floatPreferencesKey("quick_x")
         val QUICK_Y = floatPreferencesKey("quick_y")
+        val AREAS = stringPreferencesKey("areas")
         val TIMER_BUSY = intPreferencesKey("timer_busy")
         val TIMER_NORMAL = intPreferencesKey("timer_normal")
         val TIMER_FREE = intPreferencesKey("timer_free")

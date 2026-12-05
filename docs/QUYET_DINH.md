@@ -183,3 +183,14 @@ Bổ sung cho `spec.md`. Chỗ nào khác đặc tả thì theo file này.
 - Dùng chung bảng của khu Tiếng Anh với tiền tố `l:`, `lt:topic:`, `lq:`; không đổi database.
 - Theme riêng: cảng biển pixel, hải âu, màu xanh thép và cam. Giữ cả khi bật Giáng sinh.
 - Ẩn "Phố của chim" trong khu này.
+- Lịch đọc sổ tay tự động (ngày 05/12/2026): 1 bài/ngày (Rảnh 2), nút "Đã đọc xong" cuối bài, việc đọc hiện ở màn chính
+  nhưng không tính vào thói quen. Chi tiết ở `docs/KE_HOACH_LOGISTICS.md`.
+- Quiz cuối bài Sổ tay Logistics (ngày 05/12/2026): 3 câu mỗi bài, tiền tố `lb:` với lịch ôn riêng như từ vựng,
+  không tính vào chỉ tiêu câu luyện và thói quen. Chi tiết ở `docs/KE_HOACH_LOGISTICS.md`.
+- Câu luyện Logistics mở theo bài đọc (ngày 05/12/2026): câu mới chỉ lấy từ bài đã đánh dấu đọc, câu đã làm vẫn ôn
+  theo lịch. Bộ TOEIC và BJT không đổi.
+- Chọn chủ đề học (ngày 05/12/2026): lần mở app đầu tiên hỏi muốn học khu nào (ít nhất một); người đang dùng được hỏi
+  một lần, khu đã từng học được chọn sẵn. Khu không chọn bị ẩn khỏi màn chính, không tính vào thói quen, chuỗi ngày,
+  cột mốc, lời nhắc và nhắc cuối ngày; tiến độ vẫn giữ. Thêm/bớt trong Cài đặt → "Chủ đề đang học". Lịch thói quen
+  tính lại theo các khu đang chọn, kể cả những ngày đã qua. Cấp độ JLPT chỉ hỏi khi có chọn tiếng Nhật. Lưu ở khóa
+  `areas` của DataStore và trong bản sao lưu (bản sao lưu cũ không có thì giữ lựa chọn hiện tại).

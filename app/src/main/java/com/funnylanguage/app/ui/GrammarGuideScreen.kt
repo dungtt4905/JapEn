@@ -14,13 +14,31 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.funnylanguage.app.AppContainer
 import com.funnylanguage.app.domain.Area
+import androidx.compose.runtime.rememberCoroutineScope
+import kotlinx.coroutines.launch
+import java.time.LocalDate
 
 /** Sổ tay ngữ pháp tiếng Anh: mọi bài theo chủ điểm, bấm vào để đọc. */
 @Composable
-fun GrammarGuideScreen(container: AppContainer, area: Area = Area.EN, onBack: () -> Unit) {
+fun GrammarGuideScreen(
+    container: AppContainer,
+    area: Area = Area.EN,
+    onQuiz: (String) -> Unit = {},
+    onBack: () -> Unit,
+) {
     val guide = rememberGrammarGuide(container, area)
     val furigana by container.settings.settings.collectAsState(Settings())
     var open by rememberSaveable { mutableStateOf<String?>(null) }
+    // Khu Logistics có lịch đọc: hiện dấu đã đọc và nút đánh dấu cuối bài.
+    val plan = area == Area.LOGI
+    val read by container.settings.guideRead(area).collectAsState(emptyMap())
+    val scope = rememberCoroutineScope()
+    val markRead = { id: String, done: Boolean ->
+        scope.launch {
+            container.settings.markGuideRead(area, id, LocalDate.now(container.clock).toEpochDay(), done)
+        }
+        Unit
+    }
 
     AppScreen(title = area.guideTitle, onBack = onBack, scene = area.scene) {
         if (guide == null) {
@@ -46,7 +64,7 @@ fun GrammarGuideScreen(container: AppContainer, area: Area = Area.EN, onBack: ()
             SectionCard("${group.title} (${lessons.size} bài)", tree = index % 8 + 1) {
                 lessons.forEachIndexed { i, lesson ->
                     if (i > 0) HorizontalDivider(thickness = 0.5.dp)
-                    GuideLessonRow(lesson) { open = lesson.id }
+                    GuideLessonRow(lesson, done = if (plan) lesson.id in read else null) { open = lesson.id }
                 }
             }
         }
@@ -59,6 +77,11 @@ fun GrammarGuideScreen(container: AppContainer, area: Area = Area.EN, onBack: ()
 
     val lesson = open
     if (lesson != null && guide != null) {
-        GrammarGuideSheet(guide, lesson, container.speaker, area, furigana.showFurigana) { open = null }
+        GrammarGuideSheet(
+            guide, lesson, container.speaker, area, furigana.showFurigana,
+            read = read.keys,
+            onRead = if (plan) markRead else null,
+            onQuiz = { open = null; onQuiz(it) },
+        ) { open = null }
     }
 }

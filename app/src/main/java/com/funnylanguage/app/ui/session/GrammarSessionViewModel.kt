@@ -18,6 +18,7 @@ import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.GrammarSession
 import com.funnylanguage.app.domain.GrammarStep
 import com.funnylanguage.app.domain.GrammarTask
+import com.funnylanguage.app.domain.GuideQuiz
 import com.funnylanguage.app.domain.Question
 import com.funnylanguage.app.domain.QuestionBank
 import com.funnylanguage.app.domain.QuestionKind
@@ -55,6 +56,10 @@ class GrammarSessionViewModel(
     private val area: Area,
     private val extra: Boolean,
     private val random: Random = Random.Default,
+    /** Quiz của Sổ tay Logistics thay cho buổi câu luyện thường. */
+    private val quiz: GuideQuiz? = null,
+    /** Câu quiz của một bài, theo mã bài. */
+    private val lessonQuestions: suspend (String) -> List<String> = { emptyList() },
 ) : ViewModel() {
     var state by mutableStateOf<GrammarScreenState>(GrammarScreenState.Loading)
         private set
@@ -70,7 +75,11 @@ class GrammarSessionViewModel(
 
     init {
         launch {
-            val plan = if (area == Area.JA) {
+            val plan = if (quiz != null) {
+                toeic = grammar.guideQuizContent()
+                val ids = (quiz as? GuideQuiz.Lesson)?.let { lessonQuestions(it.lessonId) }.orEmpty()
+                grammar.guideQuizPlan(quiz, ids)
+            } else if (area == Area.JA) {
                 n2 = grammar.n2Content()
                 meanings = study.patternMeanings()
                 grammar.n2Plan(random)
@@ -149,7 +158,9 @@ class GrammarSessionViewModel(
     }
 
     private suspend fun finish(): GrammarScreenState.Summary {
-        if (area == Area.JA) {
+        if (quiz != null) {
+            // Quiz bài đọc không tính vào thói quen hay chỉ tiêu câu luyện.
+        } else if (area == Area.JA) {
             if (!empty) skills.completeGrammar()
         } else if (!empty || grammar.toeicOverview(bank).answeredToday > 0) {
             grammar.completeToeic(bank)

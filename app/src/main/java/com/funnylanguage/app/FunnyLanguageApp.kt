@@ -53,13 +53,13 @@ class AppContainer(private val context: Context) {
     val settings by lazy { SettingsRepository(context.settingsStore) }
     val progress by lazy { ProgressRepository(database, LocalClock) }
     val study by lazy { StudyRepository(database, progress, settings, LocalClock) }
-    val habits by lazy { HabitRepository(database, LocalClock) }
+    val habits by lazy { HabitRepository(database, LocalClock) { settings.settings.first().areas } }
     val scramble by lazy { ScrambleRepository(database, settings) }
     val gameWords by lazy { GameWords(database, study, settings, LocalClock) }
     val rain by lazy { RainRepository(gameWords) }
     val adventure by lazy { AdventureRepository(gameWords) }
     val custom by lazy { CustomRepository(database, LocalClock) }
-    val grammar by lazy { GrammarRepository(database, progress, settings, habits, study, LocalClock) }
+    val grammar by lazy { GrammarRepository(database, progress, settings, habits, study, LocalClock, guide) }
     val skills by lazy {
         SkillRepository(database, habits, AndroidTimerAlarm(context), AndroidTimerNotifier(context), LocalClock)
     }

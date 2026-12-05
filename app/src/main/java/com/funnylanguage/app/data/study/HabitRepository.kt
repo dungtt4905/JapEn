@@ -35,14 +35,21 @@ data class HabitOverview(
     /** Số ngày đã hoàn thành trong tuần này so với mục tiêu. */
     val weekGoals: Map<Habit, Pair<Int, Int>>,
     val missedYesterday: Boolean,
-    /** Thói quen đang theo: thói quen BJT chỉ có khi đã từng học khu BJT. */
+    /** Thói quen đang theo: thói quen của các khu đã chọn học. */
     val habits: Set<Habit> = HabitRules.CORE,
+    /** Khu đã chọn học, theo thứ tự hiển thị. */
+    val areas: List<Area> = Area.builtIn,
 )
 
 data class Milestone(val area: Area, val days: Int)
 
 /** Mọi số liệu thói quen đều tính từ nhật ký hoạt động. */
-class HabitRepository(private val db: AppDatabase, private val clock: Clock) {
+class HabitRepository(
+    private val db: AppDatabase,
+    private val clock: Clock,
+    /** Khu người dùng chọn học; null khi chưa chọn (khi đó thói quen BJT, Logistics chỉ tính nếu đã từng học). */
+    private val chosenAreas: suspend () -> Set<Area>? = { null },
+) {
     private val dao = db.habitDao()
 
     private fun today() = LocalDate.now(clock)
@@ -74,6 +81,11 @@ class HabitRepository(private val db: AppDatabase, private val clock: Clock) {
 
     suspend fun streak(area: Area): Streak = StreakRules.compute(activeDays(dao.activities(), area), today())
 
+    /** Khu đã có hoạt động, để gợi ý sẵn khi người đang dùng app chọn chủ đề lần đầu. */
+    suspend fun usedAreas(): Set<Area> = dao.activities().mapTo(HashSet()) { it.area }
+
+    private suspend fun areas(): List<Area> = chosenAreas()?.let { chosen -> Area.builtIn.filter { it in chosen } } ?: Area.builtIn
+
     suspend fun overview(month: YearMonth? = null): HabitOverview {
         val today = today()
         val shown = month ?: YearMonth.from(today)
@@ -82,9 +94,13 @@ class HabitRepository(private val db: AppDatabase, private val clock: Clock) {
         val kinds = logs.mapValues { entry -> entry.value.mapTo(HashSet()) { it.kind } as Set<ActivityKind> }
         val streaks = Area.builtIn.associateWith { StreakRules.compute(activeDays(activities, it), today) }
         val first = logs.keys.minOrNull()
-        // Thói quen BJT và Logistics chỉ tính vào ngày đủ khi đã từng học khu đó.
-        val required = HabitRules.CORE +
-            listOfNotNull(Habit.BJT.takeIf { activities.any { it.area == Area.BJT } }, Habit.LOGI.takeIf { activities.any { it.area == Area.LOGI } })
+        // Ngày đủ khi xong thói quen của mọi khu đã chọn. Chưa chọn khu (dữ liệu cũ): thói quen BJT và Logistics
+        // chỉ tính khi đã từng học khu đó.
+        val chosen = chosenAreas()
+        val required = chosen?.let(HabitRules::forAreas) ?: (
+            HabitRules.CORE +
+                listOfNotNull(Habit.BJT.takeIf { activities.any { it.area == Area.BJT } }, Habit.LOGI.takeIf { activities.any { it.area == Area.LOGI } })
+            )
         val calendar = (1..shown.lengthOfMonth()).map { number ->
             val date = shown.atDay(number)
             val status = if (first == null || date.isBefore(first) || date.isAfter(today)) null else {
@@ -120,6 +136,7 @@ class HabitRepository(private val db: AppDatabase, private val clock: Clock) {
             },
             missedYesterday = HabitRules.missedYesterday(allDays, today),
             habits = required,
+            areas = areas(),
         )
     }
 
@@ -132,7 +149,7 @@ class HabitRepository(private val db: AppDatabase, private val clock: Clock) {
         val activities = dao.activities()
         val today = today()
         val shown = dao.milestones().groupBy({ it.area }, { it.days })
-        Area.builtIn.mapNotNull { area ->
+        areas().mapNotNull { area ->
             val current = StreakRules.compute(activeDays(activities, area), today).current
             val reached = Milestones.reached(current, shown[area].orEmpty().toSet())
             reached.forEach { dao.upsert(MilestoneShownEntity(area, it, today.toEpochDay())) }

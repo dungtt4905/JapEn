@@ -156,7 +156,22 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
     }
 
     AppScreen(title = "Cài đặt", onBack = onBack, scene = Scene.GROVE) {
-        SectionCard("Cấp độ tiếng Nhật") {
+        val chosen = settings.chosenAreas
+        SectionCard("Chủ đề đang học") {
+            Text(
+                "Chủ đề đã bớt biến khỏi màn chính, thói quen và lời nhắc. Tiến độ vẫn được giữ, thêm lại là học tiếp.",
+                style = MaterialTheme.typography.bodySmall,
+            )
+        }
+        Area.builtIn.forEach { area ->
+            val on = area in chosen
+            // Luôn giữ ít nhất một chủ đề.
+            AreaToggleCard(area, on, enabled = !on || chosen.size > 1) { add ->
+                scope.launch { container.settings.setAreas(if (add) chosen.toSet() + area else chosen.toSet() - area) }
+            }
+        }
+
+        if (Area.JA in chosen) SectionCard("Cấp độ tiếng Nhật") {
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 JlptLevel.entries.forEach { level ->
                     FilterChip(
@@ -173,7 +188,7 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
         }
 
         SectionCard("Nhắc học") {
-            Habit.entries.forEach { habit ->
+            Habit.entries.filter { it.area in chosen }.forEach { habit ->
                 val reminder = settings.reminder(habit)
                 val name = habit.label
                 Row(verticalAlignment = Alignment.CenterVertically) {

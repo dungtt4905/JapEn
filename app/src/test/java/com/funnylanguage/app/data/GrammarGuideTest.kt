@@ -51,6 +51,16 @@ class GrammarGuideTest {
         assertEquals("Mọi chủ điểm Logistics đều có bài", topics, logi.groups.map { it.topicId }.toSet())
         logi.groups.forEach { assertTrue(it.topicId, it.lessons.isNotEmpty()) }
         assertNotNull(logi.lessonFor("lt:topic:incoterms", "lq:incoterms-01"))
+        // Bài nào cũng có quiz cuối bài, câu quiz có thật và mở đúng bài của nó.
+        val questions = bundle.toeicQuestions.associateBy { it.id }
+        logi.order.forEach { lesson ->
+            val quiz = logi.quizFor(lesson)
+            assertTrue(lesson, quiz.size >= 2)
+            quiz.forEach { id ->
+                assertTrue(id, id in questions)
+                assertEquals(id, lesson, logi.lessonFor(questions.getValue(id).topicId, id)?.id)
+            }
+        }
     }
 
     @Test

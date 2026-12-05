@@ -1,5 +1,6 @@
 package com.funnylanguage.app.data.content
 
+import com.funnylanguage.app.domain.ContentType
 import com.funnylanguage.app.domain.Area
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
@@ -145,6 +146,9 @@ class GrammarGuide(files: List<GuideFile>) {
         questions = files.flatMap { it.questions.entries }.associate { it.key to it.value },
     )
     val groups: List<GuideGroup> = file.groups
+
+    /** Mọi bài theo thứ tự đọc: nhóm trước đến nhóm sau, trong nhóm theo thứ tự bài. */
+    val order: List<String> = file.groups.flatMap { it.lessons }
     private val lessons = file.lessons.associateBy { it.id }
     private val byTopic = file.groups.associateBy { it.topicId }
     private val questions = file.questions
@@ -166,6 +170,11 @@ class GrammarGuide(files: List<GuideFile>) {
     }
 
     fun lesson(id: String): GuideLesson? = lessons[id]
+
+    /** Câu quiz cuối bài (khu Logistics), theo thứ tự. */
+    fun quizFor(lessonId: String): List<String> = questions.filter { (question, lesson) ->
+        lesson == lessonId && question.startsWith(ContentType.LOGI_REVIEW.prefix)
+    }.keys.sorted()
 
     fun group(topicId: String): GuideGroup? = byTopic[topicId]
 

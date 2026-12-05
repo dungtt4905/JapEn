@@ -21,6 +21,7 @@ import androidx.compose.material3.FilledTonalIconButton
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Button
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -51,6 +52,11 @@ import com.funnylanguage.app.data.study.RunningTimer
 import com.funnylanguage.app.data.study.ToeicOverview
 import com.funnylanguage.app.domain.AdventureProgress
 import com.funnylanguage.app.domain.Area
+import com.funnylanguage.app.domain.GuideDay
+import com.funnylanguage.app.domain.GuidePlan
+import com.funnylanguage.app.domain.GuideReview
+import com.funnylanguage.app.data.content.GrammarGuide
+import java.time.LocalDate
 import com.funnylanguage.app.domain.QuestionBank
 import com.funnylanguage.app.domain.TownState
 import com.funnylanguage.app.domain.CustomAmount
@@ -81,6 +87,8 @@ fun AreaScreen(
     onGrammar: (extra: Boolean) -> Unit,
     onTimer: () -> Unit,
     onGuide: () -> Unit = {},
+    onLessonQuiz: (String) -> Unit = {},
+    onGuideReview: () -> Unit = {},
     onStarred: () -> Unit = {},
     onGame: () -> Unit = {},
     onRain: () -> Unit = {},
@@ -103,6 +111,15 @@ fun AreaScreen(
     val scope = rememberCoroutineScope()
     val guide = if (QuestionBank.of(area) != null) rememberGrammarGuide(container, area) else null
     var guideLesson by rememberSaveable { mutableStateOf<String?>(null) }
+    // Lịch đọc sổ tay chỉ có ở khu Logistics.
+    val plan = area == Area.LOGI
+    val guideRead by container.settings.guideRead(area).collectAsState(emptyMap())
+    val today = LocalDate.now(container.clock).toEpochDay()
+    val review = rememberOnResume(reload.intValue) { if (plan) container.grammar.guideReview() else null }
+    val markRead = { id: String, done: Boolean ->
+        scope.launch { container.settings.markGuideRead(area, id, today, done) }
+        Unit
+    }
     val openTopic = { topicId: String -> guide?.lessonFor(topicId)?.let { lesson -> { guideLesson = lesson.id } } }
 
     AppScreen(
@@ -112,6 +129,11 @@ fun AreaScreen(
     ) {
         AreaBanner(area)
         if (overview == null) return@AppScreen
+
+        if (plan && guide != null) {
+            val day = GuidePlan.day(guide.order, guideRead, today, GuidePlan.perDay(chosen.level))
+            GuidePlanCard(guide, day, review, onOpen = { guideLesson = it }, onGuide = onGuide, onReview = onGuideReview)
+        }
 
         VocabCard(area, overview, onVocab)
         val best by container.settings.bestScramble(area).collectAsState(0)
@@ -144,7 +166,7 @@ fun AreaScreen(
         }
         if (toeic != null) {
             ToeicCard(area, toeic, onGrammar)
-            GuideCard(area, onGuide)
+            if (!plan) GuideCard(area, onGuide)
         }
 
         LevelCard(area, chosen, overview) { level, custom ->
@@ -211,7 +233,12 @@ fun AreaScreen(
     }
     val open = guideLesson
     if (open != null && guide != null) {
-        GrammarGuideSheet(guide, open, container.speaker, area, settings.showFurigana) { guideLesson = null }
+        GrammarGuideSheet(
+            guide, open, container.speaker, area, settings.showFurigana,
+            read = guideRead.keys,
+            onRead = if (plan) markRead else null,
+            onQuiz = { guideLesson = null; onLessonQuiz(it) },
+        ) { guideLesson = null }
     }
 }
 
@@ -236,6 +263,52 @@ private fun TopicValue(name: String, value: String, onOpen: (() -> Unit)?) {
             color = MaterialTheme.colorScheme.primary,
         )
         Text(value, style = MaterialTheme.typography.titleSmall)
+    }
+}
+
+/** Bài sổ tay cần đọc hôm nay, theo thứ tự sổ tay; đọc xong bấm nút cuối bài để đánh dấu. */
+@Composable
+private fun GuidePlanCard(
+    guide: GrammarGuide,
+    day: GuideDay,
+    review: GuideReview?,
+    onOpen: (String) -> Unit,
+    onGuide: () -> Unit,
+    onReview: () -> Unit,
+) {
+    SectionCard(
+        "Bài đọc hôm nay",
+        art = { Icon(AppIcons.Book, null, Modifier.size(32.dp), tint = Area.LOGI.accent.strong) },
+        subtitle = "Đã đọc ${day.readCount}/${day.total} bài" +
+            if (day.finished) "" else " · còn khoảng ${day.daysLeft} ngày",
+    ) {
+        when {
+            day.finished -> DoneBanner("Đã đọc hết sổ tay! Mở lại bất cứ lúc nào để ôn.")
+            day.done -> DoneBanner("Xong bài hôm nay. Mai đọc tiếp nhé.")
+            else -> Muted("Đọc bài trước rồi làm thuật ngữ và câu luyện. Đọc xong, bấm nút ở cuối bài để làm quiz.")
+        }
+        day.lessons.mapNotNull(guide::lesson).forEach { lesson ->
+            GuideLessonRow(lesson, done = lesson.id in day.read) { onOpen(lesson.id) }
+        }
+        // Câu quiz của các bài đã đọc được nhắc lại theo lịch, như từ vựng.
+        if (review != null && review.show) {
+            TaskRow(
+                review.done,
+                if (review.done) "Đã ôn xong quiz bài đọc hôm nay" else "Ôn quiz bài đã đọc: ${review.due} câu đến hạn",
+            )
+            if (!review.done) {
+                Button(
+                    onReview,
+                    Modifier.fillMaxWidth().heightIn(min = 52.dp),
+                    shape = MaterialTheme.shapes.medium,
+                ) { Text("Ôn quiz (${minOf(review.due, GuidePlan.REVIEW_LIMIT)} câu)") }
+            }
+        }
+        OutlinedButton(
+            onGuide,
+            Modifier.fillMaxWidth().heightIn(min = 52.dp),
+            shape = MaterialTheme.shapes.medium,
+        ) { Text("Mở cả sổ tay") }
     }
 }
 
@@ -360,7 +433,11 @@ private fun ToeicCard(area: Area, toeic: ToeicOverview, onGrammar: (extra: Boole
             Area.LOGI -> "Câu luyện Logistics"
             else -> "Ngữ pháp TOEIC"
         },
-        subtitle = "${toeic.total} câu đang có",
+        subtitle = if (area == Area.LOGI) {
+            "${toeic.total - toeic.locked}/${toeic.total} câu đã mở theo bài đọc"
+        } else {
+            "${toeic.total} câu đang có"
+        },
         art = { Bird(BirdKind.OWL, Modifier.size(44.dp), if (toeic.doneToday) Pose.HAPPY else Pose.PERCH) },
         tree = 1,
     ) {
@@ -375,6 +452,9 @@ private fun ToeicCard(area: Area, toeic: ToeicOverview, onGrammar: (extra: Boole
                 ) { Text("Học thêm") }
             }
             toeic.quota == 0 -> Muted(if (business) "Mức hiện tại đặt 0 câu luyện mỗi ngày." else "Mức hiện tại đặt 0 câu ngữ pháp mỗi ngày.")
+            toeic.remaining == 0 && toeic.locked > 0 -> Muted(
+                "Chưa có câu nào để làm: đọc bài tiếp theo trong sổ tay để mở thêm câu luyện.",
+            )
             else -> {
                 Muted("Hôm nay: còn ${toeic.remaining} câu · đã làm ${toeic.answeredToday}/${toeic.quota}")
                 RoundedProgress(toeic.answeredToday.toFloat() / toeic.quota, color = area.accent.strong)

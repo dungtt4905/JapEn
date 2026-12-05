@@ -48,6 +48,10 @@ interface ContentDao {
     @Query("SELECT * FROM toeic_question WHERE retired = 0 AND id LIKE 'lq:%' ORDER BY sortOrder")
     suspend fun logiQuestions(): List<ToeicQuestionEntity>
 
+    /** Câu quiz cuối bài của Sổ tay Logistics. */
+    @Query("SELECT * FROM toeic_question WHERE retired = 0 AND id LIKE 'lb:%' ORDER BY sortOrder")
+    suspend fun logiReviewQuestions(): List<ToeicQuestionEntity>
+
     @Query("SELECT * FROM grammar_pattern WHERE retired = 0 ORDER BY sortOrder")
     suspend fun patterns(): List<GrammarPatternEntity>
 

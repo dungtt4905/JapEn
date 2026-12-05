@@ -218,7 +218,7 @@ class StudyRepository(
                 titles[it.id] = "${Furigana.plain(it.pattern)} — ${Furigana.plain(it.meaningVi)}"
             }
             Area.BJT -> content.bjtQuestions().forEach { titles[it.id] = Furigana.plain(it.prompt) }
-            Area.LOGI -> content.logiQuestions().forEach { titles[it.id] = it.prompt }
+            Area.LOGI -> (content.logiQuestions() + content.logiReviewQuestions()).forEach { titles[it.id] = it.prompt }
             Area.EN, Area.CUSTOM -> content.toeicQuestions().forEach { titles[it.id] = it.prompt }
         }
         return starredItems(marks, titles, dao)
@@ -237,7 +237,10 @@ class StudyRepository(
                 }
             }
             Area.BJT -> content.bjtQuestions().forEach { titles[it.id] = "Câu BJT: ${Furigana.plain(it.prompt)}" }
-            Area.LOGI -> content.logiQuestions().forEach { titles[it.id] = "Câu Logistics: ${it.prompt}" }
+            Area.LOGI -> {
+                content.logiQuestions().forEach { titles[it.id] = "Câu Logistics: ${it.prompt}" }
+                content.logiReviewQuestions().forEach { titles[it.id] = "Quiz bài đọc: ${it.prompt}" }
+            }
             Area.EN, Area.CUSTOM -> content.toeicQuestions().forEach { titles[it.id] = "Câu TOEIC: ${it.prompt}" }
         }
         return reports.mapNotNull { report ->
@@ -262,7 +265,7 @@ class StudyRepository(
             ContentType.BJT_WORD -> content.bjtWords().first { it.id == itemId }.let { it.meaningVi to it.meaningEn }
             ContentType.BJT_QUESTION -> error("Câu BJT không có nghĩa để sửa")
             ContentType.LOGI_WORD -> content.logiWords().first { it.id == itemId }.let { it.meaningVi to it.meaningEn }
-            ContentType.LOGI_QUESTION -> error("Câu Logistics không có nghĩa để sửa")
+            ContentType.LOGI_QUESTION, ContentType.LOGI_REVIEW -> error("Câu Logistics không có nghĩa để sửa")
         }
         val vi = meaningVi.trim().takeIf { it.isNotEmpty() && it != original.first }
         val en = meaningEn.trim().takeIf { it.isNotEmpty() && it != original.second }

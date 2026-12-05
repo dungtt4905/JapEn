@@ -97,7 +97,7 @@ class PackagedContentTest {
         } + bundle.toeicQuestions.map {
             val kind = when {
                 it.id.startsWith("bq:") -> QuestionKind.BJT
-                it.id.startsWith("lq:") -> QuestionKind.LOGI
+                it.id.startsWith("lq:") || it.id.startsWith("lb:") -> QuestionKind.LOGI
                 else -> QuestionKind.TOEIC_GRAMMAR
             }
             Question(it.id, kind, it.prompt, it.options, it.answerIndex, context = it.context)
@@ -110,7 +110,7 @@ class PackagedContentTest {
             assertTrue(q.itemId, Furigana.plain(explanation) !in text)
             val language = when {
                 q.itemId.startsWith("n:") || q.itemId.startsWith("bq:") -> "tiếng Nhật"
-                q.itemId.startsWith("lq:") -> "logistics"
+                q.itemId.startsWith("lq:") || q.itemId.startsWith("lb:") -> "logistics"
                 else -> "tiếng Anh"
             }
             assertTrue(q.itemId, language in text.lineSequence().first())

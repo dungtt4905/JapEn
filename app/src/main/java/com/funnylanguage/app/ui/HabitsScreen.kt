@@ -69,13 +69,6 @@ fun Habit.title(level: JlptLevel): String = when (this) {
 val Habit.label: String
     @Composable get() = title(LocalJlptLevel.current)
 
-private val Habit.area: Area get() = when (this) {
-    Habit.JA_VOCAB, Habit.N2_SKILL -> Area.JA
-    Habit.TOEIC -> Area.EN
-    Habit.BJT -> Area.BJT
-    Habit.LOGI -> Area.LOGI
-}
-
 private val ActivityKind.label: String
     get() = when (this) {
         ActivityKind.JA_VOCAB -> "Phiên từ vựng tiếng Nhật"
@@ -181,7 +174,7 @@ fun HabitsScreen(container: AppContainer, onBack: () -> Unit, onStudy: (Habit) -
         }
 
         SectionCard("Chuỗi ngày") {
-            Area.builtIn.forEach { area -> StreakBlock(area, overview.streaks.getValue(area)) }
+            overview.areas.forEach { area -> StreakBlock(area, overview.streaks.getValue(area)) }
         }
 
         Calendar(

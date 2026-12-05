@@ -49,3 +49,35 @@ Tổng: 187 thuật ngữ, 18 chủ điểm, 153 câu, 27 bài sổ tay.
 - Thẻ có chồng container mờ ở góc, biểu tượng đầu thẻ là container nhỏ, thanh trên treo container.
 - Bảng màu xanh thép và cam an toàn; tiêu đề dùng chữ đơn cách như phiếu kê hàng, chữ thân giữ nguyên.
 - Chế độ Giáng sinh vẫn giữ cảnh cảng, chỉ thêm tuyết, đèn và một cây thông trên cầu cảng.
+
+## Lịch đọc sổ tay
+
+- Mỗi ngày app chọn bài kế tiếp theo thứ tự sổ tay: mức Rảnh 2 bài, các mức khác 1 bài (27 bài ≈ 27 ngày).
+- Thẻ "Bài đọc hôm nay" ở đầu khu; cuối mỗi bài có nút "Đã đọc xong" (bấm lại để bỏ đánh dấu).
+  Đọc trước bài khác trong sổ tay thì bài đó tính cho hôm nay.
+- Màn chính thêm việc "Đọc: <tên bài>" vào Việc hôm nay của khu Logistics. Việc đọc không tính vào thói quen
+  và chuỗi ngày, để không làm mất ngày đủ.
+- Bài đã đọc lưu trong cài đặt (`guide_read_LOGI`), chưa nằm trong file sao lưu, giống tiến độ trò chơi.
+
+## Quiz cuối bài (bản nội dung 36)
+
+- Mỗi bài sổ tay có 3 câu quiz hỏi đúng nội dung bài (81 câu), nguồn `content-src/logi/review-NNN.txt`:
+  `@topic|<mã bài>|-|-` rồi các dòng câu như câu luyện. ID `lb:<mã bài bỏ "logi-">-NN`, chủ điểm lấy theo bài,
+  câu được gắn vào bài trong sổ tay để nút "xem bài" mở đúng bài.
+- Cuối bài: "Đọc xong · làm quiz N câu" đánh dấu đã đọc và mở quiz; "Chỉ đánh dấu đã đọc" để bỏ qua quiz.
+  Bài đã đọc có "Làm lại quiz" (chỉ luyện, không đổi lịch) và "Bỏ đánh dấu đã đọc".
+- Lần làm quiz đầu tiên đưa câu vào lịch ôn như từ vựng (loại `LOGI_REVIEW`, tách khỏi câu luyện `lq:`):
+  sai thì ôn lại sớm, đúng thì giãn dần. Câu đến hạn ôn trong thẻ "Bài đọc hôm nay" (tối đa 20 câu một buổi)
+  và hiện ở Việc hôm nay trên màn chính.
+- Quiz và ôn quiz không tính vào chỉ tiêu câu luyện, thói quen hay chuỗi ngày.
+- Đóng gói cảnh báo khi đáp án đúng dài hơn 1,3 lần mọi đáp án sai (áp cho mọi câu Logistics).
+
+## Câu luyện mở theo bài đọc (bản nội dung 37)
+
+- Mỗi câu luyện `lq:` được gắn với bài cuối cùng chứa kiến thức nó cần, ghi trong mục `questions` của
+  `content-src/logi/guide.json` (153 câu, công cụ đóng gói báo lỗi nếu có câu chưa gắn). Câu có thể gắn với bài
+  của chủ điểm khác, ví dụ câu "chỉ có một nhà cung cấp" mở sau bài Quản lý nhà cung cấp và rủi ro.
+- Câu luyện chỉ lấy câu MỚI từ các bài đã đánh dấu đọc; câu đã làm vẫn ôn theo lịch. Không còn câu nào mở được
+  thì thẻ và màn chính nhắc đọc bài tiếp theo; thói quen Logistics vẫn tính xong như khi hết câu.
+- Bỏ "(CSCMP)" khỏi câu tổng quan đầu tiên (sổ tay không giải thích CSCMP). Câu lead time chuyển từ chủ điểm
+  Tổng quan sang Tồn kho (`lq:tongquan-13` → `lq:tonkho-11`).

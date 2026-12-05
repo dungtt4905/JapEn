@@ -1,9 +1,11 @@
 package com.funnylanguage.app.data
 
+import kotlinx.coroutines.flow.first
 import android.content.Context
 import androidx.datastore.preferences.core.PreferenceDataStoreFactory
 import androidx.test.core.app.ApplicationProvider
 import com.funnylanguage.app.data.content.ContentImporter
+import com.funnylanguage.app.data.content.GrammarGuideRepository
 import com.funnylanguage.app.data.db.AppDatabase
 import com.funnylanguage.app.data.progress.ProgressRepository
 import com.funnylanguage.app.data.settings.SettingsRepository
@@ -19,9 +21,11 @@ import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.ContentType
 import com.funnylanguage.app.domain.CustomAmount
 import com.funnylanguage.app.domain.DayStatus
+import com.funnylanguage.app.domain.GuideQuiz
 import com.funnylanguage.app.domain.Habit
 import com.funnylanguage.app.domain.JlptLevel
 import com.funnylanguage.app.domain.N2Skill
+import com.funnylanguage.app.domain.QuestionBank
 import com.funnylanguage.app.domain.StudyLevel
 import com.funnylanguage.app.ui.session.GrammarScreenState
 import com.funnylanguage.app.ui.session.GrammarSessionViewModel
@@ -293,6 +297,71 @@ class SkillsAndHabitsTest {
         grammar.completeVocab(Area.EN)
         grammar.completeToeic()
         assertTrue(Habit.TOEIC in habits.overview().doneToday)
+    }
+
+    @Test
+    fun lessonQuizSchedulesReviewsWithoutTouchingPracticeQuota() = runBlocking<Unit> {
+        val ids = listOf("lb:intro-01", "lb:intro-02", "lb:intro-03")
+        val practice = grammar.toeicPlan(false, QuestionBank.LOGI).tasks.size
+        val first = grammar.guideQuizPlan(GuideQuiz.Lesson("logi-intro"), ids)
+        assertEquals(ids, first.tasks.map { it.itemId })
+        assertTrue(first.tasks.all { it.context == AnswerContext.SCHEDULED })
+        first.tasks.forEachIndexed { i, task -> progress.recordAnswer(task.itemId, i != 0, task.context) }
+        // Quiz cuối bài không chiếm chỉ tiêu và không lẫn vào câu luyện thường.
+        val after = grammar.toeicPlan(false, QuestionBank.LOGI).tasks
+        assertEquals(practice, after.size)
+        assertTrue(after.none { it.itemId.startsWith("lb:") })
+        // Làm lại quiz chỉ để luyện, không đổi lịch; làm lần đầu không tính là ôn.
+        assertTrue(grammar.guideQuizPlan(GuideQuiz.Lesson("logi-intro"), ids).tasks.all { it.context == AnswerContext.PRACTICE })
+        assertEquals(0, grammar.guideReview().reviewedToday)
+
+        clock.at(day1.plusDays(1))
+        val review = grammar.guideQuizPlan(GuideQuiz.Review, emptyList()).tasks
+        assertEquals(ids.toSet(), review.map { it.itemId }.toSet())
+        assertEquals(3, grammar.guideReview().due)
+        review.forEach { progress.recordAnswer(it.itemId, true, it.context) }
+        val done = grammar.guideReview()
+        assertEquals(0, done.due)
+        assertEquals(3, done.reviewedToday)
+        assertTrue(done.show && done.done)
+    }
+
+    @Test
+    fun logisticsPracticeOpensOnlyQuestionsOfLessonsRead() = runBlocking<Unit> {
+        val guides = GrammarGuideRepository { path ->
+            context.assets.open("content/$path").bufferedReader().use { it.readText() }
+        }
+        val gated = GrammarRepository(db, progress, settings, habits, study, clock, guides)
+        val all = gated.toeicOverview(QuestionBank.LOGI)
+        // Chưa đọc bài nào: không có câu mới, mọi câu đều đang khóa.
+        assertTrue(gated.toeicPlan(false, QuestionBank.LOGI).isEmpty)
+        assertEquals(all.total, all.locked)
+
+        settings.markGuideRead(Area.LOGI, "logi-vs-scm", day1.toEpochDay())
+        val lesson = guides.guide(Area.LOGI).mappedQuestions()
+            .filter { (q, l) -> l == "logi-vs-scm" && q.startsWith("lq:") }.keys
+        val plan = gated.toeicPlan(false, QuestionBank.LOGI).tasks.map { it.itemId }
+        assertTrue(plan.isNotEmpty())
+        assertTrue(plan.toString(), lesson.containsAll(plan))
+        assertEquals(all.total - lesson.size, gated.toeicOverview(QuestionBank.LOGI).locked)
+        // Bộ câu TOEIC không bị khóa theo sổ tay.
+        assertEquals(grammar.toeicPlan(false).tasks.size, gated.toeicPlan(false).tasks.size)
+    }
+
+    @Test
+    fun chosenAreasDecideHabitsAndAreSaved() = runBlocking<Unit> {
+        assertEquals(null, settings.settings.first().areas)
+        settings.setAreas(setOf(Area.LOGI, Area.EN))
+        assertEquals(setOf(Area.EN, Area.LOGI), settings.settings.first().areas)
+        assertEquals(listOf(Area.EN, Area.LOGI), settings.settings.first().chosenAreas)
+
+        val chosen = HabitRepository(db, clock) { settings.settings.first().areas }
+        habits.logToday(ActivityKind.JA_VOCAB)
+        val overview = chosen.overview()
+        // Chỉ thói quen của khu đã chọn được tính, dù hôm nay có học tiếng Nhật.
+        assertEquals(setOf(Habit.TOEIC, Habit.LOGI), overview.habits)
+        assertEquals(listOf(Area.EN, Area.LOGI), overview.areas)
+        assertEquals(setOf(Area.JA), chosen.usedAreas())
     }
 
     @Test

@@ -65,7 +65,9 @@ class ReminderWorker(context: Context, params: WorkerParameters) : CoroutineWork
         if (!reminder.enabled) return Result.success()
 
         container.skills.finishIfDue()
-        val done = habit in container.habits.overview().doneToday ||
+        val overview = container.habits.overview()
+        // Thói quen của khu không còn học thì coi như xong, không nhắc.
+        val done = habit !in overview.habits || habit in overview.doneToday ||
             // Đang đếm giờ thì không cần nhắc.
             (habit == Habit.N2_SKILL && container.skills.runningTimer() != null)
         if (ReminderRules.shouldNotify(done, inputData.getLong(TARGET, 0), ZonedDateTime.now(container.clock))) {

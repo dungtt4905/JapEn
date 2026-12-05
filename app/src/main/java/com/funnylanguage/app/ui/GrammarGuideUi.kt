@@ -147,6 +147,12 @@ fun GrammarGuideSheet(
     speaker: Speaker,
     area: Area = Area.EN,
     furigana: Boolean = true,
+    /** Các bài đã đọc; chỉ dùng khi có [onRead]. */
+    read: Set<String> = emptySet(),
+    /** Có lịch đọc thì cuối bài có nút đánh dấu đã đọc (true) hoặc bỏ đánh dấu (false). */
+    onRead: ((lessonId: String, read: Boolean) -> Unit)? = null,
+    /** Mở quiz cuối bài; chỉ dùng khi có [onRead]. */
+    onQuiz: ((lessonId: String) -> Unit)? = null,
     onDismiss: () -> Unit,
 ) {
     var lessonId by rememberSaveable(startLesson) { mutableStateOf(startLesson) }
@@ -202,6 +208,14 @@ fun GrammarGuideSheet(
                             area = area,
                         )
                         CompositionLocalProvider(LocalGuideStyle provides style) { LessonContent(lesson, speaker) }
+                        if (onRead != null) {
+                            LessonActions(
+                                done = lessonId in read,
+                                quiz = if (onQuiz != null) guide.quizFor(lessonId).size else 0,
+                                onRead = { onRead(lessonId, it) },
+                                onQuiz = { onQuiz?.invoke(lessonId) },
+                            )
+                        }
                         if (siblings.size > 1) {
                             Row(Modifier.fillMaxWidth()) {
                                 if (index > 0) {
@@ -788,15 +802,52 @@ private fun DrawScope.drawPlace(kind: PlaceKind, ball: Color, box: Color, soft: 
     }
 }
 
-/** Một dòng bài trong sổ tay. */
+/**
+ * Nút cuối bài. Bài có quiz: đọc xong thì đánh dấu và làm quiz luôn; đã đọc thì làm lại quiz.
+ * Bài không có quiz: nút đánh dấu đã đọc, bấm lại để bỏ.
+ */
 @Composable
-fun GuideLessonRow(lesson: GuideLesson, onClick: () -> Unit) {
+private fun LessonActions(done: Boolean, quiz: Int, onRead: (Boolean) -> Unit, onQuiz: () -> Unit) {
+    val modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)
+    val shape = MaterialTheme.shapes.medium
+    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        when {
+            !done && quiz > 0 -> {
+                androidx.compose.material3.Button({ onRead(true); onQuiz() }, modifier, shape = shape) {
+                    Text("Đọc xong · làm quiz $quiz câu")
+                }
+                TextButton({ onRead(true) }, Modifier.fillMaxWidth()) { Text("Chỉ đánh dấu đã đọc") }
+            }
+            !done -> androidx.compose.material3.Button({ onRead(true) }, modifier, shape = shape) {
+                Text("Đã đọc xong bài này")
+            }
+            quiz > 0 -> {
+                androidx.compose.material3.OutlinedButton(onQuiz, modifier, shape = shape) {
+                    Icon(AppIcons.Check, null, Modifier.size(18.dp))
+                    Spacer(Modifier.size(8.dp))
+                    Text("Đã đọc · làm lại quiz")
+                }
+                TextButton({ onRead(false) }, Modifier.fillMaxWidth()) { Text("Bỏ đánh dấu đã đọc") }
+            }
+            else -> androidx.compose.material3.OutlinedButton({ onRead(false) }, modifier, shape = shape) {
+                Icon(AppIcons.Check, null, Modifier.size(18.dp))
+                Spacer(Modifier.size(8.dp))
+                Text("Đã đọc · bấm để bỏ đánh dấu")
+            }
+        }
+    }
+}
+
+/** Một dòng bài trong sổ tay; có [done] thì đầu dòng có dấu tròn đã đọc / chưa đọc. */
+@Composable
+fun GuideLessonRow(lesson: GuideLesson, done: Boolean? = null, onClick: () -> Unit) {
     Row(
         Modifier.fillMaxWidth().clip(MaterialTheme.shapes.small).clickable(role = Role.Button, onClick = onClick)
             .heightIn(min = 48.dp).padding(vertical = 6.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(10.dp),
     ) {
+        if (done != null) CheckDot(done)
         Column(Modifier.weight(1f)) {
             Text(lesson.title, style = MaterialTheme.typography.titleSmall)
             Text(

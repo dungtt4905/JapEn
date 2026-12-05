@@ -285,6 +285,49 @@ try {
     if (!lessonIds.has(lesson)) errors.push(`Sổ tay Logistics: câu ${q} trỏ tới bài không có ${lesson}`);
   }
   for (const t of logiTopics) if (!guide.groups.some((g) => g.topicId === t.id)) warnings.push(`Sổ tay Logistics: chủ điểm ${t.id} chưa có bài`);
+  // Câu luyện chỉ mở khi đã đọc bài chứa kiến thức của nó, nên câu nào cũng phải gắn với một bài.
+  for (const q of logiQuestions) if (!guide.questions?.[q.id]) errors.push(`${q.id}: chưa gắn với bài nào trong sổ tay (mục "questions" của guide.json)`);
+
+  // Quiz cuối bài: @topic ghi mã bài; câu lấy chủ điểm của bài và được gắn vào bài trong sổ tay.
+  guide.questions ??= {};
+  const quizzed = new Set();
+  for (const file of readdirSync('content-src/logi').filter((f) => /^review-\d+\.txt$/.test(f)).sort()) {
+    let parsed = [];
+    try {
+      parsed = parseBjtText(read(`content-src/logi/${file}`));
+    } catch (e) {
+      errors.push(`logi/${file}: ${e.message}`);
+    }
+    for (const block of parsed) {
+      const lesson = guide.lessons.find((l) => l.id === block.key);
+      if (!lesson) {
+        errors.push(`logi/${file}: không có bài ${block.key}`);
+        continue;
+      }
+      if (quizzed.has(lesson.id)) errors.push(`logi/${file}: bài ${lesson.id} có hai phần quiz`);
+      quizzed.add(lesson.id);
+      if (block.questions.length < 2) errors.push(`${lesson.id}: quiz cần ít nhất 2 câu`);
+      for (const { key, ...rest } of block.questions) {
+        const q = { id: `lb:${key.replace(/^logi-/, '')}`, topicId: lesson.topicId, ...rest, answerIndex: 0 };
+        if (!/^lb:[a-z0-9-]+$/.test(q.id)) errors.push(`ID không hợp lệ: ${q.id}`);
+        if (logiQuestions.some((o) => o.id === q.id)) errors.push(`${q.id}: trùng ID`);
+        checkLogiQuestion(q).forEach((e) => errors.push(e));
+        const text = `${q.context ?? ''}|${q.prompt}|${q.options[0]}`;
+        if (logiPrompts.has(text)) errors.push(`${q.id}: trùng câu hỏi`);
+        logiPrompts.add(text);
+        logiQuestions.push(q);
+        guide.questions[q.id] = lesson.id;
+      }
+    }
+  }
+  for (const l of guide.lessons) if (!quizzed.has(l.id)) warnings.push(`Sổ tay Logistics: bài ${l.id} chưa có quiz`);
+  logiGuide = JSON.stringify(guide, null, 2);
+
+  // Đáp án đúng dài hơn hẳn mọi đáp án sai thì nhìn độ dài là đoán được.
+  for (const q of logiQuestions) {
+    const [right, ...wrong] = q.options.map((o) => o.length);
+    if (wrong.every((n) => right > n * 1.3)) warnings.push(`${q.id}: đáp án đúng dài hơn hẳn các đáp án sai`);
+  }
 } catch (e) {
   errors.push(`Sổ tay Logistics: ${e.message}`);
 }

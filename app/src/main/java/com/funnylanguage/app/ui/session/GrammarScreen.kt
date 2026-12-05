@@ -32,6 +32,7 @@ import com.funnylanguage.app.data.db.GrammarPatternEntity
 import com.funnylanguage.app.data.settings.Settings
 import com.funnylanguage.app.domain.AnswerContext
 import com.funnylanguage.app.domain.Area
+import com.funnylanguage.app.domain.GuideQuiz
 import com.funnylanguage.app.domain.CopyText
 import com.funnylanguage.app.domain.Furigana
 import com.funnylanguage.app.domain.SpeechLanguage
@@ -51,12 +52,20 @@ import com.funnylanguage.app.ui.scene
 import kotlinx.coroutines.launch
 
 @Composable
-fun GrammarRoute(container: AppContainer, area: Area, extra: Boolean, onClose: () -> Unit) {
+fun GrammarRoute(
+    container: AppContainer,
+    area: Area,
+    extra: Boolean,
+    quiz: GuideQuiz? = null,
+    onClose: () -> Unit,
+) {
     val model: GrammarSessionViewModel = viewModel(
         factory = viewModelFactory {
             initializer {
                 GrammarSessionViewModel(
                     container.grammar, container.progress, container.study, container.skills, area, extra,
+                    quiz = quiz,
+                    lessonQuestions = { container.guide.guide(Area.LOGI).quizFor(it) },
                 )
             }
         }

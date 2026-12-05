@@ -54,6 +54,8 @@ import com.funnylanguage.app.domain.QuestionBank
 import com.funnylanguage.app.domain.Streak
 import com.funnylanguage.app.domain.TreeStage
 import java.time.LocalDate
+import com.funnylanguage.app.domain.GuidePlan
+import kotlinx.coroutines.flow.first
 import java.time.LocalTime
 import kotlinx.coroutines.launch
 
@@ -72,11 +74,19 @@ private data class HomeData(
 private suspend fun load(container: AppContainer): HomeData {
     container.skills.finishIfDue()
     val habits = container.habits.overview()
-    val areas = Area.builtIn.associateWith { container.study.overview(it) }
+    val areas = habits.areas.associateWith { container.study.overview(it) }
     val skill = container.skills.day()
     val toeic = container.grammar.toeicOverview()
     val bjt = container.grammar.toeicOverview(QuestionBank.BJT)
     val logi = container.grammar.toeicOverview(QuestionBank.LOGI)
+    val logiGuide = container.guide.guide(Area.LOGI)
+    val guideReview = container.grammar.guideReview()
+    val reading = GuidePlan.day(
+        logiGuide.order,
+        container.settings.guideRead(Area.LOGI).first(),
+        habits.today.toEpochDay(),
+        GuidePlan.perDay(container.settings.settings.first().area(Area.LOGI).level),
+    )
     val todayActivities = habits.calendar.firstOrNull { it.date == habits.today }?.activities.orEmpty()
     return HomeData(
         today = habits.today,
@@ -86,21 +96,36 @@ private suspend fun load(container: AppContainer): HomeData {
         tasks = mapOf(
             Area.JA to listOf(
                 Task(Habit.JA_VOCAB in habits.doneToday, "Từ vựng"),
+                // Mỗi khu chỉ có mặt khi đã chọn học (lọc ở cuối).
                 Task(skill.done, "Kỹ năng: ${skill.skill.label}"),
             ),
             Area.EN to listOf(
-                Task(areas.getValue(Area.EN).doneToday, "Từ vựng"),
+                Task(areas[Area.EN]?.doneToday == true, "Từ vựng"),
                 Task(toeic.doneToday, "Ngữ pháp: ${toeic.quota} câu"),
             ),
             Area.BJT to listOf(
-                Task(areas.getValue(Area.BJT).doneToday, "Từ vựng"),
+                Task(areas[Area.BJT]?.doneToday == true, "Từ vựng"),
                 Task(bjt.doneToday, "Câu luyện: ${bjt.quota} câu"),
             ),
             Area.LOGI to listOf(
-                Task(areas.getValue(Area.LOGI).doneToday, "Thuật ngữ"),
-                Task(logi.doneToday, "Câu luyện: ${logi.quota} câu"),
+                Task(
+                    reading.done,
+                    if (reading.finished) "Sổ tay: đã đọc hết"
+                    else "Đọc: " + reading.lessons.mapNotNull { logiGuide.lesson(it)?.title }.joinToString(", "),
+                ),
+                Task(areas[Area.LOGI]?.doneToday == true, "Thuật ngữ"),
+            ) + listOfNotNull(
+                guideReview.takeIf { it.show }?.let {
+                    Task(it.done, if (it.done) "Ôn quiz bài đọc" else "Ôn quiz bài đọc: ${it.due} câu")
+                },
+            ) + listOf(
+                Task(
+                    logi.doneToday,
+                    if (!logi.doneToday && logi.remaining == 0 && logi.locked > 0) "Câu luyện: đọc bài để mở câu"
+                    else "Câu luyện: ${logi.quota} câu",
+                ),
             ),
-        ),
+        ).filterKeys { it in areas },
         missedYesterday = habits.missedYesterday,
         topics = container.custom.overviews(),
     )
@@ -181,7 +206,7 @@ fun HomeScreen(
                     Text("Chào bạn quay lại. Hôm nay làm một phiên ngắn ở mức Bận là đủ.")
                 }
             }
-            Area.builtIn.forEach { area -> AreaCard(area, data) { onOpen(area) } }
+            data?.areas?.keys?.forEach { area -> AreaCard(area, data) { onOpen(area) } }
             TopicsCard(data?.topics, onTopics)
         }
     }

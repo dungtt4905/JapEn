@@ -1,5 +1,6 @@
 package com.funnylanguage.app.data.study
 
+import com.funnylanguage.app.data.content.GrammarGuideRepository
 import com.funnylanguage.app.data.db.AppDatabase
 import com.funnylanguage.app.data.db.GrammarPatternEntity
 import com.funnylanguage.app.data.db.GrammarQuestionEntity
@@ -14,6 +15,10 @@ import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.ContentType
 import com.funnylanguage.app.domain.GrammarPlan
 import com.funnylanguage.app.domain.GrammarPlans
+import com.funnylanguage.app.domain.GrammarTask
+import com.funnylanguage.app.domain.GuidePlan
+import com.funnylanguage.app.domain.GuideQuiz
+import com.funnylanguage.app.domain.GuideReview
 import com.funnylanguage.app.domain.QuestionBank
 import com.funnylanguage.app.domain.QuotaRules
 import java.time.Clock
@@ -45,6 +50,8 @@ data class ToeicOverview(
     val hasMore: Boolean,
     val total: Int,
     val stats: List<TopicStat>,
+    /** Câu chưa mở vì chưa đọc bài của câu (chỉ khu Logistics). */
+    val locked: Int = 0,
 ) {
     val weak: List<TopicStat> get() = stats.filter { it.wrong > 0 }.sortedBy { it.accuracy }.take(5)
 }
@@ -56,6 +63,8 @@ class GrammarRepository(
     private val habits: HabitRepository,
     private val study: StudyRepository,
     private val clock: Clock,
+    /** Sổ tay: câu luyện Logistics chỉ mở khi đã đọc bài của câu. Null thì không khóa câu nào. */
+    private val guides: GrammarGuideRepository? = null,
 ) {
     private val content = db.contentDao()
     private val dao = db.progressDao()
@@ -80,6 +89,45 @@ class GrammarRepository(
             content.logiTopics().associateBy { it.id },
             content.logiQuestions().associateBy { it.id },
         )
+    }
+
+    /** Câu quiz cuối bài Logistics, kèm chủ điểm để hiện tên. */
+    suspend fun guideQuizContent() = ToeicContent(
+        content.logiTopics().associateBy { it.id },
+        content.logiReviewQuestions().associateBy { it.id },
+    )
+
+    /**
+     * Quiz một bài: câu làm lần đầu bắt đầu lịch ôn (như từ mới); làm lại quiz của bài đã học
+     * chỉ để luyện, không đổi lịch. Ôn: các câu quiz đến hạn.
+     */
+    suspend fun guideQuizPlan(quiz: GuideQuiz, lessonQuestions: List<String>): GrammarPlan {
+        val tasks = when (quiz) {
+            is GuideQuiz.Lesson -> {
+                val started = dao.allProgress(ContentType.LOGI_REVIEW).mapTo(HashSet()) { it.itemId }
+                lessonQuestions.map {
+                    GrammarTask(it, it, if (it in started) AnswerContext.PRACTICE else AnswerContext.SCHEDULED)
+                }
+            }
+            GuideQuiz.Review -> {
+                val exists = content.logiReviewQuestions().mapTo(HashSet()) { it.id }
+                progress.dueReviews(ContentType.LOGI_REVIEW, Int.MAX_VALUE).map { it.id }.filter { it in exists }
+                    .take(GuidePlan.REVIEW_LIMIT)
+                    .map { GrammarTask(it, it, AnswerContext.SCHEDULED) }
+            }
+        }
+        return GrammarPlan(emptyList(), tasks)
+    }
+
+    /** Việc ôn quiz bài đọc hôm nay. Câu làm lần đầu trong ngày (quiz cuối bài) không tính là ôn. */
+    suspend fun guideReview(): GuideReview {
+        val today = today()
+        val due = progress.dueReviews(ContentType.LOGI_REVIEW, Int.MAX_VALUE).size
+        val rows = dao.allProgress(ContentType.LOGI_REVIEW).associateBy { it.itemId }
+        val reviewed = dao.logsOfType(ContentType.LOGI_REVIEW).filter {
+            it.day == today && it.context == AnswerContext.SCHEDULED && (rows[it.itemId]?.firstSeenDay ?: today) < today
+        }.mapTo(HashSet()) { it.itemId }.size
+        return GuideReview(due, reviewed)
     }
 
     suspend fun n2Plan(random: Random): GrammarPlan {
@@ -111,15 +159,37 @@ class GrammarRepository(
 
     private suspend fun answeredToeicToday(bank: QuestionBank) = dao.scheduledAnswersOn(bank.type, today())
 
+    /**
+     * Câu luyện đã mở theo bài đọc: câu gắn với một bài đã đánh dấu đọc. Null khi bộ câu không khóa theo bài
+     * (TOEIC, BJT, hoặc không có sổ tay).
+     */
+    private suspend fun unlocked(bank: QuestionBank): Set<String>? {
+        if (bank != QuestionBank.LOGI) return null
+        val guide = guides?.guide(Area.LOGI) ?: return null
+        val read = settings.guideRead(Area.LOGI).first().keys
+        return guide.mappedQuestions().filter { (question, lesson) ->
+            lesson in read && question.startsWith(bank.type.prefix)
+        }.keys
+    }
+
+    /** Câu mới chưa làm, theo thứ tự; câu chưa mở theo bài đọc bị bỏ qua. */
+    private suspend fun freshQuestions(bank: QuestionBank, questions: Collection<ToeicQuestionEntity>): Pair<List<String>, Int> {
+        val started = dao.allProgress(bank.type).mapTo(HashSet()) { it.itemId }
+        val fresh = questions.sortedBy { it.sortOrder }.map { it.id }.filter { it !in started }
+        val open = unlocked(bank) ?: return fresh to 0
+        val (available, locked) = fresh.partition { it in open }
+        return available to locked.size
+    }
+
     /** [extra] là "Học thêm": thêm một lượt đúng bằng chỉ tiêu. */
     suspend fun toeicPlan(extra: Boolean, bank: QuestionBank = QuestionBank.TOEIC): GrammarPlan {
         val quota = toeicQuota(bank)
         val remaining = if (extra) quota else QuotaRules.remainingNew(quota, answeredToeicToday(bank))
-        // Lấy hết câu đến hạn; [GrammarPlans.toeic] chia chỗ giữa câu sao, câu thường và câu mới.
-        val due = progress.dueReviews(bank.type, Int.MAX_VALUE).map { it.id }
+        val questions = toeicContent(bank).questions
+        // Lấy hết câu đến hạn (bỏ câu đã gỡ khỏi bộ câu); [GrammarPlans.toeic] chia chỗ giữa câu sao, câu thường và câu mới.
+        val due = progress.dueReviews(bank.type, Int.MAX_VALUE).map { it.id }.filter { it in questions }
         val starred = dao.markedIds(bank.type).toSet()
-        val started = dao.allProgress(bank.type).mapTo(HashSet()) { it.itemId }
-        val fresh = toeicContent(bank).questions.values.sortedBy { it.sortOrder }.map { it.id }.filter { it !in started }
+        val (fresh, _) = freshQuestions(bank, questions.values)
         return GrammarPlans.toeic(remaining, due, fresh, starred)
     }
 
@@ -164,6 +234,7 @@ class GrammarRepository(
             doneToday = habits.doneToday(bank.practice),
             hasMore = toeicPlan(extra = true, bank).tasks.isNotEmpty(),
             total = toeic.questions.size,
+            locked = freshQuestions(bank, toeic.questions.values).second,
             stats = toeic.topics.values.mapNotNull { topic ->
                 byTopic[topic.id]?.let { results ->
                     TopicStat(topic, results.count { it }, results.count { !it })

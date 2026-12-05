@@ -19,4 +19,10 @@ enum class N2Skill(val kind: ActivityKind) {
     LISTENING(ActivityKind.N2_LISTENING),
 }
 
-enum class Habit { JA_VOCAB, N2_SKILL, TOEIC, BJT, LOGI }
+enum class Habit(val area: Area) {
+    JA_VOCAB(Area.JA),
+    N2_SKILL(Area.JA),
+    TOEIC(Area.EN),
+    BJT(Area.BJT),
+    LOGI(Area.LOGI),
+}

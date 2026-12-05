@@ -24,6 +24,7 @@ import com.funnylanguage.app.AppContainer
 import com.funnylanguage.app.data.content.ContentException
 import com.funnylanguage.app.data.settings.Settings
 import com.funnylanguage.app.domain.Area
+import com.funnylanguage.app.domain.GuideQuiz
 import com.funnylanguage.app.domain.Habit
 import com.funnylanguage.app.domain.N2Skill
 import com.funnylanguage.app.domain.QuestionBank
@@ -64,17 +65,26 @@ fun App(container: AppContainer) {
     }
 }
 
-/** Chưa chọn cấp độ tiếng Nhật thì hỏi trước khi vào app. */
+/**
+ * Chưa chọn khu học thì hỏi trước khi vào app; có học tiếng Nhật mà chưa chọn cấp độ thì hỏi cấp độ.
+ */
 @Composable
 private fun LevelGate(container: AppContainer) {
     val loaded by container.settings.settings.collectAsState(null)
     val settings: Settings = loaded ?: return
     val scope = rememberCoroutineScope()
     val level = settings.jaLevel
-    if (level == null) {
+    if (settings.areas == null) {
+        // Người đang dùng app được chọn sẵn các khu đã từng học.
+        val used by produceState<Set<Area>?>(null) { value = container.habits.usedAreas() }
+        val initial = used ?: return
+        AreaPickerScreen(initial) { chosen -> scope.launch { container.settings.setAreas(chosen) } }
+    } else if (level == null && Area.JA in settings.chosenAreas) {
         LevelScreen { chosen -> scope.launch { container.settings.setJaLevel(chosen) } }
     } else {
-        CompositionLocalProvider(LocalJlptLevel provides level) { Navigation(container) }
+        CompositionLocalProvider(LocalJlptLevel provides (level ?: com.funnylanguage.app.domain.JlptLevel.DEFAULT)) {
+            Navigation(container)
+        }
     }
 }
 
@@ -100,6 +110,8 @@ private object Routes {
     fun rain(area: Area) = "rain/${area.name}"
     fun adventure(area: Area) = "adventure/${area.name}"
     fun town(area: Area) = "town/${area.name}"
+    fun lessonQuiz(lesson: String) = "guidequiz/$lesson"
+    const val GUIDE_REVIEW = "guidereview"
 }
 
 private fun NavBackStackEntry.area() = Area.valueOf(arguments!!.getString("area")!!)
@@ -167,6 +179,8 @@ private fun Navigation(container: AppContainer) {
                 onGrammar = { entry.go(nav, Routes.grammar(area, it)) },
                 onTimer = { entry.go(nav, Routes.TIMER) },
                 onGuide = { entry.go(nav, Routes.guide(area)) },
+                onLessonQuiz = { entry.go(nav, Routes.lessonQuiz(it)) },
+                onGuideReview = { entry.go(nav, Routes.GUIDE_REVIEW) },
                 onStarred = { entry.go(nav, Routes.areaStarred(area)) },
                 onGame = { entry.go(nav, Routes.game(area)) },
                 onRain = { entry.go(nav, Routes.rain(area)) },
@@ -192,6 +206,13 @@ private fun Navigation(container: AppContainer) {
         composable("grammar/{area}/{extra}") { entry ->
             GrammarRoute(container, entry.area(), entry.extra()) { entry.back(nav) }
         }
+        composable("guidequiz/{lesson}") { entry ->
+            val lesson = entry.arguments!!.getString("lesson")!!
+            GrammarRoute(container, Area.LOGI, extra = false, quiz = GuideQuiz.Lesson(lesson)) { entry.back(nav) }
+        }
+        composable(Routes.GUIDE_REVIEW) { entry ->
+            GrammarRoute(container, Area.LOGI, extra = false, quiz = GuideQuiz.Review) { entry.back(nav) }
+        }
         composable("game/{area}") { entry ->
             ScrambleRoute(container, entry.area()) { entry.back(nav) }
         }
@@ -206,7 +227,9 @@ private fun Navigation(container: AppContainer) {
         }
         composable(Routes.TIMER) { entry -> TimerScreen(container) { entry.back(nav) } }
         composable(Routes.GUIDE) { entry -> GrammarGuideScreen(container) { entry.back(nav) } }
-        composable("guide/{area}") { entry -> GrammarGuideScreen(container, entry.area()) { entry.back(nav) } }
+        composable("guide/{area}") { entry ->
+            GrammarGuideScreen(container, entry.area(), onQuiz = { entry.go(nav, Routes.lessonQuiz(it)) }) { entry.back(nav) }
+        }
         composable(Routes.SETTINGS) { entry ->
             SettingsScreen(container, onBack = { entry.back(nav) }, onSources = { entry.go(nav, Routes.SOURCES) })
         }
