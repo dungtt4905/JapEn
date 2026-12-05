@@ -6,7 +6,9 @@ import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.floatPreferencesKey
 import androidx.datastore.preferences.core.intPreferencesKey
+import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
+import com.funnylanguage.app.domain.AdventureProgress
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.CustomAmount
 import com.funnylanguage.app.domain.Habit
@@ -148,6 +150,32 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         return best
     }
 
+    /** Tiến độ trò "Hành trình" của từng khu. */
+    fun adventure(area: Area): Flow<AdventureProgress> = store.data.map { prefs ->
+        AdventureProgress(
+            AdventureProgress.decodeStars(prefs[adventureStarsKey(area)]),
+            prefs[adventureDayKey(area)] ?: 0L,
+            prefs[adventureTodayKey(area)] ?: 0,
+        )
+    }
+
+    /** Ghi kết quả một chặng; trả về tiến độ sau khi ghi. */
+    suspend fun recordAdventure(area: Area, stage: Int, stars: Int, today: Long): AdventureProgress {
+        var result = AdventureProgress()
+        store.edit { prefs ->
+            val current = AdventureProgress(
+                AdventureProgress.decodeStars(prefs[adventureStarsKey(area)]),
+                prefs[adventureDayKey(area)] ?: 0L,
+                prefs[adventureTodayKey(area)] ?: 0,
+            )
+            result = current.record(stage, stars, today)
+            prefs[adventureStarsKey(area)] = result.encodeStars()
+            prefs[adventureDayKey(area)] = result.day
+            prefs[adventureTodayKey(area)] = result.newToday
+        }
+        return result
+    }
+
     /** Xoá kỷ lục của trò "Chim vượt rừng" đã gỡ khỏi app. */
     suspend fun dropRemovedGameScores() {
         store.edit { prefs ->
@@ -250,6 +278,9 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
 
     private fun scrambleKey(area: Area) = intPreferencesKey("scramble_best_${area.name}")
     private fun rainKey(area: Area) = intPreferencesKey("rain_best_${area.name}")
+    private fun adventureStarsKey(area: Area) = stringPreferencesKey("adventure_stars_${area.name}")
+    private fun adventureDayKey(area: Area) = longPreferencesKey("adventure_day_${area.name}")
+    private fun adventureTodayKey(area: Area) = intPreferencesKey("adventure_today_${area.name}")
     private fun levelKey(area: Area) = stringPreferencesKey("level_${area.name}")
     private fun wordsKey(area: Area) = intPreferencesKey("custom_words_${area.name}")
     private fun grammarKey(area: Area) = intPreferencesKey("custom_grammar_${area.name}")

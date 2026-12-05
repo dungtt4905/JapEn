@@ -26,6 +26,7 @@ import com.funnylanguage.app.data.settings.Settings
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.Habit
 import com.funnylanguage.app.domain.N2Skill
+import com.funnylanguage.app.ui.game.AdventureRoute
 import com.funnylanguage.app.ui.game.RainRoute
 import com.funnylanguage.app.ui.game.ScrambleRoute
 import com.funnylanguage.app.ui.session.CustomQuizRoute
@@ -94,6 +95,7 @@ private object Routes {
     fun grammar(area: Area, extra: Boolean) = "grammar/${area.name}/$extra"
     fun game(area: Area) = "game/${area.name}"
     fun rain(area: Area) = "rain/${area.name}"
+    fun adventure(area: Area) = "adventure/${area.name}"
 }
 
 private fun NavBackStackEntry.area() = Area.valueOf(arguments!!.getString("area")!!)
@@ -164,6 +166,7 @@ private fun Navigation(container: AppContainer) {
                 onStarred = { entry.go(nav, Routes.areaStarred(area)) },
                 onGame = { entry.go(nav, Routes.game(area)) },
                 onRain = { entry.go(nav, Routes.rain(area)) },
+                onAdventure = { entry.go(nav, Routes.adventure(area)) },
             )
         }
         composable("area/{area}/starred") { entry ->
@@ -189,6 +192,9 @@ private fun Navigation(container: AppContainer) {
         }
         composable("rain/{area}") { entry ->
             RainRoute(container, entry.area()) { entry.back(nav) }
+        }
+        composable("adventure/{area}") { entry ->
+            AdventureRoute(container, entry.area()) { entry.back(nav) }
         }
         composable(Routes.TIMER) { entry -> TimerScreen(container) { entry.back(nav) } }
         composable(Routes.GUIDE) { entry -> GrammarGuideScreen(container) { entry.back(nav) } }

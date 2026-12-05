@@ -508,18 +508,3 @@ private fun RainResults(
     }
     Spacer(Modifier.height(16.dp))
 }
-
-/** Góc gần vuông cho phong cách pixel. */
-private val PixelShape = RoundedCornerShape(3.dp)
-
-/** Bóng đổ cứng lệch xuống phải, không nhoè, như trong game pixel. */
-private fun Modifier.hardShadow(): Modifier = drawBehind {
-    val step = 5.dp.toPx()
-    drawRect(Color.Black.copy(alpha = 0.3f), topLeft = Offset(step, step), size = size)
-}
-
-/** Khung cảnh pixel: cắt góc vuông và viền đậm. */
-private fun Modifier.pixelFrame(): Modifier = this
-    .border(4.dp, Color(0xFF2E3440), RectangleShape)
-    .padding(4.dp)
-    .graphicsLayer { clip = true; shape = RectangleShape }

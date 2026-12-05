@@ -49,6 +49,7 @@ import com.funnylanguage.app.data.settings.Settings
 import com.funnylanguage.app.data.study.AreaOverview
 import com.funnylanguage.app.data.study.RunningTimer
 import com.funnylanguage.app.data.study.ToeicOverview
+import com.funnylanguage.app.domain.AdventureProgress
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.CustomAmount
 import com.funnylanguage.app.domain.Furigana
@@ -81,6 +82,7 @@ fun AreaScreen(
     onStarred: () -> Unit = {},
     onGame: () -> Unit = {},
     onRain: () -> Unit = {},
+    onAdventure: () -> Unit = {},
 ) {
     val settings by container.settings.settings.collectAsState(Settings())
     val chosen = settings.area(area)
@@ -111,7 +113,8 @@ fun AreaScreen(
         VocabCard(area, overview, onVocab)
         val best by container.settings.bestScramble(area).collectAsState(0)
         val bestRain by container.settings.bestRain(area).collectAsState(0)
-        GameCard(area, best, bestRain, onGame, onRain)
+        val journey by container.settings.adventure(area).collectAsState(AdventureProgress())
+        GameCard(area, best, bestRain, journey, onGame, onRain, onAdventure)
 
         if (japanese != null) {
             SkillCard(
@@ -260,24 +263,33 @@ private fun Muted(text: String) {
 
 /** Trò chơi ôn bài: xếp câu tốc độ và chữ rơi. */
 @Composable
-private fun GameCard(area: Area, bestScramble: Int, bestRain: Int, onScramble: () -> Unit, onRain: () -> Unit) {
+private fun GameCard(
+    area: Area,
+    bestScramble: Int,
+    bestRain: Int,
+    journey: AdventureProgress,
+    onScramble: () -> Unit,
+    onRain: () -> Unit,
+    onAdventure: () -> Unit,
+) {
     SectionCard(
         "Trò chơi",
         subtitle = "Ôn từ đã học mà không chán",
         art = { Bird(area.scene.mascot, Modifier.size(40.dp), pose = Pose.HAPPY) },
         tree = 3,
     ) {
-        GameRow("Xếp câu tốc độ", "Đua với đồng hồ, ghép mảnh thành câu ví dụ.", bestScramble, onScramble)
-        GameRow("Chữ rơi", "Nghĩa rơi xuống, chạm đúng từ trước khi chạm đất.", bestRain, onRain)
+        GameRow("Hành trình", "Đưa chim qua từng chặng, nhặt đồ trang trí cho tổ.", journey.cleared.takeIf { it > 0 }?.let { "Đã qua $it chặng, " + journey.totalStars + " ⭐" }, onAdventure)
+        GameRow("Xếp câu tốc độ", "Đua với đồng hồ, ghép mảnh thành câu ví dụ.", bestScramble.takeIf { it > 0 }?.let { "Kỷ lục: $it" }, onScramble)
+        GameRow("Chữ rơi", "Nghĩa rơi xuống, chạm đúng từ trước khi chạm đất.", bestRain.takeIf { it > 0 }?.let { "Kỷ lục: $it" }, onRain)
     }
 }
 
 @Composable
-private fun GameRow(title: String, description: String, best: Int, onPlay: () -> Unit) {
+private fun GameRow(title: String, description: String, note: String?, onPlay: () -> Unit) {
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
         Column(Modifier.weight(1f)) {
             Text(title, style = MaterialTheme.typography.titleSmall)
-            Muted(if (best > 0) "$description Kỷ lục: $best" else description)
+            Muted(if (note != null) "$description $note" else description)
         }
         OutlinedButton(onPlay, Modifier.heightIn(min = 48.dp), shape = MaterialTheme.shapes.medium) { Text("Chơi") }
     }
