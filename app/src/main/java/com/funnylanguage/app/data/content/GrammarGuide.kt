@@ -197,6 +197,9 @@ class GrammarGuide(files: List<GuideFile>) {
         /** Sổ tay kính ngữ của khu BJT. */
         val BJT_PATHS = listOf("bjt/guide.json")
 
+        /** Sổ tay Logistics. */
+        val LOGI_PATHS = listOf("logi/guide.json")
+
         fun read(source: ContentSource, paths: List<String> = PATHS): GrammarGuide = parse(paths.map(source::read))
     }
 }
@@ -206,11 +209,16 @@ class GrammarGuideRepository(private val source: ContentSource) {
     private val lock = Mutex()
     private val cached = HashMap<Area, GrammarGuide>()
 
-    /** Sổ tay ngữ pháp TOEIC (khu Anh) hoặc sổ tay kính ngữ (khu BJT). */
+    /** Sổ tay ngữ pháp TOEIC (khu Anh), sổ tay kính ngữ (khu BJT) hoặc sổ tay Logistics. */
     suspend fun guide(area: Area = Area.EN): GrammarGuide = lock.withLock {
-        val key = if (area == Area.BJT) Area.BJT else Area.EN
+        val key = if (area == Area.BJT || area == Area.LOGI) area else Area.EN
         cached[key] ?: withContext(Dispatchers.IO) {
-            GrammarGuide.read(source, if (key == Area.BJT) GrammarGuide.BJT_PATHS else GrammarGuide.PATHS)
+            val paths = when (key) {
+                Area.BJT -> GrammarGuide.BJT_PATHS
+                Area.LOGI -> GrammarGuide.LOGI_PATHS
+                else -> GrammarGuide.PATHS
+            }
+            GrammarGuide.read(source, paths)
         }.also { cached[key] = it }
     }
 }

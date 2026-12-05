@@ -92,12 +92,16 @@ data class ExtraColors(
     val english: Accent,
     /** Khu tiếng Nhật thương mại: xanh chàm kiểu văn phòng. */
     val business: Accent = BusinessLight,
+    /** Khu Logistics: cam container. */
+    val logistics: Accent = LogisticsLight,
     val success: Accent,
     val scenery: Scenery,
 )
 
 private val BusinessLight = Accent(Color(0xFF34558F), Color.White, Color(0xFFD8E2FF), Color(0xFF001A43))
 private val BusinessDark = Accent(Color(0xFFADC6FF), Color(0xFF002E69), Color(0xFF1B4377), Color(0xFFD8E2FF))
+private val LogisticsLight = Accent(Color(0xFF8A4B00), Color.White, Color(0xFFFFDCC2), Color(0xFF2E1500))
+private val LogisticsDark = Accent(Color(0xFFFFB77C), Color(0xFF4C2700), Color(0xFF6C3A00), Color(0xFFFFDCC2))
 
 private val LightExtra = ExtraColors(
     japanese = Accent(Color(0xFFB4335F), Color.White, Color(0xFFFFD9E2), Color(0xFF3F001A)),
@@ -110,6 +114,7 @@ private val DarkExtra = ExtraColors(
     japanese = Accent(Color(0xFFFFB1C5), Color(0xFF65002E), Color(0xFF7E2246), Color(0xFFFFD9E2)),
     english = Accent(Color(0xFF7FD4DA), Color(0xFF00363A), Color(0xFF004F54), Color(0xFFBDF0F3)),
     business = BusinessDark,
+    logistics = LogisticsDark,
     success = Accent(Color(0xFF93D89C), Color(0xFF003916), Color(0xFF0B5224), Color(0xFFC7F0CC)),
     scenery = NightScenery,
 )
@@ -121,6 +126,7 @@ val Area.accent: Accent
         val colors = LocalExtraColors.current
         return when {
             this == Area.BJT -> colors.business
+            this == Area.LOGI -> colors.logistics
             this != Area.JA -> colors.english
             colors.scenery.festive || LocalJlptLevel.current != JlptLevel.N1 -> colors.japanese
             colors.scenery.night -> MomijiDarkAccent

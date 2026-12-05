@@ -24,6 +24,7 @@ val BirdKind.voice: Voice
         BirdKind.MEJIRO -> Voice.MEJIRO
         BirdKind.ROBIN -> Voice.ROBIN
         BirdKind.OWL -> Voice.OWL
+        BirdKind.GULL -> Voice.ROBIN
     }
 
 /** Chạm vào chim thì nó nhảy lên và hót. */

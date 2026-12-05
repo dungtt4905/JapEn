@@ -178,7 +178,7 @@ fun AreaScreen(
             }
         }
         if (toeic != null) {
-            SectionCard(if (area == Area.BJT) "Chủ điểm còn yếu" else "Chủ điểm ngữ pháp yếu", tree = 6) {
+            SectionCard(if (area == Area.EN) "Chủ điểm ngữ pháp yếu" else "Chủ điểm còn yếu", tree = 6) {
                 if (toeic.weak.isEmpty()) EmptyNote("Chưa có chủ điểm nào trả lời sai.")
                 toeic.weak.forEach {
                     TopicValue(it.topic.name, "đúng ${it.accuracy}%", openTopic(it.topic.id))
@@ -241,14 +241,16 @@ private fun TopicValue(name: String, value: String, onOpen: (() -> Unit)?) {
 
 @Composable
 private fun GuideCard(area: Area, onGuide: () -> Unit) {
-    val business = area == Area.BJT
     SectionCard(
-        if (business) "Sổ tay kính ngữ" else "Sổ tay ngữ pháp",
+        area.guideTitle,
         art = { Icon(AppIcons.Book, null, Modifier.size(32.dp), tint = area.accent.strong) },
     ) {
         Muted(
-            if (business) {
+            if (area == Area.BJT) {
                 "Tôn kính ngữ, khiêm nhường ngữ, cách xưng hô trong và ngoài công ty, kèm lỗi hay gặp trong đề BJT."
+            } else if (area == Area.LOGI) {
+                "Từ tổng quan chuỗi cung ứng đến vận tải, xuất nhập khẩu, Incoterms, chứng từ và công nghệ, " +
+                    "theo hành trình một chiếc điện thoại từ nhà máy Trung Quốc đến tay khách Việt Nam."
             } else {
                 "Giải thích chi tiết từng chủ điểm, có công thức, hình minh họa và bẫy thường gặp trong TOEIC."
             },
@@ -292,7 +294,10 @@ private fun GameCard(
         tree = 3,
     ) {
         GameRow("Hành trình", "Đưa chim qua từng chặng, nhặt đồ trang trí cho tổ.", journey.cleared.takeIf { it > 0 }?.let { "Đã qua $it chặng, " + journey.totalStars + " ⭐" }, onAdventure)
-        GameRow("Phố của chim", "Nghe khách nói rồi phục vụ: gọi món, trả tiền, chỉ đường.", town.coins.takeIf { it > 0 }?.let { "Đang có " + it + " 🪙" }, onTown)
+        // Phố của chim là tình huống giao tiếp đời thường, không hợp với khu thuật ngữ Logistics.
+        if (area != Area.LOGI) {
+            GameRow("Phố của chim", "Nghe khách nói rồi phục vụ: gọi món, trả tiền, chỉ đường.", town.coins.takeIf { it > 0 }?.let { "Đang có " + it + " 🪙" }, onTown)
+        }
         GameRow("Xếp câu tốc độ", "Đua với đồng hồ, ghép mảnh thành câu ví dụ.", bestScramble.takeIf { it > 0 }?.let { "Kỷ lục: $it" }, onScramble)
         GameRow("Chữ rơi", "Nghĩa rơi xuống, chạm đúng từ trước khi chạm đất.", bestRain.takeIf { it > 0 }?.let { "Kỷ lục: $it" }, onRain)
     }
@@ -348,9 +353,13 @@ private fun VocabCard(area: Area, overview: AreaOverview, onVocab: (extra: Boole
 
 @Composable
 private fun ToeicCard(area: Area, toeic: ToeicOverview, onGrammar: (extra: Boolean) -> Unit) {
-    val business = area == Area.BJT
+    val business = area != Area.EN
     SectionCard(
-        if (business) "Câu luyện BJT" else "Ngữ pháp TOEIC",
+        when (area) {
+            Area.BJT -> "Câu luyện BJT"
+            Area.LOGI -> "Câu luyện Logistics"
+            else -> "Ngữ pháp TOEIC"
+        },
         subtitle = "${toeic.total} câu đang có",
         art = { Bird(BirdKind.OWL, Modifier.size(44.dp), if (toeic.doneToday) Pose.HAPPY else Pose.PERCH) },
         tree = 1,
@@ -397,14 +406,14 @@ private fun LevelCard(
                 onChange(StudyLevel.CUSTOM, chosen.custom.copy(newWords = it))
             }
             if (QuestionBank.of(area) != null) {
-                Stepper(if (area == Area.BJT) "Câu luyện" else "Câu ngữ pháp", chosen.custom.grammarQuestions) {
+                Stepper(if (area == Area.EN) "Câu ngữ pháp" else "Câu luyện", chosen.custom.grammarQuestions) {
                     onChange(StudyLevel.CUSTOM, chosen.custom.copy(grammarQuestions = it))
                 }
             }
         }
         val grammar = when (area) {
             Area.EN -> " · ${overview.quota.grammarQuestions} câu ngữ pháp"
-            Area.BJT -> " · ${overview.quota.grammarQuestions} câu luyện"
+            Area.BJT, Area.LOGI -> " · ${overview.quota.grammarQuestions} câu luyện"
             else -> ""
         }
         Text(

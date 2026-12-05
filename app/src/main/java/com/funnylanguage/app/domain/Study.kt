@@ -17,6 +17,14 @@ object QuotaRules {
 
     fun quota(area: Area, level: StudyLevel, custom: CustomAmount = CustomAmount()): DailyQuota {
         val ja = area == Area.JA
+        // Khu Logistics: ít thuật ngữ mới, nhiều câu tình huống vì cần hiểu quy trình hơn là nhớ từ.
+        if (area == Area.LOGI && level != StudyLevel.CUSTOM) {
+            return when (level) {
+                StudyLevel.BUSY -> DailyQuota(2, 5, 25)
+                StudyLevel.NORMAL -> DailyQuota(3, 8, 45)
+                else -> DailyQuota(6, 12, 80)
+            }
+        }
         // Khu BJT: nhiều từ hơn khu Anh, câu luyện như câu TOEIC.
         if (area == Area.BJT && level != StudyLevel.CUSTOM) {
             return when (level) {

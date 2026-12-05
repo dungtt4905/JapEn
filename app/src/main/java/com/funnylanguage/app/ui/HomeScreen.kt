@@ -76,6 +76,7 @@ private suspend fun load(container: AppContainer): HomeData {
     val skill = container.skills.day()
     val toeic = container.grammar.toeicOverview()
     val bjt = container.grammar.toeicOverview(QuestionBank.BJT)
+    val logi = container.grammar.toeicOverview(QuestionBank.LOGI)
     val todayActivities = habits.calendar.firstOrNull { it.date == habits.today }?.activities.orEmpty()
     return HomeData(
         today = habits.today,
@@ -94,6 +95,10 @@ private suspend fun load(container: AppContainer): HomeData {
             Area.BJT to listOf(
                 Task(areas.getValue(Area.BJT).doneToday, "Từ vựng"),
                 Task(bjt.doneToday, "Câu luyện: ${bjt.quota} câu"),
+            ),
+            Area.LOGI to listOf(
+                Task(areas.getValue(Area.LOGI).doneToday, "Thuật ngữ"),
+                Task(logi.doneToday, "Câu luyện: ${logi.quota} câu"),
             ),
         ),
         missedYesterday = habits.missedYesterday,

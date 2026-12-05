@@ -42,6 +42,7 @@ fun TreeIcon(area: Area, stage: TreeStage, modifier: Modifier = Modifier) {
         autumn -> scenery.sakura
         area == Area.JA -> Color(0xFFFF9DBB)
         area == Area.BJT -> Color(0xFF8FB4FF)
+        area == Area.LOGI -> Color(0xFFFF8A3D)
         else -> Color(0xFFFFC233)
     }
     Canvas(modifier.semantics { contentDescription = stage.label }) {

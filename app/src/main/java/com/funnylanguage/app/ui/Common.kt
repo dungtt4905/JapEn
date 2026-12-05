@@ -66,12 +66,21 @@ val Area.title: String
         Area.JA -> "Tiếng Nhật"
         Area.EN -> "Tiếng Anh"
         Area.BJT -> "Tiếng Nhật thương mại"
+        Area.LOGI -> "Logistics"
         Area.CUSTOM -> "Chủ đề của tôi"
     }
 
 /** Tên ngắn cho thẻ ở màn hình chính, vừa một dòng kể cả khi cỡ chữ lớn. */
 val Area.shortTitle: String
     get() = if (this == Area.BJT) "Tiếng Nhật BJT" else title
+
+/** Tên sổ tay của khu có bộ câu luyện. */
+val Area.guideTitle: String
+    get() = when (this) {
+        Area.BJT -> "Sổ tay kính ngữ"
+        Area.LOGI -> "Sổ tay Logistics"
+        else -> "Sổ tay ngữ pháp"
+    }
 
 /** Tải lại [load] mỗi khi màn hình hiện lại (sau phiên học, qua ngày mới) hoặc khi [key] đổi. */
 @Composable
@@ -248,6 +257,7 @@ fun StatTile(
 fun sceneAccent(): Accent? = when (LocalScene.current) {
     Scene.JAPAN, Scene.MOMIJI -> Area.JA.accent
     Scene.EUROPE -> Area.EN.accent
+    Scene.PORT -> Area.LOGI.accent
     else -> null
 }
 

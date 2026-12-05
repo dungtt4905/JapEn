@@ -10,6 +10,7 @@ object CopyText {
         val japanese = word.area.japanese || word.format == VocabFormat.JAPANESE
         val language = when {
             japanese -> "tiếng Nhật"
+            word.area == Area.LOGI -> "thuật ngữ logistics tiếng Anh"
             word.area == Area.EN || word.format == VocabFormat.ENGLISH -> "tiếng Anh"
             else -> "ngoại ngữ"
         }
@@ -19,6 +20,7 @@ object CopyText {
         val level = word.level ?: JlptLevel.DEFAULT
         if (word.area == Area.JA) appendLine("Nêu thêm cách đọc, âm Hán Việt và cách dùng trong đề JLPT $level.")
         else if (word.area == Area.BJT) appendLine("Nêu thêm cách đọc, âm Hán Việt và cách dùng trong công việc, trong đề BJT.")
+        else if (word.area == Area.LOGI) appendLine("Giải thích thêm thuật ngữ này dùng thế nào trong logistics và xuất nhập khẩu, kèm ví dụ thực tế ở Việt Nam.")
         else if (japanese) appendLine("Nêu thêm cách đọc và âm Hán Việt.")
         appendLine()
         appendLine("Từ: ${word.headword}")
@@ -38,6 +40,7 @@ object CopyText {
         val language = when (question.area) {
             Area.JA -> "tiếng Nhật"
             Area.BJT -> "tiếng Nhật thương mại"
+            Area.LOGI -> "logistics"
             Area.EN -> "tiếng Anh"
             Area.CUSTOM -> "ngoại ngữ"
         }

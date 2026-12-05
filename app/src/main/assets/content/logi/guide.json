@@ -1,0 +1,811 @@
+{
+  "groups": [
+    { "topicId": "lt:topic:tongquan", "title": "1. Tổng quan Logistics và Supply Chain", "lessons": ["logi-intro", "logi-vs-scm", "logi-role"] },
+    { "topicId": "lt:topic:hoatdong", "title": "2. Vận tải, kho và xử lý đơn hàng", "lessons": ["logi-activities", "logi-warehouse"] },
+    { "topicId": "lt:topic:tonkho", "title": "2. Quản lý tồn kho", "lessons": ["logi-inventory", "logi-inventory-calc"] },
+    { "topicId": "lt:topic:muahang", "title": "2. Thu mua và phân phối", "lessons": ["logi-procurement"] },
+    { "topicId": "lt:topic:phuongthuc", "title": "3. Các phương thức vận tải", "lessons": ["logi-modes"] },
+    { "topicId": "lt:topic:container", "title": "3. Container và cách tính cước", "lessons": ["logi-container", "logi-freight-calc"] },
+    { "topicId": "lt:topic:giaonhan", "title": "3. Hãng tàu, cảng và forwarder", "lessons": ["logi-players", "logi-charges"] },
+    { "topicId": "lt:topic:quytrinh", "title": "4. Quy trình xuất nhập khẩu", "lessons": ["logi-import-process"] },
+    { "topicId": "lt:topic:incoterms", "title": "4. Incoterms 2020", "lessons": ["logi-incoterms", "logi-incoterms-traps"] },
+    { "topicId": "lt:topic:chungtu", "title": "4. Chứng từ", "lessons": ["logi-documents", "logi-bl"] },
+    { "topicId": "lt:topic:haiquan", "title": "4. HS code, thuế và hải quan", "lessons": ["logi-customs"] },
+    { "topicId": "lt:topic:thanhtoan", "title": "4. Thanh toán quốc tế", "lessons": ["logi-payment"] },
+    { "topicId": "lt:topic:hoachdinh", "title": "5. Dự báo và hoạch định", "lessons": ["logi-planning"] },
+    { "topicId": "lt:topic:ruiro", "title": "5. Nhà cung cấp và rủi ro", "lessons": ["logi-supplier-risk"] },
+    { "topicId": "lt:topic:nguoc", "title": "5. Logistics ngược", "lessons": ["logi-reverse"] },
+    { "topicId": "lt:topic:congnghe", "title": "6. Công nghệ logistics", "lessons": ["logi-systems", "logi-automation"] },
+    { "topicId": "lt:topic:xanh", "title": "6. Logistics xanh và thương mại điện tử", "lessons": ["logi-green-ecom"] },
+    { "topicId": "lt:topic:hanhtrinh", "title": "Tổng hợp: Hành trình chiếc KotoPhone", "lessons": ["logi-journey"] }
+  ],
+  "lessons": [
+    {
+      "id": "logi-intro", "topicId": "lt:topic:tongquan",
+      "title": "Logistics là gì?", "english": "Logistics",
+      "summary": "Logistics là lên kế hoạch, thực hiện và kiểm soát để hàng hóa và thông tin đi từ nơi xuất phát đến nơi tiêu dùng một cách hiệu quả: đúng hàng, đúng lúc, đúng chỗ, với chi phí hợp lý.",
+      "blocks": [
+        { "type": "text", "title": "Ví dụ xuyên suốt", "body": "Cả sổ tay đi theo một chiếc điện thoại KotoPhone: linh kiện mua từ nhiều nhà cung cấp, lắp ráp ở nhà máy Thâm Quyến (Trung Quốc), chở về Việt Nam, nhà phân phối Sao Việt (Hà Nội) nhập khẩu, cất ở kho Bắc Ninh rồi phân phối tới cửa hàng và khách mua online. Ở mỗi bài, hãy tự hỏi: hàng đang ở đâu, ai chịu trách nhiệm, tốn chi phí gì, rủi ro gì." },
+        { "type": "list", "title": "Logistics gồm những việc gì", "items": [
+          "Vận tải: đưa hàng từ nơi này đến nơi khác (xe tải, tàu biển, máy bay, tàu hỏa).",
+          "Kho bãi: nhận, cất, giữ, lấy và xuất hàng.",
+          "Quản lý tồn kho: giữ bao nhiêu, đặt hàng lúc nào.",
+          "Xử lý đơn hàng: từ khi khách đặt đến khi nhận hàng.",
+          "Bao bì, đóng gói, dán nhãn.",
+          "Thông tin: theo dõi lô hàng, dữ liệu tồn kho, chứng từ.",
+          "Logistics ngược: đổi trả, bảo hành, thu hồi, tái chế."
+        ]},
+        { "type": "formula", "title": "7 đúng (7R) của logistics", "rows": [
+          { "label": "Sản phẩm", "value": "Right product", "example": "Đúng mẫu, đúng màu, đúng dung lượng" },
+          { "label": "Số lượng", "value": "Right quantity", "example": "Đủ 5.000 máy, không thiếu không thừa" },
+          { "label": "Tình trạng", "value": "Right condition", "example": "Không móp, không ướt" },
+          { "label": "Địa điểm", "value": "Right place", "example": "Đúng kho Bắc Ninh, đúng cửa hàng" },
+          { "label": "Thời gian", "value": "Right time", "example": "Trước ngày mở bán" },
+          { "label": "Khách hàng", "value": "Right customer", "example": "Giao đúng người đặt" },
+          { "label": "Chi phí", "value": "Right cost", "example": "Chi phí hợp lý, không phải rẻ nhất bằng mọi giá" }
+        ]},
+        { "type": "examples", "items": [
+          { "text": "Good logistics means the right phone reaches the right store at the right time.", "translation": "Logistics tốt là chiếc điện thoại đúng đến đúng cửa hàng vào đúng lúc.", "target": "logistics" }
+        ]}
+      ]
+    },
+    {
+      "id": "logi-vs-scm", "topicId": "lt:topic:tongquan",
+      "title": "Supply Chain và SCM", "english": "Supply Chain Management",
+      "summary": "Chuỗi cung ứng là mọi doanh nghiệp và hoạt động từ nguyên liệu đến người dùng cuối. Quản trị chuỗi cung ứng (SCM) điều phối cả chuỗi. Logistics là một phần của SCM.",
+      "blocks": [
+        { "type": "parts", "caption": "Các mắt xích của chuỗi KotoPhone", "items": [
+          { "text": "Nhà cung cấp chip, pin, màn hình", "tag": "Thượng nguồn" },
+          { "text": "→" },
+          { "text": "Nhà máy Thâm Quyến", "tag": "Sản xuất" },
+          { "text": "→" },
+          { "text": "Nhà phân phối Sao Việt", "tag": "Phân phối" },
+          { "text": "→" },
+          { "text": "Cửa hàng, sàn TMĐT", "tag": "Bán lẻ" },
+          { "text": "→" },
+          { "text": "Khách hàng", "tag": "Hạ nguồn" }
+        ]},
+        { "type": "list", "title": "Ba dòng chảy trong chuỗi", "items": [
+          "Dòng hàng: từ nhà cung cấp xuôi xuống khách (riêng đổi trả thì đi ngược).",
+          "Dòng thông tin: đơn hàng, dự báo, tồn kho, trạng thái lô hàng, đi cả hai chiều.",
+          "Dòng tiền: từ khách ngược về nhà cung cấp."
+        ]},
+        { "type": "formula", "title": "Phân biệt Logistics và SCM", "rows": [
+          { "label": "Phạm vi", "value": "Logistics: dòng hàng, kho, vận tải, tồn kho. SCM: cả chuỗi, nhiều doanh nghiệp", "example": "Logistics nằm trong SCM" },
+          { "label": "Câu hỏi chính", "value": "Logistics: chở, cất, giao thế nào? SCM: mua của ai, làm ở đâu, hợp tác ra sao?", "example": "" },
+          { "label": "Ví dụ logistics", "value": "Đặt xe ra cảng, sắp xếp kho, theo dõi container", "example": "" },
+          { "label": "Ví dụ SCM", "value": "Chọn thêm nhà cung cấp chip, chia sẻ dự báo với nhà máy, S&OP", "example": "" }
+        ]},
+        { "type": "text", "title": "Mô hình SCOR", "body": "SCOR chia hoạt động chuỗi cung ứng thành Plan (lập kế hoạch), Source (thu mua), Make (sản xuất), Deliver (giao hàng), Return (đổi trả) và Enable (quản trị, dữ liệu, rủi ro). Đây là khung chung để mô tả và đo hiệu quả chuỗi." },
+        { "type": "tip", "title": "Hiệu ứng roi da (bullwhip effect)", "items": [
+          "Cửa hàng bán tăng 10%, nhà phân phối đặt tăng 25%, nhà máy đặt chip tăng 60%: biến động phóng đại dần lên thượng nguồn.",
+          "Nguyên nhân: mỗi bên tự dự báo, đặt hàng theo lô lớn, khuyến mãi thất thường, sợ thiếu hàng nên đặt dư.",
+          "Cách giảm: chia sẻ số bán thật, đặt hàng nhỏ và đều, rút ngắn lead time."
+        ]}
+      ]
+    },
+    {
+      "id": "logi-role", "topicId": "lt:topic:tongquan",
+      "title": "Vai trò của logistics với nền kinh tế", "english": "Logistics and the economy",
+      "summary": "Chi phí logistics nằm trong giá thành mọi món hàng. Logistics nhanh và rẻ giúp hàng hóa cạnh tranh, thu hút đầu tư và kết nối với chuỗi cung ứng toàn cầu.",
+      "blocks": [
+        { "type": "list", "title": "Vì sao logistics quan trọng", "items": [
+          "Giảm giá thành: vận tải, kho, tồn kho, thủ tục đều cộng vào giá bán.",
+          "Tăng tốc độ: hàng đến nhanh thì tồn kho ít, vốn quay vòng nhanh.",
+          "Thu hút đầu tư: nhà máy điện tử chọn nơi có cảng, sân bay, đường tốt và thủ tục nhanh.",
+          "Mở rộng thị trường: doanh nghiệp nhỏ bán được ra nước ngoài nhờ dịch vụ logistics.",
+          "Tạo việc làm: forwarder, kho, vận tải, hải quan, công nghệ."
+        ]},
+        { "type": "formula", "title": "Mô hình theo mức thuê ngoài", "rows": [
+          { "label": "1PL", "value": "Chủ hàng tự làm", "example": "Nhà máy tự có xe, tự có kho" },
+          { "label": "2PL", "value": "Người vận chuyển có tài sản", "example": "Hãng tàu, hãng bay, nhà xe" },
+          { "label": "3PL", "value": "Thuê ngoài nhiều dịch vụ logistics", "example": "Công ty lo kho và giao hàng cho Sao Việt" },
+          { "label": "4PL", "value": "Bên tích hợp, điều phối nhiều 3PL", "example": "Thiết kế mạng lưới, ít tài sản" }
+        ]},
+        { "type": "text", "title": "Logistics Việt Nam", "body": "Việt Nam có các cảng nước sâu Cái Mép – Thị Vải (phía Nam) và Lạch Huyện (Hải Phòng), mạng cao tốc đang mở rộng, cửa khẩu đường bộ với Trung Quốc ở Lạng Sơn. Ngân hàng Thế giới xếp hạng năng lực logistics các nước bằng chỉ số LPI. Để xem số liệu mới, hãy đọc Báo cáo Logistics Việt Nam hằng năm của Bộ Công Thương." },
+        { "type": "tip", "title": "Ghi nhớ", "items": [
+          "Logistics ⊂ SCM.",
+          "Hàng đi xuôi, tiền đi ngược, thông tin đi hai chiều.",
+          "3PL làm thay, 4PL điều phối."
+        ]}
+      ]
+    },
+    {
+      "id": "logi-activities", "topicId": "lt:topic:hoatdong",
+      "title": "Sáu hoạt động chính", "english": "Core logistics activities",
+      "summary": "Vận tải, kho bãi, quản lý tồn kho, thu mua, xử lý đơn hàng và phân phối là sáu hoạt động chính. Chúng liên kết chặt: chọn vận tải chậm thì phải giữ nhiều tồn kho hơn.",
+      "blocks": [
+        { "type": "formula", "title": "Sáu hoạt động trên hành trình KotoPhone", "rows": [
+          { "label": "Thu mua", "value": "Procurement", "example": "Nhà máy mua chip, pin; Sao Việt mua điện thoại từ nhà máy" },
+          { "label": "Vận tải", "value": "Transportation", "example": "Tàu Xà Khẩu – Hải Phòng, xe tải về Bắc Ninh" },
+          { "label": "Kho bãi", "value": "Warehousing", "example": "Kho Bắc Ninh nhận, cất, lấy, xuất hàng" },
+          { "label": "Tồn kho", "value": "Inventory management", "example": "Giữ bao nhiêu máy, khi nào đặt lô mới" },
+          { "label": "Xử lý đơn", "value": "Order fulfillment", "example": "Đơn online: nhận đơn → lấy → đóng gói → giao" },
+          { "label": "Phân phối", "value": "Distribution", "example": "Đưa máy tới 300 cửa hàng và khách online" }
+        ]},
+        { "type": "tip", "title": "Đánh đổi (trade-off) quan trọng", "items": [
+          "Vận tải nhanh (hàng không) → cước đắt nhưng tồn kho ít.",
+          "Vận tải chậm (biển) → cước rẻ nhưng phải giữ nhiều hàng đang đi đường và tồn kho an toàn.",
+          "Nhiều kho gần khách → giao nhanh nhưng tốn tồn kho và chi phí vận hành.",
+          "Hãy luôn nhìn tổng chi phí, không tối ưu riêng một khâu."
+        ]},
+        { "type": "text", "title": "Xử lý đơn hàng (order fulfillment)", "body": "Nhận đơn → kiểm tra (hàng còn không, thanh toán, địa chỉ) → lấy hàng → đóng gói → bàn giao vận chuyển → giao tận tay → thu tiền (nếu COD) → xử lý đổi trả. Với bán online, cam kết giờ chốt đơn (ví dụ đặt trước 12 giờ trưa thì xuất trong ngày) là chỉ tiêu dịch vụ quan trọng." },
+        { "type": "text", "title": "Giao hàng chặng cuối (last-mile)", "body": "Chặng từ bưu cục hoặc kho tới tận cửa khách thường tốn kém nhất: nhiều điểm giao nhỏ, kẹt xe, khách vắng nhà phải giao lại. Tối ưu tuyến, khung giờ giao, tủ nhận hàng giúp giảm chi phí." }
+      ]
+    },
+    {
+      "id": "logi-warehouse", "topicId": "lt:topic:hoatdong",
+      "title": "Quy trình trong kho", "english": "Warehouse operations",
+      "summary": "Kho không chỉ để chứa: nó là nơi hàng được nhận, kiểm, cất, lấy, đóng gói và xuất đi. Lấy hàng (picking) thường tốn nhiều công nhất.",
+      "blocks": [
+        { "type": "parts", "caption": "Dòng hàng trong kho", "items": [
+          { "text": "Nhận hàng", "tag": "Receiving" },
+          { "text": "→" },
+          { "text": "Cất hàng", "tag": "Put-away" },
+          { "text": "→" },
+          { "text": "Lưu trữ", "tag": "Storage" },
+          { "text": "→" },
+          { "text": "Lấy hàng", "tag": "Picking" },
+          { "text": "→" },
+          { "text": "Đóng gói", "tag": "Packing" },
+          { "text": "→" },
+          { "text": "Xuất hàng", "tag": "Shipping" }
+        ]},
+        { "type": "list", "title": "Loại kho hay gặp", "items": [
+          "Trung tâm phân phối (DC): nhận hàng lớn, chia nhỏ đi cửa hàng.",
+          "Kho xử lý đơn TMĐT (fulfillment center): giao thẳng cho người mua online.",
+          "Kho ngoại quan: hàng nhập lưu dưới giám sát hải quan, chưa phải nộp thuế.",
+          "Kho CFS: đóng và rút hàng lẻ (LCL) ở cảng.",
+          "Kho lạnh: thực phẩm, dược phẩm."
+        ]},
+        { "type": "formula", "title": "Nguyên tắc xuất hàng", "rows": [
+          { "label": "FIFO", "value": "Nhập trước xuất trước", "example": "Điện thoại, hàng dễ lỗi thời" },
+          { "label": "FEFO", "value": "Hết hạn trước xuất trước", "example": "Thực phẩm, thuốc" },
+          { "label": "LIFO", "value": "Nhập sau xuất trước", "example": "Hàng rời như cát, đá" }
+        ]},
+        { "type": "list", "title": "Kỹ thuật hay dùng", "items": [
+          "Cross-docking: hàng vào là chuyển sang xe ra trong vài giờ, gần như không lưu kho.",
+          "Kiểm kê luân phiên (cycle count): mỗi ngày đếm một nhóm mã, không phải đóng kho.",
+          "Quét mã vạch khi lấy hàng để tránh lấy nhầm màu, nhầm dung lượng.",
+          "Xếp hàng bán chạy gần khu đóng gói (slotting) để giảm quãng đi."
+        ]},
+        { "type": "examples", "items": [
+          { "text": "Put-away should be done within two hours of receiving.", "translation": "Cất hàng nên xong trong vòng hai giờ sau khi nhận.", "target": "Put-away" },
+          { "text": "With cross-docking, phones leave the hub within a few hours.", "translation": "Với cross-docking, điện thoại rời trung tâm chỉ sau vài giờ.", "target": "cross-docking" }
+        ]}
+      ]
+    },
+    {
+      "id": "logi-inventory", "topicId": "lt:topic:tonkho",
+      "title": "Vì sao phải quản lý tồn kho", "english": "Inventory management",
+      "summary": "Tồn kho là lớp đệm giữa cung và cầu. Ít quá thì hết hàng, mất khách; nhiều quá thì chôn vốn, tốn phí lưu kho và dễ lỗi thời, nhất là với điện thoại.",
+      "blocks": [
+        { "type": "bars", "caption": "Các loại tồn kho của Sao Việt (minh họa)", "items": [
+          { "label": "Tồn kho chu kỳ", "value": 0.55, "note": "dùng để bán giữa hai lần nhập" },
+          { "label": "Hàng đang đi đường", "value": 0.25, "note": "trên tàu, trên xe" },
+          { "label": "Tồn kho an toàn", "value": 0.15, "note": "đệm cho bất định", "highlight": true },
+          { "label": "Tồn kho chờ thanh lý", "value": 0.05, "note": "mẫu cũ, hàng lỗi" }
+        ]},
+        { "type": "formula", "title": "Phân tích ABC", "rows": [
+          { "label": "Nhóm A", "value": "Khoảng 20% mã hàng, khoảng 80% giá trị", "example": "Điện thoại cao cấp: đếm hằng tuần, dự báo kỹ" },
+          { "label": "Nhóm B", "value": "Mức trung bình", "example": "Tai nghe, đồng hồ" },
+          { "label": "Nhóm C", "value": "Nhiều mã, giá trị nhỏ", "example": "Ốp lưng, cáp sạc: kiểm soát đơn giản" }
+        ]},
+        { "type": "list", "title": "Chi phí của tồn kho", "items": [
+          "Chi phí vốn: tiền nằm trong hàng thay vì sinh lời.",
+          "Mặt bằng, nhân công, bảo hiểm kho.",
+          "Hao hụt, mất mát, hư hỏng.",
+          "Lỗi thời: mẫu mới ra, mẫu cũ phải giảm giá."
+        ]},
+        { "type": "tip", "title": "Ghi nhớ", "items": [
+          "Mỗi màu, mỗi dung lượng là một SKU riêng.",
+          "Hết hàng ở cửa hàng mà kho thừa là vấn đề phân phối, không phải thiếu hàng.",
+          "Đơn chờ hàng (backorder) nhiều là dấu hiệu dự báo hoặc bổ sung hàng chưa tốt."
+        ]}
+      ]
+    },
+    {
+      "id": "logi-inventory-calc", "topicId": "lt:topic:tonkho",
+      "title": "Các công thức tồn kho", "english": "ROP, safety stock, EOQ",
+      "summary": "Ba câu hỏi: đặt hàng khi nào (điểm đặt hàng lại), giữ dự phòng bao nhiêu (tồn kho an toàn), mỗi lần đặt bao nhiêu (EOQ). Và đo hiệu quả bằng vòng quay tồn kho.",
+      "blocks": [
+        { "type": "formula", "title": "Công thức", "rows": [
+          { "label": "Điểm đặt hàng lại", "value": "ROP = d × LT + SS", "example": "100 máy/ngày × 14 ngày + 500 = 1.900 máy" },
+          { "label": "Tồn kho an toàn (đơn giản)", "value": "SS = d_max × LT_max − d_tb × LT_tb", "example": "150 × 20 − 100 × 14 = 1.600 máy" },
+          { "label": "Tồn kho an toàn (thống kê)", "value": "SS = Z × σ × √LT", "example": "Mức phục vụ 95% → Z ≈ 1,65" },
+          { "label": "EOQ", "value": "EOQ = √(2 × D × S ÷ H)", "example": "√(2 × 2.000 × 40 ÷ 1) = 400 bộ" },
+          { "label": "Vòng quay tồn kho", "value": "Giá vốn hàng bán ÷ tồn kho bình quân", "example": "120 ÷ 20 = 6 vòng/năm" },
+          { "label": "Số ngày tồn kho", "value": "365 ÷ vòng quay", "example": "365 ÷ 6 ≈ 61 ngày" }
+        ]},
+        { "type": "text", "title": "Ký hiệu", "body": "d: nhu cầu mỗi ngày. LT: lead time (ngày). SS: tồn kho an toàn. D: nhu cầu cả năm. S: chi phí cho mỗi lần đặt hàng. H: chi phí lưu kho một đơn vị trong một năm. σ: độ lệch chuẩn của nhu cầu mỗi ngày." },
+        { "type": "tip", "title": "Bẫy hay gặp", "items": [
+          "Quên cộng tồn kho an toàn vào điểm đặt hàng lại.",
+          "Lead time phải tính từ lúc đặt đến lúc hàng nằm trong kho, gồm cả thủ tục hải quan.",
+          "S tăng thì EOQ tăng (đặt ít lần, mỗi lần nhiều). H tăng thì EOQ giảm.",
+          "Mức phục vụ càng gần 100% thì tồn kho an toàn tăng càng nhanh."
+        ]}
+      ]
+    },
+    {
+      "id": "logi-procurement", "topicId": "lt:topic:muahang",
+      "title": "Thu mua và phân phối", "english": "Procurement and distribution",
+      "summary": "Thu mua không chỉ là mua rẻ: là chọn đúng nhà cung cấp theo tổng chi phí sở hữu. Phân phối đưa hàng đến đúng kênh, đúng nơi bán.",
+      "blocks": [
+        { "type": "parts", "caption": "Quy trình thu mua", "items": [
+          { "text": "Xác định nhu cầu", "tag": "Need" },
+          { "text": "→" },
+          { "text": "Yêu cầu báo giá", "tag": "RFQ" },
+          { "text": "→" },
+          { "text": "So sánh, đàm phán", "tag": "Select" },
+          { "text": "→" },
+          { "text": "Đơn đặt hàng", "tag": "PO" },
+          { "text": "→" },
+          { "text": "Nhận hàng", "tag": "Receive" },
+          { "text": "→" },
+          { "text": "Đối chiếu, thanh toán", "tag": "Pay" }
+        ]},
+        { "type": "text", "title": "Tổng chi phí sở hữu (TCO)", "body": "TCO = giá mua + vận chuyển + kiểm tra + chi phí hàng lỗi + chi phí giao trễ (ngừng máy, đẩy nhanh bằng hàng không) + tồn kho thêm. Nhà cung cấp rẻ hơn 3% mà lỗi gấp đôi có thể đắt hơn nhiều." },
+        { "type": "text", "title": "Đối chiếu ba bên (three-way match)", "body": "Trước khi trả tiền, đối chiếu đơn đặt hàng (PO), phiếu nhận hàng và hóa đơn của nhà cung cấp. Ba chứng từ khớp nhau về mã hàng, số lượng, giá thì mới thanh toán." },
+        { "type": "formula", "title": "Kênh phân phối", "rows": [
+          { "label": "Trực tiếp", "value": "Nhà sản xuất → khách", "example": "Website của hãng" },
+          { "label": "Gián tiếp", "value": "Nhà sản xuất → nhà phân phối → bán lẻ → khách", "example": "KotoPhone → Sao Việt → cửa hàng → khách" },
+          { "label": "Đa kênh", "value": "Cửa hàng + web + sàn TMĐT, dùng chung tồn kho", "example": "Mua online, nhận tại cửa hàng" }
+        ]},
+        { "type": "tip", "title": "Ghi nhớ", "items": [
+          "RFQ để hỏi giá, PO để chốt mua.",
+          "Đẩy nhanh đơn (expedite) thường xuyên là dấu hiệu hoạch định yếu.",
+          "Vị trí trung tâm phân phối cân bằng giữa chi phí đất và tốc độ giao."
+        ]}
+      ]
+    },
+    {
+      "id": "logi-modes", "topicId": "lt:topic:phuongthuc",
+      "title": "Chọn phương thức vận tải", "english": "Modes of transport",
+      "summary": "Mỗi phương thức có thế mạnh riêng. Chọn theo giá trị hàng, độ gấp, khối lượng, quãng đường và mức phát thải.",
+      "blocks": [
+        { "type": "bars", "caption": "Chi phí mỗi tấn-km (minh họa, đường biển rẻ nhất)", "items": [
+          { "label": "Đường biển", "value": 0.05, "note": "rẻ nhất, chậm" },
+          { "label": "Đường sắt", "value": 0.15, "note": "rẻ cho cự ly dài" },
+          { "label": "Đường bộ", "value": 0.35, "note": "linh hoạt, tận cửa" },
+          { "label": "Hàng không", "value": 1.0, "note": "nhanh nhất, đắt nhất", "highlight": true }
+        ]},
+        { "type": "formula", "title": "Khi nào dùng phương thức nào", "rows": [
+          { "label": "Đường biển", "value": "Lô lớn, không gấp, cự ly xa", "example": "5.000 máy Xà Khẩu → Hải Phòng" },
+          { "label": "Hàng không", "value": "Gấp, giá trị cao trên mỗi kg", "example": "800 máy cho ngày ra mắt → Nội Bài" },
+          { "label": "Đường bộ", "value": "Cự ly ngắn – trung bình, giao tận nơi", "example": "Thâm Quyến → Lạng Sơn → Hà Nội" },
+          { "label": "Đường sắt", "value": "Khối lượng lớn, cự ly dài, ít gấp", "example": "Tuyến Trung Quốc – châu Âu" },
+          { "label": "Đa phương thức", "value": "Nhiều phương thức, một hợp đồng, một người chịu trách nhiệm", "example": "Biển + xe tải tận kho" }
+        ]},
+        { "type": "list", "title": "Cửa ngõ của Việt Nam", "items": [
+          "Cảng biển: Hải Phòng, Lạch Huyện (phía Bắc); Cát Lái, Cái Mép – Thị Vải (phía Nam).",
+          "Sân bay hàng hóa: Nội Bài, Tân Sơn Nhất (và Long Thành trong tương lai).",
+          "Cửa khẩu đường bộ với Trung Quốc: Hữu Nghị, Tân Thanh (Lạng Sơn), Móng Cái (Quảng Ninh), Lào Cai.",
+          "Cảng cạn (ICD): nằm trong nội địa, làm thủ tục và lưu container gần chủ hàng."
+        ]},
+        { "type": "tip", "title": "Chuyển tải và đi thẳng", "items": [
+          "Chuyển tải (transshipment): đổi tàu ở cảng trung gian như Singapore, tốn thêm thời gian, thêm rủi ro.",
+          "Cảng nước sâu như Cái Mép có tuyến đi thẳng Mỹ, châu Âu, rút ngắn thời gian."
+        ]}
+      ]
+    },
+    {
+      "id": "logi-container", "topicId": "lt:topic:container",
+      "title": "Container, FCL và LCL", "english": "Containers",
+      "summary": "Container là hộp thép tiêu chuẩn giúp xếp dỡ nhanh giữa tàu, xe tải và tàu hỏa. Hàng nguyên container (FCL) cho một chủ hàng; hàng lẻ (LCL) ghép nhiều chủ hàng.",
+      "blocks": [
+        { "type": "formula", "title": "Loại container phổ biến", "rows": [
+          { "label": "20' DC", "value": "Khô 20 feet, khoảng 33 CBM bên trong (xếp thực tế khoảng 25–28 CBM)", "example": "1 TEU" },
+          { "label": "40' DC", "value": "Khô 40 feet, khoảng 67 CBM", "example": "2 TEU" },
+          { "label": "40' HC", "value": "40 feet cao (9'6\"), khoảng 76 CBM", "example": "Hàng nhẹ, cồng kềnh" },
+          { "label": "Reefer", "value": "Container lạnh, cắm điện", "example": "Trái cây, thủy sản, vắc-xin" },
+          { "label": "Open top, flat rack", "value": "Mở nóc, sàn phẳng", "example": "Máy móc quá cao, quá khổ" }
+        ]},
+        { "type": "formula", "title": "FCL hay LCL", "rows": [
+          { "label": "FCL", "value": "Một chủ hàng thuê cả container, tính cước theo container", "example": "Đóng hàng tại kho, kẹp chì, ít rủi ro" },
+          { "label": "LCL", "value": "Ghép hàng ở kho CFS, tính cước theo CBM hoặc tấn", "example": "Lô nhỏ, linh kiện thay thế" }
+        ]},
+        { "type": "list", "title": "Bãi và kho ở cảng", "items": [
+          "CY (container yard): bãi chứa container đầy chờ xếp lên tàu hoặc chờ chủ hàng lấy.",
+          "CFS (container freight station): kho đóng và rút hàng lẻ.",
+          "Depot: bãi container rỗng, nơi lấy vỏ và trả vỏ."
+        ]},
+        { "type": "tip", "title": "Ghi nhớ", "items": [
+          "TEU = tương đương một container 20 feet; 40 feet = 2 TEU.",
+          "Không có ngưỡng cố định giữa FCL và LCL: từ khoảng 12–15 CBM hãy so báo giá.",
+          "Hàng giá trị cao như điện thoại đi FCL an toàn hơn vì không phải đóng rút ở CFS."
+        ]}
+      ]
+    },
+    {
+      "id": "logi-freight-calc", "topicId": "lt:topic:container",
+      "title": "Cách tính cước vận tải", "english": "Freight calculation",
+      "summary": "Người vận chuyển tính cước theo số lớn hơn giữa trọng lượng thực và trọng lượng quy đổi từ thể tích, để hàng nhẹ mà cồng kềnh không chiếm chỗ miễn phí.",
+      "blocks": [
+        { "type": "formula", "title": "Công thức", "rows": [
+          { "label": "Thể tích (CBM)", "value": "Dài × rộng × cao (m) × số kiện", "example": "0,5 × 0,4 × 0,3 × 250 = 15 CBM" },
+          { "label": "Hàng không", "value": "Trọng lượng thể tích = D × R × C (cm) ÷ 6.000", "example": "60 × 50 × 40 ÷ 6.000 = 20 kg/thùng" },
+          { "label": "Chuyển phát nhanh", "value": "Thường chia 5.000", "example": "Tùy hãng, kiểm tra hợp đồng" },
+          { "label": "Biển hàng lẻ (W/M)", "value": "RT = max(CBM, tấn)", "example": "4 CBM, 2,5 tấn → 4 RT" },
+          { "label": "Trọng lượng tính cước", "value": "max(trọng lượng thực, trọng lượng thể tích)", "example": "max(120 kg, 200 kg) = 200 kg" },
+          { "label": "Cước", "value": "Trọng lượng tính cước × đơn giá + phụ phí", "example": "200 × 3 USD = 600 USD + phụ phí" }
+        ]},
+        { "type": "text", "title": "Ví dụ hàng không", "body": "10 thùng, mỗi thùng 60 × 50 × 40 cm, nặng 12 kg. Trọng lượng thực: 120 kg. Trọng lượng thể tích: 20 kg × 10 = 200 kg. Trọng lượng tính cước: 200 kg. Cước 3 USD/kg: 600 USD (chưa có phụ phí nhiên liệu, an ninh, phí soi chiếu)." },
+        { "type": "text", "title": "Ví dụ hàng lẻ đường biển", "body": "250 thùng điện thoại: 15 CBM, 2,75 tấn. RT = 15. Cước 30 USD/RT: 450 USD. Còn phải cộng phụ phí hai đầu như THC, phí CFS, phí chứng từ, D/O." },
+        { "type": "list", "title": "Phụ phí thường gặp", "items": [
+          "THC: phụ phí xếp dỡ tại cảng.",
+          "BAF: phụ phí biến động giá nhiên liệu tàu biển.",
+          "PSS: phụ phí mùa cao điểm.",
+          "CIC: phụ phí mất cân bằng container.",
+          "Phí D/O, phí chứng từ (B/L fee), phí CFS cho hàng lẻ.",
+          "DEM/DET: phí lưu container quá thời gian miễn phí."
+        ]},
+        { "type": "tip", "title": "Bẫy hay gặp", "items": [
+          "Quên đổi cm sang m khi tính CBM.",
+          "Lấy trọng lượng thực trong khi trọng lượng thể tích lớn hơn.",
+          "So báo giá chỉ nhìn cước chính mà bỏ qua phụ phí hai đầu."
+        ]}
+      ]
+    },
+    {
+      "id": "logi-players", "topicId": "lt:topic:giaonhan",
+      "title": "Ai làm gì trong vận tải quốc tế", "english": "Shipping lines, ports, forwarders",
+      "summary": "Hãng tàu chở hàng. Cảng xếp dỡ và lưu bãi. Forwarder thay chủ hàng sắp xếp mọi thứ. Đại lý hải quan làm thủ tục. Hiểu rõ vai trò giúp biết hỏi ai khi có sự cố.",
+      "blocks": [
+        { "type": "formula", "title": "Các bên tham gia", "rows": [
+          { "label": "Hãng tàu (carrier)", "value": "Vận hành tàu, phát hành vận đơn chủ (MBL)", "example": "Tàu chạy Xà Khẩu – Hải Phòng" },
+          { "label": "Forwarder", "value": "Đặt chỗ, chứng từ, gom hàng, thủ tục, giao hàng", "example": "Phát hành vận đơn nhà (HBL)" },
+          { "label": "NVOCC", "value": "Có vận đơn riêng nhưng không có tàu", "example": "Mua chỗ của hãng tàu rồi bán lại" },
+          { "label": "Cảng, bãi", "value": "Xếp dỡ, lưu container, kết nối xe tải, sà lan", "example": "Cảng Hải Phòng, Cát Lái" },
+          { "label": "Đại lý hải quan", "value": "Khai và làm thủ tục thay chủ hàng", "example": "Nhiều forwarder làm luôn việc này" },
+          { "label": "Nhà xe (trucking)", "value": "Kéo container giữa cảng và kho", "example": "Hải Phòng → Bắc Ninh" }
+        ]},
+        { "type": "parts", "caption": "Trình tự xuất một container", "items": [
+          { "text": "Đặt chỗ, nhận booking", "tag": "Booking" },
+          { "text": "→" },
+          { "text": "Lấy vỏ rỗng ở depot", "tag": "Empty" },
+          { "text": "→" },
+          { "text": "Đóng hàng, kẹp chì", "tag": "Stuffing" },
+          { "text": "→" },
+          { "text": "Hạ bãi trước cut-off, khai VGM", "tag": "CY" },
+          { "text": "→" },
+          { "text": "Thông quan xuất, xếp lên tàu", "tag": "On board" }
+        ]},
+        { "type": "examples", "items": [
+          { "text": "Our freight forwarder booked space on a ship from Shekou.", "translation": "Công ty giao nhận của chúng tôi đã đặt chỗ trên một con tàu đi từ Xà Khẩu.", "target": "freight forwarder" },
+          { "text": "If we miss the cut-off time, the container rolls to the next ship.", "translation": "Nếu trễ giờ cắt máng, container bị chuyển sang chuyến tàu sau.", "target": "cut-off time" }
+        ]}
+      ]
+    },
+    {
+      "id": "logi-charges", "topicId": "lt:topic:giaonhan",
+      "title": "DEM, DET và giờ cắt máng", "english": "Demurrage, detention, cut-off",
+      "summary": "Phần lớn chi phí bất ngờ trong vận tải biển đến từ việc trễ hạn: trễ cắt máng thì rớt tàu, để container quá hạn miễn phí thì mất phí lưu.",
+      "blocks": [
+        { "type": "formula", "title": "Phân biệt", "rows": [
+          { "label": "DEM (demurrage)", "value": "Container đầy nằm TRONG cảng quá ngày miễn phí", "example": "Thông quan chậm 3 ngày" },
+          { "label": "DET (detention)", "value": "Chủ hàng giữ container NGOÀI cảng quá hạn mới trả rỗng", "example": "Rút hàng ở kho chậm" },
+          { "label": "Storage", "value": "Phí lưu bãi do cảng thu", "example": "Tùy cảng" },
+          { "label": "Cut-off", "value": "Hạn chót hạ container hoặc nộp chứng từ", "example": "Trễ → rớt sang chuyến sau" },
+          { "label": "VGM", "value": "Tổng trọng lượng đã xác minh của container (SOLAS)", "example": "Không có VGM thì không xếp lên tàu" }
+        ]},
+        { "type": "tip", "title": "Cách tránh phí", "items": [
+          "Thương lượng số ngày miễn phí DEM/DET ngay khi đặt chỗ.",
+          "Khai tờ khai trước khi hàng đến cảng.",
+          "Với tuyến ngắn, chuẩn bị telex release để không phải chờ vận đơn gốc.",
+          "Lên lịch xe kéo và nhân lực rút hàng trước ngày tàu đến."
+        ]},
+        { "type": "text", "title": "Lệnh giao hàng (D/O)", "body": "Muốn lấy container ra khỏi cảng, người nhận phải có D/O do hãng tàu hoặc forwarder cấp, sau khi xuất trình vận đơn (hoặc có điện giao hàng) và trả phụ phí địa phương. Cùng với tờ khai đã thông quan, D/O giúp làm thủ tục với cảng để kéo container ra." }
+      ]
+    },
+    {
+      "id": "logi-import-process", "topicId": "lt:topic:quytrinh",
+      "title": "Quy trình nhập khẩu một lô hàng", "english": "Import process",
+      "summary": "Từ ký hợp đồng đến khi hàng nằm trong kho, mỗi bước có chứng từ và người chịu trách nhiệm riêng. Làm trước những việc làm được trước là cách rút ngắn thời gian.",
+      "blocks": [
+        { "type": "parts", "caption": "Nhập khẩu theo FOB, thanh toán L/C", "items": [
+          { "text": "Ký hợp đồng", "tag": "1" },
+          { "text": "→" },
+          { "text": "Mở L/C", "tag": "2" },
+          { "text": "→" },
+          { "text": "Thuê forwarder, đặt chỗ", "tag": "3" },
+          { "text": "→" },
+          { "text": "Người bán giao lên tàu, gửi chứng từ", "tag": "4" },
+          { "text": "→" },
+          { "text": "Thông báo hàng đến", "tag": "5" },
+          { "text": "→" },
+          { "text": "Khai hải quan, nộp thuế", "tag": "6" },
+          { "text": "→" },
+          { "text": "Lấy D/O, thông quan", "tag": "7" },
+          { "text": "→" },
+          { "text": "Về kho", "tag": "8" }
+        ]},
+        { "type": "formula", "title": "Phân luồng tờ khai", "rows": [
+          { "label": "Luồng xanh", "value": "Miễn kiểm tra hồ sơ và hàng", "example": "Thông quan ngay khi nộp thuế" },
+          { "label": "Luồng vàng", "value": "Kiểm tra hồ sơ", "example": "Có thể phải bổ sung chứng từ" },
+          { "label": "Luồng đỏ", "value": "Kiểm tra hồ sơ và kiểm tra thực tế hàng", "example": "Mở container, thêm thời gian và phí" }
+        ]},
+        { "type": "list", "title": "Hệ thống và quy định", "items": [
+          "Khai hải quan điện tử qua hệ thống VNACCS/VCIS.",
+          "Cơ chế một cửa quốc gia kết nối hải quan với các bộ cấp phép.",
+          "Một số hàng cần kiểm tra chuyên ngành; thiết bị vô tuyến như điện thoại cần chứng nhận hợp quy.",
+          "Người bán làm thủ tục xuất khẩu (trừ EXW); người mua làm thủ tục nhập khẩu (trừ DDP)."
+        ]},
+        { "type": "tip", "title": "Rút ngắn thời gian", "items": [
+          "Kiểm tra quy định của mã HS trước khi ký hợp đồng.",
+          "Xin chứng từ bản nháp để kiểm tra trước khi người bán phát hành bản chính.",
+          "Khai tờ khai trước khi tàu cập cảng."
+        ]}
+      ]
+    },
+    {
+      "id": "logi-incoterms", "topicId": "lt:topic:incoterms",
+      "title": "11 điều kiện Incoterms 2020", "english": "Incoterms 2020",
+      "summary": "Incoterms là quy tắc của Phòng Thương mại Quốc tế (ICC) xác định ai làm gì, ai trả chi phí nào và rủi ro chuyển từ người bán sang người mua ở đâu. Luôn ghi kèm địa điểm và phiên bản, ví dụ FOB Shekou Incoterms 2020.",
+      "blocks": [
+        { "type": "formula", "title": "Dùng cho mọi phương thức", "rows": [
+          { "label": "EXW", "value": "Giao tại xưởng: người mua lo gần như mọi thứ, kể cả thủ tục xuất khẩu", "example": "EXW Shenzhen factory" },
+          { "label": "FCA", "value": "Giao cho người chuyên chở của người mua; người bán làm thủ tục xuất", "example": "FCA Shenzhen warehouse" },
+          { "label": "CPT", "value": "Người bán trả cước tới nơi đến; rủi ro chuyển khi giao cho người chuyên chở đầu tiên", "example": "CPT Hanoi" },
+          { "label": "CIP", "value": "Như CPT, thêm bảo hiểm mức cao ICC (A)", "example": "CIP Noi Bai Airport" },
+          { "label": "DAP", "value": "Giao tại nơi đến, trên phương tiện, chưa dỡ; người mua làm thủ tục nhập", "example": "DAP Sao Viet warehouse, Bac Ninh" },
+          { "label": "DPU", "value": "Giao tại nơi đến, người bán dỡ hàng xuống (thay DAT)", "example": "DPU Hai Phong terminal" },
+          { "label": "DDP", "value": "Người bán lo hết, kể cả thủ tục và thuế nhập khẩu", "example": "DDP Bac Ninh" }
+        ]},
+        { "type": "formula", "title": "Chỉ cho đường biển và thủy nội địa", "rows": [
+          { "label": "FAS", "value": "Giao dọc mạn tàu ở cảng đi", "example": "Hàng rời, hàng siêu trường" },
+          { "label": "FOB", "value": "Rủi ro chuyển khi hàng đã lên tàu ở cảng đi; người mua trả cước biển", "example": "FOB Shekou" },
+          { "label": "CFR", "value": "Người bán trả cước tới cảng đến; rủi ro chuyển khi lên tàu ở cảng đi", "example": "CFR Hai Phong" },
+          { "label": "CIF", "value": "Như CFR, thêm bảo hiểm tối thiểu ICC (C)", "example": "CIF Hai Phong" }
+        ]},
+        { "type": "bars", "caption": "Nghĩa vụ của người bán tăng dần", "items": [
+          { "label": "EXW", "value": 0.08, "note": "ít nhất" },
+          { "label": "FCA / FAS / FOB", "value": 0.3, "note": "nhóm F: người mua trả cước chính" },
+          { "label": "CPT / CIP / CFR / CIF", "value": 0.55, "note": "nhóm C: người bán trả cước, rủi ro chuyển ở nơi đi" },
+          { "label": "DAP / DPU", "value": 0.8, "note": "nhóm D: rủi ro chuyển ở nơi đến" },
+          { "label": "DDP", "value": 1.0, "note": "nhiều nhất", "highlight": true }
+        ]}
+      ]
+    },
+    {
+      "id": "logi-incoterms-traps", "topicId": "lt:topic:incoterms",
+      "title": "Những chỗ hay nhầm về Incoterms", "english": "Common Incoterms mistakes",
+      "summary": "Phần lớn tranh chấp đến từ ba chỗ: nhóm C có hai điểm khác nhau cho chi phí và rủi ro, dùng điều kiện đường biển cho hàng không, và tưởng Incoterms quyết định quyền sở hữu.",
+      "blocks": [
+        { "type": "tip", "title": "Nhóm C: hai điểm tới hạn", "items": [
+          "CIF Hải Phòng: người bán trả cước và bảo hiểm đến Hải Phòng.",
+          "Nhưng rủi ro đã chuyển sang người mua từ lúc hàng lên tàu ở Xà Khẩu.",
+          "Hàng hỏng giữa biển: người mua chịu, rồi đòi bảo hiểm mà người bán đã mua."
+        ]},
+        { "type": "tip", "title": "Đúng điều kiện cho đúng phương thức", "items": [
+          "FAS, FOB, CFR, CIF chỉ dùng cho tàu biển và thủy nội địa.",
+          "Hàng không, container giao ở kho hoặc ICD: dùng FCA, CPT, CIP.",
+          "Ghi FOB Thâm Quyến cho hàng đi máy bay là dùng sai."
+        ]},
+        { "type": "list", "title": "Incoterms KHÔNG quy định", "items": [
+          "Thời điểm chuyển quyền sở hữu.",
+          "Giá cả, phương thức thanh toán.",
+          "Hậu quả khi vi phạm hợp đồng.",
+          "Những việc này do hợp đồng mua bán và luật áp dụng điều chỉnh."
+        ]},
+        { "type": "formula", "title": "Chọn điều kiện thế nào", "rows": [
+          { "label": "Muốn tự chọn forwarder, kiểm soát cước", "value": "Mua theo nhóm F (FOB, FCA)", "example": "Sao Việt mua FOB Xà Khẩu" },
+          { "label": "Không làm được thủ tục xuất ở nước người bán", "value": "Dùng FCA thay EXW", "example": "" },
+          { "label": "Người bán không đăng ký nhập khẩu ở Việt Nam được", "value": "Tránh DDP, dùng DAP", "example": "" },
+          { "label": "Thủ tục hải quan", "value": "Xuất: người bán (trừ EXW). Nhập: người mua (trừ DDP)", "example": "" }
+        ]}
+      ]
+    },
+    {
+      "id": "logi-documents", "topicId": "lt:topic:chungtu",
+      "title": "Bộ chứng từ xuất nhập khẩu", "english": "Trade documents",
+      "summary": "Mỗi chứng từ trả lời một câu hỏi: bán gì, giá bao nhiêu (hóa đơn), đóng gói thế nào (phiếu đóng gói), ai chở, giao cho ai (vận đơn), làm ở đâu (C/O).",
+      "blocks": [
+        { "type": "formula", "title": "Chứng từ chính", "rows": [
+          { "label": "Hợp đồng mua bán", "value": "Hàng, giá, Incoterms, thanh toán, giao hàng", "example": "Sales contract" },
+          { "label": "Hóa đơn thương mại", "value": "Mô tả hàng, số lượng, đơn giá, tổng tiền, Incoterms", "example": "Hải quan dùng để xác định trị giá" },
+          { "label": "Phiếu đóng gói", "value": "Số kiện, nội dung, trọng lượng, kích thước", "example": "Kho dùng để kiểm đếm" },
+          { "label": "Vận đơn (B/L, AWB)", "value": "Người vận chuyển xác nhận nhận hàng", "example": "B/L đường biển, AWB hàng không" },
+          { "label": "C/O", "value": "Giấy chứng nhận xuất xứ", "example": "Form E: ASEAN – Trung Quốc" },
+          { "label": "Chứng từ bảo hiểm", "value": "Khi điều kiện là CIF, CIP", "example": "Insurance certificate" }
+        ]},
+        { "type": "examples", "items": [
+          { "text": "Customs uses the commercial invoice to check the declared value.", "translation": "Hải quan dùng hóa đơn thương mại để kiểm tra trị giá khai báo.", "target": "commercial invoice" },
+          { "text": "The packing list shows 250 cartons, 20 phones each.", "translation": "Phiếu đóng gói ghi 250 thùng, mỗi thùng 20 máy.", "target": "packing list" }
+        ]},
+        { "type": "tip", "title": "Kiểm tra chéo", "items": [
+          "Số kiện, trọng lượng trên invoice, packing list, B/L phải khớp nhau.",
+          "Mô tả hàng và mã HS nhất quán giữa các chứng từ.",
+          "Thanh toán bằng L/C thì mọi chứng từ phải khớp điều kiện L/C."
+        ]}
+      ]
+    },
+    {
+      "id": "logi-bl", "topicId": "lt:topic:chungtu",
+      "title": "Vận đơn đường biển", "english": "Bill of Lading",
+      "summary": "Vận đơn là chứng từ quan trọng nhất của vận tải biển vì là chứng từ sở hữu hàng: ai giữ vận đơn gốc hợp lệ thì lấy được hàng.",
+      "blocks": [
+        { "type": "list", "title": "Ba chức năng của B/L", "items": [
+          "Biên lai: người vận chuyển xác nhận đã nhận hàng.",
+          "Bằng chứng của hợp đồng vận chuyển.",
+          "Chứng từ sở hữu: chuyển nhượng được (với vận đơn theo lệnh)."
+        ]},
+        { "type": "formula", "title": "Các loại vận đơn", "rows": [
+          { "label": "MBL / HBL", "value": "Vận đơn chủ do hãng tàu phát hành / vận đơn nhà do forwarder phát hành", "example": "LCL: nhiều HBL, một MBL" },
+          { "label": "Đích danh", "value": "Ghi thẳng tên người nhận, không chuyển nhượng", "example": "Straight B/L" },
+          { "label": "Theo lệnh", "value": "To order: chuyển nhượng bằng ký hậu", "example": "To order of Vietcombank" },
+          { "label": "Sạch / không sạch", "value": "Không / có ghi chú hàng, bao bì hư hỏng", "example": "Ngân hàng thường từ chối vận đơn không sạch" },
+          { "label": "Điện giao hàng", "value": "Nộp lại bản gốc ở nơi đi, nơi đến nhận hàng không cần bản gốc", "example": "Telex release, tuyến ngắn" },
+          { "label": "Seaway bill", "value": "Không phải chứng từ sở hữu, không cần bản gốc", "example": "Giao dịch tin cậy" }
+        ]},
+        { "type": "list", "title": "Các bên trên vận đơn", "items": [
+          "Shipper: người gửi hàng (nhà máy Thâm Quyến).",
+          "Consignee: người nhận hàng (Sao Việt, hoặc ngân hàng khi thanh toán L/C).",
+          "Notify party: bên được báo khi hàng đến.",
+          "Còn có: tên tàu, số chuyến, cảng xếp, cảng dỡ, số container, số chì, mô tả hàng."
+        ]},
+        { "type": "tip", "title": "Vận đơn hàng không (AWB)", "items": [
+          "AWB không phải chứng từ sở hữu: hàng giao cho người nhận ghi trên AWB.",
+          "Muốn ngân hàng kiểm soát hàng đi máy bay, ghi ngân hàng là consignee."
+        ]}
+      ]
+    },
+    {
+      "id": "logi-customs", "topicId": "lt:topic:haiquan",
+      "title": "HS code, trị giá và thuế nhập khẩu", "english": "HS code, duties and taxes",
+      "summary": "Mã HS quyết định thuế suất và quy định quản lý. Trị giá tính thuế ở Việt Nam tính đến cửa khẩu nhập đầu tiên. C/O ưu đãi giúp giảm thuế nhập khẩu, không giảm VAT.",
+      "blocks": [
+        { "type": "parts", "caption": "Đọc mã HS 8517.13.00 (điện thoại thông minh)", "items": [
+          { "text": "85", "tag": "Chương" },
+          { "text": "17", "tag": "Nhóm" },
+          { "text": ".13", "tag": "Phân nhóm (6 số quốc tế)" },
+          { "text": ".00", "tag": "Việt Nam (8 số)" }
+        ]},
+        { "type": "formula", "title": "Cách tính thuế", "rows": [
+          { "label": "Trị giá tính thuế", "value": "Giá mua + cước + bảo hiểm đến cửa khẩu nhập đầu tiên", "example": "98.000 + 1.800 + 200 = 100.000 USD" },
+          { "label": "Thuế nhập khẩu", "value": "Trị giá tính thuế × thuế suất", "example": "Giả sử 5%: 5.000 USD" },
+          { "label": "VAT hàng nhập", "value": "(Trị giá tính thuế + thuế NK + thuế khác nếu có) × thuế suất VAT", "example": "(100.000 + 5.000) × 10% = 10.500 USD" }
+        ]},
+        { "type": "list", "title": "Ba loại thuế suất nhập khẩu", "items": [
+          "Ưu đãi đặc biệt: theo hiệp định thương mại tự do, cần C/O hợp lệ (ví dụ Form E với Trung Quốc).",
+          "Ưu đãi (MFN): hàng từ nước có quan hệ tối huệ quốc, như các nước WTO.",
+          "Thông thường: cao nhất, cho các trường hợp còn lại."
+        ]},
+        { "type": "tip", "title": "Lưu ý", "items": [
+          "Khai sai mã HS có thể bị truy thu thuế và phạt khi kiểm tra sau thông quan.",
+          "Chưa chắc mã HS thì đề nghị hải quan xác định trước mã số.",
+          "Kho ngoại quan: hàng chưa phải nộp thuế cho đến khi đưa vào nội địa.",
+          "Thuế suất thay đổi theo thời gian: luôn tra biểu thuế hiện hành, không học thuộc con số."
+        ]}
+      ]
+    },
+    {
+      "id": "logi-payment", "topicId": "lt:topic:thanhtoan",
+      "title": "Các phương thức thanh toán quốc tế", "english": "International payment",
+      "summary": "Chọn phương thức thanh toán là chia rủi ro giữa người bán và người mua. Người bán muốn tiền trước, người mua muốn hàng trước; ngân hàng đứng giữa để cân bằng.",
+      "blocks": [
+        { "type": "bars", "caption": "Mức an toàn cho NGƯỜI BÁN", "items": [
+          { "label": "Trả trước (T/T in advance)", "value": 1.0, "note": "an toàn nhất", "highlight": true },
+          { "label": "Thư tín dụng (L/C)", "value": 0.8, "note": "ngân hàng cam kết trả" },
+          { "label": "Nhờ thu D/P", "value": 0.55, "note": "trả tiền mới nhận chứng từ" },
+          { "label": "Nhờ thu D/A", "value": 0.35, "note": "ký nhận nợ, trả sau" },
+          { "label": "Ghi sổ (open account)", "value": 0.15, "note": "giao trước, trả sau" }
+        ]},
+        { "type": "parts", "caption": "Luồng thanh toán L/C", "items": [
+          { "text": "Người mua yêu cầu mở L/C", "tag": "Applicant" },
+          { "text": "→" },
+          { "text": "Ngân hàng phát hành", "tag": "Issuing bank" },
+          { "text": "→" },
+          { "text": "Ngân hàng thông báo", "tag": "Advising bank" },
+          { "text": "→" },
+          { "text": "Người bán giao hàng, xuất trình chứng từ", "tag": "Beneficiary" },
+          { "text": "→" },
+          { "text": "Ngân hàng kiểm tra chứng từ, thanh toán", "tag": "UCP 600" }
+        ]},
+        { "type": "tip", "title": "Nguyên tắc của L/C (UCP 600)", "items": [
+          "Ngân hàng chỉ xem chứng từ, không xem hàng.",
+          "Chứng từ phải phù hợp với L/C; sai lệch (discrepancy) có thể bị từ chối thanh toán.",
+          "Nếu L/C không ghi, phải xuất trình chứng từ trong 21 ngày sau ngày giao hàng và trước ngày hết hạn L/C."
+        ]},
+        { "type": "text", "title": "Kết hợp thực tế", "body": "Nhiều hợp đồng dùng T/T đặt cọc 30% khi ký, 70% còn lại trả khi nhận bản sao chứng từ, sau đó người bán làm telex release. Cách này rẻ hơn L/C nhưng cần hai bên tin nhau." }
+      ]
+    },
+    {
+      "id": "logi-planning", "topicId": "lt:topic:hoachdinh",
+      "title": "Từ dự báo đến kế hoạch sản xuất", "english": "Forecasting and planning",
+      "summary": "Dự báo nhu cầu → S&OP thống nhất một kế hoạch → lịch sản xuất chính (MPS) → MRP tính linh kiện cần đặt. Dự báo luôn sai một phần; điều quan trọng là đo sai bao nhiêu và phản ứng nhanh.",
+      "blocks": [
+        { "type": "parts", "caption": "Chuỗi hoạch định", "items": [
+          { "text": "Dự báo nhu cầu", "tag": "Forecast" },
+          { "text": "→" },
+          { "text": "Họp S&OP hằng tháng", "tag": "S&OP" },
+          { "text": "→" },
+          { "text": "Kế hoạch cung ứng, lịch sản xuất chính", "tag": "MPS" },
+          { "text": "→" },
+          { "text": "Tính nhu cầu linh kiện", "tag": "MRP" },
+          { "text": "→" },
+          { "text": "Đơn mua, lệnh sản xuất", "tag": "Execute" }
+        ]},
+        { "type": "formula", "title": "Công thức", "rows": [
+          { "label": "Bình quân di động", "value": "Trung bình n kỳ gần nhất", "example": "(900 + 1.000 + 1.100) ÷ 3 = 1.000" },
+          { "label": "Sai số dự báo (%)", "value": "Chênh lệch giữa dự báo và thực tế ÷ thực tế", "example": "200 ÷ 800 = 25%" },
+          { "label": "Nhu cầu ròng (MRP)", "value": "Nhu cầu gộp − tồn kho − hàng đang về", "example": "20.000 − 6.000 − 4.000 = 10.000 pin" },
+          { "label": "Nhu cầu gộp", "value": "Số thành phẩm (MPS) × định mức (BOM)", "example": "20.000 máy × 1 pin" },
+          { "label": "Năng lực", "value": "Tốc độ × số ca × số ngày", "example": "8.000 × 2 × 6 = 96.000 máy/tuần" }
+        ]},
+        { "type": "list", "title": "Yếu tố đưa vào dự báo", "items": [
+          "Số bán trong quá khứ và xu hướng.",
+          "Mùa vụ: đỉnh trước Tết, các đợt giảm giá 11.11, 12.12.",
+          "Khuyến mãi, ngày ra mắt mẫu mới, giá đối thủ.",
+          "AI có thể kết hợp thêm dữ liệu thời tiết, tìm kiếm, mạng xã hội."
+        ]},
+        { "type": "tip", "title": "JIT và sự cố", "items": [
+          "Just-in-time giữ tồn kho tối thiểu, rất hiệu quả khi mọi thứ trơn tru.",
+          "Nhưng gần như không có đệm khi vận tải hoặc nhà cung cấp gặp sự cố.",
+          "Xu hướng: JIT cho linh kiện ổn định, giữ dự phòng cho linh kiện rủi ro."
+        ]}
+      ]
+    },
+    {
+      "id": "logi-supplier-risk", "topicId": "lt:topic:ruiro",
+      "title": "Quản lý nhà cung cấp và rủi ro", "english": "Supplier and risk management",
+      "summary": "Nhà cung cấp tốt là tài sản của chuỗi. Đánh giá họ bằng số liệu, chia nhóm theo mức quan trọng, và chuẩn bị sẵn phương án khi chuỗi bị gián đoạn.",
+      "blocks": [
+        { "type": "formula", "title": "Đánh giá nhà cung cấp", "rows": [
+          { "label": "OTIF", "value": "Số đơn vừa đúng hạn vừa đủ hàng ÷ tổng số đơn", "example": "85 / 100 = 85%" },
+          { "label": "Điểm có trọng số", "value": "Σ (điểm × trọng số)", "example": "8 × 0,4 + 6 × 0,3 + 9 × 0,3 = 7,7" },
+          { "label": "Tỷ lệ lỗi", "value": "Số hàng lỗi ÷ số hàng nhận", "example": "Thường tính theo phần triệu (ppm)" }
+        ]},
+        { "type": "formula", "title": "Ma trận Kraljic", "rows": [
+          { "label": "Chiến lược", "value": "Giá trị cao, rủi ro cao", "example": "Chip xử lý: đối tác dài hạn" },
+          { "label": "Đòn bẩy", "value": "Giá trị cao, nhiều nguồn", "example": "Thùng carton số lượng lớn: đấu thầu" },
+          { "label": "Nút thắt", "value": "Giá trị thấp, khó mua", "example": "Linh kiện đặc thù: giữ thêm tồn kho" },
+          { "label": "Thông thường", "value": "Giá trị thấp, dễ mua", "example": "Văn phòng phẩm: đơn giản hóa" }
+        ]},
+        { "type": "parts", "caption": "Quy trình quản trị rủi ro", "items": [
+          { "text": "Nhận diện", "tag": "Identify" },
+          { "text": "→" },
+          { "text": "Đánh giá khả năng × tác động", "tag": "Assess" },
+          { "text": "→" },
+          { "text": "Giảm thiểu", "tag": "Mitigate" },
+          { "text": "→" },
+          { "text": "Theo dõi", "tag": "Monitor" }
+        ]},
+        { "type": "list", "title": "Biện pháp giảm rủi ro", "items": [
+          "Mua từ hai nguồn (dual sourcing), ở các vùng khác nhau.",
+          "Tồn kho dự phòng cho linh kiện chiến lược.",
+          "Tuyến dự phòng: cảng Hải Phòng đóng thì đi xe qua Lạng Sơn hoặc hàng không.",
+          "Kế hoạch dự phòng được thử trước, không chỉ viết trên giấy.",
+          "Đa dạng hóa nơi sản xuất (Trung Quốc + 1, dịch chuyển về gần thị trường)."
+        ]}
+      ]
+    },
+    {
+      "id": "logi-reverse", "topicId": "lt:topic:nguoc",
+      "title": "Logistics ngược", "english": "Reverse logistics",
+      "summary": "Logistics ngược đưa hàng từ khách quay về: đổi trả, bảo hành, thu hồi, tái chế. Phân loại nhanh và đúng hướng giúp thu hồi nhiều giá trị nhất.",
+      "blocks": [
+        { "type": "bars", "caption": "Giá trị thu hồi theo hướng xử lý (minh họa)", "items": [
+          { "label": "Bán lại như mới", "value": 0.95, "note": "hàng mở hộp, còn nguyên", "highlight": true },
+          { "label": "Tân trang", "value": 0.7, "note": "sửa, thay vỏ, bán giá thấp hơn" },
+          { "label": "Lấy linh kiện", "value": 0.35, "note": "dùng cho bảo hành" },
+          { "label": "Tái chế", "value": 0.1, "note": "thu kim loại quý" },
+          { "label": "Hủy", "value": 0.03, "note": "tốn chi phí" }
+        ]},
+        { "type": "list", "title": "Nguồn hàng ngược", "items": [
+          "Khách đổi trả, đặc biệt đơn online và COD.",
+          "Hàng bảo hành, sửa chữa.",
+          "Thu hồi sản phẩm lỗi (recall), cần truy xuất theo lô, số sê-ri.",
+          "Thu gom máy cũ, pin cũ để tái chế."
+        ]},
+        { "type": "tip", "title": "Ghi nhớ", "items": [
+          "Hàng trả về mất giá theo từng ngày nằm chờ: xử lý càng nhanh càng tốt.",
+          "Pin lithium hỏng là hàng nguy hiểm, vận chuyển có quy định riêng.",
+          "Ghi lại lỗi theo lô để phát hiện sớm nhu cầu thu hồi."
+        ]}
+      ]
+    },
+    {
+      "id": "logi-systems", "topicId": "lt:topic:congnghe",
+      "title": "ERP, WMS, TMS", "english": "Logistics software",
+      "summary": "Ba hệ thống phần mềm chính: ERP cho cả doanh nghiệp, WMS cho bên trong kho, TMS cho vận tải. Chúng trao đổi dữ liệu với nhau và với đối tác qua EDI, API.",
+      "blocks": [
+        { "type": "formula", "title": "Ai làm gì", "rows": [
+          { "label": "ERP", "value": "Mua hàng, bán hàng, tồn kho tổng, kế toán, nhân sự", "example": "Đơn bán cập nhật cùng lúc kho và công nợ" },
+          { "label": "WMS", "value": "Vị trí từng món, nhận, cất, lấy, đóng gói, kiểm kê", "example": "Chỉ người lấy hàng đến đúng ô kệ" },
+          { "label": "TMS", "value": "Chọn nhà xe, ghép chuyến, tối ưu tuyến, theo dõi, đối soát cước", "example": "Lên tuyến giao 300 cửa hàng" },
+          { "label": "EDI", "value": "Trao đổi chứng từ điện tử giữa hệ thống các công ty", "example": "Nhà bán lẻ gửi PO qua EDI" },
+          { "label": "Control tower", "value": "Nhìn toàn chuỗi, xử lý ngoại lệ", "example": "Tàu trễ → đổi một phần sang hàng không" }
+        ]},
+        { "type": "formula", "title": "Mã vạch hay RFID", "rows": [
+          { "label": "Mã vạch", "value": "Rẻ, quét từng mã, cần nhìn thấy mã", "example": "Thùng carton, kệ hàng" },
+          { "label": "RFID", "value": "Đọc nhiều thẻ cùng lúc, không cần nhìn thấy", "example": "Đếm cả pallet khi qua cổng" }
+        ]},
+        { "type": "examples", "items": [
+          { "text": "The warehouse management system tells pickers which shelf to go to.", "translation": "Hệ thống quản lý kho chỉ cho người lấy hàng đến kệ nào.", "target": "warehouse management system" },
+          { "text": "The transportation management system picks the cheapest carrier for each load.", "translation": "Hệ thống quản lý vận tải chọn nhà xe rẻ nhất cho mỗi chuyến.", "target": "transportation management system" }
+        ]}
+      ]
+    },
+    {
+      "id": "logi-automation", "topicId": "lt:topic:congnghe",
+      "title": "Tự động hóa, IoT và AI", "english": "Automation, IoT, AI",
+      "summary": "Robot làm việc nặng và lặp lại trong kho, cảm biến IoT cho dữ liệu theo thời gian thực, AI biến dữ liệu thành dự báo và quyết định. Tất cả đều cần dữ liệu sạch và quy trình rõ.",
+      "blocks": [
+        { "type": "formula", "title": "Tự động hóa kho", "rows": [
+          { "label": "AGV", "value": "Xe tự hành đi theo tuyến cố định", "example": "Chạy theo băng từ trên sàn" },
+          { "label": "AMR", "value": "Robot tự tìm đường bằng cảm biến, bản đồ", "example": "Mang kệ đến người lấy hàng" },
+          { "label": "Máy chia chọn", "value": "Phân bưu kiện theo tuyến giao", "example": "Hàng chục nghìn kiện mỗi giờ" },
+          { "label": "Kho tự động (AS/RS)", "value": "Hệ thống cất lấy tự động trên kệ cao", "example": "Tiết kiệm diện tích" }
+        ]},
+        { "type": "list", "title": "IoT và dữ liệu thời gian thực", "items": [
+          "Định vị GPS trên xe tải, thiết bị theo dõi trong container.",
+          "Cảm biến nhiệt độ, độ ẩm cho container lạnh.",
+          "Cảm biến va đập, cảm biến mở cửa container.",
+          "Dữ liệu đổ về control tower để phát hiện sự cố sớm."
+        ]},
+        { "type": "list", "title": "AI trong chuỗi cung ứng", "items": [
+          "Dự báo nhu cầu từ nhiều nguồn dữ liệu.",
+          "Tối ưu tuyến đường, ghép chuyến.",
+          "Phát hiện chậm trễ, gian lận, bất thường.",
+          "Bản sao số (digital twin) để thử kịch bản trước khi làm thật."
+        ]},
+        { "type": "tip", "title": "Khi nào nên tự động hóa", "items": [
+          "Lượng đơn lớn và ổn định thì đầu tư mới hoàn vốn.",
+          "Tự động hóa một quy trình lộn xộn chỉ làm nó lộn xộn nhanh hơn.",
+          "Blockchain hữu ích khi nhiều bên cần chung một bản ghi khó sửa, như vận đơn điện tử, truy xuất nguồn gốc."
+        ]}
+      ]
+    },
+    {
+      "id": "logi-green-ecom", "topicId": "lt:topic:xanh",
+      "title": "Logistics xanh và thương mại điện tử", "english": "Green and e-commerce logistics",
+      "summary": "Hai xu hướng lớn: giảm phát thải của vận tải, kho, bao bì; và đáp ứng thương mại điện tử với rất nhiều đơn nhỏ, giao nhanh, đổi trả nhiều.",
+      "blocks": [
+        { "type": "bars", "caption": "Phát thải trên mỗi tấn-km (minh họa)", "items": [
+          { "label": "Đường biển", "value": 0.03, "note": "thấp nhất" },
+          { "label": "Đường sắt", "value": 0.05, "note": "" },
+          { "label": "Đường bộ", "value": 0.15, "note": "" },
+          { "label": "Hàng không", "value": 1.0, "note": "cao nhất", "highlight": true }
+        ]},
+        { "type": "list", "title": "Cách làm logistics xanh", "items": [
+          "Chuyển phương thức (modal shift): đường bộ sang thủy nội địa, đường sắt.",
+          "Xếp đầy xe, ghép chuyến, tối ưu tuyến, giảm chạy rỗng.",
+          "Xe điện cho giao hàng nội thành.",
+          "Bao bì tái chế, vừa kích thước để không chở không khí.",
+          "Kho tiết kiệm năng lượng, điện mặt trời trên mái kho."
+        ]},
+        { "type": "formula", "title": "Thương mại điện tử", "rows": [
+          { "label": "Kho xử lý đơn", "value": "Fulfillment center giao thẳng cho người mua", "example": "Sàn giữ hàng giúp người bán" },
+          { "label": "COD", "value": "Trả tiền khi nhận, phổ biến ở Việt Nam", "example": "Tỷ lệ hoàn cao hơn" },
+          { "label": "Dropshipping", "value": "Người bán không giữ hàng", "example": "Nhà cung cấp giao thẳng" },
+          { "label": "Omnichannel", "value": "Một tồn kho cho cửa hàng, web, sàn", "example": "Mua online, nhận tại cửa hàng" },
+          { "label": "Chặng cuối", "value": "Đắt nhất do phân tán", "example": "Tủ nhận hàng, khung giờ giao" }
+        ]},
+        { "type": "tip", "title": "Chuẩn bị đỉnh đơn 11.11", "items": [
+          "Dự báo lượng đơn theo từng ngày, từng giờ.",
+          "Tăng nhân lực, ca làm, thuê thêm diện tích tạm.",
+          "Đưa hàng bán chạy ra gần khu đóng gói.",
+          "Chuẩn bị cả cho đợt hoàn hàng sau đỉnh."
+        ]}
+      ]
+    },
+    {
+      "id": "logi-journey", "topicId": "lt:topic:hanhtrinh",
+      "title": "Hành trình chiếc KotoPhone", "english": "From Shenzhen to a customer in Vietnam",
+      "summary": "Ghép cả 6 mục vào một câu chuyện. Đọc từng chặng và tự trả lời sáu câu hỏi: nguyên liệu mua từ đâu, nhà máy quản lý thế nào, hàng sang Việt Nam ra sao, ai lo vận chuyển và hải quan, hàng lưu kho và phân phối thế nào, chi phí và tồn kho được kiểm soát ra sao.",
+      "blocks": [
+        { "type": "text", "title": "1. Nguyên liệu mua từ đâu?", "body": "Nhà máy Thâm Quyến mua chip, màn hình, pin, camera từ nhiều nhà cung cấp ở Trung Quốc, Hàn Quốc, Đài Loan. Bộ phận thu mua chọn theo tổng chi phí sở hữu, dùng hai nguồn cho linh kiện rủi ro, đánh giá nhà cung cấp bằng OTIF và tỷ lệ lỗi." },
+        { "type": "text", "title": "2. Nhà máy quản lý sản xuất thế nào?", "body": "Dự báo từ các nhà phân phối (trong đó có Sao Việt) đi vào họp S&OP. Lịch sản xuất chính (MPS) và định mức (BOM) cho MRP tính số linh kiện cần đặt. ERP quản lý đơn hàng, WMS quản lý kho linh kiện. Linh kiện ổn định giao theo JIT, chip giữ tồn kho dự phòng." },
+        { "type": "text", "title": "3. Hàng sang Việt Nam ra sao?", "body": "Sao Việt mua 5.000 máy theo FOB Xà Khẩu, Incoterms 2020. Forwarder của Sao Việt đặt chỗ, nhà máy đóng hàng vào container, hạ bãi trước giờ cắt máng, khai VGM, thông quan xuất khẩu. Tàu chạy khoảng ba ngày đến Hải Phòng. Lô gấp cho ngày ra mắt đi máy bay về Nội Bài theo FCA hoặc CPT, CIP. Phương án dự phòng: xe tải qua cửa khẩu Lạng Sơn." },
+        { "type": "text", "title": "4. Ai lo vận chuyển và hải quan?", "body": "Theo FOB: nhà máy lo hàng đến khi lên tàu và thủ tục xuất khẩu; Sao Việt trả cước biển, bảo hiểm (nếu mua), làm thủ tục nhập khẩu, nộp thuế. Đại lý hải quan khai tờ khai qua VNACCS với mã HS 8517.13, nộp C/O mẫu E để hưởng ưu đãi. Telex release giúp lấy D/O ngay khi tàu đến, tránh phí DEM." },
+        { "type": "text", "title": "5. Hàng lưu kho và phân phối thế nào?", "body": "Container kéo về kho Bắc Ninh: nhận hàng, đối chiếu phiếu đóng gói, cất hàng theo vị trí WMS chỉ định. Trung tâm phân phối chia hàng cho 300 cửa hàng, đơn online được lấy, đóng gói và giao chặng cuối. Hàng lỗi, hàng đổi trả đi theo logistics ngược về trung tâm bảo hành." },
+        { "type": "text", "title": "6. Kiểm soát chi phí và tồn kho ra sao?", "body": "Sao Việt đặt hàng khi tồn kho chạm điểm đặt hàng lại, giữ tồn kho an toàn cho mùa Tết, theo dõi vòng quay tồn kho vì điện thoại lỗi thời nhanh. Chi phí logistics được xem tổng thể: cước, phụ phí, thuế, kho, tồn kho, giao hàng, đổi trả. Control tower cảnh báo khi tàu trễ để đổi phương án kịp thời." },
+        { "type": "tip", "title": "Cách học hiệu quả", "items": [
+          "Đừng học thuộc từng thuật ngữ rời rạc: gắn mỗi thuật ngữ vào một chặng của hành trình.",
+          "Mỗi khi gặp tình huống mới, hỏi: hàng đang ở đâu, ai chịu rủi ro, ai trả tiền, chứng từ nào.",
+          "Tài liệu đọc thêm: sách nhập môn chuỗi cung ứng (như Bozarth, Introduction to Operations and Supply Chain Management), trang CSCMP, MIT CTL, Báo cáo Logistics Việt Nam."
+        ]}
+      ]
+    }
+  ]
+}

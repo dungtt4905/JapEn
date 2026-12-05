@@ -274,3 +274,62 @@ export function checkBjtQuestion(q) {
   }
   return errors;
 }
+
+/**
+ * Thuật ngữ Logistics (tiếng Anh, nghĩa Việt), mỗi dòng 10 trường:
+ *   thuật ngữ|từ loại|nghĩa Việt|nghĩa Anh|đi kèm (;)|đồng nghĩa, viết tắt (;)|ví dụ 1|dịch 1|ví dụ 2|dịch 2
+ * Thuật ngữ có thể nhiều chữ hoặc viết tắt (bill of lading, FOB); đồng nghĩa có thể để trống.
+ */
+export function parseLogiLine(line) {
+  const f = line.split('|').map((s) => s.trim());
+  if (f.length !== 10) throw new Error(`cần 10 trường, có ${f.length}`);
+  const [word, pos, meaningVi, meaningEn, collocations, synonyms, ex1, tr1, ex2, tr2] = f;
+  return {
+    id: `l:${word.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`, word, pos, meaningVi, meaningEn,
+    collocations: list(collocations), synonyms: list(synonyms), wordFamily: [],
+    examples: [parseExample(ex1, tr1), parseExample(ex2, tr2)],
+  };
+}
+
+const LOGI_IRREGULAR = { 'lead time': ['lead times'], bear: ['bore', 'borne'] };
+
+export function checkLogiWord(w) {
+  const errors = [];
+  common(w, errors);
+  if (!['n', 'v', 'adj'].includes(w.pos)) errors.push(`từ loại lạ: ${w.pos}`);
+  if (w.id === 'l:') errors.push('ID rỗng');
+  if (new Set(w.synonyms).size !== w.synonyms.length) errors.push('đồng nghĩa bị lặp');
+  if (w.synonyms.some((s) => s.toLowerCase() === w.word.toLowerCase())) errors.push('đồng nghĩa trùng chính từ đó');
+  if (!w.collocations.length) errors.push('thiếu từ đi kèm');
+  // Thuật ngữ nhiều chữ: so phần đầu (bỏ đuôi e/y của chữ cuối) để chấp nhận dạng số nhiều, chia động từ.
+  const base = w.word.toLowerCase().replace(/(e|y)$/, '');
+  for (const e of w.examples) {
+    const target = e.target.toLowerCase();
+    if (!target.startsWith(base) && !(LOGI_IRREGULAR[w.word] ?? []).includes(target)) {
+      errors.push(`ví dụ không chứa từ: "${e.target}"`);
+    }
+    if (/[{}]/.test(e.text)) errors.push('ví dụ tiếng Anh không dùng { }');
+    if (!VIETNAMESE.test(e.translation.normalize('NFC'))) errors.push('bản dịch phải là tiếng Việt');
+  }
+  if (!VIETNAMESE.test(w.meaningVi.normalize('NFC')) && !/^[A-Za-z0-9 ,/()-]+$/.test(w.meaningVi)) errors.push('nghĩa Việt lạ');
+  return errors;
+}
+
+/** Câu luyện Logistics: cùng định dạng file với câu BJT (parseBjtText), không có furigana. */
+export function checkLogiQuestion(q) {
+  const errors = [];
+  const where = q.id;
+  if (!Array.isArray(q.options) || q.options.length !== 4 || q.options.some((o) => !o?.trim())) {
+    errors.push(`${where}: cần đúng 4 đáp án`);
+  } else if (new Set(q.options.map((o) => o.trim().toLowerCase())).size !== 4) {
+    errors.push(`${where}: đáp án trùng`);
+  }
+  if (blanks(`${q.context ?? ''} ${q.prompt ?? ''}`) > 1) errors.push(`${where}: nhiều hơn một chỗ trống`);
+  if (!VIETNAMESE.test((q.explanation ?? '').normalize('NFC'))) errors.push(`${where}: giải thích phải bằng tiếng Việt`);
+  for (const key of ['prompt', 'note', 'structure']) if (!q[key]?.trim()) errors.push(`${where}: thiếu ${key}`);
+  if (q.listening) errors.push(`${where}: khu Logistics không có câu nghe`);
+  for (const text of [q.prompt, q.context ?? '', ...(q.options ?? []), q.explanation, q.note, q.structure]) {
+    if (/[{}]/.test(text ?? '')) errors.push(`${where}: không dùng dấu { }`);
+  }
+  return errors;
+}

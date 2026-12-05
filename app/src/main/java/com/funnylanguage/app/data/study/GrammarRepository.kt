@@ -76,6 +76,10 @@ class GrammarRepository(
             content.bjtTopics().associateBy { it.id },
             content.bjtQuestions().associateBy { it.id },
         )
+        QuestionBank.LOGI -> ToeicContent(
+            content.logiTopics().associateBy { it.id },
+            content.logiQuestions().associateBy { it.id },
+        )
     }
 
     suspend fun n2Plan(random: Random): GrammarPlan {

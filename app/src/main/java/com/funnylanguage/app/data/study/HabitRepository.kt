@@ -82,8 +82,9 @@ class HabitRepository(private val db: AppDatabase, private val clock: Clock) {
         val kinds = logs.mapValues { entry -> entry.value.mapTo(HashSet()) { it.kind } as Set<ActivityKind> }
         val streaks = Area.builtIn.associateWith { StreakRules.compute(activeDays(activities, it), today) }
         val first = logs.keys.minOrNull()
-        // Thói quen BJT chỉ tính vào ngày đủ khi đã từng học khu BJT.
-        val required = if (activities.any { it.area == Area.BJT }) HabitRules.CORE + Habit.BJT else HabitRules.CORE
+        // Thói quen BJT và Logistics chỉ tính vào ngày đủ khi đã từng học khu đó.
+        val required = HabitRules.CORE +
+            listOfNotNull(Habit.BJT.takeIf { activities.any { it.area == Area.BJT } }, Habit.LOGI.takeIf { activities.any { it.area == Area.LOGI } })
         val calendar = (1..shown.lengthOfMonth()).map { number ->
             val date = shown.atDay(number)
             val status = if (first == null || date.isBefore(first) || date.isAfter(today)) null else {

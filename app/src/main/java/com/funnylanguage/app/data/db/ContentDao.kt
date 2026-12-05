@@ -35,8 +35,18 @@ interface ContentDao {
     @Query("SELECT * FROM ja_word WHERE retired = 0 AND id LIKE 'b:%' ORDER BY sortOrder")
     suspend fun bjtWords(): List<JaWordEntity>
 
-    @Query("SELECT * FROM en_word WHERE retired = 0 ORDER BY sortOrder")
+    // Bảng en_word chứa cả từ khu Anh ("e:") lẫn thuật ngữ Logistics ("l:"); câu Logistics là "lt:", "lq:".
+    @Query("SELECT * FROM en_word WHERE retired = 0 AND id LIKE 'e:%' ORDER BY sortOrder")
     suspend fun enWords(): List<EnWordEntity>
+
+    @Query("SELECT * FROM en_word WHERE retired = 0 AND id LIKE 'l:%' ORDER BY sortOrder")
+    suspend fun logiWords(): List<EnWordEntity>
+
+    @Query("SELECT * FROM toeic_topic WHERE retired = 0 AND id LIKE 'lt:%' ORDER BY sortOrder")
+    suspend fun logiTopics(): List<ToeicTopicEntity>
+
+    @Query("SELECT * FROM toeic_question WHERE retired = 0 AND id LIKE 'lq:%' ORDER BY sortOrder")
+    suspend fun logiQuestions(): List<ToeicQuestionEntity>
 
     @Query("SELECT * FROM grammar_pattern WHERE retired = 0 ORDER BY sortOrder")
     suspend fun patterns(): List<GrammarPatternEntity>
@@ -57,7 +67,7 @@ interface ContentDao {
     suspend fun bjtQuestions(): List<ToeicQuestionEntity>
 
     @Query("SELECT COUNT(*) FROM ja_word WHERE retired = 0 AND id LIKE 'j:%'") suspend fun jaWordCount(): Int
-    @Query("SELECT COUNT(*) FROM en_word WHERE retired = 0") suspend fun enWordCount(): Int
+    @Query("SELECT COUNT(*) FROM en_word WHERE retired = 0 AND id LIKE 'e:%'") suspend fun enWordCount(): Int
     @Query("SELECT COUNT(*) FROM grammar_pattern WHERE retired = 0") suspend fun patternCount(): Int
     @Query("SELECT COUNT(*) FROM toeic_question WHERE retired = 0 AND id LIKE 'g:%'") suspend fun toeicQuestionCount(): Int
 }

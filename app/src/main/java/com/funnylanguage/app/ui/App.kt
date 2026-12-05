@@ -236,6 +236,7 @@ private suspend fun studyRoute(container: AppContainer, habit: Habit): String = 
     }
     Habit.TOEIC -> bankRoute(container, QuestionBank.TOEIC)
     Habit.BJT -> bankRoute(container, QuestionBank.BJT)
+    Habit.LOGI -> bankRoute(container, QuestionBank.LOGI)
 }
 
 private suspend fun bankRoute(container: AppContainer, bank: QuestionBank): String = when {

@@ -35,6 +35,8 @@ data class Settings(
     val english: AreaSettings = AreaSettings(),
     /** Khu tiếng Nhật thương mại (BJT). */
     val business: AreaSettings = AreaSettings(),
+    /** Khu Logistics. */
+    val logistics: AreaSettings = AreaSettings(),
     val showFurigana: Boolean = true,
     /** Cấp độ tiếng Nhật; null khi người dùng chưa chọn. */
     val jaLevel: JlptLevel? = null,
@@ -63,6 +65,7 @@ data class Settings(
     fun area(area: Area) = when (area) {
         Area.JA -> japanese
         Area.BJT -> business
+        Area.LOGI -> logistics
         Area.EN, Area.CUSTOM -> english
     }
 
@@ -81,6 +84,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
             japanese = prefs.area(Area.JA),
             english = prefs.area(Area.EN),
             business = prefs.area(Area.BJT),
+            logistics = prefs.area(Area.LOGI),
             showFurigana = prefs[FURIGANA] ?: true,
             jaLevel = JlptLevel.entries.firstOrNull { it.name == prefs[JA_LEVEL] },
             timer = TimerMinutes(

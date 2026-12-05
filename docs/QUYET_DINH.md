@@ -176,3 +176,10 @@ Bổ sung cho `spec.md`. Chỗ nào khác đặc tả thì theo file này.
 - Đúng khi đang ở cấp 6 thì hỏi có bỏ sao không. Danh sách "Đánh dấu sao" nằm trong từng khu và từng chủ đề.
 - Database 3 → 4 (thêm bảng item_mark). Sao lưu định dạng 3; khôi phục file cũ giữ nguyên các sao đang có.
 - Trong phiên học, chữ thường bôi đen sao chép được. Chữ Nhật có furigana và nút đáp án thì nhấn giữ để mở hộp sao chép.
+
+## Khu Logistics (bản 2.7, ngày 05/12/2026)
+
+- Khu `Area.LOGI` theo lộ trình 6 mục, kế hoạch chi tiết ở `docs/KE_HOACH_LOGISTICS.md`. Nội dung do Claude soạn, chưa rà độc lập.
+- Dùng chung bảng của khu Tiếng Anh với tiền tố `l:`, `lt:topic:`, `lq:`; không đổi database.
+- Theme riêng: cảng biển pixel, hải âu, màu xanh thép và cam. Giữ cả khi bật Giáng sinh.
+- Ẩn "Phố của chim" trong khu này.

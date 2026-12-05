@@ -92,6 +92,7 @@ class ReminderWorker(context: Context, params: WorkerParameters) : CoroutineWork
             Habit.N2_SKILL -> "Chíp chíp! Đến giờ cho kỹ năng $level hôm nay rồi."
             Habit.TOEIC -> "Chíp chíp! Vài phút cho TOEIC nhé."
             Habit.BJT -> "Chíp chíp! Vài phút cho tiếng Nhật thương mại nhé."
+            Habit.LOGI -> "Chíp chíp! Vài phút cho Logistics nhé."
         }
         manager.notify(
             FIRST_ID + habit.ordinal,

@@ -26,6 +26,7 @@ class GameWords(
         val type = when (area) {
             Area.JA -> ContentType.JA_WORD
             Area.BJT -> ContentType.BJT_WORD
+            Area.LOGI -> ContentType.LOGI_WORD
             else -> ContentType.EN_WORD
         }
         val all = study.words(area)

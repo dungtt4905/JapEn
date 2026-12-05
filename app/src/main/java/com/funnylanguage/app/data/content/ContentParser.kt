@@ -54,7 +54,8 @@ class ContentParser(private val source: ContentSource) {
             }
             unique(id)
         }
-        // Từ khu BJT nằm chung loại file với từ tiếng Nhật, câu BJT chung với câu TOEIC; phân biệt bằng tiền tố ID.
+        // Từ khu BJT nằm chung loại file với từ tiếng Nhật, từ Logistics chung với từ tiếng Anh, câu BJT và Logistics
+        // chung với câu TOEIC; phân biệt bằng tiền tố ID.
         fun oneOf(id: String, vararg types: ContentType) =
             itemId(id, types.firstOrNull { id.startsWith(it.prefix) } ?: types.first())
 
@@ -65,7 +66,7 @@ class ContentParser(private val source: ContentSource) {
             examples(it.id, it.examples, targetOptional = it.level == JlptLevel.N1)
         }
         en.forEach {
-            itemId(it.id, ContentType.EN_WORD)
+            oneOf(it.id, ContentType.EN_WORD, ContentType.LOGI_WORD)
             filled(it.id, it.word, it.pos, it.meaningVi, it.meaningEn)
             examples(it.id, it.examples)
         }
@@ -87,9 +88,10 @@ class ContentParser(private val source: ContentSource) {
         }
         val topicIds = topics.mapTo(HashSet()) { it.id }
         toeic.forEach {
-            oneOf(it.id, ContentType.TOEIC_QUESTION, ContentType.BJT_QUESTION)
+            oneOf(it.id, ContentType.TOEIC_QUESTION, ContentType.BJT_QUESTION, ContentType.LOGI_QUESTION)
             require(TOPIC_PREFIXES.none(it.id::startsWith)) { "${it.id}: câu hỏi dùng tiền tố của chủ điểm" }
-            require(it.id.startsWith("bq:") == it.topicId.startsWith("bt:")) { "${it.id}: câu và chủ điểm khác khu" }
+            require(it.id.startsWith("bq:") == it.topicId.startsWith(BJT_TOPIC_PREFIX)) { "${it.id}: câu và chủ điểm khác khu" }
+            require(it.id.startsWith("lq:") == it.topicId.startsWith(LOGI_TOPIC_PREFIX)) { "${it.id}: câu và chủ điểm khác khu" }
             require(it.topicId in topicIds) { "${it.id}: không có chủ điểm ${it.topicId}" }
             question(it.id, it.prompt, it.options, it.answerIndex)
         }
@@ -168,6 +170,7 @@ class ContentParser(private val source: ContentSource) {
         const val MANIFEST = "manifest.json"
         const val TOPIC_PREFIX = "g:topic:"
         const val BJT_TOPIC_PREFIX = "bt:topic:"
-        val TOPIC_PREFIXES = listOf(TOPIC_PREFIX, BJT_TOPIC_PREFIX)
+        const val LOGI_TOPIC_PREFIX = "lt:topic:"
+        val TOPIC_PREFIXES = listOf(TOPIC_PREFIX, BJT_TOPIC_PREFIX, LOGI_TOPIC_PREFIX)
     }
 }

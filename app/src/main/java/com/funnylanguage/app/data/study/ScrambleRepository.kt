@@ -1,6 +1,7 @@
 package com.funnylanguage.app.data.study
 
 import com.funnylanguage.app.data.db.AppDatabase
+import com.funnylanguage.app.data.db.EnWordEntity
 import com.funnylanguage.app.data.settings.SettingsRepository
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.ChunkedSentence
@@ -25,7 +26,8 @@ class ScrambleRepository(
         val sources = when (area) {
             Area.JA -> japanese()
             Area.BJT -> business()
-            else -> english()
+            Area.LOGI -> english(content.logiWords())
+            else -> english(content.enWords())
         }
         val started = buildSet {
             for (type in sourceTypes(area)) progress.allProgress(type).forEach { add(it.itemId) }
@@ -41,6 +43,7 @@ class ScrambleRepository(
         when (area) {
             Area.JA -> listOf(ContentType.JA_WORD, ContentType.N2_PATTERN)
             Area.BJT -> listOf(ContentType.BJT_WORD)
+            Area.LOGI -> listOf(ContentType.LOGI_WORD)
             else -> listOf(ContentType.EN_WORD)
         }
 
@@ -59,7 +62,7 @@ class ScrambleRepository(
         word.examples.map { ScrambleSource(word.id, it.text, it.translation, it.target, SpeechLanguage.JA) }
     }
 
-    private suspend fun english(): List<ScrambleSource> = content.enWords().flatMap { word ->
+    private fun english(words: List<EnWordEntity>): List<ScrambleSource> = words.flatMap { word ->
         word.examples.map { ScrambleSource(word.id, it.text, it.translation, it.target, SpeechLanguage.EN) }
     }
 

@@ -45,6 +45,15 @@ class GrammarGuideTest {
     }
 
     @Test
+    fun logisticsGuidePointsAtLogiTopics() {
+        val logi = GrammarGuide.read(::read, GrammarGuide.LOGI_PATHS)
+        val topics = bundle.toeicTopics.map { it.id }.filter { it.startsWith("lt:") }.toSet()
+        assertEquals("Mọi chủ điểm Logistics đều có bài", topics, logi.groups.map { it.topicId }.toSet())
+        logi.groups.forEach { assertTrue(it.topicId, it.lessons.isNotEmpty()) }
+        assertNotNull(logi.lessonFor("lt:topic:incoterms", "lq:incoterms-01"))
+    }
+
+    @Test
     fun everyQuestionOfSplitTopicsOpensItsOwnLesson() {
         // Chủ điểm chỉ có một bài thì không cần gắn từng câu.
         val covered = guide.groups.filter { it.lessons.size > 1 }.map { it.topicId }.toSet()

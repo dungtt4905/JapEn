@@ -61,11 +61,13 @@ class StudyRepository(
     private fun type(area: Area) = when (area) {
         Area.JA -> ContentType.JA_WORD
         Area.BJT -> ContentType.BJT_WORD
+        Area.LOGI -> ContentType.LOGI_WORD
         Area.EN, Area.CUSTOM -> ContentType.EN_WORD
     }
     private fun vocabKind(area: Area) = when (area) {
         Area.JA -> ActivityKind.JA_VOCAB
         Area.BJT -> ActivityKind.BJT_VOCAB
+        Area.LOGI -> ActivityKind.LOGI_VOCAB
         Area.EN, Area.CUSTOM -> ActivityKind.EN_VOCAB
     }
     private fun today() = LocalDate.now(clock)
@@ -83,7 +85,7 @@ class StudyRepository(
                 )
             }
         } else {
-            content.enWords().map {
+            (if (area == Area.LOGI) content.logiWords() else content.enWords()).map {
                 Word(
                     it.id, it.word, null, it.pos, null, it.meaningVi, it.meaningEn,
                     it.examples.map(::example), it.collocations, it.synonyms, it.wordFamily, phonetic = it.ipa,
@@ -216,6 +218,7 @@ class StudyRepository(
                 titles[it.id] = "${Furigana.plain(it.pattern)} — ${Furigana.plain(it.meaningVi)}"
             }
             Area.BJT -> content.bjtQuestions().forEach { titles[it.id] = Furigana.plain(it.prompt) }
+            Area.LOGI -> content.logiQuestions().forEach { titles[it.id] = it.prompt }
             Area.EN, Area.CUSTOM -> content.toeicQuestions().forEach { titles[it.id] = it.prompt }
         }
         return starredItems(marks, titles, dao)
@@ -234,6 +237,7 @@ class StudyRepository(
                 }
             }
             Area.BJT -> content.bjtQuestions().forEach { titles[it.id] = "Câu BJT: ${Furigana.plain(it.prompt)}" }
+            Area.LOGI -> content.logiQuestions().forEach { titles[it.id] = "Câu Logistics: ${it.prompt}" }
             Area.EN, Area.CUSTOM -> content.toeicQuestions().forEach { titles[it.id] = "Câu TOEIC: ${it.prompt}" }
         }
         return reports.mapNotNull { report ->
@@ -257,6 +261,8 @@ class StudyRepository(
             ContentType.CUSTOM_QUESTION -> error("Câu quiz không có nghĩa để sửa")
             ContentType.BJT_WORD -> content.bjtWords().first { it.id == itemId }.let { it.meaningVi to it.meaningEn }
             ContentType.BJT_QUESTION -> error("Câu BJT không có nghĩa để sửa")
+            ContentType.LOGI_WORD -> content.logiWords().first { it.id == itemId }.let { it.meaningVi to it.meaningEn }
+            ContentType.LOGI_QUESTION -> error("Câu Logistics không có nghĩa để sửa")
         }
         val vi = meaningVi.trim().takeIf { it.isNotEmpty() && it != original.first }
         val en = meaningEn.trim().takeIf { it.isNotEmpty() && it != original.second }

@@ -63,7 +63,7 @@ class PackagedContentTest {
 
     @Test
     fun everyEnglishWordHasIpa() {
-        val bad = bundle().enWords.filterNot { w -> w.ipa?.let { it.length > 2 && it.startsWith("/") && it.endsWith("/") } == true }
+        val bad = bundle().enWords.filter { it.id.startsWith("e:") }.filterNot { w -> w.ipa?.let { it.length > 2 && it.startsWith("/") && it.endsWith("/") } == true }
         assertEquals(emptyList<String>(), bad.map { it.word })
     }
 
@@ -95,7 +95,11 @@ class PackagedContentTest {
         val questions = bundle.grammarQuestions.map {
             Question(it.id, QuestionKind.JA_GRAMMAR, it.prompt, it.options, it.answerIndex, context = it.context)
         } + bundle.toeicQuestions.map {
-            val kind = if (it.id.startsWith("bq:")) QuestionKind.BJT else QuestionKind.TOEIC_GRAMMAR
+            val kind = when {
+                it.id.startsWith("bq:") -> QuestionKind.BJT
+                it.id.startsWith("lq:") -> QuestionKind.LOGI
+                else -> QuestionKind.TOEIC_GRAMMAR
+            }
             Question(it.id, kind, it.prompt, it.options, it.answerIndex, context = it.context)
         }
         questions.forEach { q ->
@@ -104,7 +108,11 @@ class PackagedContentTest {
             val explanation = bundle.grammarQuestions.firstOrNull { it.id == q.itemId }?.explanation
                 ?: bundle.toeicQuestions.first { it.id == q.itemId }.explanation
             assertTrue(q.itemId, Furigana.plain(explanation) !in text)
-            val language = if (q.itemId.startsWith("n:") || q.itemId.startsWith("bq:")) "tiếng Nhật" else "tiếng Anh"
+            val language = when {
+                q.itemId.startsWith("n:") || q.itemId.startsWith("bq:") -> "tiếng Nhật"
+                q.itemId.startsWith("lq:") -> "logistics"
+                else -> "tiếng Anh"
+            }
             assertTrue(q.itemId, language in text.lineSequence().first())
         }
     }

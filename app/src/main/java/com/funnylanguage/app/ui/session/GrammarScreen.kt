@@ -65,7 +65,7 @@ fun GrammarRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
     val furigana = settings.showFurigana
     val scope = rememberCoroutineScope()
     val state = model.state
-    val guide = if (area == Area.EN || area == Area.BJT) rememberGrammarGuide(container, area) else null
+    val guide = if (area == Area.EN || area == Area.BJT || area == Area.LOGI) rememberGrammarGuide(container, area) else null
     // Bài giải thích đang mở, null khi đóng.
     var guideLesson by rememberSaveable { mutableStateOf<String?>(null) }
 
@@ -149,7 +149,7 @@ fun GrammarRoute(container: AppContainer, area: Area, extra: Boolean, onClose: (
                                 val lesson = guide?.lessonFor(q.topicId, q.id)
                                 if (lesson != null) GuideLink(it, lesson, area) { guideLesson = lesson.id } else Text(it)
                             }
-                            Label(if (area == Area.BJT) "Ghi nhớ" else "Cấu trúc")
+                            Label(if (area == Area.EN) "Cấu trúc" else "Ghi nhớ")
                             RubyText(q.structure, furigana, style = MaterialTheme.typography.titleMedium)
                             Label("Lưu ý")
                             RubyText(q.note, furigana)

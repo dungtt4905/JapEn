@@ -42,7 +42,7 @@ import kotlinx.coroutines.delay
  * Các loài chim của app. Kotori là nhân vật chính; chim vành khuyên (mejiro) hay đậu cành anh đào
  * dùng cho khu Nhật; chim cổ đỏ châu Âu (robin) cho khu Anh; cú mèo cho các màn cài đặt.
  */
-enum class BirdKind { KOTORI, MEJIRO, ROBIN, OWL }
+enum class BirdKind { KOTORI, MEJIRO, ROBIN, OWL, GULL }
 
 enum class Pose { PERCH, SLEEP, HAPPY, TILT, FLY }
 
@@ -186,6 +186,8 @@ private fun BirdKind.plumage() = when (this) {
     BirdKind.MEJIRO -> Plumage(Color(0xFF9DBB37), Color(0xFF6B8A24), Color(0xFF6F8F26), Color(0xFF4A3B2C))
     BirdKind.ROBIN -> Plumage(Color(0xFF8B6B4F), Color(0xFF6A5039), Color(0xFF6D533C), Color(0xFF3B2D21))
     BirdKind.OWL -> Plumage(Color(0xFF8D6B47), Color(0xFF6B4E31), Color(0xFF6B4E31), Color(0xFFE39A2D))
+    // Hải âu: thân trắng, cánh xám, mỏ vàng.
+    BirdKind.GULL -> Plumage(Color(0xFFF7F9FA), Color(0xFF5F6B75), Color(0xFF9AA7B3), Color(0xFFF2B705))
 }
 
 private fun DrawScope.songbird(kind: BirdKind, pose: Pose, eyesClosed: Boolean, t: Float) {
@@ -214,6 +216,8 @@ private fun DrawScope.songbird(kind: BirdKind, pose: Pose, eyesClosed: Boolean, 
                 drawCircle(Color(0xFFE8692C), 19f, Offset(70f, 62f))
                 drawCircle(Color(0xFFEFE3D2), 14f, Offset(59f, 83f))
             }
+            // Đầu cánh đen ở mép sau thân.
+            BirdKind.GULL -> drawCircle(Color(0xFF37414A), 7f, Offset(31f, 66f))
             else -> Unit
         }
     }

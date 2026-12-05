@@ -18,6 +18,11 @@ enum class QuestionKind(val label: String, val explainRequest: String) {
         "Dịch câu, giải thích vì sao đáp án đúng hợp tình huống công việc, lỗi kính ngữ hoặc phép lịch sự của từng đáp án sai.",
     ),
 
+    LOGI(
+        "Logistics",
+        "Giải thích khái niệm logistics liên quan, vì sao đáp án đúng, vì sao từng đáp án sai, kèm một ví dụ thực tế.",
+    ),
+
     /** Câu hỏi người dùng tự import. */
     CUSTOM("Trắc nghiệm", "Dịch câu, giải thích vì sao từng lựa chọn đúng hoặc sai."),
 }
@@ -95,7 +100,7 @@ object QuizGenerator {
                     .filter { it.lowercase() !in forbidden }
                 question(word, kind, word.headword, correct, distractors, random)
             }
-            QuestionKind.JA_GRAMMAR, QuestionKind.TOEIC_GRAMMAR, QuestionKind.BJT, QuestionKind.CUSTOM -> null
+            QuestionKind.JA_GRAMMAR, QuestionKind.TOEIC_GRAMMAR, QuestionKind.BJT, QuestionKind.LOGI, QuestionKind.CUSTOM -> null
         }
     }
 

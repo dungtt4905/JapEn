@@ -19,19 +19,21 @@ import com.funnylanguage.app.domain.Area
 @Composable
 fun GrammarGuideScreen(container: AppContainer, area: Area = Area.EN, onBack: () -> Unit) {
     val guide = rememberGrammarGuide(container, area)
-    val business = area == Area.BJT
     val furigana by container.settings.settings.collectAsState(Settings())
     var open by rememberSaveable { mutableStateOf<String?>(null) }
 
-    AppScreen(title = if (business) "Sổ tay kính ngữ" else "Sổ tay ngữ pháp", onBack = onBack, scene = area.scene) {
+    AppScreen(title = area.guideTitle, onBack = onBack, scene = area.scene) {
         if (guide == null) {
             LoadingBird(Modifier)
             return@AppScreen
         }
         Text(
-            if (business) {
+            if (area == Area.BJT) {
                 "Kính ngữ và phép tắc nơi công sở cho kỳ thi BJT. Khi làm câu luyện, bấm vào tên chủ điểm " +
                     "trong phần giải thích để mở đúng bài của câu đó."
+            } else if (area == Area.LOGI) {
+                "Đi theo hành trình một chiếc điện thoại làm ở Trung Quốc, bán ở Việt Nam. Khi làm câu luyện, " +
+                    "bấm vào tên chủ điểm trong phần giải thích để mở đúng bài của câu đó."
             } else {
                 "Mỗi chủ điểm lớn được tách thành từng bài nhỏ. Khi làm câu ngữ pháp, bấm vào tên chủ điểm " +
                     "trong phần giải thích để mở đúng bài của câu đó."

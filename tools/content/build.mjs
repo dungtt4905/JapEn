@@ -7,8 +7,8 @@ import { createInterface } from 'node:readline';
 import { pathToFileURL } from 'node:url';
 import { checkN1Pattern, checkN1Word } from './n1-check.mjs';
 import {
-  buildPattern, checkBjtQuestion, checkEnWord, checkJaWord, checkPattern, checkToeicQuestion, furiganaPairs, parseBjtText,
-  parseEnLine, parseJaLine, parseToeicText, validId,
+  buildPattern, checkBjtQuestion, checkEnWord, checkJaWord, checkLogiQuestion, checkLogiWord, checkPattern,
+  checkToeicQuestion, furiganaPairs, parseBjtText, parseEnLine, parseJaLine, parseLogiLine, parseToeicText, validId,
 } from './rules.mjs';
 
 const errors = [];
@@ -217,6 +217,78 @@ try {
   errors.push(`Sổ tay BJT: ${e.message}`);
 }
 
+// Khu Logistics: thuật ngữ tiếng Anh nghĩa Việt, câu luyện theo chủ điểm (cùng định dạng câu BJT) và sổ tay.
+const logiWords = load('content-src/logi', parseLogiLine, checkLogiWord);
+{
+  const ids = new Set();
+  const examples = new Set();
+  const posCount = new Map();
+  for (const w of logiWords) {
+    if (ids.has(w.id)) errors.push(`${w.id}: trùng ID`);
+    ids.add(w.id);
+    for (const e of w.examples) {
+      if (examples.has(e.text)) errors.push(`${w.id}: trùng câu ví dụ`);
+      examples.add(e.text);
+    }
+    posCount.set(w.pos, (posCount.get(w.pos) ?? 0) + 1);
+  }
+  for (const [pos, n] of posCount) if (n < 4) errors.push(`Logistics: từ loại ${pos} chỉ có ${n} từ (cần từ 4)`);
+}
+const logiTopics = [];
+const logiQuestions = [];
+const logiPrompts = new Set();
+for (const file of readdirSync('content-src/logi').filter((f) => /^questions-\d+\.txt$/.test(f)).sort()) {
+  let parsed = [];
+  try {
+    parsed = parseBjtText(read(`content-src/logi/${file}`));
+  } catch (e) {
+    errors.push(`logi/${file}: ${e.message}`);
+  }
+  for (const topic of parsed) {
+    const id = `lt:topic:${topic.key}`;
+    if (!logiTopics.some((t) => t.id === id)) {
+      if (!topic.name || !topic.structure) errors.push(`${id}: thiếu tên hoặc ghi nhớ`);
+      logiTopics.push({ id, name: topic.name, structure: topic.structure });
+    }
+    for (const { key, ...rest } of topic.questions) {
+      const q = { id: `lq:${key}`, topicId: id, ...rest, answerIndex: 0 };
+      if (!/^lq:[a-z0-9-]+$/.test(q.id)) errors.push(`ID không hợp lệ: ${q.id}`);
+      if (logiQuestions.some((o) => o.id === q.id)) errors.push(`${q.id}: trùng ID`);
+      checkLogiQuestion(q).forEach((e) => errors.push(e));
+      const text = `${q.context ?? ''}|${q.prompt}|${q.options[0]}`;
+      if (logiPrompts.has(text)) errors.push(`${q.id}: trùng câu hỏi`);
+      logiPrompts.add(text);
+      logiQuestions.push(q);
+    }
+  }
+}
+let logiGuide = '';
+try {
+  logiGuide = read('content-src/logi/guide.json');
+  const guide = JSON.parse(logiGuide);
+  const lessonIds = new Set(guide.lessons.map((l) => l.id));
+  if (lessonIds.size !== guide.lessons.length) errors.push('Sổ tay Logistics: trùng mã bài');
+  const used = new Set();
+  for (const g of guide.groups) {
+    if (!logiTopics.some((t) => t.id === g.topicId)) errors.push(`Sổ tay Logistics: không có chủ điểm ${g.topicId}`);
+    for (const id of g.lessons) {
+      if (!lessonIds.has(id)) errors.push(`Sổ tay Logistics: không có bài ${id}`);
+      used.add(id);
+    }
+  }
+  for (const l of guide.lessons) {
+    if (!used.has(l.id)) errors.push(`Sổ tay Logistics: bài ${l.id} không thuộc nhóm nào`);
+    if (!guide.groups.some((g) => g.topicId === l.topicId && g.lessons.includes(l.id))) errors.push(`Sổ tay Logistics: bài ${l.id} sai chủ điểm`);
+  }
+  for (const [q, lesson] of Object.entries(guide.questions ?? {})) {
+    if (!logiQuestions.some((x) => x.id === q)) errors.push(`Sổ tay Logistics: không có câu ${q}`);
+    if (!lessonIds.has(lesson)) errors.push(`Sổ tay Logistics: câu ${q} trỏ tới bài không có ${lesson}`);
+  }
+  for (const t of logiTopics) if (!guide.groups.some((g) => g.topicId === t.id)) warnings.push(`Sổ tay Logistics: chủ điểm ${t.id} chưa có bài`);
+} catch (e) {
+  errors.push(`Sổ tay Logistics: ${e.message}`);
+}
+
 // Đối chiếu cách đọc của cụm từ 2 kanji trở lên với JMdict (chỉ cảnh báo, cần người xem).
 const jmdictFlag = process.argv.indexOf('--jmdict');
 if (jmdictFlag > 0) {
@@ -257,6 +329,7 @@ console.log(`Từ N2: ${ja.length} · Từ TOEIC: ${en.length}`);
 console.log(`Mẫu N2: ${patterns.length} · Chủ điểm TOEIC: ${topics.length} · Câu TOEIC: ${toeic.length}`);
 console.log(`Từ N1: ${n1Words.length} · Mẫu N1: ${n1Patterns.length}`);
 console.log(`Từ BJT: ${bjtWords.length} · Chủ điểm BJT: ${bjtTopics.length} · Câu BJT: ${bjtQuestions.length} (nghe ${bjtQuestions.filter((q) => q.listening).length})`);
+console.log(`Thuật ngữ Logistics: ${logiWords.length} · Chủ điểm: ${logiTopics.length} · Câu: ${logiQuestions.length}`);
 console.log(`Lỗi: ${errors.length} · Cảnh báo: ${warnings.length}`);
 [...errors.map((e) => `LỖI ${e}`), ...warnings.map((w) => `CẢNH BÁO ${w}`)].forEach((m) => console.log(m));
 if (errors.length) process.exit(1);
@@ -281,6 +354,10 @@ write('bjt/words.json', itemsJson(bjtWords));
 write('bjt/topics.json', itemsJson(bjtTopics));
 write('bjt/questions.json', itemsJson(bjtQuestions));
 write('bjt/guide.json', bjtGuide);
+write('logi/words.json', itemsJson(logiWords));
+write('logi/topics.json', itemsJson(logiTopics));
+write('logi/questions.json', itemsJson(logiQuestions));
+write('logi/guide.json', logiGuide);
 write('manifest.json', `${JSON.stringify({
   version,
   files: [
@@ -294,6 +371,9 @@ write('manifest.json', `${JSON.stringify({
     { type: 'ja_word', path: 'bjt/words.json' },
     { type: 'toeic_topic', path: 'bjt/topics.json' },
     { type: 'toeic_question', path: 'bjt/questions.json' },
+    { type: 'en_word', path: 'logi/words.json' },
+    { type: 'toeic_topic', path: 'logi/topics.json' },
+    { type: 'toeic_question', path: 'logi/questions.json' },
   ],
 }, null, 2)}\n`);
 
@@ -325,5 +405,5 @@ const showToeic = (q) => [
 ].filter(Boolean).join('\n');
 mkdirSync('docs/mau', { recursive: true });
 writeFileSync(`docs/mau/mau-v${version}.md`,
-  `# Mẫu ngẫu nhiên 5% — nội dung phiên bản ${version}\n\n## Tiếng Nhật\n\n${sample(ja).map(show).join('\n\n')}\n\n## Tiếng Anh\n\n${sample(en).map(show).join('\n\n')}\n\n## Ngữ pháp N2\n\n${sample(patterns).map(showPattern).join('\n\n')}\n\n## Ngữ pháp TOEIC\n\n${sample(toeic).map(showToeic).join('\n\n')}\n\n## Từ BJT\n\n${sample(bjtWords).map(show).join('\n\n')}\n\n## Câu BJT\n\n${sample(bjtQuestions).map(showToeic).join('\n\n')}\n`);
+  `# Mẫu ngẫu nhiên 5% — nội dung phiên bản ${version}\n\n## Tiếng Nhật\n\n${sample(ja).map(show).join('\n\n')}\n\n## Tiếng Anh\n\n${sample(en).map(show).join('\n\n')}\n\n## Ngữ pháp N2\n\n${sample(patterns).map(showPattern).join('\n\n')}\n\n## Ngữ pháp TOEIC\n\n${sample(toeic).map(showToeic).join('\n\n')}\n\n## Từ BJT\n\n${sample(bjtWords).map(show).join('\n\n')}\n\n## Câu BJT\n\n${sample(bjtQuestions).map(showToeic).join('\n\n')}\n\n## Thuật ngữ Logistics\n\n${sample(logiWords).map(show).join('\n\n')}\n\n## Câu Logistics\n\n${sample(logiQuestions).map(showToeic).join('\n\n')}\n`);
 console.log(`Đã đóng gói phiên bản ${version}; mẫu: docs/mau/mau-v${version}.md`);

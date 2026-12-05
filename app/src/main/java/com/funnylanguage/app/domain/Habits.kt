@@ -19,9 +19,10 @@ object HabitRules {
         if (N2Skill.entries.any { it.kind in kinds }) add(Habit.N2_SKILL)
         if (ActivityKind.EN_VOCAB in kinds && ActivityKind.TOEIC_GRAMMAR in kinds) add(Habit.TOEIC)
         if (ActivityKind.BJT_VOCAB in kinds && ActivityKind.BJT_PRACTICE in kinds) add(Habit.BJT)
+        if (ActivityKind.LOGI_VOCAB in kinds && ActivityKind.LOGI_PRACTICE in kinds) add(Habit.LOGI)
     }
 
-    /** Thói quen BJT chỉ tính khi người dùng đã từng học khu BJT. */
+    /** Thói quen BJT và Logistics chỉ tính khi người dùng đã từng học khu đó. */
     val CORE = setOf(Habit.JA_VOCAB, Habit.N2_SKILL, Habit.TOEIC)
 
     /**
