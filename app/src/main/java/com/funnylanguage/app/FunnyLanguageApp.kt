@@ -91,6 +91,7 @@ open class FunnyLanguageApp : Application() {
     override fun onCreate() {
         super.onCreate()
         scope.launch {
+            container.settings.dropRemovedGameScores()
             val settings = container.settings.settings.first()
             container.reminders.applyAll(settings.allReminders(), ExistingWorkPolicy.KEEP)
             container.nightNag.apply(settings.nightNag, settings.nightNagStart)

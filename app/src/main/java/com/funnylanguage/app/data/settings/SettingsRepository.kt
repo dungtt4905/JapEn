@@ -133,6 +133,13 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         return best
     }
 
+    /** Xoá kỷ lục của trò "Chim vượt rừng" đã gỡ khỏi app. */
+    suspend fun dropRemovedGameScores() {
+        store.edit { prefs ->
+            prefs.asMap().keys.filter { it.name.startsWith("flight_best_") }.forEach { prefs.remove(it) }
+        }
+    }
+
     suspend fun setShowFurigana(show: Boolean) {
         store.edit { it[FURIGANA] = show }
     }
