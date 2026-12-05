@@ -68,6 +68,7 @@ import com.funnylanguage.app.ui.RubyText
 import com.funnylanguage.app.ui.Scene
 import com.funnylanguage.app.ui.SceneBackground
 import com.funnylanguage.app.ui.StatTile
+import com.funnylanguage.app.ui.sceneAccent
 import kotlinx.coroutines.launch
 
 /**
@@ -204,7 +205,7 @@ fun Header(title: String, position: Int, total: Int) {
                 title,
                 Modifier.weight(1f),
                 style = MaterialTheme.typography.titleSmall,
-                color = MaterialTheme.colorScheme.primary,
+                color = sceneAccent()?.strong ?: MaterialTheme.colorScheme.primary,
             )
             Text("$position/$total", style = MaterialTheme.typography.labelLarge)
         }

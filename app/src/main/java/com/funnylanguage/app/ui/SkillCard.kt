@@ -17,7 +17,9 @@ import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -113,8 +115,13 @@ fun SkillCard(
         )
         if (!day.done && running == null) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Box {
-                    TextButton({ menu = true }) { Text("Đổi kỹ năng hôm nay") }
+                Box(Modifier.weight(1f)) {
+                    // Nút phụ có viền, thẳng hàng với nút chính phía trên.
+                    OutlinedButton(
+                        { menu = true },
+                        Modifier.fillMaxWidth().heightIn(min = 48.dp),
+                        shape = MaterialTheme.shapes.medium,
+                    ) { Text("Đổi kỹ năng hôm nay") }
                     DropdownMenu(menu, { menu = false }) {
                         N2Skill.entries.filter { it != day.skill }.forEach { other ->
                             DropdownMenuItem(

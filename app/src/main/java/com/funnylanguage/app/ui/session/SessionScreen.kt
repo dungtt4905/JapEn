@@ -133,8 +133,12 @@ private fun VocabSessionScreen(container: AppContainer, model: SessionViewModel,
                 } else {
                     FlashcardFront(area, state.word, container.speaker)
                 }
-                CopyButton { copy(CopyText.word(state.word, state.revealed)) }
-                WordActions(state.word, container.study, canEdit = true) { vi, en ->
+                WordActions(
+                    state.word,
+                    container.study,
+                    canEdit = true,
+                    onCopy = { copy(CopyText.word(state.word, state.revealed)) },
+                ) { vi, en ->
                     model.editMeaning(state.word, vi, en)
                 }
             }
@@ -147,8 +151,12 @@ private fun VocabSessionScreen(container: AppContainer, model: SessionViewModel,
                 } else {
                     FlashcardFront(area, state.word, container.speaker)
                 }
-                CopyButton { copy(CopyText.word(state.word, state.revealed)) }
-                WordActions(state.word, container.study, canEdit = state.revealed) { vi, en ->
+                WordActions(
+                    state.word,
+                    container.study,
+                    canEdit = state.revealed,
+                    onCopy = { copy(CopyText.word(state.word, state.revealed)) },
+                ) { vi, en ->
                     model.editMeaning(state.word, vi, en)
                 }
             }
@@ -176,9 +184,13 @@ private fun VocabSessionScreen(container: AppContainer, model: SessionViewModel,
                 QuestionBody(state.question, state.selected, furigana, settings.showTranslation, model::choose)
                 if (state.selected != null) Verdict(state.selected == state.question.answerIndex)
                 UnstarPrompt(state.word.id, container.progress)
-                CopyButton { copy(CopyText.build(state.question, state.selected)) }
                 if (state.selected != null) WordDetail(state.word, furigana, container.speaker)
-                WordActions(state.word, container.study, canEdit = state.selected != null) { vi, en ->
+                WordActions(
+                    state.word,
+                    container.study,
+                    canEdit = state.selected != null,
+                    onCopy = { copy(CopyText.build(state.question, state.selected)) },
+                ) { vi, en ->
                     model.editMeaning(state.word, vi, en)
                 }
             }

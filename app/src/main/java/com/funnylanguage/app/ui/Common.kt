@@ -122,12 +122,23 @@ fun SectionCard(
     modifier: Modifier = Modifier,
     art: (@Composable () -> Unit)? = null,
     tree: Int = 0,
+    /** Dòng phụ nhỏ dưới tiêu đề, cho số liệu kèm theo để tiêu đề không bị xuống dòng. */
+    subtitle: String? = null,
     content: @Composable ColumnScope.() -> Unit,
 ) {
     AppCard(modifier, tree = tree) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Sprig()
-            Text(title, Modifier.weight(1f), style = MaterialTheme.typography.titleMedium)
+            Column(Modifier.weight(1f)) {
+                Text(title, style = MaterialTheme.typography.titleMedium)
+                if (subtitle != null) {
+                    Text(
+                        subtitle,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
             art?.invoke()
         }
         content()
@@ -198,6 +209,14 @@ fun StatTile(
     }
 }
 
+/** Màu nhấn của khu học ứng với cảnh đang hiện; null ở các màn chung (dùng màu chính của theme). */
+@Composable
+fun sceneAccent(): Accent? = when (LocalScene.current) {
+    Scene.JAPAN, Scene.MOMIJI -> Area.JA.accent
+    Scene.EUROPE -> Area.EN.accent
+    else -> null
+}
+
 /** Nút chính, cao và rộng hết thẻ. */
 @Composable
 fun BigButton(
@@ -210,6 +229,8 @@ fun BigButton(
 ) {
     val chirp = LocalChirp.current
     val voice = LocalScene.current.mascot.voice
+    // Không chỉ định thì lấy màu của khu đang đứng, để mọi nút chính trong một khu cùng một màu.
+    val accent = accent ?: sceneAccent()
     Button(
         {
             chirp(Cue.TAP, voice)

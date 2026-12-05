@@ -1,5 +1,6 @@
 package com.funnylanguage.app.ui
 
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.Box
@@ -80,7 +81,11 @@ fun SmallNest(modifier: Modifier = Modifier) {
 fun BirdProgress(fraction: Float, modifier: Modifier = Modifier) {
     val shown by animateFloatAsState(fraction.coerceIn(0f, 1f), label = "bird")
     BoxWithConstraints(modifier.fillMaxWidth().height(36.dp)) {
-        RoundedProgress(fraction, Modifier.align(Alignment.BottomCenter))
+        RoundedProgress(
+            fraction,
+            Modifier.align(Alignment.BottomCenter),
+            color = sceneAccent()?.strong ?: MaterialTheme.colorScheme.primary,
+        )
         val size = 32.dp
         Bird(
             LocalScene.current.mascot,

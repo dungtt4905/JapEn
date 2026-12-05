@@ -1,6 +1,12 @@
 package com.funnylanguage.app.ui.session
 
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
+import androidx.compose.material3.OutlinedIconButton
+import androidx.compose.runtime.remember
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
@@ -165,21 +171,54 @@ private fun Field(label: String, value: String, japanese: Boolean = false) {
 }
 
 /**
- * "Sửa nghĩa" và "Báo nghi sai". [canEdit] tắt khi câu hỏi chưa trả lời,
- * vì hộp sửa nghĩa sẽ làm lộ đáp án.
+ * Một hàng công cụ dưới thẻ: "Sao chép hỏi AI" và menu ⋯ chứa "Sửa nghĩa", "Báo nghi sai".
+ * [canEdit] tắt khi câu hỏi chưa trả lời, vì hộp sửa nghĩa sẽ làm lộ đáp án.
  */
 @Composable
 fun WordActions(
     word: Word,
     study: StudyRepository,
     canEdit: Boolean,
+    onCopy: () -> Unit,
     onEdit: (meaningVi: String, meaningEn: String) -> Unit,
 ) {
     var editing by rememberSaveable(word.id) { mutableStateOf(false) }
+    var menu by remember(word.id) { mutableStateOf(false) }
+    val report = rememberReport(word.id, "Báo nghi sai: ${word.headword}", study)
 
-    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        if (canEdit) TextButton({ editing = true }) { Text("Sửa nghĩa") }
-        ReportButton(word.id, "Báo nghi sai: ${word.headword}", study)
+    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        Box(Modifier.weight(1f)) { CopyButton(onCopy) }
+        Box {
+            // Viền cùng màu với nút "Sao chép hỏi AI" bên cạnh.
+            OutlinedIconButton(
+                { menu = true },
+                Modifier.size(48.dp),
+                shape = MaterialTheme.shapes.medium,
+                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+            ) {
+                Icon(AppIcons.More, "Thêm thao tác")
+            }
+            DropdownMenu(menu, { menu = false }) {
+                if (canEdit) {
+                    DropdownMenuItem(
+                        text = { Text("Sửa nghĩa") },
+                        leadingIcon = { Icon(AppIcons.Edit, null, Modifier.size(20.dp)) },
+                        onClick = {
+                            menu = false
+                            editing = true
+                        },
+                    )
+                }
+                DropdownMenuItem(
+                    text = { Text(report.label) },
+                    leadingIcon = { Icon(AppIcons.Flag, null, Modifier.size(20.dp)) },
+                    onClick = {
+                        menu = false
+                        report.open()
+                    },
+                )
+            }
+        }
     }
 
     if (editing) {

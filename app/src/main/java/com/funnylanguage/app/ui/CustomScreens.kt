@@ -2,7 +2,10 @@ package com.funnylanguage.app.ui
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.padding
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.size
@@ -48,13 +51,28 @@ fun TopicListScreen(container: AppContainer, onBack: () -> Unit, onOpen: (String
 
     AppScreen(title = Area.CUSTOM.title, onBack = onBack, scene = Area.CUSTOM.scene) {
         AreaBanner(Area.CUSTOM)
-        BigButton("Tạo chủ đề mới", { creating = true }, accent = Area.CUSTOM.accent)
         if (topics == null) return@AppScreen
         if (topics.isEmpty()) {
+            // Chưa có gì: một khối giữa trang có minh họa, lời dẫn và nút tạo ngay bên dưới.
             AppCard(tree = 1) {
-                EmptyNote("Chưa có chủ đề nào.")
-                Text("Tạo một chủ đề (ví dụ N1), rồi import file Excel từ vựng hoặc quiz.")
+                Column(
+                    Modifier.fillMaxWidth().padding(vertical = 12.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(10.dp),
+                ) {
+                    Bird(LocalScene.current.mascot, Modifier.size(72.dp), pose = Pose.TILT)
+                    Text("Chưa có chủ đề nào", style = MaterialTheme.typography.titleMedium)
+                    Text(
+                        "Tạo một chủ đề (ví dụ N1), rồi import file Excel từ vựng hoặc quiz để học thêm.",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        textAlign = TextAlign.Center,
+                    )
+                }
+                BigButton("Tạo chủ đề đầu tiên", { creating = true }, accent = Area.CUSTOM.accent)
             }
+        } else {
+            BigButton("Tạo chủ đề mới", { creating = true }, accent = Area.CUSTOM.accent)
         }
         topics.forEachIndexed { index, item -> TopicRow(item, index) { onOpen(item.topic.id) } }
     }

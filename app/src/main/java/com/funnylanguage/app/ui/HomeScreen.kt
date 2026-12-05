@@ -1,6 +1,9 @@
 package com.funnylanguage.app.ui
 
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -122,7 +125,25 @@ fun HomeScreen(
     }
 
     SceneBackground(Scene.FOREST, topLights = false) {
-    Scaffold(containerColor = Color.Transparent, contentColor = MaterialTheme.colorScheme.onBackground) { padding ->
+    Scaffold(
+        containerColor = Color.Transparent,
+        contentColor = MaterialTheme.colorScheme.onBackground,
+        // Ghim Thói quen và Cài đặt ở đáy để luôn thấy, không phải cuộn xuống mới tìm ra.
+        bottomBar = {
+            val fade = MaterialTheme.colorScheme.background
+            Row(
+                Modifier
+                    .fillMaxWidth()
+                    .background(Brush.verticalGradient(listOf(fade.copy(alpha = 0f), fade.copy(alpha = 0.92f), fade)))
+                    .navigationBarsPadding()
+                    .padding(start = 16.dp, end = 16.dp, top = 20.dp, bottom = 10.dp),
+                horizontalArrangement = Arrangement.spacedBy(14.dp),
+            ) {
+                WoodSign("Thói quen", BirdKind.KOTORI, onHabits, Modifier.weight(1f)) { SmallNest(Modifier.size(34.dp)) }
+                WoodSign("Cài đặt", BirdKind.OWL, onSettings, Modifier.weight(1f)) { Bird(BirdKind.OWL, Modifier.size(34.dp)) }
+            }
+        },
+    ) { padding ->
         Column(
             Modifier.padding(padding).fillMaxSize().verticalScroll(rememberScrollState())
                 .padding(horizontal = 16.dp, vertical = 12.dp),
@@ -150,10 +171,6 @@ fun HomeScreen(
             }
             Area.builtIn.forEach { area -> AreaCard(area, data) { onOpen(area) } }
             TopicsCard(data?.topics, onTopics)
-            Row(horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-                WoodSign("Thói quen", BirdKind.KOTORI, onHabits, Modifier.weight(1f)) { SmallNest(Modifier.size(34.dp)) }
-                WoodSign("Cài đặt", BirdKind.OWL, onSettings, Modifier.weight(1f)) { Bird(BirdKind.OWL, Modifier.size(34.dp)) }
-            }
         }
     }
     }

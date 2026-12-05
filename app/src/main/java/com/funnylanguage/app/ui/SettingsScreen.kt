@@ -11,6 +11,10 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.width
+import androidx.compose.material3.Icon
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.material3.AlertDialog
@@ -174,7 +178,7 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
                 val name = habit.label
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Text(name, Modifier.weight(1f))
-                    TextButton({ picking = habit }) { Text(reminder.time.format(clockTime)) }
+                    TimeChip(reminder.time.format(clockTime)) { picking = habit }
                     Switch(
                         reminder.enabled,
                         { enabled ->
@@ -213,10 +217,7 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
             }
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text("Bắt đầu nhắc lúc", Modifier.weight(1f))
-                TextButton(
-                    { pickingNag = true },
-                    Modifier.semantics { contentDescription = "Bắt đầu nhắc lúc $start" },
-                ) { Text(start) }
+                TimeChip(start, "Bắt đầu nhắc lúc $start") { pickingNag = true }
             }
             Text(
                 "Từ $start, còn mục chưa xong thì cứ 5 phút nhắc một lần đến hết ngày. " +
@@ -412,4 +413,21 @@ private fun TimeDialog(reminder: Reminder, onDismiss: () -> Unit, onPick: (minut
         confirmButton = { TextButton({ onPick(state.hour * 60 + state.minute) }) { Text("Lưu") } },
         dismissButton = { TextButton(onDismiss) { Text("Hủy") } },
     )
+}
+
+/** Giờ nhắc dạng nút có viền và biểu tượng đồng hồ, để thấy ngay là bấm vào đổi được. */
+@Composable
+private fun TimeChip(time: String, description: String? = null, onClick: () -> Unit) {
+    OutlinedButton(
+        onClick,
+        Modifier.padding(end = 8.dp).let { m ->
+            if (description == null) m else m.semantics { contentDescription = description }
+        },
+        shape = MaterialTheme.shapes.small,
+        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 6.dp),
+    ) {
+        Icon(AppIcons.Clock, null, Modifier.size(18.dp))
+        Spacer(Modifier.width(6.dp))
+        Text(time, style = MaterialTheme.typography.titleSmall)
+    }
 }

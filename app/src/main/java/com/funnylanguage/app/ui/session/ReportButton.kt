@@ -15,15 +15,19 @@ import androidx.compose.runtime.setValue
 import com.funnylanguage.app.data.study.StudyRepository
 import kotlinx.coroutines.launch
 
-/** "Báo nghi sai" cho một mục bất kỳ; [title] không được chứa đáp án hay cách đọc. */
+/** Trạng thái "Báo nghi sai" của một mục: [label] để hiện trên nút hoặc menu, [open] mở hộp ghi chú. */
+class ReportHandle(val label: String, val open: () -> Unit)
+
+/**
+ * Giữ trạng thái và hộp thoại "Báo nghi sai" cho một mục bất kỳ; nơi gọi tự chọn hiện ở nút hay menu.
+ * [title] không được chứa đáp án hay cách đọc.
+ */
 @Composable
-fun ReportButton(itemId: String, title: String, study: StudyRepository) {
+fun rememberReport(itemId: String, title: String, study: StudyRepository): ReportHandle {
     var reporting by rememberSaveable(itemId) { mutableStateOf(false) }
     var note by remember(itemId) { mutableStateOf<String?>(null) }
     val scope = rememberCoroutineScope()
     LaunchedEffect(itemId) { note = study.reportNote(itemId) }
-
-    TextButton({ reporting = true }) { Text(if (note == null) "Báo nghi sai" else "✓ Đã báo nghi sai") }
 
     if (reporting) {
         var text by rememberSaveable(itemId) { mutableStateOf(note.orEmpty()) }
@@ -57,4 +61,12 @@ fun ReportButton(itemId: String, title: String, study: StudyRepository) {
             },
         )
     }
+    return ReportHandle(if (note == null) "Báo nghi sai" else "✓ Đã báo nghi sai") { reporting = true }
+}
+
+/** "Báo nghi sai" dạng nút chữ. */
+@Composable
+fun ReportButton(itemId: String, title: String, study: StudyRepository) {
+    val report = rememberReport(itemId, title, study)
+    TextButton(report.open) { Text(report.label) }
 }

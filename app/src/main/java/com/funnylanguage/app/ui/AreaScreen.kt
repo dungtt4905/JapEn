@@ -322,7 +322,8 @@ private fun VocabCard(area: Area, overview: AreaOverview, onVocab: (extra: Boole
 @Composable
 private fun ToeicCard(toeic: ToeicOverview, onGrammar: (extra: Boolean) -> Unit) {
     SectionCard(
-        "Ngữ pháp TOEIC (${toeic.total} câu đang có)",
+        "Ngữ pháp TOEIC",
+        subtitle = "${toeic.total} câu đang có",
         art = { Bird(BirdKind.OWL, Modifier.size(44.dp), if (toeic.doneToday) Pose.HAPPY else Pose.PERCH) },
         tree = 1,
     ) {
@@ -400,7 +401,7 @@ private fun ProgressCard(area: Area, overview: AreaOverview) {
         Triple("Chưa học", overview.notStarted, MaterialTheme.colorScheme.surfaceContainerHighest),
     )
     val level = overview.level?.let { " $it" }.orEmpty()
-    SectionCard("Tiến độ$level (${overview.total} từ đang có)", tree = 3) {
+    SectionCard("Tiến độ$level", tree = 3, subtitle = "${overview.total} từ đang có") {
         Row(Modifier.fillMaxWidth().height(14.dp).clip(CircleShape)) {
             parts.filter { it.second > 0 }.forEach { (_, count, color) ->
                 // Phần rất nhỏ vẫn được giữ một vạch đủ nhìn thấy.
