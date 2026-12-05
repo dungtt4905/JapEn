@@ -214,3 +214,25 @@ trong lúc làm; chưa được người dùng xác nhận bản cuối.
 
 Còn giới hạn: nền ban đêm (đom đóm) của Chữ rơi chưa xem trên máy; trên màn bản đồ Hành trình, uiautomator không đọc
 được giao diện vì hoạt ảnh chạy liên tục.
+
+## Bản 2.6 (ngày 05/12/2026)
+
+File cài: `dist/Kotori-2.6.apk`. Nội dung phiên bản 34.
+
+- **Khu Tiếng Nhật thương mại (BJT)**, mục tiêu J2, tách riêng lịch ôn, lượng học, chuỗi ngày và thói quen: 561 từ
+  thương mại (không trùng N2), 201 câu luyện trong 14 chủ điểm (kính ngữ, tình huống công sở, email, đọc hiểu,
+  18 câu nghe hiểu đọc bằng giọng máy), sổ tay kính ngữ 15 bài. Thẻ ở màn hình chính ghi "Tiếng Nhật BJT".
+- **Phố của chim**: nghe khách nói rồi phục vụ (điền phiếu, trả tiền, chỉ đường), 7 nơi mở dần bằng xu. Khu BJT có
+  Quầy lễ tân, Ghi lời nhắn, Đặt văn phòng phẩm, Đặt phòng họp.
+
+Database 5 → 6 (thêm cột `listening` cho câu hỏi). Ngày "đủ" chỉ đòi thói quen BJT khi đã từng học khu BJT.
+
+Đã kiểm tra trên máy tính: 222 unit test, build bản release ký cùng khóa. Chưa chạy lint; chưa có test giao diện cho
+khu BJT và Phố của chim.
+
+Đã cài đè `Kotori-2.6.apk` lên máy (ngày 05/12/2026), máy báo đúng phiên bản 2.6. Đã thử trên máy: trang khu BJT,
+một câu luyện kính ngữ kèm giải thích và sổ tay, nơi Ghi lời nhắn của Phố của chim; chưa được người dùng xác nhận
+bản cuối.
+
+Còn giới hạn: nội dung BJT do Claude soạn, chưa có lượt rà độc lập; câu nghe hiểu chưa nghe thử trên máy; chưa chơi
+hết từng nơi của Phố của chim ở khu BJT.
