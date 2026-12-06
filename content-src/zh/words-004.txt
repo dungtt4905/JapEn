@@ -1,0 +1,23 @@
+# Từ vựng HSK1, nhóm 4: động từ thường dùng.
+有|yǒu|v|HỮU|có|to have|他【有】很多朋友。|Anh ấy có rất nhiều bạn.|你【有】杯子吗？|Bạn có cốc không?
+没有|méiyǒu|v|MỘT HỮU|không có, chưa|not to have|我【没有】钱。|Tôi không có tiền.|我今天【没有】工作。|Hôm nay tôi không phải đi làm.
+在|zài|v|TẠI|ở, tại; đang|to be at; (progressive)|我【在】家。|Tôi ở nhà.|他【在】看电视。|Anh ấy đang xem ti vi.
+去|qù|v|KHỨ|đi|to go|我想【去】商店。|Tôi muốn đi cửa hàng.|你【去】哪儿？|Bạn đi đâu?
+来|lái|v|LAI|đến, tới|to come|你什么时候【来】？|Khi nào bạn đến?|请【来】我家。|Mời đến nhà tôi.
+回|huí|v|HỒI|về, quay lại|to return|他明天【回】北京。|Mai anh ấy về Bắc Kinh.|你什么时候【回】家？|Khi nào bạn về nhà?
+做|zuò|v|TÁC|làm|to do, to make|你在【做】什么？|Bạn đang làm gì?|妈妈在【做】菜。|Mẹ đang nấu ăn.
+坐|zuò|v|TỌA|ngồi; đi (bằng phương tiện)|to sit; to travel by|你【坐】在这儿。|Bạn ngồi ở đây nhé.|我【坐】出租车去学校。|Tôi đi taxi đến trường.
+住|zhù|v|TRÚ|ở, sống|to live, to stay|你【住】在哪儿？|Bạn sống ở đâu?|我【住】在北京。|Tôi sống ở Bắc Kinh.
+吃|chī|v|NGẬT|ăn|to eat|我喜欢【吃】苹果。|Tôi thích ăn táo.|你【吃】饭了吗？|Bạn ăn cơm chưa?
+喝|hē|v|HÁT|uống|to drink|我【喝】茶。|Tôi uống trà.|你想【喝】水吗？|Bạn muốn uống nước không?
+买|mǎi|v|MÃI|mua|to buy|妈妈去商店【买】东西。|Mẹ đi cửa hàng mua đồ.|你想【买】什么？|Bạn muốn mua gì?
+想|xiǎng|v|TƯỞNG|muốn, nghĩ, nhớ|to want, to think, to miss|我【想】喝水。|Tôi muốn uống nước.|我很【想】家。|Tôi rất nhớ nhà.
+喜欢|xǐhuan|v|HỈ HOAN|thích|to like|我【喜欢】苹果。|Tôi thích táo.|她不【喜欢】喝茶。|Cô ấy không thích uống trà.
+爱|ài|v|ÁI|yêu; thích|to love|我【爱】我的妈妈。|Tôi yêu mẹ tôi.|他【爱】看电影。|Anh ấy thích xem phim.
+会|huì|v|HỘI|biết (nhờ học); sẽ|can; will|我【会】说汉语。|Tôi biết nói tiếng Trung.|明天他【会】来。|Mai anh ấy sẽ đến.
+能|néng|v|NĂNG|có thể, được phép|can, to be able to|你【能】来吗？|Bạn có thể đến không?|我今天不【能】去。|Hôm nay tôi không thể đi.
+开|kāi|v|KHAI|mở; lái; bật|to open; to drive; to turn on|请【开】门。|Xin hãy mở cửa.|商店八点【开】门。|Tám giờ cửa hàng mở cửa.
+睡觉|shuìjiào|v|THỤY GIÁC|ngủ|to sleep|我十点【睡觉】。|Mười giờ tôi đi ngủ.|他在家【睡觉】。|Anh ấy đang ngủ ở nhà.
+工作|gōngzuò|v|CÔNG TÁC|làm việc; công việc|to work; job|我在医院【工作】。|Tôi làm việc ở bệnh viện.|你的【工作】很忙吗？|Công việc của bạn có bận không?
+打电话|dǎ diànhuà|v|ĐẢ ĐIỆN THOẠI|gọi điện thoại|to make a phone call|我给妈妈【打电话】。|Tôi gọi điện cho mẹ.|他在【打电话】。|Anh ấy đang gọi điện thoại.
+下雨|xiàyǔ|v|HẠ VŨ|mưa|to rain|今天【下雨】。|Hôm nay trời mưa.|明天不【下雨】。|Mai trời không mưa.

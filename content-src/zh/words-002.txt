@@ -1,0 +1,29 @@
+# Từ vựng HSK1, nhóm 2: số đếm, ngày giờ.
+一|yī|num|NHẤT|một|one|我有【一】个朋友。|Tôi có một người bạn.|今天是星期【一】。|Hôm nay là thứ Hai.
+二|èr|num|NHỊ|hai|two|今天是五月【二】号。|Hôm nay là mồng hai tháng Năm.|【二】加三是五。|Hai cộng ba là năm.
+三|sān|num|TAM|ba|three|我有【三】本书。|Tôi có ba quyển sách.|现在是【三】点。|Bây giờ là ba giờ.
+四|sì|num|TỨ|bốn|four|他家有【四】个人。|Nhà anh ấy có bốn người.|【四】点我去学校。|Bốn giờ tôi đến trường.
+五|wǔ|num|NGŨ|năm|five|这本书【五】块钱。|Quyển sách này năm đồng.|我们【五】点回家。|Năm giờ chúng tôi về nhà.
+六|liù|num|LỤC|sáu|six|他有【六】个苹果。|Cậu ấy có sáu quả táo.|星期【六】我不工作。|Thứ Bảy tôi không làm việc.
+七|qī|num|THẤT|bảy|seven|商店里有【七】个人。|Trong cửa hàng có bảy người.|现在【七】点。|Bây giờ là bảy giờ.
+八|bā|num|BÁT|tám|eight|我家有【八】本书。|Nhà tôi có tám quyển sách.|【八】个人都很高兴。|Cả tám người đều rất vui.
+九|jiǔ|num|CỬU|chín|nine|现在是【九】点。|Bây giờ là chín giờ.|【九】个苹果多少钱？|Chín quả táo bao nhiêu tiền?
+十|shí|num|THẬP|mười|ten|这个杯子【十】块钱。|Cái cốc này mười đồng.|我有【十】个朋友。|Tôi có mười người bạn.
+几|jǐ|pron|KỶ|mấy (hỏi số lượng nhỏ)|how many|你有【几】个朋友？|Bạn có mấy người bạn?|你家有【几】口人？|Nhà bạn có mấy người?
+多少|duōshao|pron|ĐA THIỂU|bao nhiêu|how many, how much|这个苹果【多少】钱？|Quả táo này bao nhiêu tiền?|你们学校有【多少】学生？|Trường các bạn có bao nhiêu học sinh?
+个|gè|mw|CÁ|cái, quả, người (lượng từ chung)|general measure word|我想买一【个】杯子。|Tôi muốn mua một cái cốc.|这是三【个】苹果。|Đây là ba quả táo.
+岁|suì|mw|TUẾ|tuổi|years old|我今年十八【岁】。|Năm nay tôi mười tám tuổi.|你今年几【岁】？|Năm nay bạn mấy tuổi?
+年|nián|n|NIÊN|năm|year|我学汉语一【年】了。|Tôi học tiếng Hán được một năm rồi.|今【年】我二十岁。|Năm nay tôi hai mươi tuổi.
+月|yuè|n|NGUYỆT|tháng|month|现在是五【月】。|Bây giờ là tháng Năm.|八【月】我去北京。|Tháng Tám tôi đi Bắc Kinh.
+号|hào|mw|HIỆU|ngày (trong tháng), số|day of the month|今天是五月三【号】。|Hôm nay là mồng ba tháng Năm.|明天是几【号】？|Ngày mai là mồng mấy?
+星期|xīngqī|n|TINH KỲ|tuần; thứ trong tuần|week|今天是【星期】几？|Hôm nay là thứ mấy?|这个【星期】我不工作。|Tuần này tôi không đi làm.
+今天|jīntiān|n|KIM THIÊN|hôm nay|today|我【今天】很高兴。|Hôm nay tôi rất vui.|【今天】你想吃什么？|Hôm nay bạn muốn ăn gì?
+明天|míngtiān|n|MINH THIÊN|ngày mai|tomorrow|【明天】你去学校吗？|Ngày mai bạn đến trường không?|我们【明天】见。|Mai chúng ta gặp nhau.
+昨天|zuótiān|n|TẠC THIÊN|hôm qua|yesterday|我【昨天】去了商店。|Hôm qua tôi đã đi cửa hàng.|【昨天】天气很冷。|Hôm qua trời rất lạnh.
+点|diǎn|mw|ĐIỂM|giờ (chỉ giờ); chấm|o'clock; dot|现在八【点】。|Bây giờ là tám giờ.|我七【点】去学校。|Bảy giờ tôi đến trường.
+分钟|fēnzhōng|n|PHÂN CHUNG|phút|minute|我十【分钟】后回家。|Mười phút nữa tôi về nhà.|请等五【分钟】。|Xin đợi năm phút.
+现在|xiànzài|n|HIỆN TẠI|bây giờ|now|我【现在】在学校。|Bây giờ tôi đang ở trường.|他【现在】不在家。|Bây giờ anh ấy không ở nhà.
+时候|shíhou|n|THỜI HẬU|lúc, khi|time, when|你什么【时候】去学校？|Khi nào bạn đến trường?|我小的【时候】很喜欢吃苹果。|Hồi nhỏ tôi rất thích ăn táo.
+上午|shàngwǔ|n|THƯỢNG NGỌ|buổi sáng|morning|我【上午】去学校。|Buổi sáng tôi đến trường.|【上午】我不工作。|Buổi sáng tôi không làm việc.
+中午|zhōngwǔ|n|TRUNG NGỌ|buổi trưa|noon|【中午】我在家吃饭。|Buổi trưa tôi ăn cơm ở nhà.|他【中午】不睡觉。|Buổi trưa anh ấy không ngủ.
+下午|xiàwǔ|n|HẠ NGỌ|buổi chiều|afternoon|我【下午】去商店。|Buổi chiều tôi đi cửa hàng.|【下午】你有时间吗？|Buổi chiều bạn có thời gian không?

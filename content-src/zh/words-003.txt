@@ -1,0 +1,26 @@
+# Từ vựng HSK1, nhóm 3: con người, gia đình, trường học, ngôn ngữ.
+人|rén|n|NHÂN|người|person|他是中国【人】。|Anh ấy là người Trung Quốc.|商店里有很多【人】。|Trong cửa hàng có rất nhiều người.
+爸爸|bàba|n|BÀ BÀ|bố, ba|dad|我【爸爸】是医生。|Bố tôi là bác sĩ.|你【爸爸】工作吗？|Bố bạn có đi làm không?
+妈妈|māma|n|MÃ MÃ|mẹ|mom|我【妈妈】在家。|Mẹ tôi ở nhà.|【妈妈】做的菜很好吃。|Món mẹ nấu rất ngon.
+儿子|érzi|n|NHI TỬ|con trai|son|他的【儿子】八岁。|Con trai anh ấy tám tuổi.|我有一个【儿子】。|Tôi có một con trai.
+女儿|nǚ'ér|n|NỮ NHI|con gái|daughter|她的【女儿】很漂亮。|Con gái cô ấy rất xinh.|我有一个【女儿】。|Tôi có một con gái.
+朋友|péngyou|n|BẰNG HỮU|bạn bè|friend|我和【朋友】去商店。|Tôi và bạn đi cửa hàng.|我有很多【朋友】。|Tôi có rất nhiều bạn.
+同学|tóngxué|n|ĐỒNG HỌC|bạn học|classmate|我的【同学】都很高兴。|Các bạn học của tôi đều rất vui.|你们是【同学】吗？|Các bạn là bạn học à?
+老师|lǎoshī|n|LÃO SƯ|thầy giáo, cô giáo|teacher|我的【老师】是中国人。|Giáo viên của tôi là người Trung Quốc.|【老师】在学校工作。|Thầy cô làm việc ở trường.
+学生|xuésheng|n|HỌC SINH|học sinh|student|这个学校有很多【学生】。|Trường này có rất nhiều học sinh.|她是中国【学生】。|Cô ấy là học sinh Trung Quốc.
+先生|xiānsheng|n|TIÊN SINH|ông, ngài, chồng|Mr., sir|王【先生】是我的老师。|Ông Vương là giáo viên của tôi.|请问，您是李【先生】吗？|Xin hỏi, ngài là ông Lý phải không?
+小姐|xiǎojiě|n|TIỂU TỈ|cô, tiểu thư|Miss|王【小姐】很漂亮。|Cô Vương rất xinh.|李【小姐】是我的朋友。|Cô Lý là bạn của tôi.
+医生|yīshēng|n|Y SINH|bác sĩ|doctor|他是【医生】。|Anh ấy là bác sĩ.|【医生】在医院工作。|Bác sĩ làm việc ở bệnh viện.
+学校|xuéxiào|n|HỌC HIỆU|trường học|school|我在【学校】学习汉语。|Tôi học tiếng Hán ở trường.|你们【学校】大吗？|Trường các bạn có lớn không?
+学习|xuéxí|v|HỌC TẬP|học, học tập|to study|我喜欢【学习】汉语。|Tôi thích học tiếng Hán.|他在【学习】。|Cậu ấy đang học bài.
+汉语|Hànyǔ|n|HÁN NGỮ|tiếng Hán, tiếng Trung|Chinese language|你会说【汉语】吗？|Bạn biết nói tiếng Trung không?|我在学【汉语】。|Tôi đang học tiếng Trung.
+中国|Zhōngguó|n|TRUNG QUỐC|Trung Quốc|China|我想去【中国】。|Tôi muốn đi Trung Quốc.|【中国】很大。|Trung Quốc rất lớn.
+北京|Běijīng|n|BẮC KINH|Bắc Kinh|Beijing|【北京】很大。|Bắc Kinh rất lớn.|我想去【北京】。|Tôi muốn đi Bắc Kinh.
+字|zì|n|TỰ|chữ|character, word|这个【字】怎么读？|Chữ này đọc thế nào?|你会写这个【字】吗？|Bạn biết viết chữ này không?
+读|dú|v|ĐỘC|đọc|to read aloud|你会【读】这个字吗？|Bạn biết đọc chữ này không?|我在【读】书。|Tôi đang đọc sách.
+写|xiě|v|TẢ|viết|to write|我会【写】汉字。|Tôi biết viết chữ Hán.|请你【写】你的名字。|Xin bạn viết tên của bạn.
+书|shū|n|THƯ|sách|book|这是一本【书】。|Đây là một quyển sách.|我有很多汉语【书】。|Tôi có rất nhiều sách tiếng Trung.
+说|shuō|v|THUYẾT|nói|to speak|他会【说】汉语。|Anh ấy biết nói tiếng Trung.|老师【说】，明天不学习。|Thầy giáo nói mai không học.
+听|tīng|v|THÍNH|nghe|to listen|你【听】，他在说什么？|Bạn nghe xem, anh ấy đang nói gì?|请【听】老师说。|Hãy nghe thầy cô nói.
+看|kàn|v|KHÁN|xem, nhìn, đọc|to look, to watch|我在【看】书。|Tôi đang đọc sách.|你想【看】电影吗？|Bạn muốn xem phim không?
+看见|kànjiàn|v|KHÁN KIẾN|nhìn thấy|to see|你【看见】我的书了吗？|Bạn có thấy sách của tôi không?|我没【看见】他。|Tôi không nhìn thấy anh ấy.

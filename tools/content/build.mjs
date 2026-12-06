@@ -6,6 +6,7 @@ import { createReadStream, mkdirSync, readdirSync, readFileSync, writeFileSync }
 import { createInterface } from 'node:readline';
 import { pathToFileURL } from 'node:url';
 import { checkN1Pattern, checkN1Word } from './n1-check.mjs';
+import { buildZh } from './zh-build.mjs';
 import {
   buildPattern, checkBjtQuestion, checkEnWord, checkJaWord, checkLogiQuestion, checkLogiWord, checkPattern,
   checkToeicQuestion, furiganaPairs, parseBjtText, parseEnLine, parseJaLine, parseLogiLine, parseToeicText, validId,
@@ -332,6 +333,9 @@ try {
   errors.push(`Sổ tay Logistics: ${e.message}`);
 }
 
+// Khu tiếng Trung: từ HSK1, câu luyện, quiz cuối bài và sổ tay Lộ trình HSK1 (pinyin gắn tự động, xem zh.mjs).
+const zh = buildZh({ errors, warnings });
+
 // Đối chiếu cách đọc của cụm từ 2 kanji trở lên với JMdict (chỉ cảnh báo, cần người xem).
 const jmdictFlag = process.argv.indexOf('--jmdict');
 if (jmdictFlag > 0) {
@@ -373,6 +377,7 @@ console.log(`Mẫu N2: ${patterns.length} · Chủ điểm TOEIC: ${topics.lengt
 console.log(`Từ N1: ${n1Words.length} · Mẫu N1: ${n1Patterns.length}`);
 console.log(`Từ BJT: ${bjtWords.length} · Chủ điểm BJT: ${bjtTopics.length} · Câu BJT: ${bjtQuestions.length} (nghe ${bjtQuestions.filter((q) => q.listening).length})`);
 console.log(`Thuật ngữ Logistics: ${logiWords.length} · Chủ điểm: ${logiTopics.length} · Câu: ${logiQuestions.length}`);
+console.log(`Từ HSK1: ${zh.words.length} · Chủ điểm: ${zh.topics.length} · Câu: ${zh.questions.length} (nghe ${zh.questions.filter((q) => q.listening).length})`);
 console.log(`Lỗi: ${errors.length} · Cảnh báo: ${warnings.length}`);
 [...errors.map((e) => `LỖI ${e}`), ...warnings.map((w) => `CẢNH BÁO ${w}`)].forEach((m) => console.log(m));
 if (errors.length) process.exit(1);
@@ -401,6 +406,10 @@ write('logi/words.json', itemsJson(logiWords));
 write('logi/topics.json', itemsJson(logiTopics));
 write('logi/questions.json', itemsJson(logiQuestions));
 write('logi/guide.json', logiGuide);
+write('zh/words.json', itemsJson(zh.words));
+write('zh/topics.json', itemsJson(zh.topics));
+write('zh/questions.json', itemsJson(zh.questions));
+write('zh/guide.json', zh.guide);
 write('manifest.json', `${JSON.stringify({
   version,
   files: [
@@ -417,6 +426,9 @@ write('manifest.json', `${JSON.stringify({
     { type: 'en_word', path: 'logi/words.json' },
     { type: 'toeic_topic', path: 'logi/topics.json' },
     { type: 'toeic_question', path: 'logi/questions.json' },
+    { type: 'ja_word', path: 'zh/words.json' },
+    { type: 'toeic_topic', path: 'zh/topics.json' },
+    { type: 'toeic_question', path: 'zh/questions.json' },
   ],
 }, null, 2)}\n`);
 
@@ -448,5 +460,5 @@ const showToeic = (q) => [
 ].filter(Boolean).join('\n');
 mkdirSync('docs/mau', { recursive: true });
 writeFileSync(`docs/mau/mau-v${version}.md`,
-  `# Mẫu ngẫu nhiên 5% — nội dung phiên bản ${version}\n\n## Tiếng Nhật\n\n${sample(ja).map(show).join('\n\n')}\n\n## Tiếng Anh\n\n${sample(en).map(show).join('\n\n')}\n\n## Ngữ pháp N2\n\n${sample(patterns).map(showPattern).join('\n\n')}\n\n## Ngữ pháp TOEIC\n\n${sample(toeic).map(showToeic).join('\n\n')}\n\n## Từ BJT\n\n${sample(bjtWords).map(show).join('\n\n')}\n\n## Câu BJT\n\n${sample(bjtQuestions).map(showToeic).join('\n\n')}\n\n## Thuật ngữ Logistics\n\n${sample(logiWords).map(show).join('\n\n')}\n\n## Câu Logistics\n\n${sample(logiQuestions).map(showToeic).join('\n\n')}\n`);
+  `# Mẫu ngẫu nhiên 5% — nội dung phiên bản ${version}\n\n## Tiếng Nhật\n\n${sample(ja).map(show).join('\n\n')}\n\n## Tiếng Anh\n\n${sample(en).map(show).join('\n\n')}\n\n## Ngữ pháp N2\n\n${sample(patterns).map(showPattern).join('\n\n')}\n\n## Ngữ pháp TOEIC\n\n${sample(toeic).map(showToeic).join('\n\n')}\n\n## Từ BJT\n\n${sample(bjtWords).map(show).join('\n\n')}\n\n## Câu BJT\n\n${sample(bjtQuestions).map(showToeic).join('\n\n')}\n\n## Thuật ngữ Logistics\n\n${sample(logiWords).map(show).join('\n\n')}\n\n## Câu Logistics\n\n${sample(logiQuestions).map(showToeic).join('\n\n')}\n\n## Từ tiếng Trung\n\n${sample(zh.words).map(show).join('\n\n')}\n\n## Câu tiếng Trung\n\n${sample(zh.questions).map(showToeic).join('\n\n')}\n`);
 console.log(`Đã đóng gói phiên bản ${version}; mẫu: docs/mau/mau-v${version}.md`);

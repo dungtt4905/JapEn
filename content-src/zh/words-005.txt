@@ -1,0 +1,27 @@
+# Từ vựng HSK1, nhóm 5: nơi chốn, đồ vật, đồ ăn thức uống, tiền.
+家|jiā|n|GIA|nhà; gia đình|home, family|我【家】有四口人。|Nhà tôi có bốn người.|他不在【家】。|Anh ấy không ở nhà.
+商店|shāngdiàn|n|THƯƠNG ĐIẾM|cửa hàng|shop|这个【商店】很大。|Cửa hàng này rất lớn.|我在【商店】买东西。|Tôi mua đồ ở cửa hàng.
+饭馆|fànguǎn|n|PHẠN QUÁN|quán ăn, nhà hàng|restaurant|我们去【饭馆】吃饭。|Chúng tôi đi quán ăn ăn cơm.|这个【饭馆】的菜很好吃。|Món ăn của quán này rất ngon.
+医院|yīyuàn|n|Y VIỆN|bệnh viện|hospital|他在【医院】工作。|Anh ấy làm việc ở bệnh viện.|【医院】在学校前面。|Bệnh viện ở phía trước trường.
+出租车|chūzūchē|n|XUẤT TÔ XA|taxi|taxi|他坐【出租车】去医院。|Anh ấy đi taxi đến bệnh viện.|你想坐【出租车】吗？|Bạn muốn đi taxi không?
+飞机|fēijī|n|PHI CƠ|máy bay|plane|我坐【飞机】去北京。|Tôi đi máy bay đến Bắc Kinh.|【飞机】很大。|Máy bay rất lớn.
+电脑|diànnǎo|n|ĐIỆN NÃO|máy tính|computer|我的【电脑】很大。|Máy tính của tôi rất lớn.|我喜欢在【电脑】上学习汉语。|Tôi thích học tiếng Hán trên máy tính.
+电视|diànshì|n|ĐIỆN THỊ|ti vi|TV|我在看【电视】。|Tôi đang xem ti vi.|你家有【电视】吗？|Nhà bạn có ti vi không?
+电影|diànyǐng|n|ĐIỆN ẢNH|phim|movie|我们去看【电影】。|Chúng ta đi xem phim.|这个【电影】很好。|Bộ phim này rất hay.
+东西|dōngxi|n|ĐÔNG TÂY|đồ, đồ vật|thing, stuff|我想买【东西】。|Tôi muốn mua đồ.|这是什么【东西】？|Đây là đồ gì?
+衣服|yīfu|n|Y PHỤC|quần áo|clothes|这件【衣服】很漂亮。|Bộ quần áo này rất đẹp.|我想买【衣服】。|Tôi muốn mua quần áo.
+杯子|bēizi|n|BÔI TỬ|cốc, ly|cup, glass|桌子上有一个【杯子】。|Trên bàn có một cái cốc.|你的【杯子】很漂亮。|Cái cốc của bạn rất đẹp.
+桌子|zhuōzi|n|TRÁC TỬ|cái bàn|table|【桌子】上有一本书。|Trên bàn có một quyển sách.|这个【桌子】很大。|Cái bàn này rất to.
+椅子|yǐzi|n|Ỷ TỬ|cái ghế|chair|请坐在【椅子】上。|Mời ngồi lên ghế.|【椅子】在桌子后面。|Cái ghế ở sau cái bàn.
+水|shuǐ|n|THỦY|nước|water|请给我一杯【水】。|Cho tôi một cốc nước.|这杯【水】很冷。|Cốc nước này rất lạnh.
+水果|shuǐguǒ|n|THỦY QUẢ|hoa quả|fruit|我喜欢吃【水果】。|Tôi thích ăn hoa quả.|商店里有很多【水果】。|Trong cửa hàng có rất nhiều hoa quả.
+苹果|píngguǒ|n|BÌNH QUẢ|quả táo|apple|这个【苹果】很大。|Quả táo này rất to.|我想买五个【苹果】。|Tôi muốn mua năm quả táo.
+茶|chá|n|TRÀ|trà|tea|你喝【茶】吗？|Bạn uống trà không?|中国人喜欢喝【茶】。|Người Trung Quốc thích uống trà.
+菜|cài|n|THÁI|món ăn; rau|dish; vegetable|这个【菜】很好吃。|Món này rất ngon.|你想吃什么【菜】？|Bạn muốn ăn món gì?
+米饭|mǐfàn|n|MỄ PHẠN|cơm|cooked rice|我想吃【米饭】。|Tôi muốn ăn cơm.|【米饭】多少钱？|Cơm bao nhiêu tiền?
+钱|qián|n|TIỀN|tiền|money|这个多少【钱】？|Cái này bao nhiêu tiền?|他有很多【钱】。|Anh ấy có rất nhiều tiền.
+块|kuài|mw|KHỐI|đồng (tiền, khẩu ngữ); miếng|yuan (spoken); piece|这本书二十【块】。|Quyển sách này hai mươi đồng.|一个苹果三【块】。|Một quả táo ba đồng.
+本|běn|mw|BẢN|quyển (lượng từ của sách)|measure word for books|这【本】书很好。|Quyển sách này rất hay.|他买了一【本】汉语书。|Anh ấy đã mua một quyển sách tiếng Trung.
+狗|gǒu|n|CẨU|con chó|dog|我喜欢【狗】。|Tôi thích chó.|我的【狗】很大。|Con chó của tôi rất to.
+些|xiē|mw|TA|một vài, những|some, a few|我想买一【些】水果。|Tôi muốn mua một ít hoa quả.|这【些】书都是我的。|Những quyển sách này đều là của tôi.
+一点儿|yìdiǎnr|mw|NHẤT ĐIỂM NHI|một chút, một ít|a little|我想喝【一点儿】水。|Tôi muốn uống một chút nước.|今天有【一点儿】冷。|Hôm nay hơi lạnh.

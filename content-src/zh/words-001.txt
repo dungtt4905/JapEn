@@ -1,0 +1,32 @@
+# Từ vựng HSK1 (150 từ theo danh sách HSK 2.0 cấp 1), nhóm 1: chào hỏi và đại từ.
+# Định dạng (xem parseZhLine trong tools/content/zh.mjs), 10 trường:
+# chữ Hán|pinyin|từ loại|Hán Việt|nghĩa Việt|nghĩa Anh|ví dụ 1|dịch 1|ví dụ 2|dịch 2   (【】 đánh dấu đoạn chứa từ)
+# Ví dụ viết chữ Hán thuần: pinyin được gắn khi đóng gói từ bảng từ (content-src/zh/lexicon.tsv và chính các file words).
+# Từ loại: n v adj adv pron num mw part prep conj intj. Biến điệu 不 và 一 tự xử lý khi gắn pinyin.
+你|nǐ|pron|NỈ|bạn, anh, chị (ngôi thứ hai)|you|【你】是老师吗？|Bạn là giáo viên à?|【你】叫什么名字？|Bạn tên là gì?
+我|wǒ|pron|NGÃ|tôi, tớ|I, me|【我】是学生。|Tôi là học sinh.|【我】想喝茶。|Tôi muốn uống trà.
+他|tā|pron|THA|anh ấy, ông ấy, cậu ấy|he, him|【他】是我的朋友。|Anh ấy là bạn của tôi.|【他】在学校。|Cậu ấy ở trường.
+她|tā|pron|THA|cô ấy, chị ấy, bà ấy|she, her|【她】是我的老师。|Cô ấy là giáo viên của tôi.|【她】很漂亮。|Cô ấy rất xinh.
+我们|wǒmen|pron|NGÃ MÔN|chúng tôi, chúng ta|we, us|【我们】都是学生。|Chúng tôi đều là học sinh.|【我们】去商店。|Chúng ta đi cửa hàng.
+好|hǎo|adj|HẢO|tốt, hay, khỏe|good, well|你【好】！|Xin chào!|今天天气很【好】。|Hôm nay thời tiết rất đẹp.
+吗|ma|part|MA|…không? (trợ từ nghi vấn)|question particle|你是学生【吗】？|Bạn là học sinh à?|他是老师【吗】？|Anh ấy là giáo viên à?
+呢|ne|part|NI|còn…thì sao? (trợ từ)|and you? (particle)|我很好，你【呢】？|Tôi khỏe, còn bạn thì sao?|我是中国人，你【呢】？|Tôi là người Trung Quốc, còn bạn?
+的|de|part|ĐÍCH|của (trợ từ kết cấu)|of, possessive particle|这是我【的】书。|Đây là sách của tôi.|他是我【的】同学。|Cậu ấy là bạn học của tôi.
+是|shì|v|THỊ|là, phải|to be|我【是】中国人。|Tôi là người Trung Quốc.|他不【是】老师。|Anh ấy không phải là giáo viên.
+不|bù|adv|BẤT|không|not, no|我【不】喝茶。|Tôi không uống trà.|他【不】是学生。|Anh ấy không phải học sinh.
+谁|shéi|pron|THÙY|ai|who|【谁】是你的老师？|Ai là giáo viên của bạn?|他是【谁】？|Anh ấy là ai?
+什么|shénme|pron|THẬP MA|cái gì, gì|what|这是【什么】？|Đây là cái gì?|你想吃【什么】？|Bạn muốn ăn gì?
+叫|jiào|v|KHIẾU|gọi, tên là|to be called|我【叫】小明。|Tôi tên là Tiểu Minh.|他【叫】什么名字？|Anh ấy tên là gì?
+名字|míngzi|n|DANH TỰ|tên|name|你的【名字】是什么？|Tên của bạn là gì?|我的【名字】叫小明。|Tên tôi là Tiểu Minh.
+请|qǐng|v|THỈNH|xin mời, làm ơn|please, to invite|【请】坐。|Mời ngồi.|【请】喝茶。|Mời uống trà.
+谢谢|xièxie|v|TẠ TẠ|cảm ơn|thank you|【谢谢】你！|Cảm ơn bạn!|【谢谢】老师。|Cảm ơn thầy cô.
+不客气|bú kèqi|v|BẤT KHÁCH KHÍ|đừng khách sáo, không có gì|you're welcome|“谢谢你！”“【不客气】！”|"Cảm ơn bạn!" "Đừng khách sáo!"|你说“谢谢”，我说“【不客气】”。|Bạn nói "cảm ơn", tôi nói "đừng khách sáo".
+对不起|duìbuqǐ|v|ĐỐI BẤT KHỞI|xin lỗi|sorry|【对不起】，我不认识你。|Xin lỗi, tôi không quen bạn.|【对不起】，老师！|Xin lỗi thầy cô ạ!
+没关系|méi guānxi|v|MỘT QUAN HỆ|không sao, không hề gì|it doesn't matter|“对不起！”“【没关系】。”|"Xin lỗi!" "Không sao."|【没关系】，你请坐。|Không sao, mời bạn ngồi.
+再见|zàijiàn|v|TÁI KIẾN|tạm biệt, hẹn gặp lại|goodbye|老师，【再见】！|Tạm biệt thầy cô!|明天【再见】！|Hẹn mai gặp lại!
+喂|wèi|intj|ÚY|a lô, này (khi gọi điện)|hello (on the phone)|【喂】，你好！|A lô, xin chào!|【喂】，请问你是谁？|A lô, xin hỏi bạn là ai?
+认识|rènshi|v|NHẬN THỨC|quen, biết (người)|to know (a person)|我不【认识】他。|Tôi không quen anh ấy.|你【认识】我的同学吗？|Bạn có quen bạn học của tôi không?
+高兴|gāoxìng|adj|CAO HƯNG|vui, vui mừng|happy, glad|我很【高兴】。|Tôi rất vui.|很【高兴】认识你。|Rất vui được quen bạn.
+这|zhè|pron|GIÁ|đây, này|this|【这】是我的朋友。|Đây là bạn của tôi.|【这】是我的杯子。|Đây là cái cốc của tôi.
+那|nà|pron|NA|đó, kia|that|【那】是我的老师。|Đó là giáo viên của tôi.|【那】是我的狗。|Kia là con chó của tôi.
+哪|nǎ|pron|NÃ|nào, đâu|which|你是【哪】国人？|Bạn là người nước nào?|你想买【哪】个？|Bạn muốn mua cái nào?

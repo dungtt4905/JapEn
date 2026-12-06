@@ -1,0 +1,22 @@
+# Từ vựng HSK1, nhóm 6: tính từ, phó từ, phương vị và từ để hỏi.
+大|dà|adj|ĐẠI|to, lớn|big|他家很【大】。|Nhà anh ấy rất lớn.|这个电脑不【大】。|Cái máy tính này không to.
+小|xiǎo|adj|TIỂU|nhỏ, bé|small|我的杯子很【小】。|Cốc của tôi rất nhỏ.|这个商店不【小】。|Cửa hàng này không nhỏ.
+多|duō|adj|ĐA|nhiều|many, much|商店里的人很【多】。|Người trong cửa hàng rất đông.|他的钱不【多】。|Tiền của anh ấy không nhiều.
+少|shǎo|adj|THIỂU|ít|few, little|我的朋友很【少】。|Bạn của tôi rất ít.|学校里的学生不【少】。|Học sinh trong trường không ít.
+热|rè|adj|NHIỆT|nóng|hot|今天很【热】。|Hôm nay rất nóng.|我想喝【热】茶。|Tôi muốn uống trà nóng.
+冷|lěng|adj|LÃNH|lạnh|cold|北京八月不【冷】。|Tháng Tám ở Bắc Kinh không lạnh.|我不喜欢喝【冷】水。|Tôi không thích uống nước lạnh.
+漂亮|piàoliang|adj|PHIÊU LƯỢNG|đẹp, xinh|beautiful, pretty|你的女儿很【漂亮】。|Con gái bạn rất xinh.|北京很【漂亮】。|Bắc Kinh rất đẹp.
+很|hěn|adv|NGẬN|rất|very|我今天【很】忙。|Hôm nay tôi rất bận.|这个杯子【很】漂亮。|Cái cốc này rất đẹp.
+太|tài|adv|THÁI|quá|too|【太】大了！|To quá!|今天【太】热了。|Hôm nay nóng quá.
+都|dōu|adv|ĐÔ|đều, cả|all, both|我们【都】去北京。|Chúng tôi đều đi Bắc Kinh.|他们【都】喜欢吃苹果。|Họ đều thích ăn táo.
+和|hé|conj|HÒA|và, với|and, with|爸爸【和】妈妈都在家。|Bố và mẹ đều ở nhà.|我【和】你是同学。|Tôi và bạn là bạn học.
+了|le|part|LIỄU|đã, rồi (trợ từ hoàn thành, thay đổi)|completion / change particle|我吃【了】饭。|Tôi đã ăn cơm.|天气热【了】。|Trời nóng lên rồi.
+天气|tiānqì|n|THIÊN KHÍ|thời tiết|weather|今天的【天气】很好。|Thời tiết hôm nay rất đẹp.|北京的【天气】怎么样？|Thời tiết Bắc Kinh thế nào?
+上|shàng|n|THƯỢNG|trên; lên|on, above|杯子在椅子【上】。|Cái cốc ở trên ghế.|书在桌子【上】。|Sách ở trên bàn.
+下|xià|n|HẠ|dưới; xuống|under, below|书在椅子【下】。|Sách ở dưới ghế.|桌子【下】有我的狗。|Dưới bàn có con chó của tôi.
+里|lǐ|n|LÝ|trong, bên trong|inside|我的书在家【里】。|Sách của tôi ở trong nhà.|学校【里】有一个商店。|Trong trường có một cửa hàng.
+前面|qiánmiàn|n|TIỀN DIỆN|phía trước|front|你在我【前面】。|Bạn ở phía trước tôi.|商店在学校【前面】。|Cửa hàng ở phía trước trường.
+后面|hòumiàn|n|HẬU DIỆN|phía sau|back, behind|商店在医院【后面】。|Cửa hàng ở phía sau bệnh viện.|我在你【后面】。|Tôi ở phía sau bạn.
+哪儿|nǎr|pron|NÃ NHI|ở đâu|where|你在【哪儿】工作？|Bạn làm việc ở đâu?|他的家在【哪儿】？|Nhà anh ấy ở đâu?
+怎么|zěnme|pron|CHẨM MA|thế nào, sao (hỏi cách thức)|how|你【怎么】去学校？|Bạn đến trường bằng cách nào?|这个【怎么】写？|Cái này viết thế nào?
+怎么样|zěnmeyàng|pron|CHẨM MA DẠNG|thế nào, ra sao|how about|你的工作【怎么样】？|Công việc của bạn thế nào?|这个菜【怎么样】？|Món này thế nào?
