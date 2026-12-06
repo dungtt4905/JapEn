@@ -1,0 +1,139 @@
+# Quiz cuối bài của Lộ trình HSK1 tiếng Trung: mỗi bài 3 câu, hỏi đúng nội dung bài đó.
+#   @topic|mã bài|-|-
+#   số|câu hỏi|đúng;sai;sai;sai|giải thích|lưu ý|ghi nhớ
+# ID câu: zb:<mã bài bỏ "zh-">-NN. Đáp án đúng ghi đầu tiên, app tự xáo. Không dùng dấu ; trong đáp án.
+
+@topic|zh-pinyin|-|-
+1|Một âm tiết pinyin gồm những phần nào?|Thanh mẫu, vận mẫu và thanh điệu;Chỉ gồm phụ âm đầu và nguyên âm;Chỉ gồm chữ Hán và nghĩa tiếng Việt;Chỉ gồm vận mẫu và dấu câu|Một âm tiết có thanh mẫu (có thể không có), vận mẫu và thanh điệu.|Âm tiết 好 hǎo: h + ao + thanh 3.|Thanh mẫu + vận mẫu + thanh điệu
+2|Pinyin dùng để làm gì?|Ghi cách đọc của chữ Hán bằng chữ La-tinh;Thay thế hoàn toàn chữ Hán trong văn bản;Ghi nghĩa tiếng Việt của từ;Ghi thứ tự nét của chữ Hán|Pinyin chỉ ghi âm đọc, không cho biết nghĩa và không thay chữ Hán.|Nhìn pinyin để đọc, nhìn chữ để hiểu nghĩa.|Pinyin = cách đọc chữ Hán
+3|Chữ q trong pinyin (như qù) gần với cách đọc nào nhất?|Gần "tch" bật hơi;Giống chữ "q" trong tiếng Việt;Giống chữ "k" không bật hơi;Giống chữ "x" tiếng Việt|q là âm mặt lưỡi bật hơi, không giống q tiếng Việt.|Người Việt hay đọc q như "qu".|q = bật hơi, j = không bật hơi
+
+@topic|zh-tones|-|-
+1|Thanh 1 (ˉ) đọc thế nào?|Cao, bằng, kéo dài;Đi lên như hỏi;Xuống thấp rồi lên;Rơi nhanh từ cao xuống|Thanh 1 giữ cao độ cao và đều, gần thanh ngang.|妈 mā là thanh 1.|Thanh 1 = cao bằng
+2|Trong 马 mǎ và 骂 mà, hai từ này khác nhau ở đâu?|Thanh điệu;Thanh mẫu;Vận mẫu;Số nét chữ|Cùng âm ma nhưng khác thanh nên nghĩa khác nhau: ngựa và mắng.|Đổi thanh là đổi nghĩa.|Cùng âm khác thanh = khác từ
+3|Thanh nhẹ (như trong 吗 ma) đọc thế nào?|Ngắn, nhẹ, không nhấn;Kéo dài và cao;Xuống rồi lên;Rơi mạnh xuống|Thanh nhẹ ngắn và không nhấn, không ghi dấu.|妈妈: âm tiết thứ hai là thanh nhẹ.|Thanh nhẹ = ngắn, nhẹ, không dấu
+
+@topic|zh-initials|-|-
+1|Cặp nào chỉ khác nhau ở chỗ bật hơi hay không bật hơi?|b và p;m và n;l và r;f và h|b không bật hơi, p bật hơi. Cặp d/t, g/k, j/q, zh/ch, z/c cũng vậy.|Dùng tờ giấy để kiểm tra.|b/p, d/t, g/k, j/q, zh/ch, z/c
+2|Nhóm thanh mẫu cuộn lưỡi gồm những âm nào?|zh, ch, sh, r;z, c, s;j, q, x;b, p, m, f|zh, ch, sh, r phải cuộn lưỡi lên. z, c, s đặt đầu lưỡi sau răng.|Nhầm zh với z rất phổ biến.|zh ch sh r = cuộn lưỡi
+3|Dùng tờ giấy trước miệng, âm nào làm tờ giấy bay rõ nhất?|p;b;d;g|p là âm bật hơi nên có luồng hơi mạnh, b không bật hơi.|Bật hơi: p t k q ch c.|Bật hơi = tờ giấy bay
+
+@topic|zh-finals|-|-
+1|Dấu thanh của hǎo đặt trên chữ nào?|a;h;o;không đặt dấu|Có a thì dấu thanh đặt trên a.|Thứ tự: a, rồi o hoặc e, rồi i hoặc u.|Ưu tiên a > o, e > i, u
+2|Hai vần mũi nào dễ nhầm nhau?|-n và -ng;-a và -o;-i và -u;-e và -er|an và ang khác nhau: sān (ba) khác sāng. Cần nghe kỹ phần cuối.|Vần -ng kéo âm mũi ở gốc lưỡi.|-n khác -ng
+3|Trong qù, chữ u thực ra đọc thế nào?|Đọc như ü;Đọc như u thường;Không đọc;Đọc như i|Sau j, q, x, chữ ü viết thành u nhưng đọc là ü.|Chỉ viết ü sau n, l: nǚ, lǜ.|j q x + u = ü
+
+@topic|zh-sandhi|-|-
+1|Hai thanh 3 đứng cạnh nhau (như 你好) đọc thế nào?|Thanh đầu thành thanh 2;Cả hai thành thanh 4;Thanh sau thành thanh 1;Giữ nguyên cả hai|Quy tắc: thanh 3 + thanh 3, thanh đầu đọc thành thanh 2: ní hǎo.|Chỉ đổi cách đọc, chữ pinyin có thể vẫn ghi gốc.|3 + 3 → 2 + 3
+2|不 trước thanh 4 đọc thế nào?|bú;bù;bǔ;bū|不 đứng trước thanh 4 thì biến thành thanh 2: 不是 bú shì.|Các trường hợp khác 不 vẫn là bù.|不 + thanh 4 = bú
+3|一 đứng trước thanh 4, như 一个, đọc thế nào?|yí;yī;yì;yǐ|一 + thanh 4 thì đọc thanh 2: yí gè. Trước thanh 1, 2, 3 thì đọc yì.|Đứng một mình, đếm số, thì giữ yī.|一 + thanh 4 = yí
+
+@topic|zh-hanzi|-|-
+1|App này dạy loại chữ nào?|Chữ giản thể;Chữ phồn thể;Chữ Nôm;Chữ Hán cổ|HSK dùng chữ giản thể, dùng ở Trung Quốc đại lục.|Phồn thể còn dùng ở Đài Loan, Hồng Kông.|HSK = giản thể
+2|Chữ 学 có âm Hán Việt là gì?|HỌC;HÓC;HỌA;HẠC|学 xué ứng với âm Hán Việt HỌC, như trong 学生 HỌC SINH.|Âm Hán Việt giúp nhớ chữ, nhưng đọc theo pinyin.|学 = HỌC
+3|Vì sao không nên chỉ dựa vào Hán Việt để hiểu từ tiếng Trung?|Nghĩa có thể khác, ví dụ 电脑 là máy tính;Vì Hán Việt luôn sai;Vì không có từ nào trùng Hán Việt;Vì chữ giản thể không có âm Hán Việt|Có nhiều từ nghĩa khác Hán Việt, và âm đọc luôn khác.|Dùng Hán Việt như gợi ý, không phải căn cứ.|Hán Việt = gợi ý, không phải đáp án
+
+@topic|zh-strokes|-|-
+1|Chữ 十 viết nét nào trước?|Nét ngang trước nét sổ;Nét sổ trước nét ngang;Từ phải sang trái;Từ dưới lên|Quy tắc: ngang trước sổ.|Nhớ: ngang trước sổ sau.|Ngang trước sổ
+2|Chữ 人 có thứ tự nét thế nào?|Phẩy trước mác;Mác trước phẩy;Cả hai viết cùng lúc;Tùy người viết|Quy tắc: phẩy trước mác.|人 gồm hai nét.|Phẩy trước mác
+3|Quy tắc nào đúng với chữ 三?|Trên trước dưới;Dưới trước trên;Phải trước trái;Giữa trước hai bên|Các nét ngang viết từ trên xuống dưới.|Trên trước dưới, trái trước phải.|Trên trước dưới
+
+@topic|zh-radicals|-|-
+1|Bộ 口 thường gợi ý nghĩa gì?|Miệng;Cây gỗ;Người;Lời nói|口 là miệng: 吃, 喝, 吗 đều liên quan miệng.|Đây chỉ là gợi ý.|口 = miệng
+2|Bộ 讠 thường có trong chữ nào?|说;好;吃;杯|讠 gợi lời nói: 说, 请, 谢.|好 có bộ nữ, 吃 có bộ khẩu, 杯 có bộ mộc.|讠 = lời nói
+3|Biết bộ thủ giúp ích gì?|Đoán nghĩa chữ mới;Biết chắc cách đọc chữ;Biết số nét chữ;Biết thanh điệu|Bộ thủ chủ yếu gợi nghĩa, không cho biết chắc cách đọc.|Phần còn lại của chữ thường gợi âm.|Bộ thủ gợi nghĩa
+
+@topic|zh-g-order|-|-
+1|Câu nào đúng?|我是学生。;我是很好。;我学生是。;是我学生。|是 nối hai danh từ: 我是学生. Trước tính từ không dùng 是.|Trật tự: chủ + 是 + danh từ.|Chủ + 是 + danh từ
+2|Phủ định của 我是老师 là gì?|我不是老师。;我没是老师。;我不有老师。;我是不老师。|是 phủ định bằng 不: 不是.|Không dùng 没 với 是.|不是
+3|Động từ tiếng Trung có chia theo ngôi không?|Không chia;Chia theo ngôi và thì;Chỉ chia ở quá khứ;Chỉ chia với tân ngữ|Động từ giữ nguyên hình thức, ý thời gian thể hiện bằng từ khác.|吃 dùng cho cả 我吃, 他吃.|Động từ không chia
+
+@topic|zh-g-ma|-|-
+1|Thêm gì vào cuối câu trần thuật để hỏi có/không?|吗;呢;了;的|Câu + 吗 thành câu hỏi có/không.|你是学生吗？|Câu + 吗
+2|Câu nào đúng?|你想吃什么？;你想吃什么吗？;什么你想吃？;你想什么吃？|Đã có từ để hỏi thì không thêm 吗, và từ để hỏi đứng đúng vị trí thông tin.|Khác tiếng Việt: không đưa lên đầu.|Từ để hỏi tại chỗ, không thêm 吗
+3|"Còn bạn thì sao?" nói thế nào?|你呢？;你吗？;你什么？;你几？|呢 hỏi ngược lại với cùng chủ đề đã nêu.|我很好，你呢？|呢 = còn... thì sao
+
+@topic|zh-g-adj|-|-
+1|Câu nào tự nhiên nhất?|今天很热。;今天是热。;今天热是。;今天有热。|Tính từ làm vị ngữ thường có 很 và không dùng 是.|Câu chỉ 今天热 nghe như đang so sánh.|Chủ + 很 + tính từ
+2|"Chúng tôi đều là học sinh" là câu nào?|我们都是学生。;我们是都学生。;都我们是学生。;我们是学生都。|都 đứng sau chủ ngữ, trước động từ.|都 đứng trước 是.|Chủ + 都 + vị ngữ
+3|"Quá lớn rồi!" nói thế nào?|太大了！;大太了！;很太大！;太是大！|太 + tính từ + 了 diễn tả quá mức.|Thường mang ý hơi phàn nàn.|太 + tính từ + 了
+
+@topic|zh-g-bu|-|-
+1|"Tôi không có tiền" nói thế nào?|我没有钱。;我不有钱。;我不是钱。;我没钱有。|Phủ định của 有 là 没有.|Không bao giờ nói 不有.|有 → 没有
+2|"Hôm qua tôi không đi" nên dùng chữ nào?|没;不;非;未|Việc đã xảy ra (hoặc không xảy ra) trong quá khứ dùng 没.|Thói quen, ý muốn dùng 不.|Quá khứ: 没
+3|不 trong 不是 đọc thế nào?|bú;bù;bǔ;bū|不 trước thanh 4 (是 shì) đọc thành bú.|不 + thanh 4 = bú.|不 + thanh 4 = bú
+
+@topic|zh-g-mw|-|-
+1|Lượng từ của sách là gì?|本;个;杯;件|本 dùng cho sách, vở.|一本书|本 cho sách
+2|Giữa số từ và danh từ phải có gì?|Lượng từ;Trợ từ 的;Từ 是;Không cần gì|Cấu trúc: số từ + lượng từ + danh từ, ví dụ 三个苹果.|Khác tiếng Việt không bắt buộc luôn.|Số + lượng + danh
+3|"Hai người" nói thế nào?|两个人;二个人;两人个;个两人|Trước lượng từ dùng 两 chứ không dùng 二.|二 dùng khi đếm, đọc số.|两 + lượng từ
+
+@topic|zh-g-time|-|-
+1|Câu nào đúng trật tự?|我七点去学校。;我去学校七点。;七点学校去我。;去学校我七点。|Thời gian đứng trước động từ.|Khác tiếng Việt hay để thời gian cuối câu.|Thời gian trước động từ
+2|"Bây giờ mấy giờ?" nói thế nào?|现在几点？;现在什么点？;现在多少点？;几点现在？|Hỏi giờ dùng 几点.|Số giờ thường dưới 13 nên dùng 几.|几点
+3|"Thứ Hai" là gì?|星期一;星期二;星期天;星期八|星期一 là thứ Hai. Chủ nhật là 星期天.|Số thứ tự cộng thẳng vào 星期.|星期 + số
+
+@topic|zh-g-have|-|-
+1|"Trên bàn có một quyển sách" là câu nào?|桌子上有一本书。;书有桌子上。;桌子上在一本书。;有桌子上一本书。|Nơi chốn + 有 + vật: ở đó có gì.|Khác 书在桌子上.|Nơi chốn + 有 + vật
+2|"Anh ấy ở trường" là câu nào?|他在学校。;他有学校。;他是在学校。;他学校在。|Người + 在 + nơi chốn: ở đâu.|Không cần thêm 是.|Người + 在 + nơi chốn
+3|Phủ định của 有 là gì?|没有;不有;不是;没在|有 phủ định bằng 没有.|Đừng nói 不有.|没有
+
+@topic|zh-g-modal|-|-
+1|"Tôi biết nói tiếng Trung" dùng từ nào?|会;想;能;要|会 chỉ kỹ năng đã học.|我会说汉语.|会 = biết (đã học)
+2|"Hôm nay tôi không thể đi" dùng từ nào?|能;会;想;的|能 chỉ điều kiện cho phép hoặc khả năng lúc này.|我今天不能去.|能 = có thể lúc này
+3|Từ năng nguyện đứng ở đâu?|Trước động từ chính;Sau động từ chính;Cuối câu;Trước chủ ngữ|想, 会, 能 đứng trước động từ chính.|我想喝水.|Năng nguyện + động từ
+
+@topic|zh-g-le|-|-
+1|了 sau động từ thường báo điều gì?|Việc đã hoàn thành;Việc sẽ xảy ra;Việc đang xảy ra;Việc không thể xảy ra|了 sau động từ báo hoàn thành.|Không phải thì quá khứ nói chung.|Động từ + 了
+2|了 ở cuối câu như 天气热了 báo điều gì?|Tình trạng mới;Câu hỏi;Mệnh lệnh;Phủ định|了 cuối câu báo sự thay đổi.|天气热了 nghĩa là trời nóng lên rồi.|Cuối câu + 了 = đổi trạng thái
+3|"Tôi chưa ăn cơm" nói thế nào?|我没吃饭。;我不吃了饭。;我没吃了饭。;我吃了没饭。|Phủ định việc đã xảy ra: 没 và bỏ 了.|Không dùng 没 cùng 了.|没 + động từ
+
+@topic|zh-g-de|-|-
+1|"Sách của tôi" nói thế nào?|我的书;书我的;我书的;的我书|Sở hữu + 的 + danh từ.|Đứng sau chủ sở hữu.|Sở hữu + 的 + danh
+2|Trường hợp nào có thể bỏ 的?|Mẹ tôi (我妈妈);Cốc của tôi;Sách của thầy;Xe của bạn|Với người thân thiết hoặc nơi gần gũi thường bỏ 的.|我妈妈 và 我家 không cần 的.|Thân thiết có thể bỏ 的
+3|"Bộ quần áo đẹp" nói thế nào?|漂亮的衣服;漂亮衣服的;衣服的漂亮;的漂亮衣服|Tính từ + 的 + danh từ để bổ nghĩa.|Tính từ đứng trước danh từ.|Tính từ + 的 + danh từ
+
+@topic|zh-d-greet|-|-
+1|Khi nói với người lớn tuổi nên dùng từ nào cho "bạn"?|您;你;他;我们|您 là cách xưng hô lịch sự.|您好 trang trọng hơn 你好.|您 = lịch sự
+2|Đáp lại 谢谢 thế nào?|不客气;对不起;再见;没有|不客气 nghĩa là đừng khách sáo.|没关系 là đáp lại 对不起.|谢谢 → 不客气
+3|Đáp lại 对不起 thế nào?|没关系;不客气;谢谢;你好|没关系 nghĩa là không sao đâu.|Đừng nhầm với 不客气.|对不起 → 没关系
+
+@topic|zh-d-intro|-|-
+1|"Bạn tên là gì?" nói thế nào?|你叫什么名字？;你是什么名字？;你什么叫？;你名字叫？|叫 nghĩa là tên là.|我叫小明.|叫什么名字
+2|"Rất vui được làm quen" nói thế nào?|很高兴认识你。;我很认识你。;你好高兴。;再见高兴。|高兴 nghĩa là vui.|Dùng khi gặp lần đầu.|很高兴认识你
+3|"Tôi là người Trung Quốc" nói thế nào?|我是中国人。;我是中国。;我中国人是。;我有中国人。|是 + quốc gia + 人 để nói quốc tịch.|Không đặt 是 cuối câu.|是 + nước + 人
+
+@topic|zh-d-family|-|-
+1|Số người trong gia đình dùng lượng từ nào?|口;个;本;岁|口 là lượng từ dùng cho số người trong nhà.|我家有四口人.|家 + 口
+2|"Bạn bao nhiêu tuổi?" nói thế nào?|你今年几岁？;你今年几年？;你今年多少个？;你几个岁？|岁 là tuổi, dùng 几 hỏi số nhỏ.|Có thể dùng 多大 cho người lớn.|几岁
+3|"Anh ấy là bố tôi" nói thế nào?|他是我爸爸。;他有我爸爸。;他在我爸爸。;他是爸爸我。|是 nối hai danh từ.|Không cần thêm 的 với người thân.|是 + người thân
+
+@topic|zh-d-shop|-|-
+1|"Cái này bao nhiêu tiền?" nói thế nào?|这个多少钱？;这个几钱？;这个钱多少？;这个有钱？|多少钱 dùng để hỏi giá.|Trả lời: 十块.|多少钱
+2|块 là gì?|Đồng (tiền);Cái;Quyển;Tuổi|块 là cách nói miệng của đồng.|Văn viết dùng 元.|块 = đồng
+3|"Tôi muốn mua hai quả táo" là câu nào?|我想买两个苹果。;我想买二个苹果。;我买想两苹果。;我想两买个苹果。|Số + lượng từ + danh từ, trước lượng từ dùng 两.|两 dùng trước lượng từ.|想买 + số + 个 + danh
+
+@topic|zh-d-time|-|-
+1|"Ngày mai gặp nhé" nói thế nào?|明天见！;昨天见！;今天不见！;明天来！|明天 là ngày mai, 见 là gặp.|昨天 là hôm qua.|明天见
+2|"Mấy giờ bạn đến?" dùng từ nào?|什么时候;多少;哪儿;怎么|Hỏi thời điểm dùng 什么时候 (hoặc 几点 khi hỏi giờ).|哪儿 hỏi nơi chốn.|什么时候 = khi nào
+3|3 giờ chiều đọc thế nào?|下午三点;三点下午;下午点三;三下午点|Buổi trong ngày đứng trước giờ.|Thứ tự: buổi, giờ.|Buổi + số + 点
+
+@topic|zh-d-food|-|-
+1|"Bạn muốn ăn gì?" nói thế nào?|你想吃什么？;你吃想什么？;什么你想吃吗？;你想什么吃？|想 + động từ + 什么.|Trả lời: 我想吃米饭.|想吃什么
+2|"Món này rất ngon" nói thế nào?|这个菜很好吃。;这个菜是好吃。;这个菜好吃是。;这个菜有好吃。|很 + 好吃 diễn tả ngon.|Không cần 是.|很好吃
+3|吃 và 喝 khác nhau thế nào?|吃 là ăn, 喝 là uống;吃 là uống, 喝 là ăn;Cùng nghĩa;Đều là nấu|Ăn dùng 吃 (吃饭), uống dùng 喝 (喝茶).|Hai chữ đều có bộ khẩu.|吃 = ăn, 喝 = uống
+
+@topic|zh-d-weather|-|-
+1|"Hôm nay trời nóng" nói thế nào?|今天很热。;今天是热。;今天有热。;热今天。|Tính từ làm vị ngữ, thường có 很.|Hỏi: 今天天气怎么样？|天气 + 很 + tính từ
+2|"Bệnh viện ở đâu?" nói thế nào?|医院在哪儿？;医院有哪儿？;哪儿医院？;医院哪儿是？|在 dùng để nói vị trí, 哪儿 hỏi nơi chốn.|Trả lời: 医院在学校前面.|在哪儿
+3|"Cửa hàng ở phía sau trường" là câu nào?|商店在学校后面。;商店有学校后面。;学校后面在商店。;商店后面学校在。|Vật + 在 + nơi chốn + phương vị.|前面 là phía trước.|在 + nơi + 后面
+
+@topic|zh-exam-tips|-|-
+1|Đề HSK1 gồm những phần nào?|Nghe và đọc;Chỉ viết;Chỉ nói;Nghe, nói, viết|HSK1 (hệ thi trắc nghiệm) chủ yếu có phần nghe và đọc.|Cấu trúc có thể thay đổi, hãy kiểm tra thông tin mới nhất.|HSK1 = nghe + đọc
+2|Điểm tối đa và điểm đạt thông thường của HSK1 là bao nhiêu?|200 điểm, cần 120 để đạt;100 điểm, cần 60 để đạt;300 điểm, cần 180 để đạt;500 điểm, cần 300 để đạt|Mỗi phần 100 điểm, tổng 200 điểm, đạt từ 120.|Đề thay đổi, kiểm tra thông báo mới nhất.|200 điểm, đạt từ 120
+3|Vì sao không nên đoán nghĩa chỉ dựa trên Hán Việt khi làm đề?|Nghĩa có thể khác, như 电脑;Vì đề không có từ Hán Việt;Vì Hán Việt luôn đúng;Vì không có từ đồng âm|Có từ nghĩa khác Hán Việt nên dễ bẫy.|Hãy nhớ nghĩa thực tế.|Cẩn thận với từ giả bạn
+
+@topic|zh-exam-review|-|-
+1|Từ nào là phủ định của 有?|没有;不有;不是;没在|有 phủ định bằng 没有.|Đây là điểm hay sai.|有 → 没有
+2|Thời gian đứng ở đâu so với động từ?|Trước động từ;Sau động từ;Cuối câu;Không có vị trí cố định|Từ chỉ thời gian đứng trước động từ.|我七点去学校.|Thời gian trước động từ
+3|Lượng từ nào dùng cho sách?|本;个;件;杯|本 là lượng từ của sách.|个 là lượng từ chung.|本 = sách

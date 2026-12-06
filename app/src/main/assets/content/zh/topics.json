@@ -1,3 +1,8 @@
 {"items":[
-
+{"id":"zt:topic:amthanh","name":"1. Phát âm: pinyin và thanh điệu","structure":"1. Phát âm: pinyin và thanh điệu"},
+{"id":"zt:topic:hantu","name":"2. Chữ Hán căn bản","structure":"2. Chữ Hán căn bản"},
+{"id":"zt:topic:nguphap1","name":"3. Ngữ pháp nền tảng","structure":"3. Ngữ pháp nền tảng"},
+{"id":"zt:topic:nguphap2","name":"3. Ngữ pháp mở rộng","structure":"3. Ngữ pháp mở rộng"},
+{"id":"zt:topic:hoithoai","name":"4. Hội thoại hằng ngày","structure":"4. Hội thoại hằng ngày"},
+{"id":"zt:topic:thithu","name":"5. Ôn và thi thử HSK1","structure":"5. Ôn và thi thử HSK1"}
 ]}
