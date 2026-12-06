@@ -71,7 +71,7 @@ object QuizGenerator {
     fun build(word: Word, pool: List<Word>, kind: QuestionKind, random: Random): Question? {
         // Đáp án nhiễu luôn cùng từ loại và không trùng nghĩa với từ đang hỏi.
         // So nghĩa tốn thời gian nên chỉ so tới khi đủ đáp án, không so cả danh sách.
-        val others = pool.filter { it.area == word.area && it.pos == word.pos }
+        val others = pool.filter { it.area == word.area && it.posGroup == word.posGroup }
             .shuffled(random)
             .asSequence()
             .filter { !sameMeaning(word, it) }

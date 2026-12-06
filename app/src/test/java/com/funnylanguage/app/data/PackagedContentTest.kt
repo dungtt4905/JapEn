@@ -98,6 +98,7 @@ class PackagedContentTest {
             val kind = when {
                 it.id.startsWith("bq:") -> QuestionKind.BJT
                 it.id.startsWith("lq:") || it.id.startsWith("lb:") -> QuestionKind.LOGI
+                it.id.startsWith("zq:") || it.id.startsWith("zb:") -> QuestionKind.ZH
                 else -> QuestionKind.TOEIC_GRAMMAR
             }
             Question(it.id, kind, it.prompt, it.options, it.answerIndex, context = it.context)
@@ -111,6 +112,7 @@ class PackagedContentTest {
             val language = when {
                 q.itemId.startsWith("n:") || q.itemId.startsWith("bq:") -> "tiếng Nhật"
                 q.itemId.startsWith("lq:") || q.itemId.startsWith("lb:") -> "logistics"
+                q.itemId.startsWith("zq:") || q.itemId.startsWith("zb:") -> "tiếng Trung"
                 else -> "tiếng Anh"
             }
             assertTrue(q.itemId, language in text.lineSequence().first())

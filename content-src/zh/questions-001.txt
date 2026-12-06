@@ -1,0 +1,158 @@
+# Câu luyện tiếng Trung HSK1. Cùng định dạng câu BJT (parseBjtText trong tools/content/rules.mjs):
+#   @topic|key|tên|ghi nhớ        (key trùng với nhóm trong guide.json, mở khóa theo mục "unlock")
+#   ~A：câu của người thứ nhất    (hội thoại nghe, gắn vào câu ngay sau)
+#   số|câu hỏi|đúng;sai;sai;sai|giải thích|lưu ý|ghi nhớ
+# Đáp án đúng ghi đầu tiên; app tự xáo. Không dùng dấu ; trong đáp án, không dùng | trong nội dung.
+# Chữ Hán viết thường, pinyin do công cụ tự gắn. Đáp án chỉ pinyin để ASCII-safe.
+
+@topic|amthanh|Phát âm: pinyin và thanh điệu|Bốn thanh: 1 cao bằng, 2 đi lên, 3 xuống rồi lên, 4 rơi nhanh. Biến điệu: 3+3 → 2+3, 不 + thanh 4 → bú, 一 + thanh 4 → yí.
+1|Chữ 妈 trong 妈妈 có thanh điệu nào?|Thanh 1;Thanh 2;Thanh 3;Thanh 4|妈 mā là thanh 1: cao và đều.|Thanh 1 gần thanh ngang tiếng Việt.|妈 = mā (thanh 1)
+2|Chữ 马 (con ngựa) có thanh điệu nào?|Thanh 3;Thanh 1;Thanh 2;Thanh 4|马 mǎ là thanh 3: xuống thấp rồi lên.|Đừng đọc thành thanh hỏi tiếng Việt.|马 = mǎ (thanh 3)
+3|Chữ 骂 (mắng) có thanh điệu nào?|Thanh 4;Thanh 1;Thanh 2;Thanh 3|骂 mà là thanh 4: rơi nhanh từ cao xuống.|Thanh 4 dứt khoát.|骂 = mà (thanh 4)
+4|Chữ 学 trong 学生 đọc là gì?|xué;xuě;xuè;xuē|学 đọc xué, thanh 2.|Hán Việt: HỌC.|学 = xué
+5|Chữ 好 trong 你好 đọc là gì?|hǎo;háo;hào;hāo|好 hǎo là thanh 3.|Nghĩa: tốt.|好 = hǎo
+6|Chữ 吗 là trợ từ hỏi, thanh nào?|Thanh nhẹ;Thanh 1;Thanh 2;Thanh 4|吗 đọc ma, thanh nhẹ, ngắn và không nhấn.|Không ghi dấu.|吗 = ma (thanh nhẹ)
+7|你好 thực tế đọc thế nào do biến điệu?|ní hǎo;nǐ hǎo;nī hǎo;nì hǎo|Hai thanh 3 liền nhau thì chữ đầu đọc thanh 2.|App có thể ghi gốc hoặc đã biến điệu.|3 + 3 → 2 + 3
+8|不是 đọc thế nào do biến điệu?|bú shì;bù shì;bǔ shì;bū shì|不 trước thanh 4 đọc bú.|是 shì là thanh 4.|不 + thanh 4 = bú
+9|Cụm 一个 đọc thế nào?|yí gè;yī gè;yì gè;yǐ gè|一 trước thanh 4 đọc yí.|个 gè là thanh 4.|一 + thanh 4 = yí
+10|一天 đọc thế nào do biến điệu?|yì tiān;yí tiān;yī tiān;yǐ tiān|一 trước thanh 1, 2, 3 đọc yì.|天 tiān là thanh 1.|一 + thanh 1 = yì
+11|Âm nào là âm bật hơi?|q;j;zh;b|q là bật hơi, còn j, zh, b không bật hơi.|Dùng tờ giấy kiểm tra.|Bật hơi: p t k q ch c
+12|Chữ 去 (đi) đọc là gì?|qù;jù;chù;kù|去 đọc qù: q bật hơi, thanh 4.|Đừng đọc như "qu" tiếng Việt.|去 = qù
+13|Chữ 是 đọc là gì?|shì;sì;zhì;xì|是 shì: sh là âm cuộn lưỡi, thanh 4.|sh khác s.|是 = shì
+14|Chữ 四 và 十 khác nhau ở âm nào?|sì và shí (s và sh);sì và sī;shí và shǐ;sì và zì|四 sì (s, thanh 4), 十 shí (sh, thanh 2). Hai chữ này hay nhầm vì khác thanh mẫu.|Luyện cuộn lưỡi cho sh.|四 sì ≠ 十 shí
+15|Trong 女儿 nǚ'ér, dấu ' dùng để làm gì?|Tách hai âm tiết;Đánh dấu thanh nhẹ;Đánh dấu thanh 3;Không có tác dụng|Dấu cách ' tách âm tiết để không đọc nhầm thành nǜér.|Chỉ dùng khi dễ nhầm.|' tách âm tiết
+16|Dấu thanh của liù đặt trên chữ nào?|u;l;i;không có dấu|iu hoặc ui thì đặt dấu trên chữ đứng sau.|Đối với liù là chữ u.|iu → dấu trên u
+
+@topic|hantu|Chữ Hán căn bản|Chữ giản thể, thứ tự nét: ngang trước sổ, phẩy trước mác, trên trước dưới, trái trước phải, ngoài trước trong. Bộ thủ gợi nghĩa.
+1|Chữ 学 thuộc loại chữ nào?|Giản thể;Phồn thể;Chữ Nôm;Chữ Nhật|学 là chữ giản thể, dùng ở Trung Quốc đại lục và trong HSK.|Phồn thể còn dùng ở Đài Loan, Hồng Kông.|HSK = giản thể
+2|Chữ 国 có âm Hán Việt là gì?|QUỐC;QUÔC;QUỐT;QUẤC|国 guó là QUỐC, như trong 中国 TRUNG QUỐC.|Nghĩa: nước.|国 = QUỐC
+3|Chữ 书 có nghĩa là gì?|Sách;Bút;Bàn;Cửa|书 shū nghĩa là sách, Hán Việt THƯ.|本 là lượng từ của sách.|书 = sách
+4|Chữ 十 viết nét nào trước?|Nét ngang;Nét sổ;Nét phẩy;Nét mác|Ngang trước sổ.|Quy tắc thứ tự nét.|Ngang trước sổ
+5|Chữ 人 viết thế nào?|Phẩy rồi mác;Mác rồi phẩy;Ngang rồi sổ;Sổ rồi móc|人 có hai nét, phẩy trước mác.|Dạng thu gọn của người.|Phẩy trước mác
+6|Chữ 三 viết nét nào trước?|Nét trên cùng;Nét dưới cùng;Nét giữa;Nét sổ|Trên trước dưới.|Ba nét ngang viết từ trên xuống.|Trên trước dưới
+7|Chữ 明 gồm hai phần 日 và 月. Viết phần nào trước?|Phần trái 日;Phần phải 月;Cả hai cùng lúc;Tùy người viết|Trái trước phải.|Hai phần đứng cạnh nhau.|Trái trước phải
+8|Bộ 口 có trong chữ nào?|吃;好;桌;杯|吃 chī có bộ 口 (miệng). 好 bộ 女, 桌 bộ 木, 杯 bộ 木.|口 là miệng.|口 = miệng
+9|Bộ 讠 có trong chữ nào?|说;吃;好;喝|说 shuō có bộ 讠 (lời nói). 吃, 喝 bộ 口, 好 bộ 女.|讠 gợi lời nói.|讠 = lời nói
+10|Chữ 桌 (bàn) có bộ nào?|Bộ 木;Bộ 口;Bộ 女;Bộ 讠|桌 zhuō có bộ 木 (gỗ), vì bàn làm bằng gỗ.|Cũng thấy trong 椅 và 杯.|木 = gỗ
+11|Chữ 妈 có bộ nào gợi nghĩa?|Bộ 女;Bộ 口;Bộ 木;Bộ 讠|妈 có bộ 女, gợi phụ nữ, mẹ.|Phần còn lại 马 gợi âm mǎ.|女 = phụ nữ
+12|Chữ 饭 (cơm) có bộ nào?|Bộ 饣;Bộ 氵;Bộ 木;Bộ 女|饭 fàn có bộ 饣 liên quan đến thức ăn.|Bộ thủ chỉ gợi nghĩa.|饣 = thức ăn
+13|Chữ 电脑 nghĩa là gì?|Máy tính;Điện thoại;Ti vi;Ánh sáng|电脑 diànnǎo là máy tính, khác nghĩa Hán Việt "điện não".|Từ giả bạn.|电脑 = máy tính
+14|Chữ 医 trong 医生 có âm Hán Việt là gì?|Y;Ỷ;Ý;Ế|医 yī là Y, 医生 là Y SINH, bác sĩ.|Âm đọc yī, thanh 1.|医 = Y
+15|Chữ 工作 gōngzuò có nghĩa là gì?|Làm việc, công việc;Công cụ;Công viên;Công bằng|工作 dùng cho đi làm hoặc công việc.|Gần nghĩa Hán Việt CÔNG TÁC.|工作 = làm việc
+16|Chữ 汉 trong 汉语 có âm Hán Việt là gì?|HÁN;HẠN;HÁT;HÀN|汉 hàn là HÁN, 汉语 là HÁN NGỮ, tiếng Hán.|Trung Quốc gọi tiếng nói là 汉语.|汉语 = tiếng Hán
+
+@topic|nguphap1|Ngữ pháp nền tảng|Chủ + 是 + danh từ. Chủ + 很 + tính từ. Câu + 吗？ Số + lượng từ + danh từ. 不 phủ định thói quen, 没 phủ định đã xảy ra và có.
+1|Chọn câu đúng: "Tôi là học sinh."|我是学生。;我是很学生。;我学生是。;是我学生。|是 nối hai danh từ: 我是学生.|Trật tự giống tiếng Việt.|Chủ + 是 + danh từ
+2|Chọn câu đúng: "Anh ấy không phải bác sĩ."|他不是医生。;他没是医生。;他不有医生。;他是不医生。|是 phủ định bằng 不.|Không dùng 没 với 是.|不是
+3|Chọn câu đúng: "Cái cốc này rất đẹp."|这个杯子很漂亮。;这个杯子是漂亮。;这个杯子漂亮很。;这个杯子有漂亮。|Chủ + 很 + tính từ.|Không dùng 是 trước tính từ.|很 + tính từ
+4|Chọn câu đúng: "Bạn có phải học sinh không?"|你是学生吗？;你是吗学生？;你吗是学生？;吗你是学生？|Câu + 吗 thành câu hỏi.|吗 đứng cuối câu.|Câu + 吗
+5|Câu nào hỏi "Bạn muốn uống gì?"|你想喝什么？;你想喝什么吗？;你什么想喝？;什么你想喝？|Từ để hỏi tại chỗ, không thêm 吗.|喝什么 là đúng.|Từ hỏi tại chỗ
+6|Chọn từ thích hợp: 你家有（　）口人？|几;什么;哪儿;谁|Hỏi số lượng nhỏ dùng 几.|口 là lượng từ cho người trong nhà.|几 + lượng từ
+7|Chọn từ thích hợp: 你去（　）？|哪儿;什么;几;吗|Hỏi nơi đến dùng 哪儿.|去哪儿 là "đi đâu".|哪儿 = ở đâu
+8|"Còn bạn thì sao?" là câu nào?|你呢？;你吗？;你什么？;你几？|呢 hỏi ngược lại.|我很好，你呢？|呢 = còn... thì sao
+9|Chọn từ thích hợp: 今天（　）热。|很;是;有;在|Tính từ làm vị ngữ thường dùng 很.|Không dùng 是.|很 + tính từ
+10|Chọn câu đúng: "Chúng tôi đều là học sinh."|我们都是学生。;我们是都学生。;都我们是学生。;我们是学生都。|都 đứng trước động từ.|都 đứng sau chủ ngữ.|Chủ + 都 + vị ngữ
+11|Chọn câu đúng: "Tôi không có tiền."|我没有钱。;我不有钱。;我不是钱。;我没钱有。|有 phủ định bằng 没有.|Đừng dùng 不有.|有 → 没有
+12|Chọn từ thích hợp: 我（　）去北京。(không muốn, ý muốn)|不;没;非;未|Ý muốn, thói quen dùng 不.|没 dùng cho việc đã xảy ra.|不 cho ý muốn
+13|Chọn từ thích hợp: 我昨天（　）去学校。|没;不;未;很|Việc trong quá khứ dùng 没.|昨天 là hôm qua.|没 + động từ
+14|Chọn lượng từ: 一（　）书|本;个;杯;件|本 dùng cho sách.|个 là lượng từ chung.|本 cho sách
+15|Chọn lượng từ: 三（　）苹果|个;本;杯;口|个 dùng cho quả táo và nhiều vật khác.|本 chỉ dùng cho sách.|个 chung
+16|Chọn: "Hai cái cốc" là câu nào?|两个杯子;二个杯子;两杯个子;个两杯子|Trước lượng từ dùng 两.|二 dùng khi đếm số.|两 + lượng từ
+
+@topic|nguphap2|Ngữ pháp mở rộng|Thời gian trước động từ. 有: ở đó có gì; 在: ở đâu. 想, 会, 能 trước động từ. 了 báo hoàn thành hoặc thay đổi. 的 đứng sau chủ sở hữu.
+1|Chọn câu đúng: "Tôi đi trường lúc bảy giờ."|我七点去学校。;我去学校七点。;七点我学校去。;去学校七点我。|Thời gian đứng trước động từ.|Khác tiếng Việt.|Thời gian + động từ
+2|"Bây giờ mấy giờ?" là câu nào?|现在几点？;现在几个点？;现在什么点？;几点现在？|几点 hỏi giờ.|现在 là bây giờ.|几点
+3|Chọn từ thích hợp: 书在桌子（　）。|上;里;前;后|书在桌子上: sách ở trên bàn.|上 là trên.|在 + nơi + 上
+4|Chọn từ thích hợp: 桌子上（　）一本书。|有;在;是;很|Nơi chốn + 有 + vật: có.|Trên bàn có sách.|Nơi + 有 + vật
+5|Chọn từ thích hợp: 他（　）学校。(anh ấy ở trường)|在;有;是;很|Người + 在 + nơi chốn.|在 = ở.|Người + 在 + nơi
+6|Chọn từ thích hợp: 我（　）说汉语。(biết nói)|会;想;能;是|会 chỉ kỹ năng đã học.|想 là muốn.|会 = biết
+7|Chọn từ thích hợp: 我今天不（　）去。(không thể đi vì bận)|能;会;是;很|能 chỉ khả năng, điều kiện.|不能 = không thể.|能 = có thể
+8|Chọn từ thích hợp: 我（　）喝水。(muốn)|想;会;有;在|想 là muốn.|想 + động từ.|想 = muốn
+9|Chọn câu đúng: "Tôi đã ăn cơm rồi."|我吃了饭。;我吃饭了了。;我了吃饭。;吃我饭了。|了 sau động từ báo hoàn thành.|Trật tự: chủ + động từ + 了 + tân ngữ.|Động từ + 了
+10|Chọn câu đúng: "Trời nóng lên rồi."|天气热了。;天气了热。;了天气热。;天气热是。|了 cuối câu báo thay đổi.|Tình trạng mới.|Cuối câu + 了
+11|"Tôi chưa ăn cơm" là câu nào?|我没吃饭。;我不吃了饭。;我没吃了饭。;我吃了没饭。|Việc chưa xảy ra dùng 没, bỏ 了.|Không dùng 没 cùng 了.|没 + động từ
+12|Chọn câu đúng: "Sách của tôi."|我的书;书我的;我书的;的我书|Sở hữu + 的 + danh từ.|的 đứng sau chủ sở hữu.|Sở hữu + 的
+13|Câu nào có thể bỏ 的?|我妈妈;我的书;我的杯子;我的电脑|Với người thân thiết thường bỏ 的.|我家 cũng vậy.|Thân thiết bỏ 的
+14|Chọn từ thích hợp: 这是（　）书。(sách của tôi)|我的;我了;我是;我很|我的书: sách của tôi.|的 chỉ sở hữu.|我的
+15|Chọn từ thích hợp: 商店在医院（　）。(phía trước)|前面;后面;里;上|前面 là phía trước.|后面 là phía sau.|前面 = phía trước
+16|Chọn câu đúng: "Ngày mai tôi không đi làm."|明天我不工作。;我明天不有工作。;我不工作明天。;明天不我工作。|Thời gian đứng đầu hoặc sau chủ ngữ.|不 đứng trước động từ.|Thời gian + 不 + động từ
+
+@topic|hoithoai|Hội thoại hằng ngày|Chào hỏi: 你好, 谢谢, 不客气, 对不起, 没关系, 再见. Hỏi tên: 你叫什么名字? Hỏi giá: 多少钱? Hỏi giờ: 几点? Hỏi nơi chốn: 在哪儿?
+~A：你好！
+~B：你好！你好吗？
+1|Nghe hội thoại: B hỏi gì?|Hỏi sức khỏe;Hỏi tên;Hỏi giá tiền;Hỏi giờ|你好吗 là hỏi bạn có khỏe không.|Câu chào đầu tiên.|你好吗 = khỏe không
+~A：谢谢！
+~B：不客气。
+2|Nghe hội thoại: A cảm ơn, B đáp lại thế nào?|B nói đừng khách sáo;B xin lỗi;B chào tạm biệt;B hỏi giá|不客气 là đáp lại lời cảm ơn.|没关系 là đáp lại xin lỗi.|谢谢 → 不客气
+~A：对不起！
+~B：没关系。
+3|Nghe hội thoại: A xin lỗi, B đáp thế nào?|B nói không sao;B nói đừng khách sáo;B hỏi tên;B nói tạm biệt|没关系 nghĩa là không sao.|对不起 là xin lỗi.|对不起 → 没关系
+~A：你叫什么名字？
+~B：我叫小明。
+4|Nghe hội thoại: Tên người đó là gì?|Tiểu Minh;Tiểu Hồng;Tiểu Lý;Tiểu Vương|叫 là tên là, B trả lời 小明.|你呢 để hỏi lại.|我叫 + tên
+~A：你家有几口人？
+~B：我家有四口人。
+5|Nghe hội thoại: Nhà B có mấy người?|Bốn người;Ba người;Hai người;Năm người|B nói 四口人: bốn người.|口 là lượng từ của người trong nhà.|四口人 = bốn người
+~A：这个苹果多少钱？
+~B：三块。
+6|Nghe hội thoại: Một quả táo giá bao nhiêu?|Ba đồng;Ba mươi đồng;Hai đồng;Năm đồng|三块 là ba đồng.|块 là đồng.|三块 = ba đồng
+~A：现在几点？
+~B：现在三点。
+7|Nghe hội thoại: Bây giờ mấy giờ?|Ba giờ;Hai giờ;Năm giờ;Tám giờ|三点 là ba giờ.|点 là giờ.|三点 = 3 giờ
+~A：我们什么时候见？
+~B：明天下午三点。
+8|Nghe hội thoại: Hai người gặp nhau lúc nào?|Ba giờ chiều ngày mai;Ba giờ sáng hôm nay;Hai giờ chiều ngày mai;Ba giờ chiều hôm qua|明天下午三点 là ba giờ chiều ngày mai.|明天 là ngày mai.|Thứ tự: ngày, buổi, giờ
+~A：你想吃什么？
+~B：我想吃米饭。
+9|Nghe hội thoại: B muốn ăn gì?|Cơm;Táo;Trà;Nước|B nói 想吃米饭: muốn ăn cơm.|米饭 là cơm.|想吃 = muốn ăn
+~A：你想喝什么？
+~B：我想喝茶。
+10|Nghe hội thoại: B muốn uống gì?|Trà;Nước;Sữa;Cà phê|B nói 想喝茶: muốn uống trà.|喝 là uống.|想喝 = muốn uống
+~A：今天天气怎么样？
+~B：今天很冷。
+11|Nghe hội thoại: Hôm nay thời tiết thế nào?|Rất lạnh;Rất nóng;Đang mưa;Rất đẹp|B nói 很冷: rất lạnh.|冷 là lạnh.|很冷 = rất lạnh
+~A：请问，医院在哪儿？
+~B：在商店后面。
+12|Nghe hội thoại: Bệnh viện ở đâu?|Phía sau cửa hàng;Phía trước cửa hàng;Trong cửa hàng;Trên cửa hàng|后面 là phía sau.|请问 là xin hỏi.|后面 = phía sau
+~A：你喜欢喝茶吗？
+~B：我很喜欢。
+13|Nghe hội thoại: A hỏi gì?|Có thích uống trà không;Có uống nước không;Có muốn ăn cơm không;Có thích ăn táo không|喜欢喝茶吗 là hỏi có thích uống trà không.|吗 hỏi có/không.|喜欢 = thích
+~A：你做什么工作？
+~B：我是老师。
+14|Nghe hội thoại: B làm nghề gì?|Giáo viên;Bác sĩ;Học sinh;Nhân viên cửa hàng|B nói 我是老师: là giáo viên.|做什么工作 hỏi nghề.|老师 = giáo viên
+~A：你在哪儿？
+~B：我在家。
+15|Nghe hội thoại: B ở đâu?|Ở nhà;Ở trường;Ở bệnh viện;Ở cửa hàng|在家 là ở nhà.|在 là ở.|在家 = ở nhà
+~A：你住在哪儿？
+~B：我住在北京。
+16|Nghe hội thoại: B sống ở đâu?|Bắc Kinh;Trung Quốc;Thượng Hải;Hà Nội|B nói 住在北京: sống ở Bắc Kinh.|住 là sống, ở.|住在 + nơi
+
+@topic|thithu|Ôn và thi thử HSK1|Đề HSK1 có nghe và đọc, tổng 200 điểm, đạt từ 120. Chú ý số, giờ, lượng từ, vị trí thời gian và 不/没.
+1|Chọn câu đúng: "Hôm nay là thứ Hai."|今天是星期一。;今天是星期天。;今天星期是一。;今天是一星期。|星期一 là thứ Hai.|星期 + số.|星期一 = thứ Hai
+2|Chọn câu đúng: "Tôi có một người bạn."|我有一个朋友。;我有一朋友。;我一个有朋友。;我有朋友一个。|Số + lượng từ + danh từ.|个 là lượng từ chung.|Số + 个 + danh
+3|Chọn câu đúng: "Tôi không biết nói tiếng Trung."|我不会说汉语。;我没会说汉语。;我不能有说汉语。;我会不说汉语。|不会 là không biết (kỹ năng).|没 dùng cho việc đã xảy ra.|不 + 会
+4|Chọn câu đúng: "Quả táo này bao nhiêu tiền?"|这个苹果多少钱？;这个苹果几钱？;这个苹果钱多少？;这个钱苹果多少？|多少钱 hỏi giá.|Vị trí cố định.|多少钱
+5|Chọn từ thích hợp: 我（　）三个朋友。|有;在;是;很|有 là có.|Số lượng đi sau 有.|有 + số + 个
+6|Chọn từ thích hợp: 他八点（　）学校。|去;在;有;很|去 là đi.|Thời gian trước động từ.|Thời gian + 去
+7|Chọn từ thích hợp: 这是（　）水。(một cốc)|一杯;一个;一本;一件|杯 là lượng từ của cốc.|一杯水.|杯 cho cốc
+8|Chọn từ thích hợp: 今天（　）下雨。(không mưa)|不;没;很;是|Nói về hiện tại dùng 不.|没 dùng cho việc đã xảy ra.|不 + 下雨
+9|Chọn: "Anh ấy là bố tôi" là câu nào?|他是我爸爸。;他有我爸爸。;他在我爸爸。;他是爸爸我。|是 nối hai danh từ.|Không cần 的.|是 + người thân
+10|Chọn câu đúng: "Tôi đi taxi đến trường."|我坐出租车去学校。;我去学校坐出租车。;我出租车坐去学校。;我坐去出租车学校。|Phương tiện đứng trước động từ chính.|坐 là đi (bằng phương tiện).|坐 + phương tiện + 去
+~A：你几点去学校？
+~B：我七点去。
+11|Nghe hội thoại: Mấy giờ họ đến trường?|Bảy giờ;Sáu giờ;Tám giờ;Chín giờ|七点 là bảy giờ.|去 là đi.|七点去 = đi lúc bảy giờ
+~A：你想买什么？
+~B：我想买一本书。
+12|Nghe hội thoại: Họ mua gì?|Một quyển sách;Một cái cốc;Một bộ quần áo;Một quả táo|一本书 là một quyển sách.|本 là lượng từ của sách.|一本书
+~A：你家有几口人？
+~B：我家有三口人。
+13|Nghe hội thoại: Nhà B có mấy người?|Ba người;Hai người;Bốn người;Năm người|三口人 là ba người.|口 là lượng từ cho người trong nhà.|三口人
+~A：今天几号？
+~B：今天五号。
+14|Nghe hội thoại: Hôm nay là ngày mấy?|Mùng năm;Mùng ba;Mùng bảy;Mùng chín|五号 là ngày mùng năm.|号 là ngày.|五号
+~A：我们吃什么？
+~B：我们吃米饭和菜。
+15|Nghe hội thoại: Họ ăn gì?|Cơm và rau;Cơm và trà;Táo và nước;Trà và rau|米饭和菜 là cơm và món ăn.|和 là và.|米饭和菜
+~A：你在学什么？
+~B：我在学汉语。
+16|Nghe hội thoại: Học sinh học gì?|Tiếng Trung;Tiếng Anh;Toán;Âm nhạc|学汉语 là học tiếng Trung.|在学 là đang học.|学汉语

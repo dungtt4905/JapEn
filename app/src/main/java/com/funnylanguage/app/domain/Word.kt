@@ -26,6 +26,9 @@ data class Word(
 ) {
     val area: Area get() = ContentType.fromId(id).area
 
+    /** Nhóm từ loại dùng để chọn đáp án nhiễu: từ chức năng tiếng Trung gộp lại vì mỗi loại quá ít từ. */
+    val posGroup: String get() = if (area == Area.ZH && pos in FUNCTION_POS) "func" else pos
+
     /** Giọng đọc của từ và ví dụ; null với từ tự import không rõ ngôn ngữ. */
     val speech: SpeechLanguage?
         get() = when {
@@ -64,3 +67,4 @@ data class Word(
             else -> pos
         }
 }
+private val FUNCTION_POS = setOf("part", "prep", "conj", "intj")

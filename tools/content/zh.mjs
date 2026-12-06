@@ -271,7 +271,7 @@ export function parseZhLine(line) {
   if (f.length !== 10) throw new Error(`cần 10 trường, có ${f.length}`);
   const [word, kana, pos, hanViet, meaningVi, meaningEn, ex1, tr1, ex2, tr2] = f;
   return {
-    id: `z:${word}:${kana}`, word, kana, pos, ...(hanViet ? { hanViet } : {}), meaningVi, meaningEn,
+    id: `z:${word}:${kana.replace(/\s+/g, '')}`, word, kana, pos, ...(hanViet ? { hanViet } : {}), meaningVi, meaningEn,
     examples: [parseExample(ex1, tr1), parseExample(ex2, tr2)],
   };
 }

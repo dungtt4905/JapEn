@@ -222,7 +222,7 @@ object RainQuestions {
         val poolKana = pool.mapNotNull { it.kana }.distinct()
         return words.mapNotNull { word ->
             val candidates = pool.filter { !QuizGenerator.sameMeaning(word, it) && it.headword != word.headword }
-            val samePos = candidates.filter { it.pos == word.pos }.shuffled(random)
+            val samePos = candidates.filter { it.posGroup == word.posGroup }.shuffled(random)
             val others = candidates.filter { it.pos != word.pos }.shuffled(random)
             val distractors = (samePos + others).distinctBy { it.headword }.take(OPTIONS - 1)
             if (distractors.size < OPTIONS - 1) return@mapNotNull null
