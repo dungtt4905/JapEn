@@ -27,6 +27,7 @@ class GameWords(
             Area.JA -> ContentType.JA_WORD
             Area.BJT -> ContentType.BJT_WORD
             Area.LOGI -> ContentType.LOGI_WORD
+            Area.ZH -> ContentType.ZH_WORD
             else -> ContentType.EN_WORD
         }
         val all = study.words(area)

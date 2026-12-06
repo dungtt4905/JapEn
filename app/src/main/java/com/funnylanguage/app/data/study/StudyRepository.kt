@@ -62,12 +62,14 @@ class StudyRepository(
         Area.JA -> ContentType.JA_WORD
         Area.BJT -> ContentType.BJT_WORD
         Area.LOGI -> ContentType.LOGI_WORD
+        Area.ZH -> ContentType.ZH_WORD
         Area.EN, Area.CUSTOM -> ContentType.EN_WORD
     }
     private fun vocabKind(area: Area) = when (area) {
         Area.JA -> ActivityKind.JA_VOCAB
         Area.BJT -> ActivityKind.BJT_VOCAB
         Area.LOGI -> ActivityKind.LOGI_VOCAB
+        Area.ZH -> ActivityKind.ZH_VOCAB
         Area.EN, Area.CUSTOM -> ActivityKind.EN_VOCAB
     }
     private fun today() = LocalDate.now(clock)
@@ -75,8 +77,13 @@ class StudyRepository(
     /** Các từ đang có trong nội dung, theo thứ tự học, đã áp nghĩa người dùng sửa. */
     suspend fun words(area: Area): List<Word> {
         val overrides = dao.overrides(type(area).prefix).associateBy { it.itemId }
-        val words = if (area.japanese) {
-            val rows = if (area == Area.BJT) content.bjtWords() else content.jaWords()
+        // Từ tiếng Trung nằm ở bảng ja_word: cột kana chứa pinyin.
+        val words = if (area.ruby) {
+            val rows = when (area) {
+                Area.BJT -> content.bjtWords()
+                Area.ZH -> content.zhWords()
+                else -> content.jaWords()
+            }
             rows.map {
                 Word(
                     it.id, it.word, it.kana, it.pos, it.hanViet, it.meaningVi, it.meaningEn,
@@ -219,6 +226,7 @@ class StudyRepository(
             }
             Area.BJT -> content.bjtQuestions().forEach { titles[it.id] = Furigana.plain(it.prompt) }
             Area.LOGI -> (content.logiQuestions() + content.logiReviewQuestions()).forEach { titles[it.id] = it.prompt }
+            Area.ZH -> (content.zhQuestions() + content.zhReviewQuestions()).forEach { titles[it.id] = Furigana.plain(it.prompt) }
             Area.EN, Area.CUSTOM -> content.toeicQuestions().forEach { titles[it.id] = it.prompt }
         }
         return starredItems(marks, titles, dao)
@@ -240,6 +248,10 @@ class StudyRepository(
             Area.LOGI -> {
                 content.logiQuestions().forEach { titles[it.id] = "Câu Logistics: ${it.prompt}" }
                 content.logiReviewQuestions().forEach { titles[it.id] = "Quiz bài đọc: ${it.prompt}" }
+            }
+            Area.ZH -> {
+                content.zhQuestions().forEach { titles[it.id] = "Câu tiếng Trung: ${Furigana.plain(it.prompt)}" }
+                content.zhReviewQuestions().forEach { titles[it.id] = "Quiz bài học: ${Furigana.plain(it.prompt)}" }
             }
             Area.EN, Area.CUSTOM -> content.toeicQuestions().forEach { titles[it.id] = "Câu TOEIC: ${it.prompt}" }
         }
@@ -266,6 +278,8 @@ class StudyRepository(
             ContentType.BJT_QUESTION -> error("Câu BJT không có nghĩa để sửa")
             ContentType.LOGI_WORD -> content.logiWords().first { it.id == itemId }.let { it.meaningVi to it.meaningEn }
             ContentType.LOGI_QUESTION, ContentType.LOGI_REVIEW -> error("Câu Logistics không có nghĩa để sửa")
+            ContentType.ZH_WORD -> content.zhWords().first { it.id == itemId }.let { it.meaningVi to it.meaningEn }
+            ContentType.ZH_QUESTION, ContentType.ZH_REVIEW -> error("Câu tiếng Trung không có nghĩa để sửa")
         }
         val vi = meaningVi.trim().takeIf { it.isNotEmpty() && it != original.first }
         val en = meaningEn.trim().takeIf { it.isNotEmpty() && it != original.second }

@@ -56,11 +56,12 @@ class ContentParser(private val source: ContentSource) {
         }
         // Từ khu BJT nằm chung loại file với từ tiếng Nhật, từ Logistics chung với từ tiếng Anh, câu BJT và Logistics
         // chung với câu TOEIC; phân biệt bằng tiền tố ID.
+        // Khu tiếng Trung: từ chung loại file với từ tiếng Nhật, câu chung với câu TOEIC.
         fun oneOf(id: String, vararg types: ContentType) =
             itemId(id, types.firstOrNull { id.startsWith(it.prefix) } ?: types.first())
 
         ja.forEach {
-            oneOf(it.id, ContentType.JA_WORD, ContentType.BJT_WORD)
+            oneOf(it.id, ContentType.JA_WORD, ContentType.BJT_WORD, ContentType.ZH_WORD)
             filled(it.id, it.word, it.kana, it.pos, it.meaningVi, it.meaningEn)
             // Ví dụ N1 chuyển từ file Excel có câu không chứa nguyên từ nên đoạn đích được để trống.
             examples(it.id, it.examples, targetOptional = it.level == JlptLevel.N1)
@@ -88,11 +89,16 @@ class ContentParser(private val source: ContentSource) {
         }
         val topicIds = topics.mapTo(HashSet()) { it.id }
         toeic.forEach {
-            oneOf(it.id, ContentType.TOEIC_QUESTION, ContentType.BJT_QUESTION, ContentType.LOGI_QUESTION, ContentType.LOGI_REVIEW)
+            oneOf(
+                it.id, ContentType.TOEIC_QUESTION, ContentType.BJT_QUESTION, ContentType.LOGI_QUESTION,
+                ContentType.LOGI_REVIEW, ContentType.ZH_QUESTION, ContentType.ZH_REVIEW,
+            )
             require(TOPIC_PREFIXES.none(it.id::startsWith)) { "${it.id}: câu hỏi dùng tiền tố của chủ điểm" }
             require(it.id.startsWith("bq:") == it.topicId.startsWith(BJT_TOPIC_PREFIX)) { "${it.id}: câu và chủ điểm khác khu" }
             val logi = it.id.startsWith("lq:") || it.id.startsWith(ContentType.LOGI_REVIEW.prefix)
             require(logi == it.topicId.startsWith(LOGI_TOPIC_PREFIX)) { "${it.id}: câu và chủ điểm khác khu" }
+            val zh = it.id.startsWith(ContentType.ZH_QUESTION.prefix) || it.id.startsWith(ContentType.ZH_REVIEW.prefix)
+            require(zh == it.topicId.startsWith(ZH_TOPIC_PREFIX)) { "${it.id}: câu và chủ điểm khác khu" }
             require(it.topicId in topicIds) { "${it.id}: không có chủ điểm ${it.topicId}" }
             question(it.id, it.prompt, it.options, it.answerIndex)
         }
@@ -172,6 +178,7 @@ class ContentParser(private val source: ContentSource) {
         const val TOPIC_PREFIX = "g:topic:"
         const val BJT_TOPIC_PREFIX = "bt:topic:"
         const val LOGI_TOPIC_PREFIX = "lt:topic:"
-        val TOPIC_PREFIXES = listOf(TOPIC_PREFIX, BJT_TOPIC_PREFIX, LOGI_TOPIC_PREFIX)
+        const val ZH_TOPIC_PREFIX = "zt:topic:"
+        val TOPIC_PREFIXES = listOf(TOPIC_PREFIX, BJT_TOPIC_PREFIX, LOGI_TOPIC_PREFIX, ZH_TOPIC_PREFIX)
     }
 }

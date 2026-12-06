@@ -34,6 +34,16 @@ import com.funnylanguage.app.domain.Furigana
 /** Mở hộp sao chép cho một đoạn chữ; null ở màn hình không hỗ trợ nhấn giữ. */
 val LocalTextPicker = staticCompositionLocalOf<((String) -> Unit)?> { null }
 
+/**
+ * Ngôn ngữ để chọn phông cho chữ Hán: tiếng Nhật mặc định, cảnh của khu tiếng Trung đặt zh-CN để chữ giản thể
+ * hiện đúng nét (cùng mã Unicode nhưng nét viết khác, ví dụ 骨, 直, 角).
+ */
+val LocalHanLocale = staticCompositionLocalOf { "ja-JP" }
+
+/** Chữ có kana luôn là tiếng Nhật; chữ Hán thuần theo khu đang mở. */
+fun hanLocale(text: String, han: String): LocaleList =
+    LocaleList(if (text.any { it in '\u3040'..'\u30ff' }) "ja-JP" else han)
+
 /** Dấu câu, kana và kanji bắt đầu từ đây. */
 private const val JAPANESE_START = 0x3000
 
@@ -67,7 +77,7 @@ fun RubyText(
     }
     val japanese = style.merge(
         TextStyle(
-            localeList = LocaleList("ja-JP"),
+            localeList = hanLocale(plain, LocalHanLocale.current),
             lineHeight = 1.3.em,
             lineHeightStyle = LineHeightStyle(LineHeightStyle.Alignment.Center, LineHeightStyle.Trim.None),
         )

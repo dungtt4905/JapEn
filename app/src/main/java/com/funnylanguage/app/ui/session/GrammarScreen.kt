@@ -65,7 +65,7 @@ fun GrammarRoute(
                 GrammarSessionViewModel(
                     container.grammar, container.progress, container.study, container.skills, area, extra,
                     quiz = quiz,
-                    lessonQuestions = { container.guide.guide(Area.LOGI).quizFor(it) },
+                    lessonQuestions = { container.guide.guide(area).quizFor(it) },
                 )
             }
         }
@@ -74,7 +74,7 @@ fun GrammarRoute(
     val furigana = settings.showFurigana
     val scope = rememberCoroutineScope()
     val state = model.state
-    val guide = if (area == Area.EN || area == Area.BJT || area == Area.LOGI) rememberGrammarGuide(container, area) else null
+    val guide = if (area == Area.EN || area == Area.BJT || area.guided) rememberGrammarGuide(container, area) else null
     // Bài giải thích đang mở, null khi đóng.
     var guideLesson by rememberSaveable { mutableStateOf<String?>(null) }
 
@@ -91,7 +91,7 @@ fun GrammarRoute(
         onClose = onClose,
         scene = area.scene,
         topEnd = {
-            if (area.japanese) {
+            if (area.ruby) {
                 FuriganaToggle(furigana) { scope.launch { container.settings.setShowFurigana(it) } }
             }
         },
@@ -133,8 +133,8 @@ fun GrammarRoute(
                 val listen: ((Boolean) -> Unit)? = if (question.listening && question.context != null) {
                     { slow ->
                         container.speaker.speak(
-                            Listening.spoken(question.context),
-                            SpeechLanguage.JA,
+                            Listening.spoken(question.context, area.speech),
+                            area.speech,
                             if (slow) Speaker.SLOW_RATE else Speaker.NORMAL_RATE,
                         )
                     }

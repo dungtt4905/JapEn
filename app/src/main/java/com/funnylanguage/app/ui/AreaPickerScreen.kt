@@ -32,6 +32,7 @@ val Area.summary: String
         Area.EN -> "Từ vựng và câu ngữ pháp TOEIC."
         Area.BJT -> "Tiếng Nhật dùng trong công việc: từ vựng và câu luyện BJT."
         Area.LOGI -> "Thuật ngữ tiếng Anh, sổ tay 27 bài và câu luyện về logistics, xuất nhập khẩu."
+        Area.ZH -> "Cho người mới bắt đầu: pinyin, thanh điệu, chữ Hán, 150 từ và ngữ pháp HSK1, hội thoại, đề thi thử."
         Area.CUSTOM -> "Từ vựng và quiz bạn tự import."
     }
 

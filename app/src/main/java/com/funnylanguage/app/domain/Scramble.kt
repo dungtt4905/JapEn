@@ -46,7 +46,11 @@ object SentenceChunks {
         val trimmed = source.text.trim()
         val tail = trimmed.takeLastWhile { it in ENDINGS }
         val body = trimmed.dropLast(tail.length).trim()
-        val chunks = if (source.language == SpeechLanguage.JA) japanese(body, source.target) else english(body, source.target)
+        val chunks = when (source.language) {
+            SpeechLanguage.JA -> japanese(body, source.target)
+            SpeechLanguage.ZH -> chinese(body, source.target)
+            SpeechLanguage.EN -> english(body, source.target)
+        }
         return ChunkedSentence(source, chunks, tail)
     }
 
@@ -66,7 +70,7 @@ object SentenceChunks {
         c in 'ぁ'..'ゟ' -> Kind.HIRAGANA
         c in '゠'..'ヿ' -> Kind.KATAKANA
         c in '㐀'..'鿿' || c == '々' -> Kind.KANJI
-        c in "、。！？「」（）・…，" -> Kind.PUNCT
+        c in "、。！？「」（）・…，：；“”" -> Kind.PUNCT
         else -> Kind.OTHER
     }
 
@@ -144,6 +148,25 @@ object SentenceChunks {
             result.add(index + 1, longest.subList(cut, longest.size).toMutableList())
         }
         return result.map { chunk -> chunk.joinToString("") { it.raw } }
+    }
+
+    /**
+     * Câu tiếng Trung ghi pinyin cho từng từ (我{wǒ}是{shì}学生{xuéshēng}), nên mỗi từ có pinyin là một cụm.
+     * Đoạn đích gộp thành một cụm; dấu câu đi theo cụm trước.
+     */
+    private fun chinese(text: String, target: String): List<String> {
+        val result = mutableListOf<String>()
+        var inTarget = false
+        for (unit in units(text, target)) {
+            val punct = unit.kind == Kind.PUNCT || unit.plain.isBlank()
+            when {
+                result.isEmpty() -> result += unit.raw
+                punct || (unit.target && inTarget) -> result[result.lastIndex] = result.last() + unit.raw
+                else -> result += unit.raw
+            }
+            if (!punct) inTarget = unit.target
+        }
+        return result.map { it.trim() }.filter { it.isNotEmpty() }
     }
 
     private fun english(text: String, target: String): List<String> {

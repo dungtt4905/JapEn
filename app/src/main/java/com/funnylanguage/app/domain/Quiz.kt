@@ -23,6 +23,11 @@ enum class QuestionKind(val label: String, val explainRequest: String) {
         "Giải thích khái niệm logistics liên quan, vì sao đáp án đúng, vì sao từng đáp án sai, kèm một ví dụ thực tế.",
     ),
 
+    ZH(
+        "Tiếng Trung",
+        "Dịch câu kèm pinyin, giải thích vì sao đáp án đúng, vì sao từng đáp án sai, nêu điểm ngữ pháp HSK1 liên quan.",
+    ),
+
     /** Câu hỏi người dùng tự import. */
     CUSTOM("Trắc nghiệm", "Dịch câu, giải thích vì sao từng lựa chọn đúng hoặc sai."),
 }
@@ -90,7 +95,13 @@ object QuizGenerator {
             QuestionKind.READING -> {
                 val kana = word.kana ?: return null
                 if (!Furigana.hasKanji(word.headword)) return null
-                question(word, kind, word.headword, kana, readingDistractors(word, pool, random), random)
+                // Tiếng Trung: cùng âm khác thanh trước, thiếu thì lấy pinyin của từ khác.
+                val distractors = if (word.area == Area.ZH) {
+                    Pinyin.toneVariants(kana, random).asSequence() +
+                        pool.filter { it.area == Area.ZH && it.kana != null && it.kana != kana }
+                            .shuffled(random).map { it.kana!! }
+                } else readingDistractors(word, pool, random)
+                question(word, kind, word.headword, kana, distractors, random)
             }
             QuestionKind.SYNONYM -> {
                 if (word.area.japanese) return null
@@ -100,7 +111,8 @@ object QuizGenerator {
                     .filter { it.lowercase() !in forbidden }
                 question(word, kind, word.headword, correct, distractors, random)
             }
-            QuestionKind.JA_GRAMMAR, QuestionKind.TOEIC_GRAMMAR, QuestionKind.BJT, QuestionKind.LOGI, QuestionKind.CUSTOM -> null
+            QuestionKind.JA_GRAMMAR, QuestionKind.TOEIC_GRAMMAR, QuestionKind.BJT, QuestionKind.LOGI, QuestionKind.ZH,
+            QuestionKind.CUSTOM -> null
         }
     }
 

@@ -123,7 +123,7 @@ private fun VocabSessionScreen(container: AppContainer, model: SessionViewModel,
         onClose = onClose,
         scene = area.scene,
         topEnd = {
-            if (area.japanese || (area == Area.CUSTOM && model.hasFurigana)) {
+            if (area.ruby || (area == Area.CUSTOM && model.hasFurigana)) {
                 FuriganaToggle(furigana) { scope.launch { container.settings.setShowFurigana(it) } }
                 Spacer(Modifier.width(8.dp))
             }

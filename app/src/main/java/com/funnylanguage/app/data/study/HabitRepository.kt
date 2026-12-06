@@ -99,7 +99,7 @@ class HabitRepository(
         val chosen = chosenAreas()
         val required = chosen?.let(HabitRules::forAreas) ?: (
             HabitRules.CORE +
-                listOfNotNull(Habit.BJT.takeIf { activities.any { it.area == Area.BJT } }, Habit.LOGI.takeIf { activities.any { it.area == Area.LOGI } })
+                listOf(Habit.BJT, Habit.LOGI, Habit.ZH).filter { habit -> activities.any { it.area == habit.area } }
             )
         val calendar = (1..shown.lengthOfMonth()).map { number ->
             val date = shown.atDay(number)

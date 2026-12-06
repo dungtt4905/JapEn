@@ -78,15 +78,35 @@ private suspend fun load(container: AppContainer): HomeData {
     val skill = container.skills.day()
     val toeic = container.grammar.toeicOverview()
     val bjt = container.grammar.toeicOverview(QuestionBank.BJT)
-    val logi = container.grammar.toeicOverview(QuestionBank.LOGI)
-    val logiGuide = container.guide.guide(Area.LOGI)
-    val guideReview = container.grammar.guideReview()
-    val reading = GuidePlan.day(
-        logiGuide.order,
-        container.settings.guideRead(Area.LOGI).first(),
-        habits.today.toEpochDay(),
-        GuidePlan.perDay(container.settings.settings.first().area(Area.LOGI).level),
-    )
+    /** Việc của khu học theo sổ tay: đọc bài, từ vựng, ôn quiz bài đã đọc, câu luyện. */
+    suspend fun guidedTasks(bank: QuestionBank, words: String, read: String): List<Task> {
+        val area = bank.area
+        val practice = container.grammar.toeicOverview(bank)
+        val guide = container.guide.guide(area)
+        val review = container.grammar.guideReview(area)
+        val day = GuidePlan.day(
+            guide.order,
+            container.settings.guideRead(area).first(),
+            habits.today.toEpochDay(),
+            GuidePlan.perDay(container.settings.settings.first().area(area).level),
+        )
+        return listOfNotNull(
+            Task(
+                day.done,
+                if (day.finished) "${area.guideTitle}: đã học hết"
+                else "$read: " + day.lessons.mapNotNull { guide.lesson(it)?.title }.joinToString(", "),
+            ),
+            Task(areas[area]?.doneToday == true, words),
+            review.takeIf { it.show }?.let {
+                Task(it.done, if (it.done) "Ôn quiz bài đã học" else "Ôn quiz bài đã học: ${it.due} câu")
+            },
+            Task(
+                practice.doneToday,
+                if (!practice.doneToday && practice.remaining == 0 && practice.locked > 0) "Câu luyện: học bài để mở câu"
+                else "Câu luyện: ${practice.quota} câu",
+            ),
+        )
+    }
     val todayActivities = habits.calendar.firstOrNull { it.date == habits.today }?.activities.orEmpty()
     return HomeData(
         today = habits.today,
@@ -107,24 +127,8 @@ private suspend fun load(container: AppContainer): HomeData {
                 Task(areas[Area.BJT]?.doneToday == true, "Từ vựng"),
                 Task(bjt.doneToday, "Câu luyện: ${bjt.quota} câu"),
             ),
-            Area.LOGI to listOf(
-                Task(
-                    reading.done,
-                    if (reading.finished) "Sổ tay: đã đọc hết"
-                    else "Đọc: " + reading.lessons.mapNotNull { logiGuide.lesson(it)?.title }.joinToString(", "),
-                ),
-                Task(areas[Area.LOGI]?.doneToday == true, "Thuật ngữ"),
-            ) + listOfNotNull(
-                guideReview.takeIf { it.show }?.let {
-                    Task(it.done, if (it.done) "Ôn quiz bài đọc" else "Ôn quiz bài đọc: ${it.due} câu")
-                },
-            ) + listOf(
-                Task(
-                    logi.doneToday,
-                    if (!logi.doneToday && logi.remaining == 0 && logi.locked > 0) "Câu luyện: đọc bài để mở câu"
-                    else "Câu luyện: ${logi.quota} câu",
-                ),
-            ),
+            Area.LOGI to guidedTasks(QuestionBank.LOGI, "Thuật ngữ", "Đọc"),
+            Area.ZH to guidedTasks(QuestionBank.ZH, "Từ vựng HSK1", "Học"),
         ).filterKeys { it in areas },
         missedYesterday = habits.missedYesterday,
         topics = container.custom.overviews(),

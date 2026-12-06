@@ -203,8 +203,8 @@ fun GrammarGuideSheet(
                         verticalArrangement = Arrangement.spacedBy(14.dp),
                     ) {
                         val style = GuideStyle(
-                            ruby = area.japanese && furigana,
-                            speech = if (area.japanese) SpeechLanguage.JA else SpeechLanguage.EN,
+                            ruby = area.ruby && furigana,
+                            speech = area.speech,
                             area = area,
                         )
                         CompositionLocalProvider(LocalGuideStyle provides style) { LessonContent(lesson, speaker) }

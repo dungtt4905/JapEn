@@ -171,9 +171,9 @@ class GrammarGuide(files: List<GuideFile>) {
 
     fun lesson(id: String): GuideLesson? = lessons[id]
 
-    /** Câu quiz cuối bài (khu Logistics), theo thứ tự. */
+    /** Câu quiz cuối bài (khu Logistics, tiếng Trung), theo thứ tự. */
     fun quizFor(lessonId: String): List<String> = questions.filter { (question, lesson) ->
-        lesson == lessonId && question.startsWith(ContentType.LOGI_REVIEW.prefix)
+        lesson == lessonId && ContentType.fromIdOrNull(question).let { it == ContentType.LOGI_REVIEW || it == ContentType.ZH_REVIEW }
     }.keys.sorted()
 
     fun group(topicId: String): GuideGroup? = byTopic[topicId]
@@ -209,6 +209,9 @@ class GrammarGuide(files: List<GuideFile>) {
         /** Sổ tay Logistics. */
         val LOGI_PATHS = listOf("logi/guide.json")
 
+        /** Sổ tay Lộ trình HSK1 của khu tiếng Trung. */
+        val ZH_PATHS = listOf("zh/guide.json")
+
         fun read(source: ContentSource, paths: List<String> = PATHS): GrammarGuide = parse(paths.map(source::read))
     }
 }
@@ -220,11 +223,12 @@ class GrammarGuideRepository(private val source: ContentSource) {
 
     /** Sổ tay ngữ pháp TOEIC (khu Anh), sổ tay kính ngữ (khu BJT) hoặc sổ tay Logistics. */
     suspend fun guide(area: Area = Area.EN): GrammarGuide = lock.withLock {
-        val key = if (area == Area.BJT || area == Area.LOGI) area else Area.EN
+        val key = if (area == Area.BJT || area == Area.LOGI || area == Area.ZH) area else Area.EN
         cached[key] ?: withContext(Dispatchers.IO) {
             val paths = when (key) {
                 Area.BJT -> GrammarGuide.BJT_PATHS
                 Area.LOGI -> GrammarGuide.LOGI_PATHS
+                Area.ZH -> GrammarGuide.ZH_PATHS
                 else -> GrammarGuide.PATHS
             }
             GrammarGuide.read(source, paths)

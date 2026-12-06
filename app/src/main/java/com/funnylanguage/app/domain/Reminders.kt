@@ -18,6 +18,7 @@ object ReminderRules {
         Habit.TOEIC to Reminder(minuteOfDay = 12 * 60 + 30),
         Habit.BJT to Reminder(minuteOfDay = 18 * 60 + 30),
         Habit.LOGI to Reminder(minuteOfDay = 21 * 60),
+        Habit.ZH to Reminder(minuteOfDay = 19 * 60 + 30),
     )
 
     /** Lần nhắc kế tiếp sau [now]. */

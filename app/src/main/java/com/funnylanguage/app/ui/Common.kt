@@ -67,6 +67,7 @@ val Area.title: String
         Area.EN -> "Tiếng Anh"
         Area.BJT -> "Tiếng Nhật thương mại"
         Area.LOGI -> "Logistics"
+        Area.ZH -> "Tiếng Trung"
         Area.CUSTOM -> "Chủ đề của tôi"
     }
 
@@ -79,6 +80,7 @@ val Area.guideTitle: String
     get() = when (this) {
         Area.BJT -> "Sổ tay kính ngữ"
         Area.LOGI -> "Sổ tay Logistics"
+        Area.ZH -> "Lộ trình HSK1"
         else -> "Sổ tay ngữ pháp"
     }
 

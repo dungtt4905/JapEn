@@ -48,6 +48,19 @@ interface ContentDao {
     @Query("SELECT * FROM toeic_question WHERE retired = 0 AND id LIKE 'lq:%' ORDER BY sortOrder")
     suspend fun logiQuestions(): List<ToeicQuestionEntity>
 
+    // Khu tiếng Trung: từ "z:" ở bảng ja_word (cột kana chứa pinyin), chủ điểm "zt:", câu luyện "zq:", quiz bài "zb:".
+    @Query("SELECT * FROM ja_word WHERE retired = 0 AND id LIKE 'z:%' ORDER BY sortOrder")
+    suspend fun zhWords(): List<JaWordEntity>
+
+    @Query("SELECT * FROM toeic_topic WHERE retired = 0 AND id LIKE 'zt:%' ORDER BY sortOrder")
+    suspend fun zhTopics(): List<ToeicTopicEntity>
+
+    @Query("SELECT * FROM toeic_question WHERE retired = 0 AND id LIKE 'zq:%' ORDER BY sortOrder")
+    suspend fun zhQuestions(): List<ToeicQuestionEntity>
+
+    @Query("SELECT * FROM toeic_question WHERE retired = 0 AND id LIKE 'zb:%' ORDER BY sortOrder")
+    suspend fun zhReviewQuestions(): List<ToeicQuestionEntity>
+
     /** Câu quiz cuối bài của Sổ tay Logistics. */
     @Query("SELECT * FROM toeic_question WHERE retired = 0 AND id LIKE 'lb:%' ORDER BY sortOrder")
     suspend fun logiReviewQuestions(): List<ToeicQuestionEntity>

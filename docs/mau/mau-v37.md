@@ -2766,3 +2766,81 @@ Trong 7 đúng (7R), "Right cost" nghĩa là gì?
 - Rẻ nhất mà giao trễ, giao hỏng thì tổng thiệt hại còn lớn hơn. Right cost là chi phí hợp lý so với mức dịch vụ cần đạt.
 - Cấu trúc: Right cost = hợp lý, không phải rẻ nhất
 - Lưu ý: Bảy đúng: sản phẩm, số lượng, tình trạng, địa điểm, thời gian, khách hàng, chi phí.
+
+## Từ tiếng Trung
+
+### 你（nǐ） — pron
+- Hán Việt: NỈ
+- Nghĩa: bạn, anh, chị (ngôi thứ hai)
+- English: you
+- 你{nǐ}是{shì}老师{lǎoshī}吗{ma}？
+  - Bạn là giáo viên à?
+- 你{nǐ}叫{jiào}什么{shénme}名字{míngzi}？
+  - Bạn tên là gì?
+
+### 中国（Zhōngguó） — n
+- Hán Việt: TRUNG QUỐC
+- Nghĩa: Trung Quốc
+- English: China
+- 我{wǒ}想{xiǎng}去{qù}中国{Zhōngguó}。
+  - Tôi muốn đi Trung Quốc.
+- 中国{Zhōngguó}很{hěn}大{dà}。
+  - Trung Quốc rất lớn.
+
+### 下午（xiàwǔ） — n
+- Hán Việt: HẠ NGỌ
+- Nghĩa: buổi chiều
+- English: afternoon
+- 我{wǒ}下午{xiàwǔ}去{qù}商店{shāngdiàn}。
+  - Buổi chiều tôi đi cửa hàng.
+- 下午{xiàwǔ}你{nǐ}有{yǒu}时间{shíjiān}吗{ma}？
+  - Buổi chiều bạn có thời gian không?
+
+### 住（zhù） — v
+- Hán Việt: TRÚ
+- Nghĩa: ở, sống
+- English: to live, to stay
+- 你{nǐ}住{zhù}在{zài}哪儿{nǎr}？
+  - Bạn sống ở đâu?
+- 我{wǒ}住{zhù}在{zài}北京{Běijīng}。
+  - Tôi sống ở Bắc Kinh.
+
+### 喜欢（xǐhuan） — v
+- Hán Việt: HỈ HOAN
+- Nghĩa: thích
+- English: to like
+- 我{wǒ}喜欢{xǐhuan}苹果{píngguǒ}。
+  - Tôi thích táo.
+- 她{tā}不{bù}喜欢{xǐhuan}喝{hē}茶{chá}。
+  - Cô ấy không thích uống trà.
+
+### 请（qǐng） — v
+- Hán Việt: THỈNH
+- Nghĩa: xin mời, làm ơn
+- English: please, to invite
+- 请{qǐng}坐{zuò}。
+  - Mời ngồi.
+- 请{qǐng}喝{hē}茶{chá}。
+  - Mời uống trà.
+
+### 再见（zàijiàn） — v
+- Hán Việt: TÁI KIẾN
+- Nghĩa: tạm biệt, hẹn gặp lại
+- English: goodbye
+- 老师{lǎoshī}，再见{zàijiàn}！
+  - Tạm biệt thầy cô!
+- 明天{míngtiān}再见{zàijiàn}！
+  - Hẹn mai gặp lại!
+
+### 认识（rènshi） — v
+- Hán Việt: NHẬN THỨC
+- Nghĩa: quen, biết (người)
+- English: to know (a person)
+- 我{wǒ}不{bú}认识{rènshi}他{tā}。
+  - Tôi không quen anh ấy.
+- 你{nǐ}认识{rènshi}我{wǒ}的{de}同学{tóngxué}吗{ma}？
+  - Bạn có quen bạn học của tôi không?
+
+## Câu tiếng Trung
+
+

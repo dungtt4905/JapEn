@@ -49,6 +49,9 @@ fun GrammarGuideScreen(
             if (area == Area.BJT) {
                 "Kính ngữ và phép tắc nơi công sở cho kỳ thi BJT. Khi làm câu luyện, bấm vào tên chủ điểm " +
                     "trong phần giải thích để mở đúng bài của câu đó."
+            } else if (area == Area.ZH) {
+                "Lộ trình HSK1 cho người mới: học theo thứ tự từ pinyin đến đề thi thử. Bấm vào chữ Hán có loa để nghe; " +
+                    "nút pinyin ở thanh trên bật hoặc tắt pinyin. Học xong mỗi bài, làm quiz ở cuối bài."
             } else if (area == Area.LOGI) {
                 "Đi theo hành trình một chiếc điện thoại làm ở Trung Quốc, bán ở Việt Nam. Khi làm câu luyện, " +
                     "bấm vào tên chủ điểm trong phần giải thích để mở đúng bài của câu đó."

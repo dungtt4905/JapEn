@@ -46,6 +46,7 @@ import com.funnylanguage.app.domain.Word
 import com.funnylanguage.app.platform.Speaker
 import com.funnylanguage.app.ui.AppCard
 import com.funnylanguage.app.ui.AppIcons
+import com.funnylanguage.app.ui.LocalHanLocale
 import com.funnylanguage.app.ui.RubyText
 import com.funnylanguage.app.ui.accent
 
@@ -87,7 +88,7 @@ fun WordDetail(word: Word, showFurigana: Boolean, speaker: Speaker? = null) {
     ).filter { it.second.isNotBlank() }
     if (word.kana != null || fields.isNotEmpty()) {
         AppCard(tree = 1) {
-            word.kana?.let { Field("Kana", it, japanese = true) }
+            word.kana?.let { Field(if (word.area == Area.ZH) "Pinyin" else "Kana", it, japanese = word.area != Area.ZH) }
             fields.forEach { (label, value) -> Field(label, value) }
         }
     }
@@ -179,7 +180,7 @@ private fun Field(label: String, value: String, japanese: Boolean = false) {
         Text(
             value,
             style = MaterialTheme.typography.bodyLarge.let {
-                if (japanese) it.merge(TextStyle(localeList = LocaleList("ja-JP"))) else it
+                if (japanese) it.merge(TextStyle(localeList = LocaleList(LocalHanLocale.current))) else it
             },
         )
     }

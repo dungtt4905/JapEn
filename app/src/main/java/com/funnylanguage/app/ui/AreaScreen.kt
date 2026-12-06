@@ -112,10 +112,10 @@ fun AreaScreen(
     val guide = if (QuestionBank.of(area) != null) rememberGrammarGuide(container, area) else null
     var guideLesson by rememberSaveable { mutableStateOf<String?>(null) }
     // Lịch đọc sổ tay chỉ có ở khu Logistics.
-    val plan = area == Area.LOGI
+    val plan = area.guided
     val guideRead by container.settings.guideRead(area).collectAsState(emptyMap())
     val today = LocalDate.now(container.clock).toEpochDay()
-    val review = rememberOnResume(reload.intValue) { if (plan) container.grammar.guideReview() else null }
+    val review = rememberOnResume(reload.intValue) { if (plan) container.grammar.guideReview(area) else null }
     val markRead = { id: String, done: Boolean ->
         scope.launch { container.settings.markGuideRead(area, id, today, done) }
         Unit
@@ -132,7 +132,7 @@ fun AreaScreen(
 
         if (plan && guide != null) {
             val day = GuidePlan.day(guide.order, guideRead, today, GuidePlan.perDay(chosen.level))
-            GuidePlanCard(guide, day, review, onOpen = { guideLesson = it }, onGuide = onGuide, onReview = onGuideReview)
+            GuidePlanCard(area, guide, day, review, onOpen = { guideLesson = it }, onGuide = onGuide, onReview = onGuideReview)
         }
 
         VocabCard(area, overview, onVocab)
@@ -269,6 +269,7 @@ private fun TopicValue(name: String, value: String, onOpen: (() -> Unit)?) {
 /** Bài sổ tay cần đọc hôm nay, theo thứ tự sổ tay; đọc xong bấm nút cuối bài để đánh dấu. */
 @Composable
 private fun GuidePlanCard(
+    area: Area,
     guide: GrammarGuide,
     day: GuideDay,
     review: GuideReview?,
@@ -277,15 +278,21 @@ private fun GuidePlanCard(
     onReview: () -> Unit,
 ) {
     SectionCard(
-        "Bài đọc hôm nay",
-        art = { Icon(AppIcons.Book, null, Modifier.size(32.dp), tint = Area.LOGI.accent.strong) },
+        if (area == Area.ZH) "Bài học hôm nay" else "Bài đọc hôm nay",
+        art = { Icon(AppIcons.Book, null, Modifier.size(32.dp), tint = area.accent.strong) },
         subtitle = "Đã đọc ${day.readCount}/${day.total} bài" +
             if (day.finished) "" else " · còn khoảng ${day.daysLeft} ngày",
     ) {
         when {
             day.finished -> DoneBanner("Đã đọc hết sổ tay! Mở lại bất cứ lúc nào để ôn.")
             day.done -> DoneBanner("Xong bài hôm nay. Mai đọc tiếp nhé.")
-            else -> Muted("Đọc bài trước rồi làm thuật ngữ và câu luyện. Đọc xong, bấm nút ở cuối bài để làm quiz.")
+            else -> Muted(
+                if (area == Area.ZH) {
+                    "Học bài trước (bấm vào chữ Hán để nghe), rồi làm từ vựng và câu luyện. Học xong, bấm nút ở cuối bài để làm quiz."
+                } else {
+                    "Đọc bài trước rồi làm thuật ngữ và câu luyện. Đọc xong, bấm nút ở cuối bài để làm quiz."
+                },
+            )
         }
         day.lessons.mapNotNull(guide::lesson).forEach { lesson ->
             GuideLessonRow(lesson, done = lesson.id in day.read) { onOpen(lesson.id) }
@@ -321,6 +328,9 @@ private fun GuideCard(area: Area, onGuide: () -> Unit) {
         Muted(
             if (area == Area.BJT) {
                 "Tôn kính ngữ, khiêm nhường ngữ, cách xưng hô trong và ngoài công ty, kèm lỗi hay gặp trong đề BJT."
+            } else if (area == Area.ZH) {
+                "Lộ trình cho người mới: pinyin và thanh điệu, chữ Hán và bộ thủ, ngữ pháp HSK1, hội thoại thường ngày " +
+                    "và cấu trúc đề thi. Mỗi ngày một bài, cuối bài có quiz."
             } else if (area == Area.LOGI) {
                 "Từ tổng quan chuỗi cung ứng đến vận tải, xuất nhập khẩu, Incoterms, chứng từ và công nghệ, " +
                     "theo hành trình một chiếc điện thoại từ nhà máy Trung Quốc đến tay khách Việt Nam."
@@ -367,8 +377,9 @@ private fun GameCard(
         tree = 3,
     ) {
         GameRow("Hành trình", "Đưa chim qua từng chặng, nhặt đồ trang trí cho tổ.", journey.cleared.takeIf { it > 0 }?.let { "Đã qua $it chặng, " + journey.totalStars + " ⭐" }, onAdventure)
-        // Phố của chim là tình huống giao tiếp đời thường, không hợp với khu thuật ngữ Logistics.
-        if (area != Area.LOGI) {
+        // Phố của chim là tình huống giao tiếp đời thường bằng tiếng Nhật hoặc tiếng Anh: không hợp với khu thuật ngữ
+        // Logistics, chưa có nội dung tiếng Trung.
+        if (area != Area.LOGI && area != Area.ZH) {
             GameRow("Phố của chim", "Nghe khách nói rồi phục vụ: gọi món, trả tiền, chỉ đường.", town.coins.takeIf { it > 0 }?.let { "Đang có " + it + " 🪙" }, onTown)
         }
         GameRow("Xếp câu tốc độ", "Đua với đồng hồ, ghép mảnh thành câu ví dụ.", bestScramble.takeIf { it > 0 }?.let { "Kỷ lục: $it" }, onScramble)
@@ -431,10 +442,11 @@ private fun ToeicCard(area: Area, toeic: ToeicOverview, onGrammar: (extra: Boole
         when (area) {
             Area.BJT -> "Câu luyện BJT"
             Area.LOGI -> "Câu luyện Logistics"
+            Area.ZH -> "Câu luyện tiếng Trung"
             else -> "Ngữ pháp TOEIC"
         },
-        subtitle = if (area == Area.LOGI) {
-            "${toeic.total - toeic.locked}/${toeic.total} câu đã mở theo bài đọc"
+        subtitle = if (area.guided) {
+            "${toeic.total - toeic.locked}/${toeic.total} câu đã mở theo bài đã học"
         } else {
             "${toeic.total} câu đang có"
         },
@@ -493,7 +505,7 @@ private fun LevelCard(
         }
         val grammar = when (area) {
             Area.EN -> " · ${overview.quota.grammarQuestions} câu ngữ pháp"
-            Area.BJT, Area.LOGI -> " · ${overview.quota.grammarQuestions} câu luyện"
+            Area.BJT, Area.LOGI, Area.ZH -> " · ${overview.quota.grammarQuestions} câu luyện"
             else -> ""
         }
         Text(

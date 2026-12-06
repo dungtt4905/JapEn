@@ -27,6 +27,9 @@ class ScrambleRepository(
             Area.JA -> japanese()
             Area.BJT -> business()
             Area.LOGI -> english(content.logiWords())
+            Area.ZH -> content.zhWords().flatMap { word ->
+                word.examples.map { ScrambleSource(word.id, it.text, it.translation, it.target, SpeechLanguage.ZH) }
+            }
             else -> english(content.enWords())
         }
         val started = buildSet {
@@ -44,6 +47,7 @@ class ScrambleRepository(
             Area.JA -> listOf(ContentType.JA_WORD, ContentType.N2_PATTERN)
             Area.BJT -> listOf(ContentType.BJT_WORD)
             Area.LOGI -> listOf(ContentType.LOGI_WORD)
+            Area.ZH -> listOf(ContentType.ZH_WORD)
             else -> listOf(ContentType.EN_WORD)
         }
 

@@ -230,7 +230,10 @@ object RainQuestions {
             val options = distractors.map { it.ruby }.toMutableList().apply { add(answer, word.ruby) }
             val kana = word.kana
             val wrongReadings = if (kana != null && Furigana.hasKanji(word.headword)) {
-                RainReadings.distractors(word.headword, kana, poolKana, random).takeIf { it.size == OPTIONS - 1 }
+                // Tiếng Trung: hỏi đúng thanh (cùng âm, khác dấu thanh).
+                val wrong = if (word.area == Area.ZH) Pinyin.toneVariants(kana, random).take(OPTIONS - 1)
+                else RainReadings.distractors(word.headword, kana, poolKana, random)
+                wrong.takeIf { it.size == OPTIONS - 1 }
             } else {
                 null
             }

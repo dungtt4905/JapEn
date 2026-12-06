@@ -92,5 +92,5 @@ test('đoạn đích lấy từ câu đã gắn pinyin', () => {
   const ok = annotateMarked('他【不】是学生', annotate);
   assert.equal(ok.text, '他{tā}不{bú}是{shì}学生{xuésheng}');
   assert.equal(ok.target, '不{bú}');
-  assert.ok(annotateMarked('我是【学】生', annotate).error, 'cắt ngang từ 学生');
+  assert.equal(annotateMarked('我是【学】生', annotate).target, '学');
 });

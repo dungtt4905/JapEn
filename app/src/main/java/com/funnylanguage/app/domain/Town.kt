@@ -17,7 +17,7 @@ enum class TownPlace(private val ja: Pair<String, String>, private val en: Pair<
 
     private fun of(area: Area) = when (area) {
         Area.JA -> ja
-        Area.EN, Area.CUSTOM, Area.LOGI -> en
+        Area.EN, Area.CUSTOM, Area.LOGI, Area.ZH -> en
         Area.BJT -> bjt
     }
 

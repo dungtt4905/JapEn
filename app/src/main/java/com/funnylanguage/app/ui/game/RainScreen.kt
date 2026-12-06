@@ -353,7 +353,7 @@ private fun Field(view: RainView, area: Area) {
                     Text("đọc thế nào?", style = MaterialTheme.typography.labelLarge)
                     return@Column
                 }
-                Text(if (scenery.festive) "🎄" else if (area.japanese) "🌸" else "🍃", style = MaterialTheme.typography.labelLarge)
+                Text(if (scenery.festive) "🎄" else if (area.japanese) "🌸" else if (area == Area.ZH) "🏮" else "🍃", style = MaterialTheme.typography.labelLarge)
                 Text(
                     question.meaning,
                     style = MaterialTheme.typography.titleLarge,
@@ -439,6 +439,7 @@ private fun RainIntro(area: Area, best: Int, ready: Boolean, onStart: () -> Unit
         }
         Rule("🌸", "Nghĩa tiếng Việt rơi từ trên xuống. Chạm vào từ đúng ở bên dưới trước khi nó chạm đất.")
         if (area.japanese) Rule("あ", "Chọn đúng chữ thì nghĩa dừng lại, chọn tiếp cách đọc để được thêm điểm. Sai cách đọc chỉ mất chuỗi, không mất tim.")
+        if (area == Area.ZH) Rule("ā", "Chọn đúng chữ thì nghĩa dừng lại, chọn tiếp pinyin đúng thanh để được thêm điểm. Sai thanh chỉ mất chuỗi, không mất tim.")
         Rule("⚡", "Chạm càng sớm càng nhiều điểm. Đúng liền 3 câu thì điểm nhân lên, tối đa ×${RainRules.MAX_MULTIPLIER}.")
         Rule("❤", "Có ${RainRules.HEARTS} tim. Chạm sai hoặc để nghĩa rơi chạm đất thì mất một tim.")
         Rule("🌱", "Từ trả lời sai được hẹn ôn lại vào ngày mai.")

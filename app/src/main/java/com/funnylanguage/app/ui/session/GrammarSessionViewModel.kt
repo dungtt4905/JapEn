@@ -76,9 +76,9 @@ class GrammarSessionViewModel(
     init {
         launch {
             val plan = if (quiz != null) {
-                toeic = grammar.guideQuizContent()
+                toeic = grammar.guideQuizContent(area)
                 val ids = (quiz as? GuideQuiz.Lesson)?.let { lessonQuestions(it.lessonId) }.orEmpty()
-                grammar.guideQuizPlan(quiz, ids)
+                grammar.guideQuizPlan(quiz, ids, area)
             } else if (area == Area.JA) {
                 n2 = grammar.n2Content()
                 meanings = study.patternMeanings()

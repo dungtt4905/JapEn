@@ -333,7 +333,7 @@ private fun PlayView(
     var version by remember { mutableIntStateOf(0) }
     val chirp = LocalChirp.current
     val voice = area.scene.mascot.voice
-    val language = if (area.japanese) SpeechLanguage.JA else SpeechLanguage.EN
+    val language = area.speech
 
     fun advance() {
         game.next()

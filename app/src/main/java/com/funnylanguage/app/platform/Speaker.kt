@@ -71,5 +71,6 @@ class Speaker(context: Context) {
         get() = when (this) {
             SpeechLanguage.EN -> Locale.US
             SpeechLanguage.JA -> Locale.JAPAN
+            SpeechLanguage.ZH -> Locale.SIMPLIFIED_CHINESE
         }
 }

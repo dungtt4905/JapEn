@@ -89,29 +89,39 @@ class GrammarRepository(
             content.logiTopics().associateBy { it.id },
             content.logiQuestions().associateBy { it.id },
         )
+        QuestionBank.ZH -> ToeicContent(
+            content.zhTopics().associateBy { it.id },
+            content.zhQuestions().associateBy { it.id },
+        )
     }
 
-    /** Câu quiz cuối bài Logistics, kèm chủ điểm để hiện tên. */
-    suspend fun guideQuizContent() = ToeicContent(
-        content.logiTopics().associateBy { it.id },
-        content.logiReviewQuestions().associateBy { it.id },
+    private suspend fun reviewQuestions(area: Area) =
+        if (area == Area.ZH) content.zhReviewQuestions() else content.logiReviewQuestions()
+
+    private fun reviewType(area: Area) = requireNotNull(ContentType.review(area)) { "Khu $area không có quiz bài đọc" }
+
+    /** Câu quiz cuối bài của khu học theo sổ tay (Logistics, tiếng Trung), kèm chủ điểm để hiện tên. */
+    suspend fun guideQuizContent(area: Area = Area.LOGI) = ToeicContent(
+        (if (area == Area.ZH) content.zhTopics() else content.logiTopics()).associateBy { it.id },
+        reviewQuestions(area).associateBy { it.id },
     )
 
     /**
      * Quiz một bài: câu làm lần đầu bắt đầu lịch ôn (như từ mới); làm lại quiz của bài đã học
      * chỉ để luyện, không đổi lịch. Ôn: các câu quiz đến hạn.
      */
-    suspend fun guideQuizPlan(quiz: GuideQuiz, lessonQuestions: List<String>): GrammarPlan {
+    suspend fun guideQuizPlan(quiz: GuideQuiz, lessonQuestions: List<String>, area: Area = Area.LOGI): GrammarPlan {
+        val type = reviewType(area)
         val tasks = when (quiz) {
             is GuideQuiz.Lesson -> {
-                val started = dao.allProgress(ContentType.LOGI_REVIEW).mapTo(HashSet()) { it.itemId }
+                val started = dao.allProgress(type).mapTo(HashSet()) { it.itemId }
                 lessonQuestions.map {
                     GrammarTask(it, it, if (it in started) AnswerContext.PRACTICE else AnswerContext.SCHEDULED)
                 }
             }
             GuideQuiz.Review -> {
-                val exists = content.logiReviewQuestions().mapTo(HashSet()) { it.id }
-                progress.dueReviews(ContentType.LOGI_REVIEW, Int.MAX_VALUE).map { it.id }.filter { it in exists }
+                val exists = reviewQuestions(area).mapTo(HashSet()) { it.id }
+                progress.dueReviews(type, Int.MAX_VALUE).map { it.id }.filter { it in exists }
                     .take(GuidePlan.REVIEW_LIMIT)
                     .map { GrammarTask(it, it, AnswerContext.SCHEDULED) }
             }
@@ -120,11 +130,12 @@ class GrammarRepository(
     }
 
     /** Việc ôn quiz bài đọc hôm nay. Câu làm lần đầu trong ngày (quiz cuối bài) không tính là ôn. */
-    suspend fun guideReview(): GuideReview {
+    suspend fun guideReview(area: Area = Area.LOGI): GuideReview {
         val today = today()
-        val due = progress.dueReviews(ContentType.LOGI_REVIEW, Int.MAX_VALUE).size
-        val rows = dao.allProgress(ContentType.LOGI_REVIEW).associateBy { it.itemId }
-        val reviewed = dao.logsOfType(ContentType.LOGI_REVIEW).filter {
+        val type = reviewType(area)
+        val due = progress.dueReviews(type, Int.MAX_VALUE).size
+        val rows = dao.allProgress(type).associateBy { it.itemId }
+        val reviewed = dao.logsOfType(type).filter {
             it.day == today && it.context == AnswerContext.SCHEDULED && (rows[it.itemId]?.firstSeenDay ?: today) < today
         }.mapTo(HashSet()) { it.itemId }.size
         return GuideReview(due, reviewed)
@@ -164,9 +175,9 @@ class GrammarRepository(
      * (TOEIC, BJT, hoặc không có sổ tay).
      */
     private suspend fun unlocked(bank: QuestionBank): Set<String>? {
-        if (bank != QuestionBank.LOGI) return null
-        val guide = guides?.guide(Area.LOGI) ?: return null
-        val read = settings.guideRead(Area.LOGI).first().keys
+        if (!bank.area.guided) return null
+        val guide = guides?.guide(bank.area) ?: return null
+        val read = settings.guideRead(bank.area).first().keys
         return guide.mappedQuestions().filter { (question, lesson) ->
             lesson in read && question.startsWith(bank.type.prefix)
         }.keys

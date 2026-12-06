@@ -25,6 +25,14 @@ object QuotaRules {
                 else -> DailyQuota(6, 12, 80)
             }
         }
+        // Khu tiếng Trung: người mới cần thời gian quen thanh điệu và chữ Hán nên ít từ mới mỗi ngày.
+        if (area == Area.ZH && level != StudyLevel.CUSTOM) {
+            return when (level) {
+                StudyLevel.BUSY -> DailyQuota(3, 4, 25)
+                StudyLevel.NORMAL -> DailyQuota(5, 6, 45)
+                else -> DailyQuota(8, 10, 80)
+            }
+        }
         // Khu BJT: nhiều từ hơn khu Anh, câu luyện như câu TOEIC.
         if (area == Area.BJT && level != StudyLevel.CUSTOM) {
             return when (level) {

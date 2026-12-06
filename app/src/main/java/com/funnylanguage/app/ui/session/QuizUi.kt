@@ -64,7 +64,9 @@ import com.funnylanguage.app.ui.Bird
 import com.funnylanguage.app.ui.BirdProgress
 import com.funnylanguage.app.ui.LocalExtraColors
 import com.funnylanguage.app.ui.Pose
+import com.funnylanguage.app.ui.LocalHanLocale
 import com.funnylanguage.app.ui.RubyText
+import com.funnylanguage.app.ui.hanLocale
 import com.funnylanguage.app.ui.Scene
 import com.funnylanguage.app.ui.SceneBackground
 import com.funnylanguage.app.ui.StatTile
@@ -163,7 +165,7 @@ fun SessionScaffold(
             title = { Text("Sao chép") },
             text = {
                 SelectionContainer {
-                    Text(text, style = MaterialTheme.typography.titleLarge.copy(localeList = japaneseLocale(text)))
+                    Text(text, style = MaterialTheme.typography.titleLarge.copy(localeList = japaneseLocale(text, LocalHanLocale.current)))
                 }
             },
             confirmButton = {
@@ -193,9 +195,9 @@ fun SessionScaffold(
     }
 }
 
-/** Chữ Hán và kana cần phông tiếng Nhật; chữ khác theo ngôn ngữ của máy. */
-private fun japaneseLocale(text: String): LocaleList? =
-    if (text.any { it in '぀'..'ヿ' || it in '㐀'..'鿿' }) LocaleList("ja-JP") else null
+/** Chữ Hán và kana cần phông tiếng Nhật (khu tiếng Trung: phông giản thể); chữ khác theo ngôn ngữ của máy. */
+private fun japaneseLocale(text: String, han: String): LocaleList? =
+    if (text.any { it in '぀'..'ヿ' || it in '㐀'..'鿿' }) hanLocale(text, han) else null
 
 @Composable
 fun Header(title: String, position: Int, total: Int) {
@@ -283,7 +285,7 @@ fun QuestionBody(
     onListen: ((Boolean) -> Unit)? = null,
     onChoose: (Int) -> Unit,
 ) {
-    // Câu cách đọc không bao giờ hiện furigana.
+    // Câu cách đọc không bao giờ hiện furigana (hay pinyin).
     val ruby = showFurigana && question.kind != QuestionKind.READING
     val request = when (question.kind) {
         QuestionKind.MEANING -> "Chọn nghĩa đúng của từ"
@@ -291,9 +293,12 @@ fun QuestionBody(
         QuestionKind.CLOZE -> "Chọn từ điền vào chỗ trống"
         QuestionKind.READING -> "Chọn cách đọc đúng"
         QuestionKind.SYNONYM -> "Chọn từ đồng nghĩa"
-        QuestionKind.JA_GRAMMAR, QuestionKind.TOEIC_GRAMMAR, QuestionKind.BJT, QuestionKind.LOGI, QuestionKind.CUSTOM -> "Chọn đáp án đúng"
+        QuestionKind.JA_GRAMMAR, QuestionKind.TOEIC_GRAMMAR, QuestionKind.BJT, QuestionKind.LOGI, QuestionKind.ZH,
+        QuestionKind.CUSTOM -> "Chọn đáp án đúng"
     }
-    val promptStyle = if (question.kind == QuestionKind.TOEIC_GRAMMAR || question.kind == QuestionKind.BJT || question.kind == QuestionKind.LOGI || question.kind == QuestionKind.CUSTOM) {
+    val sentence = question.kind == QuestionKind.TOEIC_GRAMMAR || question.kind == QuestionKind.BJT ||
+        question.kind == QuestionKind.LOGI || question.kind == QuestionKind.ZH || question.kind == QuestionKind.CUSTOM
+    val promptStyle = if (sentence) {
         MaterialTheme.typography.titleLarge
     } else {
         MaterialTheme.typography.headlineSmall

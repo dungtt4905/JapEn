@@ -110,8 +110,8 @@ private object Routes {
     fun rain(area: Area) = "rain/${area.name}"
     fun adventure(area: Area) = "adventure/${area.name}"
     fun town(area: Area) = "town/${area.name}"
-    fun lessonQuiz(lesson: String) = "guidequiz/$lesson"
-    const val GUIDE_REVIEW = "guidereview"
+    fun lessonQuiz(area: Area, lesson: String) = "guidequiz/${area.name}/$lesson"
+    fun guideReview(area: Area) = "guidereview/${area.name}"
 }
 
 private fun NavBackStackEntry.area() = Area.valueOf(arguments!!.getString("area")!!)
@@ -179,8 +179,8 @@ private fun Navigation(container: AppContainer) {
                 onGrammar = { entry.go(nav, Routes.grammar(area, it)) },
                 onTimer = { entry.go(nav, Routes.TIMER) },
                 onGuide = { entry.go(nav, Routes.guide(area)) },
-                onLessonQuiz = { entry.go(nav, Routes.lessonQuiz(it)) },
-                onGuideReview = { entry.go(nav, Routes.GUIDE_REVIEW) },
+                onLessonQuiz = { entry.go(nav, Routes.lessonQuiz(area, it)) },
+                onGuideReview = { entry.go(nav, Routes.guideReview(area)) },
                 onStarred = { entry.go(nav, Routes.areaStarred(area)) },
                 onGame = { entry.go(nav, Routes.game(area)) },
                 onRain = { entry.go(nav, Routes.rain(area)) },
@@ -206,12 +206,12 @@ private fun Navigation(container: AppContainer) {
         composable("grammar/{area}/{extra}") { entry ->
             GrammarRoute(container, entry.area(), entry.extra()) { entry.back(nav) }
         }
-        composable("guidequiz/{lesson}") { entry ->
+        composable("guidequiz/{area}/{lesson}") { entry ->
             val lesson = entry.arguments!!.getString("lesson")!!
-            GrammarRoute(container, Area.LOGI, extra = false, quiz = GuideQuiz.Lesson(lesson)) { entry.back(nav) }
+            GrammarRoute(container, entry.area(), extra = false, quiz = GuideQuiz.Lesson(lesson)) { entry.back(nav) }
         }
-        composable(Routes.GUIDE_REVIEW) { entry ->
-            GrammarRoute(container, Area.LOGI, extra = false, quiz = GuideQuiz.Review) { entry.back(nav) }
+        composable("guidereview/{area}") { entry ->
+            GrammarRoute(container, entry.area(), extra = false, quiz = GuideQuiz.Review) { entry.back(nav) }
         }
         composable("game/{area}") { entry ->
             ScrambleRoute(container, entry.area()) { entry.back(nav) }
@@ -228,7 +228,8 @@ private fun Navigation(container: AppContainer) {
         composable(Routes.TIMER) { entry -> TimerScreen(container) { entry.back(nav) } }
         composable(Routes.GUIDE) { entry -> GrammarGuideScreen(container) { entry.back(nav) } }
         composable("guide/{area}") { entry ->
-            GrammarGuideScreen(container, entry.area(), onQuiz = { entry.go(nav, Routes.lessonQuiz(it)) }) { entry.back(nav) }
+            val area = entry.area()
+            GrammarGuideScreen(container, area, onQuiz = { entry.go(nav, Routes.lessonQuiz(area, it)) }) { entry.back(nav) }
         }
         composable(Routes.SETTINGS) { entry ->
             SettingsScreen(container, onBack = { entry.back(nav) }, onSources = { entry.go(nav, Routes.SOURCES) })
@@ -260,6 +261,7 @@ private suspend fun studyRoute(container: AppContainer, habit: Habit): String = 
     Habit.TOEIC -> bankRoute(container, QuestionBank.TOEIC)
     Habit.BJT -> bankRoute(container, QuestionBank.BJT)
     Habit.LOGI -> bankRoute(container, QuestionBank.LOGI)
+    Habit.ZH -> bankRoute(container, QuestionBank.ZH)
 }
 
 private suspend fun bankRoute(container: AppContainer, bank: QuestionBank): String = when {

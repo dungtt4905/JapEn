@@ -11,6 +11,7 @@ object CopyText {
         val language = when {
             japanese -> "tiếng Nhật"
             word.area == Area.LOGI -> "thuật ngữ logistics tiếng Anh"
+            word.area == Area.ZH -> "tiếng Trung"
             word.area == Area.EN || word.format == VocabFormat.ENGLISH -> "tiếng Anh"
             else -> "ngoại ngữ"
         }
@@ -21,6 +22,7 @@ object CopyText {
         if (word.area == Area.JA) appendLine("Nêu thêm cách đọc, âm Hán Việt và cách dùng trong đề JLPT $level.")
         else if (word.area == Area.BJT) appendLine("Nêu thêm cách đọc, âm Hán Việt và cách dùng trong công việc, trong đề BJT.")
         else if (word.area == Area.LOGI) appendLine("Giải thích thêm thuật ngữ này dùng thế nào trong logistics và xuất nhập khẩu, kèm ví dụ thực tế ở Việt Nam.")
+        else if (word.area == Area.ZH) appendLine("Tôi mới học tiếng Trung (HSK1). Nêu thêm pinyin, thanh điệu, âm Hán Việt, cách viết chữ (bộ thủ) và mẹo nhớ.")
         else if (japanese) appendLine("Nêu thêm cách đọc và âm Hán Việt.")
         appendLine()
         appendLine("Từ: ${word.headword}")
@@ -41,6 +43,7 @@ object CopyText {
             Area.JA -> "tiếng Nhật"
             Area.BJT -> "tiếng Nhật thương mại"
             Area.LOGI -> "logistics"
+            Area.ZH -> "tiếng Trung"
             Area.EN -> "tiếng Anh"
             Area.CUSTOM -> "ngoại ngữ"
         }
@@ -48,7 +51,9 @@ object CopyText {
         val graded = question.kind == QuestionKind.JA_GRAMMAR && question.itemId.startsWith("n:")
         val grade = if (graded) " ${JlptLevel.ofGrammarId(question.itemId)}" else ""
         appendLine("Dạng câu: ${question.kind.label}$grade")
-        appendLine(question.kind.explainRequest)
+        if (question.area == Area.ZH && question.kind == QuestionKind.READING) {
+            appendLine("Nêu pinyin đúng, thanh điệu của từng âm tiết, âm Hán Việt và vì sao các cách đọc kia sai.")
+        } else appendLine(question.kind.explainRequest)
         appendLine("Nếu có hơn một đáp án đúng hoặc đề có lỗi, hãy nói rõ.")
         appendLine()
         question.context?.let { appendLine(Furigana.plain(it)) }

@@ -64,6 +64,7 @@ fun Habit.title(level: JlptLevel): String = when (this) {
     Habit.TOEIC -> "TOEIC"
     Habit.BJT -> "BJT"
     Habit.LOGI -> "Logistics"
+    Habit.ZH -> "Tiếng Trung"
 }
 
 val Habit.label: String
@@ -81,6 +82,8 @@ private val ActivityKind.label: String
         ActivityKind.BJT_PRACTICE -> "Câu luyện BJT"
         ActivityKind.LOGI_VOCAB -> "Phiên thuật ngữ Logistics"
         ActivityKind.LOGI_PRACTICE -> "Câu luyện Logistics"
+        ActivityKind.ZH_VOCAB -> "Phiên từ vựng tiếng Trung"
+        ActivityKind.ZH_PRACTICE -> "Câu luyện tiếng Trung"
     }
 
 private val DayStatus.label: String

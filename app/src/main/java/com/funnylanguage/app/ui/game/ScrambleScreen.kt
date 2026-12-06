@@ -155,7 +155,7 @@ private fun ScrambleScreen(container: AppContainer, area: Area, game: ScrambleGa
                         IconButton({ if (playing) paused = true else onClose() }) { Icon(AppIcons.Close, "Đóng") }
                     },
                     actions = {
-                        if (area.japanese) {
+                        if (area.ruby) {
                             FuriganaToggle(settings.showFurigana) { scope.launch { container.settings.setShowFurigana(it) } }
                         }
                         Spacer(Modifier.width(8.dp))
