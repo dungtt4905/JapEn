@@ -47,6 +47,8 @@ data class AreaOverview(
     val finishDate: LocalDate?,
     /** Cấp độ đang học của khu Nhật; null với khu Anh. */
     val level: JlptLevel? = null,
+    /** Nhãn cấp để hiện trên màn hình: "N2", "HSK 1"... Null với khu không chia cấp. */
+    val levelLabel: String? = null,
 )
 
 class StudyRepository(
@@ -88,7 +90,7 @@ class StudyRepository(
                 Word(
                     it.id, it.word, it.kana, it.pos, it.hanViet, it.meaningVi, it.meaningEn,
                     it.examples.map(::example), it.collocations, it.synonyms,
-                    level = it.level.takeIf { area == Area.JA },
+                    level = it.level.takeIf { area == Area.JA || area == Area.ZH },
                 )
             }
         } else {
@@ -111,8 +113,17 @@ class StudyRepository(
     private fun example(e: Example) = WordExample(e.text, e.translation, e.target)
 
     /** Cấp độ đang học của khu; null với khu Anh. */
-    private suspend fun level(area: Area): JlptLevel? =
-        if (area == Area.JA) settings.settings.first().studyLevel else null
+    private suspend fun level(area: Area): JlptLevel? = when (area) {
+        Area.JA -> settings.settings.first().studyLevel
+        Area.ZH -> settings.settings.first().studyHskLevel.stored
+        else -> null
+    }
+
+    private suspend fun levelLabel(area: Area): String? = when (area) {
+        Area.JA -> settings.settings.first().studyLevel.name
+        Area.ZH -> settings.settings.first().studyHskLevel.label
+        else -> null
+    }
 
     /** Các từ thuộc cấp đang học (khu Anh: mọi từ). Từ mới và số liệu tiến độ tính trên danh sách này. */
     private suspend fun studying(area: Area, words: List<Word>): List<Word> {
@@ -211,6 +222,7 @@ class StudyRepository(
             reported = reportedItems(area, byId),
             finishDate = QuotaRules.finishDate(notStarted, quota.newWords, introduced, today),
             level = level(area),
+            levelLabel = levelLabel(area),
         )
     }
 

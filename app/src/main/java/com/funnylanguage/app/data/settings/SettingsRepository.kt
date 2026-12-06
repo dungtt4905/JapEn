@@ -13,6 +13,7 @@ import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.CustomAmount
 import com.funnylanguage.app.domain.GuidePlan
 import com.funnylanguage.app.domain.Habit
+import com.funnylanguage.app.domain.HskLevel
 import com.funnylanguage.app.domain.JlptLevel
 import com.funnylanguage.app.domain.NightNagRules
 import com.funnylanguage.app.domain.QuotaRules
@@ -43,6 +44,7 @@ data class Settings(
     val showFurigana: Boolean = true,
     /** Cấp độ tiếng Nhật; null khi người dùng chưa chọn. */
     val jaLevel: JlptLevel? = null,
+    val zhLevel: HskLevel? = null,
     val timer: TimerMinutes = TimerMinutes(),
     val reminders: Map<Habit, Reminder> = emptyMap(),
     /** Nhắc liên tục khi còn thói quen chưa xong. */
@@ -80,6 +82,7 @@ data class Settings(
 
     /** Cấp độ dùng khi chọn mục mới. */
     val studyLevel: JlptLevel get() = jaLevel ?: JlptLevel.DEFAULT
+    val studyHskLevel: HskLevel get() = zhLevel ?: HskLevel.DEFAULT
 
     /** Giờ nhắc đã đặt, hoặc mặc định (đang tắt). */
     fun reminder(habit: Habit): Reminder = reminders[habit] ?: ReminderRules.DEFAULTS.getValue(habit)
@@ -97,6 +100,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
             chinese = prefs.area(Area.ZH),
             showFurigana = prefs[FURIGANA] ?: true,
             jaLevel = JlptLevel.entries.firstOrNull { it.name == prefs[JA_LEVEL] },
+            zhLevel = HskLevel.entries.firstOrNull { it.name == prefs[ZH_LEVEL] },
             timer = TimerMinutes(
                 busy = prefs[TIMER_BUSY] ?: TimerMinutes().busy,
                 normal = prefs[TIMER_NORMAL] ?: TimerMinutes().normal,
@@ -133,6 +137,10 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
 
     suspend fun setJaLevel(level: JlptLevel) {
         store.edit { it[JA_LEVEL] = level.name }
+    }
+
+    suspend fun setZhLevel(level: HskLevel) {
+        store.edit { it[ZH_LEVEL] = level.name }
     }
 
     suspend fun setCustom(area: Area, custom: CustomAmount) {
@@ -298,11 +306,13 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
     suspend fun restore(settings: Settings) {
         // Bản sao lưu cũ không ghi cấp độ thì giữ cấp đang chọn.
         val level = settings.jaLevel ?: this.settings.first().jaLevel
+        val hsk = settings.zhLevel ?: this.settings.first().zhLevel
         // Bản sao lưu cũ chưa có khu đã chọn thì giữ khu đang chọn.
         val areas = settings.areas ?: this.settings.first().areas
         store.edit { it.clear() }
         areas?.let { setAreas(it) }
         level?.let { setJaLevel(it) }
+        hsk?.let { setZhLevel(it) }
         Area.builtIn.forEach {
             setLevel(it, settings.area(it).level)
             setCustom(it, settings.area(it).custom)
@@ -349,6 +359,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
     private companion object {
         val FURIGANA = booleanPreferencesKey("show_furigana")
         val JA_LEVEL = stringPreferencesKey("jlpt_level")
+        val ZH_LEVEL = stringPreferencesKey("hsk_level")
         val NIGHT_NAG = booleanPreferencesKey("night_nag")
         val NIGHT_NAG_START = intPreferencesKey("night_nag_start")
         val BIRD_SOUNDS = booleanPreferencesKey("bird_sounds")

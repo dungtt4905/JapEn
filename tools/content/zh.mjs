@@ -268,11 +268,11 @@ function parseExample(marked, translation) {
  */
 export function parseZhLine(line) {
   const f = line.split('|').map((s) => s.trim());
-  if (f.length !== 10) throw new Error(`cần 10 trường, có ${f.length}`);
+  if (f.length !== 10 && f.length !== 8) throw new Error(`cần 10 trường (hoặc 8 nếu chỉ có một ví dụ), có ${f.length}`);
   const [word, kana, pos, hanViet, meaningVi, meaningEn, ex1, tr1, ex2, tr2] = f;
   return {
     id: `z:${word}:${kana.replace(/\s+/g, '')}`, word, kana, pos, ...(hanViet ? { hanViet } : {}), meaningVi, meaningEn,
-    examples: [parseExample(ex1, tr1), parseExample(ex2, tr2)],
+    examples: ex2 ? [parseExample(ex1, tr1), parseExample(ex2, tr2)] : [parseExample(ex1, tr1)],
   };
 }
 

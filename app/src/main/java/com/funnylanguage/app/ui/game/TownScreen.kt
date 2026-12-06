@@ -174,7 +174,7 @@ fun TownRoute(container: AppContainer, area: Area, onClose: () -> Unit) {
                 furigana = settings.showFurigana,
                 onSpeak = { text ->
                     val language = if (area.japanese) SpeechLanguage.JA else SpeechLanguage.EN
-                    container.speaker.speak(Furigana.spoken(text), language)
+                    container.speaker.speak(Furigana.spokenFor(text, language), language)
                 },
                 onStreet = { view = TownView.Street },
                 onAgain = { start(current.place) },
@@ -401,7 +401,7 @@ private fun WorkView(
     val voice = area.scene.mascot.voice
     val language = if (area.japanese) SpeechLanguage.JA else SpeechLanguage.EN
     fun say(slow: Boolean = false) {
-        container.speaker.speak(Furigana.spoken(shift.task.speech), language, if (slow) Speaker.SLOW_RATE else Speaker.NORMAL_RATE)
+        container.speaker.speak(Furigana.spokenFor(shift.task.speech, language), language, if (slow) Speaker.SLOW_RATE else Speaker.NORMAL_RATE)
     }
     LaunchedEffect(shift.index) { if (!shift.finished) say() }
     if (version < 0 || shift.finished) return

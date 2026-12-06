@@ -81,6 +81,8 @@ private fun LevelGate(container: AppContainer) {
         AreaPickerScreen(initial) { chosen -> scope.launch { container.settings.setAreas(chosen) } }
     } else if (level == null && Area.JA in settings.chosenAreas) {
         LevelScreen { chosen -> scope.launch { container.settings.setJaLevel(chosen) } }
+    } else if (settings.zhLevel == null && Area.ZH in settings.chosenAreas) {
+        HskLevelScreen { chosen -> scope.launch { container.settings.setZhLevel(chosen) } }
     } else {
         CompositionLocalProvider(LocalJlptLevel provides (level ?: com.funnylanguage.app.domain.JlptLevel.DEFAULT)) {
             Navigation(container)

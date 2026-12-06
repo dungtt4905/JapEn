@@ -344,7 +344,7 @@ private fun PlayView(
     fun choose(option: Int) {
         val ok = game.choose(option) ?: return
         chirp(if (ok) Cue.CORRECT else Cue.WRONG, voice)
-        container.speaker.speak(Furigana.spoken(game.question.word), language)
+        container.speaker.speak(Furigana.spokenFor(game.question.word, language), language)
         version++
     }
 

@@ -1,0 +1,31 @@
+# Quiz cuối bài HSK 2. Định dạng như review-001.txt.
+
+@topic|zh2-g-de|-|-
+1|Chọn câu đúng: "Cô ấy hát rất hay."|她唱得很好听。;她唱很好听得。;她得唱很好听。;她唱的很好听。|Dùng 得 sau động từ rồi tính từ.|得 nối hành động với mức độ.|V + 得 + adj
+2|Phủ định đúng của "Tôi viết không tốt" là?|我写得不好。;我不写得好。;我写不得好。;我没写得好。|不 đặt trước tính từ.|Không đặt 不 trước động từ.|得 + 不 + adj
+3|Có tân ngữ: "Anh ấy nói tiếng Trung giỏi" là?|他说汉语说得很好。;他说得汉语很好。;他汉语说说得很好。;他说汉语得很好。|Lặp động từ rồi mới thêm 得.|V + O + V + 得 + adj|Lặp động từ
+
+@topic|zh2-g-bi|-|-
+1|Chọn câu đúng: "Em gái cao hơn tôi."|妹妹比我高。;妹妹比我很高。;妹妹我比高。;妹妹比高我。|A 比 B + tính từ, không thêm 很.|比 đứng giữa A và B.|A 比 B + adj
+2|"Tôi không cao bằng anh ấy" là?|我没有他高。;我不比他没高。;我没比他高有。;我有没他高。|没有 diễn tả không bằng.|没有 + người so sánh + adj|A 没有 B + adj
+3|"Hai cái này giống nhau" dùng từ nào?|一样;一些;一起;一定|跟…一样 diễn tả giống nhau.|一样 = giống như.|A 跟 B 一样
+
+@topic|zh2-g-conj|-|-
+1|Cặp liên từ nào đúng nghĩa "vì… nên…"?|因为…所以…;虽然…所以…;如果…但是…;不但…所以…|因为 và 所以 đi cùng.|Cả hai vế đều có từ nối.|因为…所以…
+2|Điền: "___ 很累，但是很开心"|虽然;因为;如果;所以|虽然…但是… nghĩa là tuy… nhưng….|虽然 mở vế nhượng bộ.|虽然…但是…
+3|Câu nào đúng? "Nếu mai không mưa thì tôi đi."|如果明天不下雨，我就去。;因为明天不下雨，我就去。;虽然明天不下雨，我去。;如果明天不下雨，我但是去。|如果 thường đi với 就.|如果…就… = nếu… thì…|如果…就…
+
+@topic|zh2-g-guo|-|-
+1|"Tôi từng đến Bắc Kinh" là?|我去过北京。;我去了过北京。;我过去北京。;我去北京过了。|过 đứng sau động từ.|过 = từng.|V + 过
+2|Phủ định "chưa từng ăn" là?|没吃过;不吃过;吃没过;没过吃|Dùng 没 với 过.|Không dùng 不.|没 + V + 过
+3|"Sắp mưa rồi" là?|快下雨了。;下雨快了。;快了下雨。;快下了雨。|快 + động từ + 了.|快…了 = sắp.|快 + V + 了
+
+@topic|zh2-g-dir|-|-
+1|"Xin đóng cửa lại" là?|请把门关上。;请关把门上。;请门把关上。;请把关门上。|把 đứng trước tân ngữ.|把 + N + V + kết quả.|把 + N + V
+2|Từ nào chỉ hướng về phía người nói?|来;去;走;跑|来 là đến gần người nói.|去 là xa người nói.|来 ↔ 去
+3|Câu nào sai về 把?|我把是老师。;我把书放好了。;请把水拿来。;他把门打开了。|Không dùng 把 với 是.|把 cần động từ xử lý vật.|把 không đi với 是
+
+@topic|zh2-g-adv|-|-
+1|"Sáu giờ đã dậy rồi" dùng từ nào?|就;才;再;还|就 diễn tả sớm.|才 diễn tả muộn.|就 = sớm
+2|"Hôm qua tận mười hai giờ mới ngủ" dùng từ nào?|才;就;也;都|才 diễn tả muộn.|Đặt trước động từ.|才 = muộn
+3|"Rửa tay trước rồi ăn" là?|先洗手，再吃饭。;洗手先，吃饭再。;再洗手，先吃饭。;先再洗手吃饭。|先…再… sắp xếp thứ tự.|先 đi trước.|先…再…

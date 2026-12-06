@@ -1,0 +1,25 @@
+# Câu luyện HSK 3.
+
+@topic|h3gram1|HSK 3 · Ngữ pháp 1|V + 好/完/对/错 báo kết quả. 一点儿也不 phủ định hoàn toàn. 上来, 下去, 进来, 出去 chỉ hướng. 了…就, 先…然后, 又…又….
+1|Chọn câu đúng: "Tôi viết sai rồi."|我写错了。;我错写了。;我写了错。;错我写了。|错 là kết quả đứng sau động từ.|V + 错.|V + 错
+2|Chọn câu đúng: "Tôi không có chút tiền nào."|我一点儿钱也没有。;我没有一点儿钱也。;我一点儿也钱没有。;我也一点儿钱没有。|一点儿 + N + 也 + 没.|Phủ định hoàn toàn.|一点儿…也没
+3|Chọn câu đúng: "Mời vào!"|请进来！;请来进！;请进去！;请进过！|Người nói ở trong thì dùng 进来.|来 là về phía người nói.|进来
+4|Chọn câu đúng: "Anh ấy chạy ra ngoài rồi" (xa người nói).|他跑出去了。;他跑出来了。;他出跑去了。;他跑去出了。|去 là xa người nói.|Hướng + 去.|出去
+5|Chọn câu đúng: "Ăn xong là đi ngủ."|我吃了饭就睡觉。;我吃饭了就睡觉。;我就吃了饭睡觉。;我吃就了饭睡觉。|V + 了 + (O) + 就 + V.|Hai việc nối tiếp.|了…就
+6|Chọn câu đúng: "Cô ấy vừa đẹp vừa thông minh."|她又漂亮又聪明。;她又漂亮聪明。;她漂亮又又聪明。;又她漂亮又聪明。|又 + adj + 又 + adj.|Cùng loại tính chất.|又…又…
+
+@topic|h3gram2|HSK 3 · Ngữ pháp 2|着 trạng thái. Bổ ngữ khả năng 得/不. Câu 把. Câu 被.
+1|Chọn câu đúng: "Anh ấy ngồi đọc sách."|他坐着看书。;他坐了看书。;他着坐看书。;他坐过看书。|Động từ thứ nhất + 着 chỉ trạng thái đi kèm.|着 chỉ trạng thái đi kèm.|V1 着 V2
+2|Chọn câu đúng: "Tôi ăn không hết."|我吃不完。;我不吃完。;我吃完不。;我没吃完了。|V + 不 + 完.|Bổ ngữ khả năng phủ định.|V + 不 + 完
+3|Chọn câu đúng: "Bạn nghe hiểu không?"|你听得懂吗？;你听懂得吗？;你得听懂吗？;你听了懂吗？|V + 得 + kết quả.|Hỏi khả năng.|V + 得 + 懂
+4|Chọn câu đúng: "Hãy đặt sách lên bàn."|请把书放在桌子上。;请把放书在桌子上。;请书把放在桌子上。;请把书在桌子上放。|把 + O + V + 在 + nơi.|Cụm sau động từ.|把 + O + V + 在
+5|Chọn câu đúng: "Cốc bị anh ấy làm vỡ rồi."|杯子被他打破了。;杯子他被打破了。;被杯子他打破了。;杯子打破被他了。|O + 被 + S + V + thành phần.|被 đứng trước người gây ra.|O 被 S V
+6|Chọn câu đúng: "Xe tôi chưa bị bán."|我的车没被卖。;我的车被没卖。;没我的车被卖。;我的车被卖没。|没 đứng trước 被.|Phủ định đặt trước 被.|没 + 被
+
+@topic|h3gram3|HSK 3 · Ngữ pháp 3|Câu điều kiện: 如果…就, 只要…就, 只有…才, 不管…都. So sánh: 跟…一样, 比 + số lượng, 越…越…. Giới từ: 关于, 除了, 为了.
+1|Chọn câu đúng: "Nếu mai mưa tôi sẽ không đi."|如果明天下雨，我就不去。;如果明天下雨，我才不去。;如果明天下雨，但是不去。;如果明天下雨，所以我不去。|如果…就….|Điều kiện thông thường.|如果…就
+2|Chọn câu đúng: "Chỉ có học mới giỏi."|只有学习才能进步。;只有学习就能进步。;只要学习才能进步。;只有学习也能进步。|只有…才….|Điều kiện cần.|只有…才
+3|Chọn câu đúng: "Anh ấy nhỏ hơn tôi hai tuổi."|他比我小两岁。;他比我两岁小。;他两岁比我小。;他小比我两岁。|比 + số lượng đặt sau tính từ.|Số lượng đứng cuối.|A 比 B + adj + số lượng
+4|Chọn câu đúng: "Cái này giống cái kia."|这个跟那个一样。;这个一样跟那个。;跟这个那个一样。;这个那个跟一样。|A 跟 B 一样.|Giống nhau.|跟…一样
+5|Chọn câu đúng: "Về chuyện này, tôi không biết."|关于这件事，我不知道。;关这件事于，我不知道。;这件事关于，我不知道。;关于，这件事我不知道对。|关于 + chủ đề.|Đứng đầu câu.|关于 + N
+6|Chọn câu đúng: "Ngoài tiếng Trung, anh ấy còn nói tiếng Anh."|除了汉语，他还会说英语。;除了汉语，他都会说英语。;除汉语了，他还会说英语。;除了汉语，他就会说英语。|除了…还….|Ngoài ra còn.|除了…还

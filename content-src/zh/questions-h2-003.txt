@@ -1,0 +1,17 @@
+# Câu luyện HSK 2 (nhóm 4).
+
+@topic|h2gram4|HSK 2 · Ngữ pháp 4|是不是, 几, 多, 每, 怎么. Bổ ngữ kết quả 完 好 到. 就, 还, 有点儿, 一…就…. 让, 叫, 请, 别, 往.
+1|Chọn câu đúng: "Bạn có mấy người bạn?"|你有几个朋友？;你有多个朋友？;你几有个朋友？;你有朋友几个？|几 + lượng từ + danh từ.|Dùng cho số nhỏ.|几 + lượng từ
+2|Chọn câu đúng: "Có phải bạn mệt rồi không?"|你是不是累了？;你不是累了吗不？;是你累不是了？;你累是不是吗？|是不是 đứng trước vị ngữ.|Hỏi để xác nhận.|是不是 + vị ngữ
+3|Chọn câu đúng: "Tôi ăn xong cơm rồi."|我吃完饭了。;我吃饭完了。;我完吃饭了。;我吃了完饭。|完 đứng ngay sau động từ.|Kết quả nói sau động từ.|V + 完
+4|Chọn câu đúng: "Tôi hơi đói."|我有点儿饿。;我一点儿饿。;我点儿有饿。;我很点儿饿。|有点儿 + tính từ.|Thường mang nghĩa không hài lòng.|有点儿 + adj
+5|Chọn câu đúng: "Thầy bảo chúng tôi nghỉ ngơi."|老师让我们休息。;老师我们让休息。;让老师我们休息。;老师休息让我们。|让 + người + động từ.|Người đứng giữa hai động từ.|让 + N + V
+6|Chọn câu đúng: "Đi thẳng về phía trước."|往前走。;走往前。;往走前。;前往走。|往 + hướng + động từ.|Cụm chỉ hướng đứng trước động từ.|往 + hướng + V
+
+@topic|h2gram5|HSK 2 · Ngữ pháp 5|最 nhất. Cụm 的. 比 + adj + 得多. 可能 có lẽ. V + 着 trạng thái.
+1|Chọn câu đúng: "Cô ấy cao nhất."|她最高。;她高最。;最她高。;她很最高。|最 đứng trước tính từ.|Không thêm 很.|最 + adj
+2|Chọn câu đúng: "Cái này là của tôi."|这个是我的。;这个是的我。;这是我个的。;这个我是的。|的 thay cho danh từ.|Danh từ sau 的 có thể lược.|N + 的
+3|Chọn câu đúng: "Anh ấy cao hơn tôi nhiều."|他比我高得多。;他比我得多高。;他高比我得多。;他比得多我高。|得多 đứng sau tính từ.|比 + adj + 得多.|得多
+4|Chọn câu đúng: "Có lẽ ngày mai trời mưa."|明天可能下雨。;明天下雨可能。;可能明天下的雨。;明天可能了下雨。|可能 đứng trước động từ.|Diễn tả phỏng đoán.|可能 + V
+5|Chọn câu đúng: "Cửa sổ đang mở."|窗户开着。;窗户着开。;窗户开了着。;着窗户开。|着 đứng sau động từ.|Chỉ trạng thái kéo dài.|V + 着
+6|Chọn câu đúng: "Tôi thích táo nhất."|我最喜欢苹果。;我喜欢苹果最。;最我喜欢苹果。;我最苹果喜欢。|最 + động từ chỉ sở thích.|最 trước 喜欢.|最 + V

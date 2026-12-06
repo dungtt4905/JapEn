@@ -1,0 +1,52 @@
+# Từ vựng HSK 2 (chuẩn HSK 3.0, cấp 2), đợt 1: động từ, liên từ, phó từ thông dụng.
+# Danh sách từ lấy theo bảng từ vựng HSK 2 bạn cung cấp; nghĩa, Hán Việt và câu ví dụ do người soạn tự viết. Định dạng như words-001.txt.
+帮助|bāngzhù|v|BANG TRỢ|giúp đỡ|to help|谢谢你的【帮助】。|Cảm ơn sự giúp đỡ của bạn.|老师在学习上【帮助】我。|Thầy giáo giúp tôi trong việc học.
+比如|bǐrú|v|TỈ NHƯ|ví dụ, chẳng hạn|for example|我喜欢水果，【比如】苹果。|Tôi thích hoa quả, chẳng hạn táo.|他会说很多语言，【比如】汉语。|Anh ấy nói được nhiều thứ tiếng, ví dụ tiếng Trung.
+必须|bìxū|adv|TẤT TU|nhất định phải|must|你【必须】八点到学校。|Bạn phải đến trường lúc tám giờ.|明天【必须】下雨吗？|Ngày mai nhất định phải mưa à?
+变|biàn|v|BIẾN|thay đổi, trở nên|to change|天气【变】冷了。|Thời tiết trở lạnh rồi.|他的身体【变】好了。|Sức khỏe của anh ấy tốt lên rồi.
+参加|cānjiā|v|THAM GIA|tham gia|to take part in|我想【参加】汉语考试。|Tôi muốn tham gia kỳ thi tiếng Trung.|你【参加】明天的活动吗？|Bạn có tham gia hoạt động ngày mai không?
+查|chá|v|TRA|tra, kiểm tra|to check|我在电脑上【查】一下。|Tôi tra một chút trên máy tính.|请你【查】一下他的电话。|Xin bạn tra giúp số điện thoại của anh ấy.
+成绩|chéngjì|n|THÀNH TÍCH|thành tích, điểm số|grade, result|他的汉语【成绩】很好。|Điểm tiếng Trung của cậu ấy rất tốt.|考试【成绩】明天就有了。|Ngày mai sẽ có điểm thi.
+出发|chūfā|v|XUẤT PHÁT|xuất phát, lên đường|to set out|我们八点【出发】吧。|Tám giờ chúng ta xuất phát nhé.|火车几点【出发】？|Mấy giờ tàu hỏa khởi hành?
+打算|dǎsuàn|v|ĐẢ TOÁN|định, dự định|to plan|你【打算】什么时候去北京？|Bạn định khi nào đi Bắc Kinh?|我【打算】明天去书店。|Tôi định ngày mai đến hiệu sách.
+带|dài|v|ĐỚI|mang, dẫn theo|to bring|你【带】手机了吗？|Bạn mang điện thoại chưa?|妈妈【带】孩子去医院。|Mẹ dẫn con đến bệnh viện.
+但是|dànshì|conj|ĐÃN THỊ|nhưng|but|我想去，【但是】没有时间。|Tôi muốn đi, nhưng không có thời gian.|这个很好看，【但是】太贵了。|Cái này rất đẹp, nhưng đắt quá.
+当时|dāngshí|n|ĐƯƠNG THỜI|lúc đó, khi ấy|at that time|【当时】我在北京工作。|Lúc đó tôi làm việc ở Bắc Kinh.|【当时】天气很冷。|Lúc đó trời rất lạnh.
+懂|dǒng|v|ĐỔNG|hiểu|to understand|你【懂】他说的话吗？|Bạn hiểu lời anh ấy nói không?|这个字我不【懂】。|Chữ này tôi không hiểu.
+发现|fāxiàn|v|PHÁT HIỆN|phát hiện|to discover|我【发现】手机不见了。|Tôi phát hiện điện thoại biến mất.|他【发现】这里有一个书店。|Anh ấy phát hiện ở đây có một hiệu sách.
+方便|fāngbiàn|adj|PHƯƠNG TIỆN|thuận tiện|convenient|这里坐地铁很【方便】。|Ở đây đi tàu điện ngầm rất thuận tiện.|你什么时候【方便】？|Khi nào bạn tiện?
+复习|fùxí|v|PHỤC TẬP|ôn tập|to review|我晚上【复习】汉语。|Buổi tối tôi ôn tiếng Trung.|明天考试，今天要【复习】。|Ngày mai thi, hôm nay phải ôn tập.
+改变|gǎibiàn|v|CẢI BIẾN|thay đổi|to change|他的想法【改变】了。|Suy nghĩ của anh ấy đã thay đổi.|我不想【改变】计划。|Tôi không muốn thay đổi kế hoạch.
+感觉|gǎnjué|v|CẢM GIÁC|cảm thấy; cảm giác|to feel; feeling|我【感觉】有点儿累。|Tôi cảm thấy hơi mệt.|你【感觉】怎么样？|Bạn cảm thấy thế nào?
+感谢|gǎnxiè|v|CẢM TẠ|cảm ơn, biết ơn|to thank|非常【感谢】你的帮助。|Rất cảm ơn sự giúp đỡ của bạn.|我要【感谢】我的老师。|Tôi muốn cảm ơn thầy giáo của tôi.
+公司|gōngsī|n|CÔNG TY|công ty|company|我哥哥在一家【公司】工作。|Anh trai tôi làm việc ở một công ty.|这个【公司】的经理很忙。|Giám đốc công ty này rất bận.
+关心|guānxīn|v|QUAN TÂM|quan tâm|to care about|谢谢你【关心】我。|Cảm ơn bạn quan tâm đến tôi.|妈妈很【关心】孩子的学习。|Mẹ rất quan tâm đến việc học của con.
+欢迎|huānyíng|v|HOAN NGHÊNH|hoan nghênh, chào đón|to welcome|【欢迎】你来北京！|Chào mừng bạn đến Bắc Kinh!|大家都【欢迎】新同学。|Mọi người đều chào đón bạn học mới.
+换|huàn|v|HOÁN|đổi|to change, to exchange|我想【换】一个杯子。|Tôi muốn đổi một cái cốc.|你在这儿【换】车。|Bạn đổi xe ở đây.
+或者|huòzhě|conj|HOẶC GIẢ|hoặc, hay là|or|你喝茶【或者】水都可以。|Bạn uống trà hay nước đều được.|明天【或者】后天我去找你。|Ngày mai hoặc ngày kia tôi đến tìm bạn.
+机会|jīhuì|n|CƠ HỘI|cơ hội|chance|我想有一个去北京的【机会】。|Tôi muốn có cơ hội đi Bắc Kinh.|这是一个好【机会】。|Đây là một cơ hội tốt.
+经常|jīngcháng|adv|KINH THƯỜNG|thường xuyên|often|我【经常】去书店。|Tôi thường đến hiệu sách.|他【经常】给妈妈打电话。|Anh ấy thường gọi điện cho mẹ.
+开心|kāixīn|adj|KHAI TÂM|vui vẻ|happy|今天我很【开心】。|Hôm nay tôi rất vui.|你怎么不【开心】？|Sao bạn không vui?
+可能|kěnéng|adv|KHẢ NĂNG|có thể, có lẽ|maybe|明天【可能】下雨。|Ngày mai có thể mưa.|他【可能】不在家。|Có lẽ anh ấy không ở nhà.
+可是|kěshì|conj|KHẢ THỊ|nhưng, tuy nhiên|but|我很想去，【可是】没有钱。|Tôi rất muốn đi nhưng không có tiền.|他很忙，【可是】很高兴。|Anh ấy bận nhưng rất vui.
+离开|líkāi|v|LI KHAI|rời khỏi|to leave|他八点【离开】了学校。|Anh ấy rời trường lúc tám giờ.|你什么时候【离开】北京？|Khi nào bạn rời Bắc Kinh?
+练习|liànxí|v|LUYỆN TẬP|luyện tập; bài tập|to practice|我每天【练习】写汉字。|Mỗi ngày tôi luyện viết chữ Hán.|这个【练习】不难。|Bài tập này không khó.
+旅游|lǚyóu|v|LỮ DU|du lịch|to travel|我想去北京【旅游】。|Tôi muốn đi du lịch Bắc Kinh.|他们一起去【旅游】了。|Họ cùng đi du lịch.
+努力|nǔlì|adj|NỖ LỰC|cố gắng, chăm chỉ|hard-working|他学习很【努力】。|Cậu ấy học rất chăm chỉ.|我要【努力】学汉语。|Tôi phải cố gắng học tiếng Trung.
+年轻|niánqīng|adj|NIÊN KHINH|trẻ|young|她看起来很【年轻】。|Trông cô ấy rất trẻ.|【年轻】人都喜欢手机。|Người trẻ đều thích điện thoại.
+便宜|piányi|adj|TIỆN NGHI|rẻ|cheap|这个商店的水果很【便宜】。|Hoa quả ở cửa hàng này rất rẻ.|你能再【便宜】一点儿吗？|Bạn có thể rẻ hơn một chút không?
+骑|qí|v|KỴ|cưỡi, đạp (xe)|to ride|我【骑】自行车去学校。|Tôi đạp xe đến trường.|他不会【骑】马。|Anh ấy không biết cưỡi ngựa.
+然后|ránhòu|conj|NHIÊN HẬU|sau đó|then|我先吃饭，【然后】看电视。|Tôi ăn cơm trước, sau đó xem ti vi.|先去超市，【然后】回家。|Đi siêu thị trước, rồi về nhà.
+如果|rúguǒ|conj|NHƯ QUẢ|nếu|if|【如果】明天下雨，我就不去。|Nếu mai mưa tôi sẽ không đi.|【如果】你有时间，请给我打电话。|Nếu bạn có thời gian, hãy gọi điện cho tôi.
+虽然|suīrán|conj|TUY NHIÊN|tuy, mặc dù|although|【虽然】很冷，他还是去了。|Tuy lạnh nhưng anh ấy vẫn đi.|【虽然】我很累，但是很高兴。|Tuy mệt nhưng tôi rất vui.
+所以|suǒyǐ|conj|SỞ DĨ|cho nên|so|我很忙，【所以】不能去。|Tôi bận nên không đi được.|他病了，【所以】没来学校。|Anh ấy ốm nên không đến trường.
+因为|yīnwèi|conj|NHÂN VỊ|vì, bởi vì|because|【因为】下雨，我没去。|Vì trời mưa nên tôi không đi.|我不去，【因为】我有课。|Tôi không đi vì có tiết học.
+已经|yǐjīng|adv|DĨ KINH|đã, rồi|already|我【已经】吃饭了。|Tôi ăn cơm rồi.|他【已经】回家了。|Anh ấy đã về nhà rồi.
+以后|yǐhòu|n|DĨ HẬU|sau này, sau khi|after, later|下课【以后】我去超市。|Sau giờ học tôi đi siêu thị.|【以后】我想去北京工作。|Sau này tôi muốn đến Bắc Kinh làm việc.
+以前|yǐqián|n|DĨ TIỀN|trước đây, trước khi|before, formerly|【以前】我不会说汉语。|Trước đây tôi không biết nói tiếng Trung.|吃饭【以前】要洗手。|Trước khi ăn phải rửa tay.
+一直|yìzhí|adv|NHẤT TRỰC|luôn, cứ|always, straight|他【一直】在学校学习。|Anh ấy cứ học ở trường.|你【一直】往前走。|Bạn cứ đi thẳng về phía trước.
+一定|yídìng|adv|NHẤT ĐỊNH|nhất định|definitely|明天我【一定】去。|Ngày mai tôi nhất định đi.|你【一定】要休息。|Bạn nhất định phải nghỉ ngơi.
+一般|yībān|adv|NHẤT BAN|thường, thông thường|generally|我【一般】七点起床。|Tôi thường dậy lúc bảy giờ.|这个杯子很【一般】。|Cái cốc này bình thường thôi.
+应该|yīnggāi|v|ỨNG CAI|nên, cần phải|should|你【应该】早点儿睡觉。|Bạn nên đi ngủ sớm hơn.|我们【应该】帮助他。|Chúng ta nên giúp anh ấy.
+又|yòu|adv|HỰU|lại, vừa... vừa|again|他【又】来了。|Anh ấy lại đến rồi.|这个杯子又大【又】漂亮。|Cái cốc này vừa to vừa đẹp.
+越来越|yuèláiyuè|adv|VIỆT LAI VIỆT|càng ngày càng|more and more|天气【越来越】冷。|Thời tiết càng ngày càng lạnh.|他的汉语【越来越】好。|Tiếng Trung của anh ấy càng ngày càng tốt.

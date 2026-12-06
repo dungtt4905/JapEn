@@ -51,6 +51,7 @@ import com.funnylanguage.app.data.settings.Settings
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.Cue
 import com.funnylanguage.app.domain.Habit
+import com.funnylanguage.app.domain.HskLevel
 import com.funnylanguage.app.domain.JlptLevel
 import com.funnylanguage.app.domain.NightNagRules
 import com.funnylanguage.app.domain.Reminder
@@ -173,7 +174,7 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
 
         if (Area.JA in chosen) SectionCard("Cấp độ tiếng Nhật") {
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                JlptLevel.entries.forEach { level ->
+                JlptLevel.japanese.forEach { level ->
                     FilterChip(
                         selected = settings.jaLevel == level,
                         onClick = { scope.launch { container.settings.setJaLevel(level) } },
@@ -183,6 +184,22 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
             }
             Text(
                 "Từ mới và mẫu ngữ pháp mới lấy theo cấp đã chọn. Mục đã học ở cấp khác vẫn ôn theo lịch.",
+                style = MaterialTheme.typography.bodySmall,
+            )
+        }
+
+        if (Area.ZH in chosen) SectionCard("Cấp độ tiếng Trung") {
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                HskLevel.entries.forEach { level ->
+                    FilterChip(
+                        selected = settings.studyHskLevel == level,
+                        onClick = { scope.launch { container.settings.setZhLevel(level) } },
+                        label = { Text(level.label) },
+                    )
+                }
+            }
+            Text(
+                "Từ mới, bài đọc theo lịch và câu luyện lấy theo cấp đã chọn. Mục đã học ở cấp khác vẫn ôn theo lịch.",
                 style = MaterialTheme.typography.bodySmall,
             )
         }

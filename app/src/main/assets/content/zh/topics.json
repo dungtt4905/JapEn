@@ -5,5 +5,14 @@
 {"id":"zt:topic:nguphap2","name":"Ngữ pháp mở rộng","structure":"Thời gian trước động từ. 有: ở đó có gì; 在: ở đâu. 想, 会, 能 trước động từ. 了 báo hoàn thành hoặc thay đổi. 的 đứng sau chủ sở hữu."},
 {"id":"zt:topic:hoithoai","name":"Hội thoại hằng ngày","structure":"Chào hỏi: 你好, 谢谢, 不客气, 对不起, 没关系, 再见. Hỏi tên: 你叫什么名字? Hỏi giá: 多少钱? Hỏi giờ: 几点? Hỏi nơi chốn: 在哪儿?"},
 {"id":"zt:topic:thithu","name":"Ôn và thi thử HSK1","structure":"Đề HSK1 có nghe và đọc, tổng 200 điểm, đạt từ 120. Chú ý số, giờ, lượng từ, vị trí thời gian và 不/没."},
-{"id":"zt:topic:nguphap3","name":"Ngữ pháp theo giáo trình","structure":"Số và tiền: 零, 两, 第, 块. Thời gian: 点, 半, 分. Câu liên động: đi trước làm sau. 吧 đề nghị, 别 đừng, 比 so sánh. Phó từ: 也 还 都 就 再. Phương vị đứng sau danh từ. 正在 đang, 可以 xin phép, V + 一下, V + 了."}
+{"id":"zt:topic:nguphap3","name":"Ngữ pháp theo giáo trình","structure":"Số và tiền: 零, 两, 第, 块. Thời gian: 点, 半, 分. Câu liên động: đi trước làm sau. 吧 đề nghị, 别 đừng, 比 so sánh. Phó từ: 也 还 都 就 再. Phương vị đứng sau danh từ. 正在 đang, 可以 xin phép, V + 一下, V + 了."},
+{"id":"zt:topic:h2gram1","name":"HSK 2 · Ngữ pháp 1","structure":"得 nối động từ với mức độ. 比 so sánh, 没有 không bằng. 因为…所以, 虽然…但是, 如果…就."},
+{"id":"zt:topic:h2gram2","name":"HSK 2 · Ngữ pháp 2","structure":"过 từng làm, 快…了 sắp, 把 xử lý vật, 就 sớm và 才 muộn, 先…再."},
+{"id":"zt:topic:h2gram3","name":"HSK 2 · Ngữ pháp 3","structure":"是…的 nhấn mạnh việc đã xảy ra. 越来越, 越…越…. Giới từ 对, 给, 跟, 从…到, 离."},
+{"id":"zt:topic:h2gram4","name":"HSK 2 · Ngữ pháp 4","structure":"是不是, 几, 多, 每, 怎么. Bổ ngữ kết quả 完 好 到. 就, 还, 有点儿, 一…就…. 让, 叫, 请, 别, 往."},
+{"id":"zt:topic:h2gram5","name":"HSK 2 · Ngữ pháp 5","structure":"最 nhất. Cụm 的. 比 + adj + 得多. 可能 có lẽ. V + 着 trạng thái."},
+{"id":"zt:topic:h3gram1","name":"HSK 3 · Ngữ pháp 1","structure":"V + 好/完/对/错 báo kết quả. 一点儿也不 phủ định hoàn toàn. 上来, 下去, 进来, 出去 chỉ hướng. 了…就, 先…然后, 又…又…."},
+{"id":"zt:topic:h3gram2","name":"HSK 3 · Ngữ pháp 2","structure":"着 trạng thái. Bổ ngữ khả năng 得/不. Câu 把. Câu 被."},
+{"id":"zt:topic:h3gram3","name":"HSK 3 · Ngữ pháp 3","structure":"Câu điều kiện: 如果…就, 只要…就, 只有…才, 不管…都. So sánh: 跟…一样, 比 + số lượng, 越…越…. Giới từ: 关于, 除了, 为了."},
+{"id":"zt:topic:h1gram4","name":"Ngữ pháp bổ sung HSK 1","structure":"Ngữ pháp bổ sung HSK 1"}
 ]}

@@ -126,7 +126,7 @@ fun SpeakButton(text: String, language: SpeechLanguage, speaker: Speaker, descri
 
 /** Đọc [text]; máy không có giọng đọc của [language] thì báo cách cài. */
 fun speakAloud(context: Context, speaker: Speaker, text: String, language: SpeechLanguage) {
-    speaker.speak(Furigana.spoken(text), language) { ok ->
+    speaker.speak(Furigana.spokenFor(text, language), language) { ok ->
         if (!ok) {
             val hint = "Máy chưa có giọng đọc ${language.label}. " +
                 "Cài trong Cài đặt › Chuyển văn bản thành giọng nói."

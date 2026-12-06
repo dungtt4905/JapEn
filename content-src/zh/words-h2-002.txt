@@ -1,0 +1,51 @@
+# Từ vựng HSK 2 (chuẩn HSK 3.0, cấp 2), đợt 2: nơi chốn, đồ vật, màu sắc, mùa, thời tiết.
+# Nghĩa, Hán Việt và câu ví dụ do người soạn tự viết.
+地铁|dìtiě|n|ĐỊA THIẾT|tàu điện ngầm|subway|我坐【地铁】去公司。|Tôi đi tàu điện ngầm đến công ty.|【地铁】站离这儿不远。|Ga tàu điện ngầm cách đây không xa.
+公共汽车|gōnggòng qìchē|n|CÔNG CỘNG KHÍ XA|xe buýt|bus|我坐【公共汽车】回家。|Tôi đi xe buýt về nhà.|【公共汽车】上有很多人。|Trên xe buýt có rất nhiều người.
+公园|gōngyuán|n|CÔNG VIÊN|công viên|park|我们去【公园】玩吧。|Chúng ta đi công viên chơi nhé.|【公园】里有很多小朋友。|Trong công viên có rất nhiều trẻ nhỏ.
+旅行|lǚxíng|v|LỮ HÀNH|đi du lịch, chuyến đi|to travel; trip|我喜欢一个人去【旅行】。|Tôi thích đi du lịch một mình.|这次【旅行】很开心。|Chuyến đi lần này rất vui.
+银行|yínháng|n|NGÂN HÀNG|ngân hàng|bank|【银行】在超市前面。|Ngân hàng ở phía trước siêu thị.|我去【银行】换钱。|Tôi đến ngân hàng đổi tiền.
+酒店|jiǔdiàn|n|TỬU ĐIẾM|khách sạn|hotel|我住在【酒店】里。|Tôi ở trong khách sạn.|这个【酒店】很方便。|Khách sạn này rất tiện.
+教室|jiàoshì|n|GIÁO THẤT|lớp học, phòng học|classroom|学生们都在【教室】里。|Học sinh đều ở trong lớp.|这个【教室】很大。|Phòng học này rất rộng.
+办公室|bàngōngshì|n|BIỆN CÔNG THẤT|văn phòng|office|老师在【办公室】工作。|Thầy giáo làm việc trong văn phòng.|经理在【办公室】吗？|Giám đốc có ở văn phòng không?
+礼物|lǐwù|n|LỄ VẬT|quà|gift|这是给你的【礼物】。|Đây là quà cho bạn.|妈妈给我买了一个【礼物】。|Mẹ mua cho tôi một món quà.
+照片|zhàopiàn|n|CHIẾU PHIẾN|ảnh|photo|这是我家人的【照片】。|Đây là ảnh gia đình tôi.|我的手机里有很多【照片】。|Trong điện thoại tôi có nhiều ảnh.
+照相|zhàoxiàng|v|CHIẾU TƯỚNG|chụp ảnh|to take photos|我们一起【照相】吧。|Chúng ta cùng chụp ảnh nhé.|他喜欢给朋友【照相】。|Anh ấy thích chụp ảnh cho bạn bè.
+手表|shǒubiǎo|n|THỦ BIỂU|đồng hồ đeo tay|watch|我的【手表】坏了。|Đồng hồ của tôi hỏng rồi.|他买了一个新【手表】。|Anh ấy mua một chiếc đồng hồ mới.
+鞋|xié|n|HÀI|giày|shoe|这双【鞋】很漂亮。|Đôi giày này rất đẹp.|我想买一双新【鞋】。|Tôi muốn mua một đôi giày mới.
+筷子|kuàizi|n|KHOÁI TỬ|đũa|chopsticks|你会用【筷子】吗？|Bạn biết dùng đũa không?|请给我一双【筷子】。|Cho tôi một đôi đũa.
+碗|wǎn|n|OẢN|bát, chén|bowl|请给我一个【碗】。|Cho tôi một cái bát.|他吃了两【碗】米饭。|Anh ấy ăn hai bát cơm.
+瓶子|píngzi|n|BÌNH TỬ|chai, lọ|bottle|桌子上有一个【瓶子】。|Trên bàn có một cái chai.|这个【瓶子】里有水。|Trong chai này có nước.
+灯|dēng|n|ĐĂNG|đèn|lamp|请把【灯】关了。|Xin hãy tắt đèn.|晚上他开着【灯】看书。|Buổi tối anh ấy bật đèn đọc sách.
+报纸|bàozhǐ|n|BÁO CHỈ|báo, tờ báo|newspaper|爸爸每天看【报纸】。|Bố ngày nào cũng đọc báo.|桌子上有今天的【报纸】。|Trên bàn có báo hôm nay.
+笔|bǐ|n|BÚT|bút|pen|我的【笔】呢？|Bút của tôi đâu?|请用这个【笔】写。|Hãy dùng cây bút này để viết.
+笔记本|bǐjìběn|n|BÚT KÝ BẢN|sổ ghi chép; laptop|notebook|我买了一个新【笔记本】。|Tôi mua một quyển sổ mới.|这个【笔记本】电脑很轻。|Chiếc laptop này rất nhẹ.
+词典|cídiǎn|n|TỪ ĐIỂN|từ điển|dictionary|我在【词典】里查这个词。|Tôi tra từ này trong từ điển.|这本【词典】很有用。|Quyển từ điển này rất hữu ích.
+故事|gùshi|n|CỐ SỰ|câu chuyện|story|妈妈给我讲了一个【故事】。|Mẹ kể cho tôi một câu chuyện.|这个【故事】很好听。|Câu chuyện này rất hay.
+小说|xiǎoshuō|n|TIỂU THUYẾT|tiểu thuyết|novel|我喜欢看汉语【小说】。|Tôi thích đọc tiểu thuyết tiếng Trung.|这本【小说】很长。|Cuốn tiểu thuyết này rất dài.
+音乐|yīnyuè|n|ÂM NHẠC|âm nhạc|music|我喜欢听【音乐】。|Tôi thích nghe nhạc.|你喜欢什么【音乐】？|Bạn thích loại nhạc nào?
+运动|yùndòng|n|VẬN ĐỘNG|vận động, thể thao|sport|我每天都【运动】。|Mỗi ngày tôi đều tập thể thao.|你喜欢什么【运动】？|Bạn thích môn thể thao nào?
+篮球|lánqiú|n|LAM CẦU|bóng rổ|basketball|我哥哥喜欢打【篮球】。|Anh trai tôi thích chơi bóng rổ.|他们在学校打【篮球】。|Họ chơi bóng rổ ở trường.
+节目|jiémù|n|TIẾT MỤC|chương trình|program, show|这个电视【节目】很好看。|Chương trình ti vi này rất hay.|晚上有什么【节目】？|Tối nay có chương trình gì?
+新闻|xīnwén|n|TÂN VĂN|tin tức|news|爷爷每天看【新闻】。|Ông nội ngày nào cũng xem tin tức.|今天有什么【新闻】？|Hôm nay có tin gì?
+菜单|càidān|n|THÁI ĐƠN|thực đơn|menu|请给我看一下【菜单】。|Cho tôi xem thực đơn một chút.|这个饭店的【菜单】很长。|Thực đơn của nhà hàng này rất dài.
+快餐|kuàicān|n|KHOÁI XÚC|đồ ăn nhanh|fast food|我晚上吃了【快餐】。|Buổi tối tôi ăn đồ ăn nhanh.|他不喜欢吃【快餐】。|Anh ấy không thích ăn đồ ăn nhanh.
+西餐|xīcān|n|TÂY XÚC|món Tây|Western food|我不太喜欢吃【西餐】。|Tôi không thích ăn món Tây lắm.|这个饭店有【西餐】。|Nhà hàng này có món Tây.
+面|miàn|n|DIỆN|mì, bột|noodles|我想吃一碗【面】。|Tôi muốn ăn một bát mì.|妈妈做的【面】很好吃。|Mì mẹ nấu rất ngon.
+鱼|yú|n|NGƯ|cá|fish|我喜欢吃【鱼】。|Tôi thích ăn cá.|桌子上有一条【鱼】。|Trên bàn có một con cá.
+酒|jiǔ|n|TỬU|rượu|alcohol|他不喝【酒】。|Anh ấy không uống rượu.|爸爸今天没喝【酒】。|Hôm nay bố không uống rượu.
+春天|chūntiān|n|XUÂN THIÊN|mùa xuân|spring|【春天】来了，天气很好。|Mùa xuân đến rồi, thời tiết rất đẹp.|北京的【春天】很短。|Mùa xuân ở Bắc Kinh rất ngắn.
+夏天|xiàtiān|n|HẠ THIÊN|mùa hè|summer|【夏天】很热。|Mùa hè rất nóng.|我喜欢在【夏天】喝冷茶。|Tôi thích uống trà lạnh vào mùa hè.
+秋天|qiūtiān|n|THU THIÊN|mùa thu|autumn|【秋天】的天气很好。|Thời tiết mùa thu rất đẹp.|我们【秋天】去旅游。|Mùa thu chúng tôi đi du lịch.
+冬天|dōngtiān|n|ĐÔNG THIÊN|mùa đông|winter|北方的【冬天】很冷。|Mùa đông ở miền Bắc rất lạnh.|【冬天】我常常在家看电影。|Mùa đông tôi thường ở nhà xem phim.
+黑|hēi|adj|HẮC|đen, tối|black, dark|外边很【黑】。|Bên ngoài rất tối.|他有一只【黑】狗。|Anh ấy có một con chó đen.
+红|hóng|adj|HỒNG|đỏ|red|这件衣服是【红】的。|Bộ quần áo này màu đỏ.|她喜欢【红】色。|Cô ấy thích màu đỏ.
+黄|huáng|adj|HOÀNG|vàng|yellow|桌子上有一个【黄】杯子。|Trên bàn có một cái cốc vàng.|秋天树都变【黄】了。|Mùa thu cây đều đổi vàng.
+蓝|lán|adj|LAM|xanh da trời|blue|天很【蓝】。|Trời rất xanh.|我想买一件【蓝】衣服。|Tôi muốn mua một bộ quần áo xanh.
+绿|lǜ|adj|LỤC|xanh lá|green|春天的树很【绿】。|Cây mùa xuân rất xanh.|这个苹果是【绿】的。|Quả táo này màu xanh.
+白色|báisè|n|BẠCH SẮC|màu trắng|white|我喜欢【白色】的鞋。|Tôi thích đôi giày màu trắng.|【白色】的杯子很漂亮。|Cái cốc màu trắng rất đẹp.
+颜色|yánsè|n|NHAN SẮC|màu sắc|color|你喜欢什么【颜色】？|Bạn thích màu gì?|这件衣服的【颜色】很好看。|Màu của bộ quần áo này rất đẹp.
+凉快|liángkuai|adj|LƯƠNG KHOÁI|mát mẻ|cool|秋天很【凉快】。|Mùa thu rất mát.|这里比北京【凉快】。|Ở đây mát hơn Bắc Kinh.
+云|yún|n|VÂN|mây|cloud|天上有很多【云】。|Trên trời có nhiều mây.|今天有【云】，不太热。|Hôm nay có mây nên không nóng lắm.
+太阳|tàiyáng|n|THÁI DƯƠNG|mặt trời|sun|今天【太阳】很大。|Hôm nay nắng to.|【太阳】从东边出来。|Mặt trời mọc ở phía đông.
+月亮|yuèliang|n|NGUYỆT LƯỢNG|mặt trăng|moon|晚上的【月亮】很漂亮。|Mặt trăng buổi tối rất đẹp.|今天的【月亮】很大。|Hôm nay trăng rất to.

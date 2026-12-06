@@ -1,2177 +1,3915 @@
 {
-  "groups": [
-    {
-      "topicId": "zt:topic:amthanh",
-      "title": "1. Phát âm: pinyin và thanh điệu",
-      "lessons": [
-        "zh-pinyin",
-        "zh-tones",
-        "zh-initials",
-        "zh-finals",
-        "zh-sandhi"
-      ]
-    },
-    {
-      "topicId": "zt:topic:hantu",
-      "title": "2. Chữ Hán căn bản",
-      "lessons": [
-        "zh-hanzi",
-        "zh-strokes",
-        "zh-radicals"
-      ]
-    },
-    {
-      "topicId": "zt:topic:nguphap1",
-      "title": "3. Ngữ pháp nền tảng",
-      "lessons": [
-        "zh-g-order",
-        "zh-g-ma",
-        "zh-g-adj",
-        "zh-g-bu",
-        "zh-g-mw"
-      ]
-    },
-    {
-      "topicId": "zt:topic:nguphap2",
-      "title": "3. Ngữ pháp mở rộng",
-      "lessons": [
-        "zh-g-time",
-        "zh-g-have",
-        "zh-g-modal",
-        "zh-g-le",
-        "zh-g-de"
-      ]
-    },
-    {
-      "topicId": "zt:topic:nguphap3",
-      "title": "3. Ngữ pháp theo giáo trình",
-      "lessons": [
-        "zh-g-num",
-        "zh-g-nounpred",
-        "zh-g-serial",
-        "zh-g-ba",
-        "zh-g-adv",
-        "zh-g-loc",
-        "zh-g-aff",
-        "zh-g-keyi",
-        "zh-g-le2"
-      ]
-    },
-    {
-      "topicId": "zt:topic:hoithoai",
-      "title": "4. Hội thoại hằng ngày",
-      "lessons": [
-        "zh-d-greet",
-        "zh-d-intro",
-        "zh-d-family",
-        "zh-d-shop",
-        "zh-d-time",
-        "zh-d-food",
-        "zh-d-weather"
-      ]
-    },
-    {
-      "topicId": "zt:topic:thithu",
-      "title": "5. Ôn và thi thử HSK1",
-      "lessons": [
-        "zh-exam-tips",
-        "zh-exam-review"
-      ]
-    }
-  ],
-  "unlock": {
-    "amthanh": "zh-sandhi",
-    "hantu": "zh-radicals",
-    "nguphap1": "zh-g-mw",
-    "nguphap2": "zh-g-de",
-    "hoithoai": "zh-d-weather",
-    "thithu": "zh-exam-tips",
-    "nguphap3": "zh-g-le2"
+ "groups": [
+  {
+   "topicId": "zt:topic:amthanh",
+   "title": "1. Phát âm: pinyin và thanh điệu",
+   "lessons": [
+    "zh-pinyin",
+    "zh-tones",
+    "zh-initials",
+    "zh-finals",
+    "zh-sandhi"
+   ]
   },
-  "lessons": [
+  {
+   "topicId": "zt:topic:hantu",
+   "title": "2. Chữ Hán căn bản",
+   "lessons": [
+    "zh-hanzi",
+    "zh-strokes",
+    "zh-radicals"
+   ]
+  },
+  {
+   "topicId": "zt:topic:nguphap1",
+   "title": "3. Ngữ pháp nền tảng",
+   "lessons": [
+    "zh-g-order",
+    "zh-g-ma",
+    "zh-g-adj",
+    "zh-g-bu",
+    "zh-g-mw"
+   ]
+  },
+  {
+   "topicId": "zt:topic:nguphap2",
+   "title": "3. Ngữ pháp mở rộng",
+   "lessons": [
+    "zh-g-time",
+    "zh-g-have",
+    "zh-g-modal",
+    "zh-g-le",
+    "zh-g-de"
+   ]
+  },
+  {
+   "topicId": "zt:topic:nguphap3",
+   "title": "3. Ngữ pháp theo giáo trình",
+   "lessons": [
+    "zh-g-num",
+    "zh-g-nounpred",
+    "zh-g-serial",
+    "zh-g-ba",
+    "zh-g-adv",
+    "zh-g-loc",
+    "zh-g-aff",
+    "zh-g-keyi",
+    "zh-g-le2"
+   ]
+  },
+  {
+   "topicId": "zt:topic:hoithoai",
+   "title": "4. Hội thoại hằng ngày",
+   "lessons": [
+    "zh-d-greet",
+    "zh-d-intro",
+    "zh-d-family",
+    "zh-d-shop",
+    "zh-d-time",
+    "zh-d-food",
+    "zh-d-weather"
+   ]
+  },
+  {
+   "topicId": "zt:topic:thithu",
+   "title": "5. Ôn và thi thử HSK1",
+   "lessons": [
+    "zh-exam-tips",
+    "zh-exam-review"
+   ]
+  },
+  {
+   "topicId": "zt:topic:h2gram1",
+   "title": "HSK 2 · Ngữ pháp 1",
+   "lessons": [
+    "zh2-g-de",
+    "zh2-g-bi",
+    "zh2-g-conj"
+   ]
+  },
+  {
+   "topicId": "zt:topic:h2gram2",
+   "title": "HSK 2 · Ngữ pháp 2",
+   "lessons": [
+    "zh2-g-guo",
+    "zh2-g-dir",
+    "zh2-g-adv"
+   ]
+  },
+  {
+   "topicId": "zt:topic:h2gram3",
+   "title": "HSK 2 · Ngữ pháp 3",
+   "lessons": [
+    "zh2-g-shide",
+    "zh2-g-yue",
+    "zh2-g-prep"
+   ]
+  },
+  {
+   "topicId": "zt:topic:h2gram4",
+   "title": "HSK 2 · Ngữ pháp 4",
+   "lessons": [
+    "zh2-g-quest",
+    "zh2-g-result",
+    "zh2-g-adv2",
+    "zh2-g-rang"
+   ]
+  },
+  {
+   "topicId": "zt:topic:h2gram5",
+   "title": "HSK 2 · Ngữ pháp 5",
+   "lessons": [
+    "zh2-g-more"
+   ]
+  },
+  {
+   "topicId": "zt:topic:h3gram1",
+   "title": "HSK 3 · Ngữ pháp 1",
+   "lessons": [
+    "zh3-g-result",
+    "zh3-g-dir",
+    "zh3-g-chain"
+   ]
+  },
+  {
+   "topicId": "zt:topic:h3gram2",
+   "title": "HSK 3 · Ngữ pháp 2",
+   "lessons": [
+    "zh3-g-zhe",
+    "zh3-g-ability",
+    "zh3-g-ba",
+    "zh3-g-bei"
+   ]
+  },
+  {
+   "topicId": "zt:topic:h3gram3",
+   "title": "HSK 3 · Ngữ pháp 3",
+   "lessons": [
+    "zh3-g-cond",
+    "zh3-g-comp",
+    "zh3-g-prep"
+   ]
+  },
+  {
+   "topicId": "zt:topic:h1gram4",
+   "title": "Ngữ pháp bổ sung HSK 1",
+   "lessons": [
+    "zh-g-extra"
+   ]
+  }
+ ],
+ "unlock": {
+  "amthanh": "zh-sandhi",
+  "hantu": "zh-radicals",
+  "nguphap1": "zh-g-mw",
+  "nguphap2": "zh-g-de",
+  "hoithoai": "zh-d-weather",
+  "thithu": "zh-exam-tips",
+  "nguphap3": "zh-g-le2",
+  "h2gram1": "zh2-g-conj",
+  "h2gram2": "zh2-g-adv",
+  "h2gram3": "zh2-g-prep",
+  "h2gram4": "zh2-g-rang",
+  "h2gram5": "zh2-g-more",
+  "h3gram1": "zh3-g-chain",
+  "h3gram2": "zh3-g-bei",
+  "h3gram3": "zh3-g-prep",
+  "h1gram4": "zh-g-extra"
+ },
+ "lessons": [
+  {
+   "id": "zh-pinyin",
+   "topicId": "zt:topic:amthanh",
+   "title": "Pinyin là gì?",
+   "english": "What is pinyin",
+   "summary": "Pinyin là cách viết âm đọc của chữ Hán bằng chữ cái La-tinh. Mỗi âm tiết gồm thanh mẫu (phụ âm đầu), vận mẫu (phần vần) và thanh điệu.",
+   "blocks": [
     {
-      "id": "zh-pinyin",
-      "topicId": "zt:topic:amthanh",
-      "title": "Pinyin là gì?",
-      "english": "What is pinyin",
-      "summary": "Pinyin là cách viết âm đọc của chữ Hán bằng chữ cái La-tinh. Mỗi âm tiết gồm thanh mẫu (phụ âm đầu), vận mẫu (phần vần) và thanh điệu.",
-      "blocks": [
-        {
-          "type": "text",
-          "title": "Học pinyin trước, chữ Hán sau",
-          "body": "Chữ Hán không cho biết cách đọc. Pinyin là chiếc cầu: nhìn pinyin để đọc đúng, nhìn chữ để hiểu nghĩa. Trong app, pinyin hiện phía trên mỗi chữ Hán. Người Việt có lợi thế: tiếng Việt cũng có thanh điệu, nên tai đã quen phân biệt cao thấp."
-        },
-        {
-          "type": "formula",
-          "title": "Một âm tiết gồm ba phần",
-          "rows": [
-            {
-              "label": "Thanh mẫu",
-              "value": "Phụ âm đầu",
-              "example": "m, n, zh, x ... (có âm tiết không có)"
-            },
-            {
-              "label": "Vận mẫu",
-              "value": "Phần vần",
-              "example": "a, ou, ang, ü ..."
-            },
-            {
-              "label": "Thanh điệu",
-              "value": "Cao độ của cả âm tiết",
-              "example": "mā, má, mǎ, mà"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "title": "Điểm khác tiếng Việt cần nhớ",
-          "items": [
-            "j gần \"ch\" nhẹ, lưỡi áp sát lợi dưới, không bật hơi; q đọc như j nhưng bật mạnh luồng hơi (không phải \"q\" tiếng Việt); x gần \"xi\" nhẹ.",
-            "z, c, s khác zh, ch, sh: nhóm sau cuộn lưỡi lên.",
-            "ü là \"u\" môi tròn như đọc \"i\" nhưng chu môi.",
-            "Mỗi âm tiết thường ứng với một chữ Hán."
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Đọc thử",
-          "items": [
-            {
-              "text": "你好！",
-              "translation": "Xin chào!",
-              "target": ""
-            },
-            {
-              "text": "谢谢！",
-              "translation": "Cảm ơn!",
-              "target": ""
-            },
-            {
-              "text": "再见！",
-              "translation": "Tạm biệt!",
-              "target": ""
-            }
-          ]
-        }
-      ]
+     "type": "text",
+     "title": "Học pinyin trước, chữ Hán sau",
+     "body": "Chữ Hán không cho biết cách đọc. Pinyin là chiếc cầu: nhìn pinyin để đọc đúng, nhìn chữ để hiểu nghĩa. Trong app, pinyin hiện phía trên mỗi chữ Hán. Người Việt có lợi thế: tiếng Việt cũng có thanh điệu, nên tai đã quen phân biệt cao thấp."
     },
     {
-      "id": "zh-tones",
-      "topicId": "zt:topic:amthanh",
-      "title": "Bốn thanh và thanh nhẹ",
-      "english": "Four tones and the neutral tone",
-      "summary": "Tiếng Trung phổ thông có bốn thanh và thanh nhẹ. Cùng một âm tiết, đổi thanh là đổi nghĩa.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Bốn thanh với âm ma",
-          "rows": [
-            {
-              "label": "Thanh 1 (ˉ)",
-              "value": "Cao, bằng, kéo dài",
-              "example": "妈 mā: mẹ"
-            },
-            {
-              "label": "Thanh 2 (ˊ)",
-              "value": "Đi lên như hỏi \"hả?\"",
-              "example": "麻 má: tê, gai"
-            },
-            {
-              "label": "Thanh 3 (ˇ)",
-              "value": "Xuống thấp rồi lên nhẹ",
-              "example": "马 mǎ: ngựa"
-            },
-            {
-              "label": "Thanh 4 (ˋ)",
-              "value": "Rơi nhanh từ cao xuống",
-              "example": "骂 mà: mắng"
-            },
-            {
-              "label": "Thanh nhẹ",
-              "value": "Ngắn, nhẹ, không dấu",
-              "example": "吗 ma: trợ từ hỏi"
-            }
-          ]
-        },
-        {
-          "type": "text",
-          "title": "So với tiếng Việt",
-          "body": "Thanh 1 gần thanh ngang (ma) nhưng giữ ở tông cao hơn giọng nói thường và kéo đều. Thanh 2 gần thanh sắc (má). Thanh 4 bắt đầu từ tông cao rồi rơi dứt khoát (khác thanh huyền, vốn bắt đầu từ tông thấp). Thanh 3 là thanh khó nhất: khi đứng cuối câu hoặc đứng riêng thì xuống thấp rồi lên, còn đứng trước thanh khác thì chỉ cần xuống thấp (gọi là thanh 3 nửa)."
-        },
-        {
-          "type": "tip",
-          "title": "Lỗi hay gặp",
-          "items": [
-            "Đọc thanh 3 như thanh hỏi tiếng Việt (lên cao ngay): phải xuống thấp trước.",
-            "Quên thanh nhẹ ở âm tiết thứ hai (như 妈妈, 谢谢): đọc ngắn và nhẹ, không nhấn.",
-            "Bỏ dấu khi chép pinyin: mā và mǎ là hai từ khác nhau."
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Cặp thanh dễ nhầm",
-          "items": [
-            {
-              "text": "我买马。",
-              "translation": "Tôi mua ngựa.",
-              "target": ""
-            },
-            {
-              "text": "妈妈骂我。",
-              "translation": "Mẹ mắng tôi.",
-              "target": ""
-            }
-          ]
-        }
-      ]
+     "type": "formula",
+     "title": "Một âm tiết gồm ba phần",
+     "rows": [
+      {
+       "label": "Thanh mẫu",
+       "value": "Phụ âm đầu",
+       "example": "m, n, zh, x ... (có âm tiết không có)"
+      },
+      {
+       "label": "Vận mẫu",
+       "value": "Phần vần",
+       "example": "a, ou, ang, ü ..."
+      },
+      {
+       "label": "Thanh điệu",
+       "value": "Cao độ của cả âm tiết",
+       "example": "mā, má, mǎ, mà"
+      }
+     ]
     },
     {
-      "id": "zh-initials",
-      "topicId": "zt:topic:amthanh",
-      "title": "Thanh mẫu: 21 phụ âm đầu",
-      "english": "Initials",
-      "summary": "21 thanh mẫu chia theo vị trí phát âm. Khó nhất với người Việt: nhóm bật hơi và nhóm cuộn lưỡi.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Các nhóm thanh mẫu",
-          "rows": [
-            {
-              "label": "Âm môi",
-              "value": "b  p  m  f",
-              "example": "b không bật hơi, p bật hơi"
-            },
-            {
-              "label": "Âm đầu lưỡi",
-              "value": "d  t  n  l",
-              "example": "d không bật hơi, t bật hơi"
-            },
-            {
-              "label": "Âm gốc lưỡi",
-              "value": "g  k  h",
-              "example": "g không bật hơi, k bật hơi"
-            },
-            {
-              "label": "Âm mặt lưỡi",
-              "value": "j  q  x",
-              "example": "j không bật hơi, q bật hơi, x xát"
-            },
-            {
-              "label": "Âm cuộn lưỡi",
-              "value": "zh  ch  sh  r",
-              "example": "zh không bật hơi, ch bật hơi"
-            },
-            {
-              "label": "Âm đầu lưỡi răng",
-              "value": "z  c  s",
-              "example": "z không bật hơi, c bật hơi"
-            }
-          ]
-        },
-        {
-          "type": "text",
-          "title": "Bật hơi và không bật hơi",
-          "body": "Đặt tờ giấy trước miệng. Đọc p, t, k, q, ch, c thì tờ giấy bay (bật hơi). Đọc b, d, g, j, zh, z thì tờ giấy gần như đứng yên. Tiếng Việt không có cặp đối lập này nên cần luyện tai, đây là chỗ người Việt hay nhầm nhất: bù (không) khác pù."
-        },
-        {
-          "type": "examples",
-          "title": "Cặp đối lập",
-          "items": [
-            {
-              "text": "他不是学生。",
-              "translation": "Anh ấy không phải học sinh. (bù, không bật hơi)",
-              "target": ""
-            },
-            {
-              "text": "我想去北京。",
-              "translation": "Tôi muốn đi Bắc Kinh. (qù, bật hơi)",
-              "target": ""
-            }
-          ]
-        }
-      ]
+     "type": "list",
+     "title": "Điểm khác tiếng Việt cần nhớ",
+     "items": [
+      "j gần \"ch\" nhẹ, lưỡi áp sát lợi dưới, không bật hơi; q đọc như j nhưng bật mạnh luồng hơi (không phải \"q\" tiếng Việt); x gần \"xi\" nhẹ.",
+      "z, c, s khác zh, ch, sh: nhóm sau cuộn lưỡi lên.",
+      "ü là \"u\" môi tròn như đọc \"i\" nhưng chu môi.",
+      "Mỗi âm tiết thường ứng với một chữ Hán."
+     ]
     },
     {
-      "id": "zh-finals",
-      "topicId": "zt:topic:amthanh",
-      "title": "Vận mẫu và quy tắc ghi dấu thanh",
-      "english": "Finals and tone marks",
-      "summary": "Vận mẫu gồm nguyên âm đơn, nguyên âm đôi và vần mũi. Dấu thanh đặt đúng một nguyên âm theo thứ tự ưu tiên.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Nhóm vận mẫu",
-          "rows": [
-            {
-              "label": "Nguyên âm đơn",
-              "value": "a  o  e  i  u  ü",
-              "example": "ü đọc như u môi chu tròn"
-            },
-            {
-              "label": "Nguyên âm đôi",
-              "value": "ai  ei  ao  ou",
-              "example": "好 hǎo, 来 lái"
-            },
-            {
-              "label": "Vần mũi -n",
-              "value": "an  en  in  un  ün",
-              "example": "三 sān, 们 men"
-            },
-            {
-              "label": "Vần mũi -ng",
-              "value": "ang  eng  ing  ong",
-              "example": "我们 wǒmen, 星期 xīngqī"
-            },
-            {
-              "label": "Âm uốn lưỡi",
-              "value": "er",
-              "example": "儿子 érzi, 女儿 nǚ'ér"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "title": "Đặt dấu thanh ở đâu",
-          "items": [
-            "Có a thì đặt trên a: hǎo.",
-            "Không có a thì ưu tiên o rồi e: duō, xiě.",
-            "Gặp i và u đi liền nhau thì đặt trên chữ đứng sau: liù, huí.",
-            "Chữ i có dấu thanh thì bỏ dấu chấm: nǐ, xì."
-          ]
-        },
-        {
-          "type": "tip",
-          "title": "Chỗ dễ nhầm",
-          "items": [
-            "-n và -ng khác nhau hoàn toàn: shān (núi) khác shāng (thương).",
-            "Dấu cách ' dùng để tách âm tiết khi dễ đọc nhầm: nǚ'ér.",
-            "j, q, x, y đi với ü đều viết u (bỏ hai chấm): qù đọc là qü, yuè đọc là yüè."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-sandhi",
-      "topicId": "zt:topic:amthanh",
-      "title": "Biến điệu: hai thanh 3, 不 và 一",
-      "english": "Tone sandhi",
-      "summary": "Trong câu, một số thanh đổi cách đọc. Sách giáo khoa vẫn ghi pinyin gốc hoặc ghi đã biến điệu, app này ghi theo cách đọc thực tế.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Ba quy tắc cần nhớ",
-          "rows": [
-            {
-              "label": "Hai thanh 3 liền nhau",
-              "value": "Thanh đầu đọc thành thanh 2",
-              "example": "你好 nǐ hǎo đọc ní hǎo"
-            },
-            {
-              "label": "不 trước thanh 4",
-              "value": "bù thành bú",
-              "example": "不是 bú shì, 不去 bú qù"
-            },
-            {
-              "label": "一 trước thanh 4",
-              "value": "yī thành yí",
-              "example": "一个 yí gè"
-            },
-            {
-              "label": "一 trước thanh 1, 2, 3",
-              "value": "yī thành yì",
-              "example": "一天 yì tiān, 一年 yì nián, 一点 yì diǎn"
-            }
-          ]
-        },
-        {
-          "type": "text",
-          "title": "Khi nào 一 giữ nguyên yī",
-          "body": "Khi đứng một mình, đếm số, đọc số điện thoại hoặc ở cuối từ thì 一 giữ thanh 1: 一, 十一, 第一, 一月, 星期一. Ghi chú: quy tắc này đã được app tự áp dụng khi hiển thị pinyin, bạn chỉ cần nghe và đọc theo."
-        },
-        {
-          "type": "examples",
-          "title": "Ví dụ",
-          "items": [
-            {
-              "text": "你好吗？",
-              "translation": "Bạn khỏe không?",
-              "target": ""
-            },
-            {
-              "text": "他不是老师。",
-              "translation": "Anh ấy không phải thầy giáo.",
-              "target": ""
-            },
-            {
-              "text": "我有一个朋友。",
-              "translation": "Tôi có một người bạn.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-hanzi",
-      "topicId": "zt:topic:hantu",
-      "title": "Chữ Hán: giản thể và Hán Việt",
-      "english": "Hanzi basics",
-      "summary": "Chữ Hán biểu ý. App dạy chữ giản thể, dùng ở Trung Quốc đại lục. Bạn đã biết sẵn nhiều âm Hán Việt, đó là lợi thế lớn.",
-      "blocks": [
-        {
-          "type": "text",
-          "title": "Giản thể và phồn thể",
-          "body": "Chữ giản thể rút gọn nét: 学 (từ 學), 国 (từ 國), 书 (từ 書). Phồn thể còn dùng ở Đài Loan, Hồng Kông. HSK dùng giản thể nên app này cũng vậy."
-        },
-        {
-          "type": "formula",
-          "title": "Hán Việt giúp nhớ chữ",
-          "rows": [
-            {
-              "label": "学 xué",
-              "value": "HỌC",
-              "example": "学生 HỌC SINH, 学校 HỌC HIỆU"
-            },
-            {
-              "label": "国 guó",
-              "value": "QUỐC",
-              "example": "中国 TRUNG QUỐC"
-            },
-            {
-              "label": "书 shū",
-              "value": "THƯ",
-              "example": "书 sách (THƯ)"
-            },
-            {
-              "label": "医 yī",
-              "value": "Y",
-              "example": "医生 Y SINH, 医院 Y VIỆN"
-            }
-          ]
-        },
-        {
-          "type": "tip",
-          "title": "Đừng tin Hán Việt tuyệt đối",
-          "items": [
-            "Nghĩa có thể khác: 电脑 diànnǎo là máy tính (Hán Việt \"điện não\").",
-            "Nghĩa có thể khác: 工作 gōngzuò là làm việc, đi làm.",
-            "Âm đọc luôn khác: học qua pinyin, không đọc theo âm Hán Việt."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-strokes",
-      "topicId": "zt:topic:hantu",
-      "title": "Nét và thứ tự nét",
-      "english": "Strokes and stroke order",
-      "summary": "Viết đúng thứ tự nét giúp chữ cân đối và dễ nhớ. Có bảy quy tắc chính.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Quy tắc thứ tự nét",
-          "rows": [
-            {
-              "label": "Ngang trước sổ",
-              "value": "Nét ngang viết trước nét dọc",
-              "example": "十: ngang rồi sổ"
-            },
-            {
-              "label": "Phẩy trước mác",
-              "value": "Nét phẩy viết trước nét mác",
-              "example": "人: phẩy rồi mác"
-            },
-            {
-              "label": "Trên trước dưới",
-              "value": "Phần trên rồi phần dưới",
-              "example": "三 sān"
-            },
-            {
-              "label": "Trái trước phải",
-              "value": "Phần trái rồi phần phải",
-              "example": "明 míng"
-            },
-            {
-              "label": "Giữa trước hai bên",
-              "value": "Nét giữa rồi hai bên",
-              "example": "小 xiǎo"
-            },
-            {
-              "label": "Ngoài trước trong",
-              "value": "Khung ngoài rồi bên trong",
-              "example": "月 yuè"
-            },
-            {
-              "label": "Vào nhà rồi đóng cửa",
-              "value": "Viết nét trong rồi đóng nét đáy",
-              "example": "国 guó"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "title": "Nét cơ bản",
-          "items": [
-            "Ngang, sổ, phẩy, mác, chấm, hất.",
-            "Móc, gập: nét có góc rẽ, như trong 口 và 马.",
-            "Mỗi chữ có số nét cố định: 人 hai nét, 大 ba nét, 学 tám nét."
-          ]
-        },
-        {
-          "type": "tip",
-          "title": "Mẹo",
-          "items": [
-            "Tập viết bằng tay một lần: tai và tay cùng ghi nhớ.",
-            "Viết to từng nét cho đúng rồi mới thu nhỏ."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-radicals",
-      "topicId": "zt:topic:hantu",
-      "title": "Bộ thủ: đoán nghĩa từ hình",
-      "english": "Radicals",
-      "summary": "Nhiều chữ gồm bộ thủ (gợi nghĩa) và phần ghi âm. Biết vài bộ thủ thường gặp giúp đoán nghĩa chữ mới.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Bộ thủ thường gặp",
-          "rows": [
-            {
-              "label": "口",
-              "value": "Miệng",
-              "example": "吃 ăn, 喝 uống, 吗 trợ từ hỏi"
-            },
-            {
-              "label": "亻",
-              "value": "Người",
-              "example": "们 nhóm người, 你 bạn"
-            },
-            {
-              "label": "女",
-              "value": "Phụ nữ",
-              "example": "妈 mẹ, 好 tốt"
-            },
-            {
-              "label": "讠",
-              "value": "Lời nói",
-              "example": "说 nói, 请 mời, 谢 cảm ơn"
-            },
-            {
-              "label": "木",
-              "value": "Cây, gỗ",
-              "example": "桌 bàn, 椅 ghế, 杯 cốc"
-            },
-            {
-              "label": "饣",
-              "value": "Thức ăn",
-              "example": "饭 cơm"
-            }
-          ]
-        },
-        {
-          "type": "text",
-          "title": "Cách dùng",
-          "body": "Gặp chữ lạ, hãy nhìn bộ thủ: chữ có 讠 thường liên quan lời nói, chữ có 口 liên quan miệng. Đây chỉ là gợi ý, không phải quy tắc tuyệt đối, nhưng đủ giúp bạn nhớ nghĩa nhanh hơn."
-        },
-        {
-          "type": "examples",
-          "title": "Ví dụ",
-          "items": [
-            {
-              "text": "我喜欢喝茶。",
-              "translation": "Tôi thích uống trà.",
-              "target": ""
-            },
-            {
-              "text": "请坐。",
-              "translation": "Mời ngồi.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-g-order",
-      "topicId": "zt:topic:nguphap1",
-      "title": "Trật tự câu và động từ 是",
-      "english": "Word order and 是",
-      "summary": "Câu cơ bản là chủ ngữ + vị ngữ, trật tự giống tiếng Việt nhưng trạng ngữ đứng trước động từ. 是 nối hai danh từ.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Mẫu câu",
-          "rows": [
-            {
-              "label": "Chủ + 是 + danh từ",
-              "value": "A là B",
-              "example": "我是学生。"
-            },
-            {
-              "label": "Phủ định",
-              "value": "Chủ + 不是 + danh từ",
-              "example": "我不是老师。"
-            },
-            {
-              "label": "Chủ + động từ + tân ngữ",
-              "value": "Làm gì",
-              "example": "我喝茶。"
-            }
-          ]
-        },
-        {
-          "type": "tip",
-          "title": "Bẫy thường gặp",
-          "items": [
-            "Trước tính từ không dùng 是: nói 我很好, không nói 我是好.",
-            "Không chia động từ: 吃 giữ nguyên cho mọi ngôi, mọi thời."
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Ví dụ",
-          "items": [
-            {
-              "text": "他是医生。",
-              "translation": "Anh ấy là bác sĩ.",
-              "target": ""
-            },
-            {
-              "text": "她不是中国人。",
-              "translation": "Cô ấy không phải người Trung Quốc.",
-              "target": ""
-            },
-            {
-              "text": "我们喝茶。",
-              "translation": "Chúng tôi uống trà.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-g-ma",
-      "topicId": "zt:topic:nguphap1",
-      "title": "Câu hỏi: 吗, 呢, 什么, 几, 哪儿",
-      "english": "Questions",
-      "summary": "Câu hỏi có/không chỉ cần thêm 吗 vào cuối câu trần thuật. Từ để hỏi đứng đúng vị trí của thông tin cần hỏi.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Các kiểu hỏi",
-          "rows": [
-            {
-              "label": "Câu + 吗？",
-              "value": "Có... không?",
-              "example": "你是学生吗？"
-            },
-            {
-              "label": "什么",
-              "value": "Cái gì",
-              "example": "你喝什么？"
-            },
-            {
-              "label": "哪儿",
-              "value": "Ở đâu",
-              "example": "你去哪儿？"
-            },
-            {
-              "label": "几 / 多少",
-              "value": "Mấy / Bao nhiêu",
-              "example": "你有几个朋友？"
-            },
-            {
-              "label": "呢",
-              "value": "Còn... thì sao?",
-              "example": "我很好，你呢？"
-            }
-          ]
-        },
-        {
-          "type": "tip",
-          "title": "Lưu ý",
-          "items": [
-            "Từ để hỏi đứng thay vào chỗ thông tin, không đưa lên đầu câu như tiếng Việt: 你吃什么？",
-            "Đã có từ để hỏi thì không thêm 吗: 你去哪儿？ (không nói 你去哪儿吗).",
-            "几 hỏi số nhỏ (dưới 10), 多少 hỏi số lớn hoặc không rõ."
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Ví dụ",
-          "items": [
-            {
-              "text": "你喜欢喝茶吗？",
-              "translation": "Bạn có thích uống trà không?",
-              "target": ""
-            },
-            {
-              "text": "你家有几口人？",
-              "translation": "Nhà bạn có mấy người?",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-g-adj",
-      "topicId": "zt:topic:nguphap1",
-      "title": "Tính từ làm vị ngữ: 很, 太, 都",
-      "english": "Adjectives and adverbs",
-      "summary": "Tính từ làm vị ngữ không cần 是, thường có 很 đứng trước. Phó từ luôn đứng trước tính từ hoặc động từ.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Mẫu câu",
-          "rows": [
-            {
-              "label": "Chủ + 很 + tính từ",
-              "value": "Rất...",
-              "example": "今天很热。"
-            },
-            {
-              "label": "Chủ + 太 + tính từ + 了",
-              "value": "Quá...",
-              "example": "太大了！"
-            },
-            {
-              "label": "Chủ + 都 + vị ngữ",
-              "value": "Đều...",
-              "example": "我们都是学生。"
-            },
-            {
-              "label": "Chủ + 不 + tính từ",
-              "value": "Không...",
-              "example": "今天不冷。"
-            }
-          ]
-        },
-        {
-          "type": "tip",
-          "title": "Chú ý",
-          "items": [
-            "Chỉ nói 今天热 mà không có 很 nghe như đang so sánh. Câu bình thường nên có 很.",
-            "很 trong câu khẳng định thường chỉ làm nhẹ, không nhất thiết nghĩa là \"rất\".",
-            "都 đứng sau chủ ngữ, trước động từ: 他们都去。"
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Ví dụ",
-          "items": [
-            {
-              "text": "我的朋友都很高兴。",
-              "translation": "Bạn tôi đều rất vui.",
-              "target": ""
-            },
-            {
-              "text": "这个杯子很漂亮。",
-              "translation": "Cái cốc này rất đẹp.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-g-bu",
-      "topicId": "zt:topic:nguphap1",
-      "title": "Phủ định: 不 và 没",
-      "english": "Negation: bù and méi",
-      "summary": "不 phủ định thói quen, ý muốn, sự thật hiện tại. 没 phủ định việc đã xảy ra hoặc \"có\".",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "So sánh",
-          "rows": [
-            {
-              "label": "不 + động từ / tính từ",
-              "value": "Hiện tại, tương lai, thói quen",
-              "example": "我不去。"
-            },
-            {
-              "label": "没 + động từ",
-              "value": "Chưa / đã không làm",
-              "example": "我没去。"
-            },
-            {
-              "label": "没有 + danh từ",
-              "value": "Không có",
-              "example": "我没有钱。"
-            }
-          ]
-        },
-        {
-          "type": "tip",
-          "title": "Bẫy",
-          "items": [
-            "Phủ định của 有 là 没有, tuyệt đối không nói 不有.",
-            "不 biến điệu: 不 + thanh 4 thì đọc bú (不去 bú qù)."
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Ví dụ",
-          "items": [
-            {
-              "text": "我不喝茶。",
-              "translation": "Tôi không uống trà.",
-              "target": ""
-            },
-            {
-              "text": "他今天没有来。",
-              "translation": "Hôm nay anh ấy không đến.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-g-mw",
-      "topicId": "zt:topic:nguphap1",
-      "title": "Số từ và lượng từ",
-      "english": "Numbers and measure words",
-      "summary": "Giữa số từ và danh từ phải có lượng từ. 个 dùng được cho rất nhiều danh từ, nhưng sách và đồ vật có lượng từ riêng.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Lượng từ thường gặp",
-          "rows": [
-            {
-              "label": "个 gè",
-              "value": "Lượng từ chung",
-              "example": "一个人, 三个苹果"
-            },
-            {
-              "label": "本 běn",
-              "value": "Sách, vở",
-              "example": "一本书"
-            },
-            {
-              "label": "件 jiàn",
-              "value": "Quần áo, sự việc",
-              "example": "一件衣服"
-            },
-            {
-              "label": "杯 bēi",
-              "value": "Cốc (đơn vị đựng)",
-              "example": "一杯茶"
-            },
-            {
-              "label": "口 kǒu",
-              "value": "Số người trong nhà",
-              "example": "我家有四口人。"
-            }
-          ]
-        },
-        {
-          "type": "text",
-          "title": "Cấu trúc",
-          "body": "Số từ + lượng từ + danh từ. Với \"hai\": nói 两 liǎng trước lượng từ (两个人), còn 二 èr dùng khi đếm, đọc số. Giá tiền: 块 kuài là tệ (nhân dân tệ), 一块 là một tệ."
-        },
-        {
-          "type": "examples",
-          "title": "Ví dụ",
-          "items": [
-            {
-              "text": "我想买三个苹果。",
-              "translation": "Tôi muốn mua ba quả táo.",
-              "target": ""
-            },
-            {
-              "text": "他有两本汉语书。",
-              "translation": "Anh ấy có hai quyển sách tiếng Trung.",
-              "target": ""
-            },
-            {
-              "text": "请给我一杯水。",
-              "translation": "Cho tôi một cốc nước.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-g-time",
-      "topicId": "zt:topic:nguphap2",
-      "title": "Thời gian đứng trước động từ",
-      "english": "Time words",
-      "summary": "Từ chỉ thời gian đứng sau chủ ngữ (hoặc đầu câu), trước động từ. Giờ nói bằng 点, số phút trong giờ bằng 分 (八点十五分), khoảng thời gian bằng 分钟 (十五分钟).",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Mẫu câu",
-          "rows": [
-            {
-              "label": "Chủ + thời gian + động từ",
-              "value": "Làm gì vào lúc nào",
-              "example": "我七点去学校。"
-            },
-            {
-              "label": "Thời gian + chủ + động từ",
-              "value": "Nhấn mạnh thời gian",
-              "example": "明天我不工作。"
-            },
-            {
-              "label": "Ngày tháng",
-              "value": "月 + 号, tuần: 星期",
-              "example": "今天是五月三号。"
-            }
-          ]
-        },
-        {
-          "type": "tip",
-          "title": "Khác tiếng Việt",
-          "items": [
-            "Tiếng Việt thường để thời gian ở cuối câu, tiếng Trung để trước động từ.",
-            "Sai: 我去学校七点. Đúng: 我七点去学校.",
-            "Thứ trong tuần: 星期一 đến 星期六, riêng Chủ nhật là 星期天."
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Ví dụ",
-          "items": [
-            {
-              "text": "现在几点？",
-              "translation": "Bây giờ mấy giờ?",
-              "target": ""
-            },
-            {
-              "text": "我下午去商店。",
-              "translation": "Buổi chiều tôi đi cửa hàng.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-g-have",
-      "topicId": "zt:topic:nguphap2",
-      "title": "有 và 在: có và ở",
-      "english": "You and zai",
-      "summary": "有 diễn tả sở hữu và sự tồn tại. 在 là \"ở\", dùng để nói vị trí và cũng để diễn tả đang làm.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Ba cách dùng",
-          "rows": [
-            {
-              "label": "Chủ + 有 + vật",
-              "value": "Có (sở hữu)",
-              "example": "我有一个朋友。"
-            },
-            {
-              "label": "Nơi chốn + 有 + vật",
-              "value": "Ở đó có",
-              "example": "桌子上有一本书。"
-            },
-            {
-              "label": "Vật / người + 在 + nơi chốn",
-              "value": "Ở đâu",
-              "example": "他在学校。"
-            }
-          ]
-        },
-        {
-          "type": "text",
-          "title": "Phân biệt",
-          "body": "Hỏi \"có gì\" thì nơi chốn đứng đầu rồi mới đến 有. Hỏi \"ở đâu\" thì vật hoặc người đứng đầu rồi mới đến 在. So sánh: 桌子上有书 (trên bàn có sách) và 书在桌子上 (sách ở trên bàn). Lưu ý: từ chỉ vị trí (上, 下, 里, 前面, 后面) đặt sau danh từ, ngược với tiếng Việt: 学校前面 là \"phía trước trường\"."
-        },
-        {
-          "type": "examples",
-          "title": "Ví dụ",
-          "items": [
-            {
-              "text": "商店在医院前面。",
-              "translation": "Cửa hàng ở phía trước bệnh viện.",
-              "target": ""
-            },
-            {
-              "text": "学校里有一个商店。",
-              "translation": "Trong trường có một cửa hàng.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-g-modal",
-      "topicId": "zt:topic:nguphap2",
-      "title": "Động từ năng nguyện: 想, 会, 能",
-      "english": "Modal verbs",
-      "summary": "想 là muốn, 会 là biết (nhờ học), có thể xảy ra; 能 là có thể, có khả năng hoặc được phép. Đứng trước động từ chính.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Phân biệt",
-          "rows": [
-            {
-              "label": "想 + động từ",
-              "value": "Muốn, định",
-              "example": "我想喝水。"
-            },
-            {
-              "label": "会 + động từ",
-              "value": "Biết (đã học), sẽ",
-              "example": "我会说汉语。"
-            },
-            {
-              "label": "能 + động từ",
-              "value": "Có thể, được phép",
-              "example": "你能来吗？"
-            }
-          ]
-        },
-        {
-          "type": "tip",
-          "title": "Phân biệt 会 và 能",
-          "items": [
-            "Biết một kỹ năng đã học: dùng 会 (我会写汉字).",
-            "Điều kiện cho phép hoặc làm được lúc này: dùng 能 (我今天不能去).",
-            "Phủ định: 不想, 不会, 不能 đều đặt 不 trước từ năng nguyện."
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Ví dụ",
-          "items": [
-            {
-              "text": "明天你能来吗？",
-              "translation": "Ngày mai bạn có thể đến không?",
-              "target": ""
-            },
-            {
-              "text": "他不会说汉语。",
-              "translation": "Anh ấy không biết nói tiếng Trung.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-g-le",
-      "topicId": "zt:topic:nguphap2",
-      "title": "Trợ từ 了",
-      "english": "The particle le",
-      "summary": "了 đứng sau động từ để báo hoàn thành, hoặc cuối câu để báo sự thay đổi.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Hai cách dùng đơn giản",
-          "rows": [
-            {
-              "label": "Động từ + 了",
-              "value": "Đã làm xong",
-              "example": "我吃了饭。"
-            },
-            {
-              "label": "Cuối câu + 了",
-              "value": "Thay đổi, tình trạng mới",
-              "example": "天气热了。"
-            },
-            {
-              "label": "太 + tính từ + 了",
-              "value": "Quá...",
-              "example": "太好了！"
-            }
-          ]
-        },
-        {
-          "type": "tip",
-          "title": "Điều cần nhớ",
-          "items": [
-            "了 không phải thì quá khứ. Nó báo \"xong\" hoặc \"đổi trạng thái\".",
-            "Phủ định việc đã xảy ra: dùng 没, bỏ 了: 我没吃饭."
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Ví dụ",
-          "items": [
-            {
-              "text": "他回家了。",
-              "translation": "Anh ấy về nhà rồi.",
-              "target": ""
-            },
-            {
-              "text": "你吃饭了吗？",
-              "translation": "Bạn ăn cơm chưa?",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-g-de",
-      "topicId": "zt:topic:nguphap2",
-      "title": "的: sở hữu và bổ nghĩa",
-      "english": "The particle de",
-      "summary": "的 nối định ngữ với danh từ, đứng sau chủ sở hữu. Với người thân thiết hoặc nơi chốn gần gũi có thể bỏ 的.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Mẫu câu",
-          "rows": [
-            {
-              "label": "Sở hữu + 的 + danh từ",
-              "value": "Của...",
-              "example": "我的书"
-            },
-            {
-              "label": "Tính từ + 的 + danh từ",
-              "value": "Bổ nghĩa",
-              "example": "漂亮的衣服"
-            },
-            {
-              "label": "Có thể bỏ 的",
-              "value": "Quan hệ gần gũi",
-              "example": "我妈妈, 我家"
-            }
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Ví dụ",
-          "items": [
-            {
-              "text": "这是我的杯子。",
-              "translation": "Đây là cốc của tôi.",
-              "target": ""
-            },
-            {
-              "text": "他是我的老师。",
-              "translation": "Ông ấy là thầy giáo của tôi.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-d-greet",
-      "topicId": "zt:topic:hoithoai",
-      "title": "Chào hỏi và lịch sự",
-      "english": "Greetings",
-      "summary": "Mẫu câu chào hỏi, cảm ơn, xin lỗi. Dùng 您 khi nói với người lớn tuổi hoặc cần tôn trọng.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Câu thông dụng",
-          "rows": [
-            {
-              "label": "你好！",
-              "value": "Xin chào",
-              "example": "Với người lạ dùng 您好."
-            },
-            {
-              "label": "谢谢！ / 不客气。",
-              "value": "Cảm ơn / Đừng khách sáo",
-              "example": "Đáp lại lời cảm ơn"
-            },
-            {
-              "label": "对不起。 / 没关系。",
-              "value": "Xin lỗi / Không sao",
-              "example": "Xin lỗi và đáp lại"
-            },
-            {
-              "label": "再见！",
-              "value": "Tạm biệt",
-              "example": "明天见！"
-            }
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Hội thoại",
-          "items": [
-            {
-              "text": "A：你好！B：你好！你好吗？",
-              "translation": "A: Xin chào! B: Xin chào! Bạn khỏe không?",
-              "target": ""
-            },
-            {
-              "text": "A：谢谢！B：不客气。",
-              "translation": "A: Cảm ơn! B: Đừng khách sáo.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-d-intro",
-      "topicId": "zt:topic:hoithoai",
-      "title": "Giới thiệu bản thân",
-      "english": "Introducing yourself",
-      "summary": "Hỏi và nói tên, quốc tịch, nghề nghiệp bằng 叫, 是, 请问.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Mẫu câu",
-          "rows": [
-            {
-              "label": "你叫什么名字？",
-              "value": "Bạn tên là gì?",
-              "example": "我叫小明。"
-            },
-            {
-              "label": "你是哪国人？",
-              "value": "Bạn là người nước nào?",
-              "example": "我是中国人。"
-            },
-            {
-              "label": "你做什么工作？",
-              "value": "Bạn làm nghề gì?",
-              "example": "我是老师。"
-            }
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Hội thoại",
-          "items": [
-            {
-              "text": "A：请问，你叫什么名字？B：我叫小明，你呢？",
-              "translation": "A: Xin hỏi, bạn tên là gì? B: Tôi tên Tiểu Minh, còn bạn?",
-              "target": ""
-            },
-            {
-              "text": "很高兴认识你。",
-              "translation": "Rất vui được làm quen với bạn.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-d-family",
-      "topicId": "zt:topic:hoithoai",
-      "title": "Gia đình và tuổi",
-      "english": "Family and age",
-      "summary": "Nói về người thân và hỏi tuổi. Số người trong nhà dùng lượng từ 口, tuổi dùng 岁.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Mẫu câu",
-          "rows": [
-            {
-              "label": "你家有几口人？",
-              "value": "Nhà bạn có mấy người?",
-              "example": "我家有四口人。"
-            },
-            {
-              "label": "你今年几岁？",
-              "value": "Năm nay bạn mấy tuổi?",
-              "example": "我今年二十岁。"
-            },
-            {
-              "label": "他是我的...",
-              "value": "Anh ấy là ... của tôi",
-              "example": "他是我爸爸。"
-            }
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Hội thoại",
-          "items": [
-            {
-              "text": "A：你家有几口人？B：我家有四口人：爸爸、妈妈、我和女儿。",
-              "translation": "A: Nhà bạn có mấy người? B: Nhà tôi có bốn người: bố, mẹ, tôi và con gái.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-d-shop",
-      "topicId": "zt:topic:hoithoai",
-      "title": "Mua sắm và giá tiền",
-      "english": "Shopping",
-      "summary": "Hỏi giá bằng 多少钱, đếm đồ bằng lượng từ. Nhân dân tệ nói miệng là 块.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Mẫu câu",
-          "rows": [
-            {
-              "label": "这个多少钱？",
-              "value": "Cái này bao nhiêu tiền?",
-              "example": "三块五。"
-            },
-            {
-              "label": "我想买...",
-              "value": "Tôi muốn mua...",
-              "example": "我想买五个苹果。"
-            },
-            {
-              "label": "太多了！",
-              "value": "Nhiều quá!",
-              "example": "Dùng khi thấy số lượng quá nhiều."
-            }
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Hội thoại",
-          "items": [
-            {
-              "text": "A：苹果多少钱？B：一个三块。A：我想买两个。",
-              "translation": "A: Táo bao nhiêu tiền? B: Một quả ba tệ. A: Tôi muốn mua hai quả.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-d-time",
-      "topicId": "zt:topic:hoithoai",
-      "title": "Hỏi giờ và hẹn gặp",
-      "english": "Time and plans",
-      "summary": "Hỏi giờ, ngày, rồi hẹn nhau. Nhớ: thời gian đứng trước động từ.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Mẫu câu",
-          "rows": [
-            {
-              "label": "现在几点？",
-              "value": "Mấy giờ rồi?",
-              "example": "现在三点。"
-            },
-            {
-              "label": "你什么时候来？",
-              "value": "Khi nào bạn đến?",
-              "example": "我下午来。"
-            },
-            {
-              "label": "我们...见。",
-              "value": "Hẹn gặp",
-              "example": "我们明天见。"
-            }
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Hội thoại",
-          "items": [
-            {
-              "text": "A：明天你有时间吗？B：下午有。A：好，我们三点见。",
-              "translation": "A: Ngày mai bạn rảnh không? B: Buổi chiều thì rảnh. A: Được, chúng ta gặp lúc ba giờ.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-d-food",
-      "topicId": "zt:topic:hoithoai",
-      "title": "Ăn uống ở quán",
-      "english": "Eating out",
-      "summary": "Gọi món, nói thích hay không thích. 想 diễn tả điều muốn, 喜欢 diễn tả sở thích.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Mẫu câu",
-          "rows": [
-            {
-              "label": "你想吃什么？",
-              "value": "Bạn muốn ăn gì?",
-              "example": "我想吃米饭。"
-            },
-            {
-              "label": "你想喝什么？",
-              "value": "Bạn muốn uống gì?",
-              "example": "我想喝茶。"
-            },
-            {
-              "label": "很好吃！",
-              "value": "Rất ngon!",
-              "example": "这个菜很好吃。"
-            }
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Hội thoại",
-          "items": [
-            {
-              "text": "A：你想吃什么？B：我想吃米饭和菜。A：喝茶吗？B：好，谢谢。",
-              "translation": "A: Bạn muốn ăn gì? B: Tôi muốn ăn cơm và rau. A: Uống trà nhé? B: Vâng, cảm ơn.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-d-weather",
-      "topicId": "zt:topic:hoithoai",
-      "title": "Thời tiết và nơi chốn",
-      "english": "Weather and places",
-      "summary": "Nói về thời tiết, hỏi đường đơn giản và dùng từ phương vị: 上, 下, 里, 前面, 后面.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Mẫu câu",
-          "rows": [
-            {
-              "label": "今天天气怎么样？",
-              "value": "Hôm nay thời tiết thế nào?",
-              "example": "今天很热。"
-            },
-            {
-              "label": "...在哪儿？",
-              "value": "... ở đâu?",
-              "example": "医院在哪儿？"
-            },
-            {
-              "label": "...在...前面",
-              "value": "... ở phía trước ...",
-              "example": "商店在学校前面。"
-            }
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Hội thoại",
-          "items": [
-            {
-              "text": "A：今天天气怎么样？B：很冷，下雨了。",
-              "translation": "A: Hôm nay thời tiết thế nào? B: Rất lạnh, trời mưa rồi.",
-              "target": ""
-            },
-            {
-              "text": "A：请问，医院在哪儿？B：医院在商店后面。",
-              "translation": "A: Xin hỏi, bệnh viện ở đâu? B: Bệnh viện ở phía sau cửa hàng.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-exam-tips",
-      "topicId": "zt:topic:thithu",
-      "title": "Đề HSK1: cấu trúc và mẹo",
-      "english": "HSK1 exam tips",
-      "summary": "HSK1 gồm phần nghe và phần đọc, khoảng 40 câu, thường tổng điểm 200 và cần từ 120 điểm để đạt. Đề dùng khoảng 150 từ như trong app.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Cấu trúc",
-          "rows": [
-            {
-              "label": "Nghe",
-              "value": "20 câu, khoảng 15 phút",
-              "example": "Nhìn tranh, đúng/sai, chọn đáp án"
-            },
-            {
-              "label": "Đọc",
-              "value": "20 câu, khoảng 17 phút",
-              "example": "Ghép câu, chọn từ điền chỗ trống"
-            },
-            {
-              "label": "Điểm",
-              "value": "Tối đa 200",
-              "example": "Cần từ 120 để đạt"
-            }
-          ]
-        },
-        {
-          "type": "tip",
-          "title": "Mẹo làm bài",
-          "items": [
-            "Đọc câu hỏi trước khi nghe để biết cần nghe gì.",
-            "Số và thời gian là bẫy thường gặp: nghe kỹ 点, 号, 岁.",
-            "Không đoán theo từ Hán Việt vì nghĩa có thể khác (电脑 là máy tính).",
-            "Phần đọc: để ý lượng từ và vị trí của từ chỉ thời gian."
-          ]
-        },
-        {
-          "type": "text",
-          "title": "Lưu ý của app",
-          "body": "Đề thật có thể thay đổi theo từng năm. Câu luyện của app mô phỏng dạng và độ khó, chưa phải đề chính thức. Hãy kiểm tra cấu trúc mới nhất trên trang chính thức của kỳ thi."
-        }
-      ]
-    },
-    {
-      "id": "zh-exam-review",
-      "topicId": "zt:topic:thithu",
-      "title": "Tổng ôn trước khi thi",
-      "english": "Final review",
-      "summary": "Danh sách kiểm tra nhanh toàn bộ lộ trình, từ phát âm đến ngữ pháp và hội thoại.",
-      "blocks": [
-        {
-          "type": "list",
-          "title": "Đã nắm chắc chưa?",
-          "items": [
-            "Phân biệt bốn thanh và biến điệu của 不, 一, hai thanh 3.",
-            "Đọc được pinyin của 150 từ HSK1.",
-            "Dùng đúng 吗, 呢, 什么, 几, 哪儿 để hỏi.",
-            "Đặt đúng thời gian trước động từ và dùng đúng lượng từ.",
-            "Phân biệt 不 với 没, 会 với 能, 有 với 在.",
-            "Đọc hiểu hội thoại ngắn: chào hỏi, giá tiền, giờ giấc, thời tiết."
-          ]
-        },
-        {
-          "type": "tip",
-          "title": "Việc nên làm tiếp",
-          "items": [
-            "Ôn lại các từ đã sai bằng Ôn tập thông minh.",
-            "Luyện nghe bằng cách bấm loa ở từng ví dụ.",
-            "Sau HSK1, chuyển sang HSK2 với 150 từ mới."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-g-num",
-      "topicId": "zt:topic:nguphap3",
-      "title": "Số đếm, tiền và số thứ tự",
-      "english": "Numbers and money",
-      "summary": "Số từ 11 trở lên ghép từ 十, 百. 零 đọc khi có số không ở giữa. Tiền nói bằng 块 (khẩu ngữ), 元 (văn viết); 第 đứng trước số để chỉ thứ tự.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Cách đọc số",
-          "rows": [
-            {
-              "label": "11 đến 19",
-              "value": "十 + số",
-              "example": "十五"
-            },
-            {
-              "label": "20, 30...",
-              "value": "số + 十",
-              "example": "二十, 三十"
-            },
-            {
-              "label": "21 đến 99",
-              "value": "số + 十 + số",
-              "example": "二十二, 九十九"
-            },
-            {
-              "label": "100 trở lên",
-              "value": "số + 百",
-              "example": "三百, 九百九十九"
-            },
-            {
-              "label": "Có số không ở giữa",
-              "value": "dùng 零",
-              "example": "一百零五"
-            }
-          ]
-        },
-        {
-          "type": "formula",
-          "title": "Tiền và thứ tự",
-          "rows": [
-            {
-              "label": "Tiền (khẩu ngữ)",
-              "value": "số + 块",
-              "example": "这个五块, 三块二"
-            },
-            {
-              "label": "Tiền (văn viết)",
-              "value": "số + 元",
-              "example": "十五元"
-            },
-            {
-              "label": "Số thứ tự",
-              "value": "第 + số + lượng từ",
-              "example": "第一次, 第三个"
-            },
-            {
-              "label": "Trước lượng từ",
-              "value": "dùng 两, không dùng 二",
-              "example": "两个人, 两杯茶"
-            }
-          ]
-        },
-        {
-          "type": "tip",
-          "title": "Dễ nhầm",
-          "items": [
-            "二 dùng khi đọc số, đếm; 两 dùng trước lượng từ: 两个, 两本.",
-            "Số điện thoại đọc từng chữ số; số 1 đọc là yāo trong khẩu ngữ, nhưng ở mức HSK1 vẫn có thể đọc yī."
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Ví dụ",
-          "items": [
-            {
-              "text": "这个杯子二十八块。",
-              "translation": "Cái cốc này hai mươi tám tệ.",
-              "target": ""
-            },
-            {
-              "text": "我有两百块钱。",
-              "translation": "Tôi có hai trăm tệ.",
-              "target": ""
-            },
-            {
-              "text": "这是我第一次来这里。",
-              "translation": "Đây là lần đầu tiên tôi đến đây.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-g-nounpred",
-      "topicId": "zt:topic:nguphap3",
-      "title": "Câu vị ngữ danh từ và cách nói giờ giấc",
-      "english": "Nominal predicate and time",
-      "summary": "Với ngày tháng, thứ, tuổi, số lượng, có thể bỏ 是: vị ngữ là danh từ hoặc cụm số lượng. Giờ nói bằng 点, rưỡi là 半, phút là 分.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Bỏ 是 khi nào",
-          "rows": [
-            {
-              "label": "Thứ, ngày",
-              "value": "今天星期五。",
-              "example": "Hôm nay thứ Sáu"
-            },
-            {
-              "label": "Tuổi",
-              "value": "我二十岁。",
-              "example": "Tôi hai mươi tuổi"
-            },
-            {
-              "label": "Giờ",
-              "value": "现在八点半。",
-              "example": "Bây giờ tám giờ rưỡi"
-            }
-          ]
-        },
-        {
-          "type": "formula",
-          "title": "Nói giờ",
-          "rows": [
-            {
-              "label": "Giờ chẵn",
-              "value": "số + 点",
-              "example": "七点"
-            },
-            {
-              "label": "Giờ rưỡi",
-              "value": "数 + 点半",
-              "example": "三点半"
-            },
-            {
-              "label": "Giờ và phút",
-              "value": "点 + số + 分",
-              "example": "八点十五分"
-            }
-          ]
-        },
-        {
-          "type": "tip",
-          "title": "Lưu ý",
-          "items": [
-            "Câu vị ngữ danh từ chỉ dùng với thời gian, tuổi, giá tiền. Không bỏ 是 khi nói nghề nghiệp, quốc tịch.",
-            "Phủ định của câu bỏ 是 phải thêm 不是: 今天不是星期五."
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Ví dụ",
-          "items": [
-            {
-              "text": "明天星期六。",
-              "translation": "Ngày mai là thứ Bảy.",
-              "target": ""
-            },
-            {
-              "text": "我妹妹今年九岁。",
-              "translation": "Em gái tôi năm nay chín tuổi.",
-              "target": ""
-            },
-            {
-              "text": "现在是六点半。",
-              "translation": "Bây giờ là sáu giờ rưỡi.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-g-serial",
-      "topicId": "zt:topic:nguphap3",
-      "title": "Câu liên động và 怎么 hỏi cách thức",
-      "english": "Serial verbs and zenme",
-      "summary": "Câu liên động có hai động từ cùng chủ ngữ, xếp theo thứ tự xảy ra. 怎么 + động từ hỏi cách làm.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Mẫu câu",
-          "rows": [
-            {
-              "label": "Chủ + động từ 1 + động từ 2",
-              "value": "làm A để làm B",
-              "example": "我去商店买水果。"
-            },
-            {
-              "label": "Phương tiện + 去",
-              "value": "đi bằng gì",
-              "example": "我坐火车去北京。"
-            },
-            {
-              "label": "怎么 + động từ",
-              "value": "làm thế nào",
-              "example": "这个字怎么写？"
-            }
-          ]
-        },
-        {
-          "type": "tip",
-          "title": "Chú ý",
-          "items": [
-            "Thứ tự động từ trong tiếng Trung theo trình tự thật: đi trước, mua sau.",
-            "怎么 hỏi cách làm; 怎么样 hỏi tình hình (bài khác)."
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Ví dụ",
-          "items": [
-            {
-              "text": "他去超市买鸡蛋。",
-              "translation": "Anh ấy đến siêu thị mua trứng.",
-              "target": ""
-            },
-            {
-              "text": "你怎么去机场？",
-              "translation": "Bạn đến sân bay bằng cách nào?",
-              "target": ""
-            },
-            {
-              "text": "我们坐出租车回家。",
-              "translation": "Chúng tôi đi taxi về nhà.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-g-ba",
-      "topicId": "zt:topic:nguphap3",
-      "title": "Các từ 吧, 别 và 比",
-      "english": "Ba, bie and bi",
-      "summary": "吧 làm câu nhẹ nhàng: đề nghị hoặc đoán. 别 nghĩa là đừng. 比 so sánh hơn.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Ba cách dùng",
-          "rows": [
-            {
-              "label": "Câu + 吧",
-              "value": "đề nghị, rủ rê",
-              "example": "我们走吧。"
-            },
-            {
-              "label": "Câu + 吧？",
-              "value": "đoán, xin xác nhận",
-              "example": "你是老师吧？"
-            },
-            {
-              "label": "别 + động từ",
-              "value": "đừng...",
-              "example": "别去外边。"
-            },
-            {
-              "label": "A 比 B + tính từ",
-              "value": "A hơn B",
-              "example": "我比他高。"
-            }
-          ]
-        },
-        {
-          "type": "tip",
-          "title": "Dễ nhầm",
-          "items": [
-            "吧 khác 吗: 吗 hỏi có hay không, 吧 đề nghị hoặc đoán nghiêng về đúng.",
-            "Với 比, thường không thêm 很: nói 他比我大, không nói 他比我很大.",
-            "别 là cách nói ngắn của 不要."
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Ví dụ",
-          "items": [
-            {
-              "text": "我们一起吃饭吧。",
-              "translation": "Chúng ta cùng ăn cơm nhé.",
-              "target": ""
-            },
-            {
-              "text": "别在这儿说话。",
-              "translation": "Đừng nói chuyện ở đây.",
-              "target": ""
-            },
-            {
-              "text": "今天比昨天冷。",
-              "translation": "Hôm nay lạnh hơn hôm qua.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-g-adv",
-      "topicId": "zt:topic:nguphap3",
-      "title": "Phó từ: 也, 还, 都, 就, 再, 真",
-      "english": "Adverbs",
-      "summary": "Phó từ đứng trước động từ hoặc tính từ, sau chủ ngữ. Khi có 不 thì phó từ đứng trước 不 (trừ vài trường hợp).",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Ý nghĩa",
-          "rows": [
-            {
-              "label": "也",
-              "value": "cũng",
-              "example": "我也是学生。"
-            },
-            {
-              "label": "还",
-              "value": "còn, vẫn",
-              "example": "他还在学校。"
-            },
-            {
-              "label": "都",
-              "value": "đều",
-              "example": "我们都去。"
-            },
-            {
-              "label": "就",
-              "value": "ngay, đã, chính là",
-              "example": "我八点就到了。"
-            },
-            {
-              "label": "再",
-              "value": "lại (chưa xảy ra)",
-              "example": "明天再来。"
-            },
-            {
-              "label": "真",
-              "value": "thật, quá",
-              "example": "真漂亮！"
-            }
-          ]
-        },
-        {
-          "type": "tip",
-          "title": "Thứ tự",
-          "items": [
-            "Chủ ngữ + phó từ + động từ: 我也去.",
-            "Có nhiều phó từ: 也 đứng trước 都: 我们也都去.",
-            "再 chỉ việc chưa xảy ra; việc đã lặp lại không dùng 再."
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Ví dụ",
-          "items": [
-            {
-              "text": "他也不喝茶。",
-              "translation": "Anh ấy cũng không uống trà.",
-              "target": ""
-            },
-            {
-              "text": "你们都有手机吗？",
-              "translation": "Các bạn đều có điện thoại à?",
-              "target": ""
-            },
-            {
-              "text": "请再说一次。",
-              "translation": "Xin nói lại một lần nữa.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-g-loc",
-      "topicId": "zt:topic:nguphap3",
-      "title": "Phương vị, giới từ 在 và câu tồn tại",
-      "english": "Locations",
-      "summary": "Từ phương vị đứng sau danh từ. 在 + nơi chốn đặt trước động từ. Câu tồn tại: nơi chốn + 有 + vật.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Mẫu câu",
-          "rows": [
-            {
-              "label": "Danh từ + 上/下/里/外",
-              "value": "vị trí",
-              "example": "桌子上, 学校外边"
-            },
-            {
-              "label": "在 + nơi + động từ",
-              "value": "làm ở đâu",
-              "example": "我在家学习。"
-            },
-            {
-              "label": "Nơi + 有 + vật",
-              "value": "ở đó có gì",
-              "example": "书店里有很多书。"
-            },
-            {
-              "label": "Thời gian + nơi chốn + động từ",
-              "value": "thứ tự trạng ngữ",
-              "example": "明天上午我在学校学习。"
-            }
-          ]
-        },
-        {
-          "type": "tip",
-          "title": "Thứ tự trạng ngữ",
-          "items": [
-            "Thời gian đứng trước nơi chốn: 我明天在家休息.",
-            "Nơi chốn đứng trước động từ, không đứng sau như tiếng Việt: 我在家吃饭."
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Ví dụ",
-          "items": [
-            {
-              "text": "我们在书店买书。",
-              "translation": "Chúng tôi mua sách ở hiệu sách.",
-              "target": ""
-            },
-            {
-              "text": "超市外边有很多车。",
-              "translation": "Bên ngoài siêu thị có rất nhiều xe.",
-              "target": ""
-            },
-            {
-              "text": "他明天下午在医院工作。",
-              "translation": "Chiều mai anh ấy làm việc ở bệnh viện.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-g-aff",
-      "topicId": "zt:topic:nguphap3",
-      "title": "Câu hỏi chính phản, 怎么样 và 在, 要",
-      "english": "Affirmative-negative questions",
-      "summary": "Hỏi chính phản đặt động từ khẳng định rồi phủ định liền nhau. 怎么样 hỏi nhận xét. 正在 hoặc 在 diễn tả đang diễn ra, 要 diễn tả sắp hoặc muốn.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Mẫu câu",
-          "rows": [
-            {
-              "label": "V + 不 + V",
-              "value": "có... không",
-              "example": "你去不去？"
-            },
-            {
-              "label": "Tính từ + 不 + tính từ",
-              "value": "có... không",
-              "example": "这个贵不贵？"
-            },
-            {
-              "label": "……怎么样？",
-              "value": "... thế nào",
-              "example": "今天天气怎么样？"
-            },
-            {
-              "label": "正在/在 + động từ",
-              "value": "đang",
-              "example": "我正在吃饭。"
-            },
-            {
-              "label": "要 + động từ",
-              "value": "muốn, sắp",
-              "example": "我要去超市。"
-            }
-          ]
-        },
-        {
-          "type": "tip",
-          "title": "Lưu ý",
-          "items": [
-            "Câu hỏi chính phản không thêm 吗.",
-            "要 vừa là muốn, vừa là sắp; phủ định của \"muốn\" là 不想, không dùng 不要.",
-            "在 vừa là giới từ vừa là phó từ chỉ đang diễn ra; xem ngữ cảnh."
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Ví dụ",
-          "items": [
-            {
-              "text": "你喝不喝茶？",
-              "translation": "Bạn có uống trà không?",
-              "target": ""
-            },
-            {
-              "text": "你的工作怎么样？",
-              "translation": "Công việc của bạn thế nào?",
-              "target": ""
-            },
-            {
-              "text": "他正在看电视。",
-              "translation": "Anh ấy đang xem ti vi.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-g-keyi",
-      "topicId": "zt:topic:nguphap3",
-      "title": "可以, 一下 và câu hai tân ngữ",
-      "english": "Keyi, yixia, double objects",
-      "summary": "可以 xin hoặc cho phép. Động từ + 一下 làm hành động nhẹ nhàng, ngắn. Một số động từ mang hai tân ngữ: cho ai cái gì.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Mẫu câu",
-          "rows": [
-            {
-              "label": "可以 + động từ",
-              "value": "được phép, có thể",
-              "example": "我可以坐这儿吗？"
-            },
-            {
-              "label": "V + 一下",
-              "value": "làm một chút",
-              "example": "请等一下。"
-            },
-            {
-              "label": "V + người + vật",
-              "value": "cho ai cái gì",
-              "example": "他给我一杯茶。"
-            }
-          ]
-        },
-        {
-          "type": "tip",
-          "title": "Phân biệt",
-          "items": [
-            "可以 xin phép, 能 nói về khả năng, 会 nói về kỹ năng.",
-            "Phủ định của 可以 khi xin phép là 不可以 hoặc 不行.",
-            "Câu hai tân ngữ: người đứng trước, vật đứng sau."
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Ví dụ",
-          "items": [
-            {
-              "text": "你可以看一下我的手机。",
-              "translation": "Bạn có thể xem qua điện thoại của tôi.",
-              "target": ""
-            },
-            {
-              "text": "老师问我一个问题。",
-              "translation": "Thầy giáo hỏi tôi một câu.",
-              "target": ""
-            },
-            {
-              "text": "请给我两杯水。",
-              "translation": "Cho tôi hai cốc nước.",
-              "target": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zh-g-le2",
-      "topicId": "zt:topic:nguphap3",
-      "title": "了 chỉ hoàn thành, 太…了 và các câu đặc biệt",
-      "english": "Le and special sentences",
-      "summary": "了 sau động từ báo hoàn thành. 太…了 nhấn mạnh quá mức. Có câu không có chủ ngữ như 下雨了. Một số động từ tách (离合词) chèn thành phần ở giữa.",
-      "blocks": [
-        {
-          "type": "formula",
-          "title": "Mẫu câu",
-          "rows": [
-            {
-              "label": "V + 了 + số + lượng từ + N",
-              "value": "đã làm",
-              "example": "我看了一个电影。"
-            },
-            {
-              "label": "太 + adj + 了",
-              "value": "quá...",
-              "example": "太贵了！"
-            },
-            {
-              "label": "下雨了 / 下雪了",
-              "value": "câu không có chủ ngữ",
-              "example": "昨天下雪了。"
-            },
-            {
-              "label": "Động từ tách",
-              "value": "chèn thành phần vào giữa",
-              "example": "看病 → 看了一次病"
-            }
-          ]
-        },
-        {
-          "type": "tip",
-          "title": "Chú ý",
-          "items": [
-            "了 sau động từ cần có số lượng hoặc đối tượng rõ ràng: 我买了一本书.",
-            "Phủ định việc đã xảy ra: 没 + động từ, bỏ 了.",
-            "Ví dụ động từ tách: 看病, 上课, 说话."
-          ]
-        },
-        {
-          "type": "examples",
-          "title": "Ví dụ",
-          "items": [
-            {
-              "text": "我们昨天看了一个电影。",
-              "translation": "Hôm qua chúng tôi xem một bộ phim.",
-              "target": ""
-            },
-            {
-              "text": "今天太冷了。",
-              "translation": "Hôm nay lạnh quá.",
-              "target": ""
-            },
-            {
-              "text": "他们在上课。",
-              "translation": "Họ đang học.",
-              "target": ""
-            }
-          ]
-        }
-      ]
+     "type": "examples",
+     "title": "Đọc thử",
+     "items": [
+      {
+       "text": "你好！",
+       "translation": "Xin chào!",
+       "target": ""
+      },
+      {
+       "text": "谢谢！",
+       "translation": "Cảm ơn!",
+       "target": ""
+      },
+      {
+       "text": "再见！",
+       "translation": "Tạm biệt!",
+       "target": ""
+      }
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "id": "zh-tones",
+   "topicId": "zt:topic:amthanh",
+   "title": "Bốn thanh và thanh nhẹ",
+   "english": "Four tones and the neutral tone",
+   "summary": "Tiếng Trung phổ thông có bốn thanh và thanh nhẹ. Cùng một âm tiết, đổi thanh là đổi nghĩa.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Bốn thanh với âm ma",
+     "rows": [
+      {
+       "label": "Thanh 1 (ˉ)",
+       "value": "Cao, bằng, kéo dài",
+       "example": "妈 mā: mẹ"
+      },
+      {
+       "label": "Thanh 2 (ˊ)",
+       "value": "Đi lên như hỏi \"hả?\"",
+       "example": "麻 má: tê, gai"
+      },
+      {
+       "label": "Thanh 3 (ˇ)",
+       "value": "Xuống thấp rồi lên nhẹ",
+       "example": "马 mǎ: ngựa"
+      },
+      {
+       "label": "Thanh 4 (ˋ)",
+       "value": "Rơi nhanh từ cao xuống",
+       "example": "骂 mà: mắng"
+      },
+      {
+       "label": "Thanh nhẹ",
+       "value": "Ngắn, nhẹ, không dấu",
+       "example": "吗 ma: trợ từ hỏi"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "title": "So với tiếng Việt",
+     "body": "Thanh 1 gần thanh ngang (ma) nhưng giữ ở tông cao hơn giọng nói thường và kéo đều. Thanh 2 gần thanh sắc (má). Thanh 4 bắt đầu từ tông cao rồi rơi dứt khoát (khác thanh huyền, vốn bắt đầu từ tông thấp). Thanh 3 là thanh khó nhất: khi đứng cuối câu hoặc đứng riêng thì xuống thấp rồi lên, còn đứng trước thanh khác thì chỉ cần xuống thấp (gọi là thanh 3 nửa)."
+    },
+    {
+     "type": "tip",
+     "title": "Lỗi hay gặp",
+     "items": [
+      "Đọc thanh 3 như thanh hỏi tiếng Việt (lên cao ngay): phải xuống thấp trước.",
+      "Quên thanh nhẹ ở âm tiết thứ hai (như 妈妈, 谢谢): đọc ngắn và nhẹ, không nhấn.",
+      "Bỏ dấu khi chép pinyin: mā và mǎ là hai từ khác nhau."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Cặp thanh dễ nhầm",
+     "items": [
+      {
+       "text": "我买马。",
+       "translation": "Tôi mua ngựa.",
+       "target": ""
+      },
+      {
+       "text": "妈妈骂我。",
+       "translation": "Mẹ mắng tôi.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-initials",
+   "topicId": "zt:topic:amthanh",
+   "title": "Thanh mẫu: 21 phụ âm đầu",
+   "english": "Initials",
+   "summary": "21 thanh mẫu chia theo vị trí phát âm. Khó nhất với người Việt: nhóm bật hơi và nhóm cuộn lưỡi.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Các nhóm thanh mẫu",
+     "rows": [
+      {
+       "label": "Âm môi",
+       "value": "b  p  m  f",
+       "example": "b không bật hơi, p bật hơi"
+      },
+      {
+       "label": "Âm đầu lưỡi",
+       "value": "d  t  n  l",
+       "example": "d không bật hơi, t bật hơi"
+      },
+      {
+       "label": "Âm gốc lưỡi",
+       "value": "g  k  h",
+       "example": "g không bật hơi, k bật hơi"
+      },
+      {
+       "label": "Âm mặt lưỡi",
+       "value": "j  q  x",
+       "example": "j không bật hơi, q bật hơi, x xát"
+      },
+      {
+       "label": "Âm cuộn lưỡi",
+       "value": "zh  ch  sh  r",
+       "example": "zh không bật hơi, ch bật hơi"
+      },
+      {
+       "label": "Âm đầu lưỡi răng",
+       "value": "z  c  s",
+       "example": "z không bật hơi, c bật hơi"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "title": "Bật hơi và không bật hơi",
+     "body": "Đặt tờ giấy trước miệng. Đọc p, t, k, q, ch, c thì tờ giấy bay (bật hơi). Đọc b, d, g, j, zh, z thì tờ giấy gần như đứng yên. Tiếng Việt không có cặp đối lập này nên cần luyện tai, đây là chỗ người Việt hay nhầm nhất: bù (không) khác pù."
+    },
+    {
+     "type": "examples",
+     "title": "Cặp đối lập",
+     "items": [
+      {
+       "text": "他不是学生。",
+       "translation": "Anh ấy không phải học sinh. (bù, không bật hơi)",
+       "target": ""
+      },
+      {
+       "text": "我想去北京。",
+       "translation": "Tôi muốn đi Bắc Kinh. (qù, bật hơi)",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-finals",
+   "topicId": "zt:topic:amthanh",
+   "title": "Vận mẫu và quy tắc ghi dấu thanh",
+   "english": "Finals and tone marks",
+   "summary": "Vận mẫu gồm nguyên âm đơn, nguyên âm đôi và vần mũi. Dấu thanh đặt đúng một nguyên âm theo thứ tự ưu tiên.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Nhóm vận mẫu",
+     "rows": [
+      {
+       "label": "Nguyên âm đơn",
+       "value": "a  o  e  i  u  ü",
+       "example": "ü đọc như u môi chu tròn"
+      },
+      {
+       "label": "Nguyên âm đôi",
+       "value": "ai  ei  ao  ou",
+       "example": "好 hǎo, 来 lái"
+      },
+      {
+       "label": "Vần mũi -n",
+       "value": "an  en  in  un  ün",
+       "example": "三 sān, 们 men"
+      },
+      {
+       "label": "Vần mũi -ng",
+       "value": "ang  eng  ing  ong",
+       "example": "我们 wǒmen, 星期 xīngqī"
+      },
+      {
+       "label": "Âm uốn lưỡi",
+       "value": "er",
+       "example": "儿子 érzi, 女儿 nǚ'ér"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Đặt dấu thanh ở đâu",
+     "items": [
+      "Có a thì đặt trên a: hǎo.",
+      "Không có a thì ưu tiên o rồi e: duō, xiě.",
+      "Gặp i và u đi liền nhau thì đặt trên chữ đứng sau: liù, huí.",
+      "Chữ i có dấu thanh thì bỏ dấu chấm: nǐ, xì."
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chỗ dễ nhầm",
+     "items": [
+      "-n và -ng khác nhau hoàn toàn: shān (núi) khác shāng (thương).",
+      "Dấu cách ' dùng để tách âm tiết khi dễ đọc nhầm: nǚ'ér.",
+      "j, q, x, y đi với ü đều viết u (bỏ hai chấm): qù đọc là qü, yuè đọc là yüè."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-sandhi",
+   "topicId": "zt:topic:amthanh",
+   "title": "Biến điệu: hai thanh 3, 不 và 一",
+   "english": "Tone sandhi",
+   "summary": "Trong câu, một số thanh đổi cách đọc. Sách giáo khoa vẫn ghi pinyin gốc hoặc ghi đã biến điệu, app này ghi theo cách đọc thực tế.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Ba quy tắc cần nhớ",
+     "rows": [
+      {
+       "label": "Hai thanh 3 liền nhau",
+       "value": "Thanh đầu đọc thành thanh 2",
+       "example": "你好 nǐ hǎo đọc ní hǎo"
+      },
+      {
+       "label": "不 trước thanh 4",
+       "value": "bù thành bú",
+       "example": "不是 bú shì, 不去 bú qù"
+      },
+      {
+       "label": "一 trước thanh 4",
+       "value": "yī thành yí",
+       "example": "一个 yí gè"
+      },
+      {
+       "label": "一 trước thanh 1, 2, 3",
+       "value": "yī thành yì",
+       "example": "一天 yì tiān, 一年 yì nián, 一点 yì diǎn"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "title": "Khi nào 一 giữ nguyên yī",
+     "body": "Khi đứng một mình, đếm số, đọc số điện thoại hoặc ở cuối từ thì 一 giữ thanh 1: 一, 十一, 第一, 一月, 星期一. Ghi chú: quy tắc này đã được app tự áp dụng khi hiển thị pinyin, bạn chỉ cần nghe và đọc theo."
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "你好吗？",
+       "translation": "Bạn khỏe không?",
+       "target": ""
+      },
+      {
+       "text": "他不是老师。",
+       "translation": "Anh ấy không phải thầy giáo.",
+       "target": ""
+      },
+      {
+       "text": "我有一个朋友。",
+       "translation": "Tôi có một người bạn.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-hanzi",
+   "topicId": "zt:topic:hantu",
+   "title": "Chữ Hán: giản thể và Hán Việt",
+   "english": "Hanzi basics",
+   "summary": "Chữ Hán biểu ý. App dạy chữ giản thể, dùng ở Trung Quốc đại lục. Bạn đã biết sẵn nhiều âm Hán Việt, đó là lợi thế lớn.",
+   "blocks": [
+    {
+     "type": "text",
+     "title": "Giản thể và phồn thể",
+     "body": "Chữ giản thể rút gọn nét: 学 (từ 學), 国 (từ 國), 书 (từ 書). Phồn thể còn dùng ở Đài Loan, Hồng Kông. HSK dùng giản thể nên app này cũng vậy."
+    },
+    {
+     "type": "formula",
+     "title": "Hán Việt giúp nhớ chữ",
+     "rows": [
+      {
+       "label": "学 xué",
+       "value": "HỌC",
+       "example": "学生 HỌC SINH, 学校 HỌC HIỆU"
+      },
+      {
+       "label": "国 guó",
+       "value": "QUỐC",
+       "example": "中国 TRUNG QUỐC"
+      },
+      {
+       "label": "书 shū",
+       "value": "THƯ",
+       "example": "书 sách (THƯ)"
+      },
+      {
+       "label": "医 yī",
+       "value": "Y",
+       "example": "医生 Y SINH, 医院 Y VIỆN"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Đừng tin Hán Việt tuyệt đối",
+     "items": [
+      "Nghĩa có thể khác: 电脑 diànnǎo là máy tính (Hán Việt \"điện não\").",
+      "Nghĩa có thể khác: 工作 gōngzuò là làm việc, đi làm.",
+      "Âm đọc luôn khác: học qua pinyin, không đọc theo âm Hán Việt."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-strokes",
+   "topicId": "zt:topic:hantu",
+   "title": "Nét và thứ tự nét",
+   "english": "Strokes and stroke order",
+   "summary": "Viết đúng thứ tự nét giúp chữ cân đối và dễ nhớ. Có bảy quy tắc chính.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Quy tắc thứ tự nét",
+     "rows": [
+      {
+       "label": "Ngang trước sổ",
+       "value": "Nét ngang viết trước nét dọc",
+       "example": "十: ngang rồi sổ"
+      },
+      {
+       "label": "Phẩy trước mác",
+       "value": "Nét phẩy viết trước nét mác",
+       "example": "人: phẩy rồi mác"
+      },
+      {
+       "label": "Trên trước dưới",
+       "value": "Phần trên rồi phần dưới",
+       "example": "三 sān"
+      },
+      {
+       "label": "Trái trước phải",
+       "value": "Phần trái rồi phần phải",
+       "example": "明 míng"
+      },
+      {
+       "label": "Giữa trước hai bên",
+       "value": "Nét giữa rồi hai bên",
+       "example": "小 xiǎo"
+      },
+      {
+       "label": "Ngoài trước trong",
+       "value": "Khung ngoài rồi bên trong",
+       "example": "月 yuè"
+      },
+      {
+       "label": "Vào nhà rồi đóng cửa",
+       "value": "Viết nét trong rồi đóng nét đáy",
+       "example": "国 guó"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Nét cơ bản",
+     "items": [
+      "Ngang, sổ, phẩy, mác, chấm, hất.",
+      "Móc, gập: nét có góc rẽ, như trong 口 và 马.",
+      "Mỗi chữ có số nét cố định: 人 hai nét, 大 ba nét, 学 tám nét."
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Mẹo",
+     "items": [
+      "Tập viết bằng tay một lần: tai và tay cùng ghi nhớ.",
+      "Viết to từng nét cho đúng rồi mới thu nhỏ."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-radicals",
+   "topicId": "zt:topic:hantu",
+   "title": "Bộ thủ: đoán nghĩa từ hình",
+   "english": "Radicals",
+   "summary": "Nhiều chữ gồm bộ thủ (gợi nghĩa) và phần ghi âm. Biết vài bộ thủ thường gặp giúp đoán nghĩa chữ mới.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Bộ thủ thường gặp",
+     "rows": [
+      {
+       "label": "口",
+       "value": "Miệng",
+       "example": "吃 ăn, 喝 uống, 吗 trợ từ hỏi"
+      },
+      {
+       "label": "亻",
+       "value": "Người",
+       "example": "们 nhóm người, 你 bạn"
+      },
+      {
+       "label": "女",
+       "value": "Phụ nữ",
+       "example": "妈 mẹ, 好 tốt"
+      },
+      {
+       "label": "讠",
+       "value": "Lời nói",
+       "example": "说 nói, 请 mời, 谢 cảm ơn"
+      },
+      {
+       "label": "木",
+       "value": "Cây, gỗ",
+       "example": "桌 bàn, 椅 ghế, 杯 cốc"
+      },
+      {
+       "label": "饣",
+       "value": "Thức ăn",
+       "example": "饭 cơm"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "title": "Cách dùng",
+     "body": "Gặp chữ lạ, hãy nhìn bộ thủ: chữ có 讠 thường liên quan lời nói, chữ có 口 liên quan miệng. Đây chỉ là gợi ý, không phải quy tắc tuyệt đối, nhưng đủ giúp bạn nhớ nghĩa nhanh hơn."
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "我喜欢喝茶。",
+       "translation": "Tôi thích uống trà.",
+       "target": ""
+      },
+      {
+       "text": "请坐。",
+       "translation": "Mời ngồi.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-g-order",
+   "topicId": "zt:topic:nguphap1",
+   "title": "Trật tự câu và động từ 是",
+   "english": "Word order and 是",
+   "summary": "Câu cơ bản là chủ ngữ + vị ngữ, trật tự giống tiếng Việt nhưng trạng ngữ đứng trước động từ. 是 nối hai danh từ.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "Chủ + 是 + danh từ",
+       "value": "A là B",
+       "example": "我是学生。"
+      },
+      {
+       "label": "Phủ định",
+       "value": "Chủ + 不是 + danh từ",
+       "example": "我不是老师。"
+      },
+      {
+       "label": "Chủ + động từ + tân ngữ",
+       "value": "Làm gì",
+       "example": "我喝茶。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Bẫy thường gặp",
+     "items": [
+      "Trước tính từ không dùng 是: nói 我很好, không nói 我是好.",
+      "Không chia động từ: 吃 giữ nguyên cho mọi ngôi, mọi thời."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "他是医生。",
+       "translation": "Anh ấy là bác sĩ.",
+       "target": ""
+      },
+      {
+       "text": "她不是中国人。",
+       "translation": "Cô ấy không phải người Trung Quốc.",
+       "target": ""
+      },
+      {
+       "text": "我们喝茶。",
+       "translation": "Chúng tôi uống trà.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-g-ma",
+   "topicId": "zt:topic:nguphap1",
+   "title": "Câu hỏi: 吗, 呢, 什么, 几, 哪儿",
+   "english": "Questions",
+   "summary": "Câu hỏi có/không chỉ cần thêm 吗 vào cuối câu trần thuật. Từ để hỏi đứng đúng vị trí của thông tin cần hỏi.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Các kiểu hỏi",
+     "rows": [
+      {
+       "label": "Câu + 吗？",
+       "value": "Có... không?",
+       "example": "你是学生吗？"
+      },
+      {
+       "label": "什么",
+       "value": "Cái gì",
+       "example": "你喝什么？"
+      },
+      {
+       "label": "哪儿",
+       "value": "Ở đâu",
+       "example": "你去哪儿？"
+      },
+      {
+       "label": "几 / 多少",
+       "value": "Mấy / Bao nhiêu",
+       "example": "你有几个朋友？"
+      },
+      {
+       "label": "呢",
+       "value": "Còn... thì sao?",
+       "example": "我很好，你呢？"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Lưu ý",
+     "items": [
+      "Từ để hỏi đứng thay vào chỗ thông tin, không đưa lên đầu câu như tiếng Việt: 你吃什么？",
+      "Đã có từ để hỏi thì không thêm 吗: 你去哪儿？ (không nói 你去哪儿吗).",
+      "几 hỏi số nhỏ (dưới 10), 多少 hỏi số lớn hoặc không rõ."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "你喜欢喝茶吗？",
+       "translation": "Bạn có thích uống trà không?",
+       "target": ""
+      },
+      {
+       "text": "你家有几口人？",
+       "translation": "Nhà bạn có mấy người?",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-g-adj",
+   "topicId": "zt:topic:nguphap1",
+   "title": "Tính từ làm vị ngữ: 很, 太, 都",
+   "english": "Adjectives and adverbs",
+   "summary": "Tính từ làm vị ngữ không cần 是, thường có 很 đứng trước. Phó từ luôn đứng trước tính từ hoặc động từ.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "Chủ + 很 + tính từ",
+       "value": "Rất...",
+       "example": "今天很热。"
+      },
+      {
+       "label": "Chủ + 太 + tính từ + 了",
+       "value": "Quá...",
+       "example": "太大了！"
+      },
+      {
+       "label": "Chủ + 都 + vị ngữ",
+       "value": "Đều...",
+       "example": "我们都是学生。"
+      },
+      {
+       "label": "Chủ + 不 + tính từ",
+       "value": "Không...",
+       "example": "今天不冷。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "Chỉ nói 今天热 mà không có 很 nghe như đang so sánh. Câu bình thường nên có 很.",
+      "很 trong câu khẳng định thường chỉ làm nhẹ, không nhất thiết nghĩa là \"rất\".",
+      "都 đứng sau chủ ngữ, trước động từ: 他们都去。"
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "我的朋友都很高兴。",
+       "translation": "Bạn tôi đều rất vui.",
+       "target": ""
+      },
+      {
+       "text": "这个杯子很漂亮。",
+       "translation": "Cái cốc này rất đẹp.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-g-bu",
+   "topicId": "zt:topic:nguphap1",
+   "title": "Phủ định: 不 và 没",
+   "english": "Negation: bù and méi",
+   "summary": "不 phủ định thói quen, ý muốn, sự thật hiện tại. 没 phủ định việc đã xảy ra hoặc \"có\".",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "So sánh",
+     "rows": [
+      {
+       "label": "不 + động từ / tính từ",
+       "value": "Hiện tại, tương lai, thói quen",
+       "example": "我不去。"
+      },
+      {
+       "label": "没 + động từ",
+       "value": "Chưa / đã không làm",
+       "example": "我没去。"
+      },
+      {
+       "label": "没有 + danh từ",
+       "value": "Không có",
+       "example": "我没有钱。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Bẫy",
+     "items": [
+      "Phủ định của 有 là 没有, tuyệt đối không nói 不有.",
+      "不 biến điệu: 不 + thanh 4 thì đọc bú (不去 bú qù)."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "我不喝茶。",
+       "translation": "Tôi không uống trà.",
+       "target": ""
+      },
+      {
+       "text": "他今天没有来。",
+       "translation": "Hôm nay anh ấy không đến.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-g-mw",
+   "topicId": "zt:topic:nguphap1",
+   "title": "Số từ và lượng từ",
+   "english": "Numbers and measure words",
+   "summary": "Giữa số từ và danh từ phải có lượng từ. 个 dùng được cho rất nhiều danh từ, nhưng sách và đồ vật có lượng từ riêng.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Lượng từ thường gặp",
+     "rows": [
+      {
+       "label": "个 gè",
+       "value": "Lượng từ chung",
+       "example": "一个人, 三个苹果"
+      },
+      {
+       "label": "本 běn",
+       "value": "Sách, vở",
+       "example": "一本书"
+      },
+      {
+       "label": "件 jiàn",
+       "value": "Quần áo, sự việc",
+       "example": "一件衣服"
+      },
+      {
+       "label": "杯 bēi",
+       "value": "Cốc (đơn vị đựng)",
+       "example": "一杯茶"
+      },
+      {
+       "label": "口 kǒu",
+       "value": "Số người trong nhà",
+       "example": "我家有四口人。"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "title": "Cấu trúc",
+     "body": "Số từ + lượng từ + danh từ. Với \"hai\": nói 两 liǎng trước lượng từ (两个人), còn 二 èr dùng khi đếm, đọc số. Giá tiền: 块 kuài là tệ (nhân dân tệ), 一块 là một tệ."
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "我想买三个苹果。",
+       "translation": "Tôi muốn mua ba quả táo.",
+       "target": ""
+      },
+      {
+       "text": "他有两本汉语书。",
+       "translation": "Anh ấy có hai quyển sách tiếng Trung.",
+       "target": ""
+      },
+      {
+       "text": "请给我一杯水。",
+       "translation": "Cho tôi một cốc nước.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-g-time",
+   "topicId": "zt:topic:nguphap2",
+   "title": "Thời gian đứng trước động từ",
+   "english": "Time words",
+   "summary": "Từ chỉ thời gian đứng sau chủ ngữ (hoặc đầu câu), trước động từ. Giờ nói bằng 点, số phút trong giờ bằng 分 (八点十五分), khoảng thời gian bằng 分钟 (十五分钟).",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "Chủ + thời gian + động từ",
+       "value": "Làm gì vào lúc nào",
+       "example": "我七点去学校。"
+      },
+      {
+       "label": "Thời gian + chủ + động từ",
+       "value": "Nhấn mạnh thời gian",
+       "example": "明天我不工作。"
+      },
+      {
+       "label": "Ngày tháng",
+       "value": "月 + 号, tuần: 星期",
+       "example": "今天是五月三号。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Khác tiếng Việt",
+     "items": [
+      "Tiếng Việt thường để thời gian ở cuối câu, tiếng Trung để trước động từ.",
+      "Sai: 我去学校七点. Đúng: 我七点去学校.",
+      "Thứ trong tuần: 星期一 đến 星期六, riêng Chủ nhật là 星期天."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "现在几点？",
+       "translation": "Bây giờ mấy giờ?",
+       "target": ""
+      },
+      {
+       "text": "我下午去商店。",
+       "translation": "Buổi chiều tôi đi cửa hàng.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-g-have",
+   "topicId": "zt:topic:nguphap2",
+   "title": "有 và 在: có và ở",
+   "english": "You and zai",
+   "summary": "有 diễn tả sở hữu và sự tồn tại. 在 là \"ở\", dùng để nói vị trí và cũng để diễn tả đang làm.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Ba cách dùng",
+     "rows": [
+      {
+       "label": "Chủ + 有 + vật",
+       "value": "Có (sở hữu)",
+       "example": "我有一个朋友。"
+      },
+      {
+       "label": "Nơi chốn + 有 + vật",
+       "value": "Ở đó có",
+       "example": "桌子上有一本书。"
+      },
+      {
+       "label": "Vật / người + 在 + nơi chốn",
+       "value": "Ở đâu",
+       "example": "他在学校。"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "title": "Phân biệt",
+     "body": "Hỏi \"có gì\" thì nơi chốn đứng đầu rồi mới đến 有. Hỏi \"ở đâu\" thì vật hoặc người đứng đầu rồi mới đến 在. So sánh: 桌子上有书 (trên bàn có sách) và 书在桌子上 (sách ở trên bàn). Lưu ý: từ chỉ vị trí (上, 下, 里, 前面, 后面) đặt sau danh từ, ngược với tiếng Việt: 学校前面 là \"phía trước trường\"."
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "商店在医院前面。",
+       "translation": "Cửa hàng ở phía trước bệnh viện.",
+       "target": ""
+      },
+      {
+       "text": "学校里有一个商店。",
+       "translation": "Trong trường có một cửa hàng.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-g-modal",
+   "topicId": "zt:topic:nguphap2",
+   "title": "Động từ năng nguyện: 想, 会, 能",
+   "english": "Modal verbs",
+   "summary": "想 là muốn, 会 là biết (nhờ học), có thể xảy ra; 能 là có thể, có khả năng hoặc được phép. Đứng trước động từ chính.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Phân biệt",
+     "rows": [
+      {
+       "label": "想 + động từ",
+       "value": "Muốn, định",
+       "example": "我想喝水。"
+      },
+      {
+       "label": "会 + động từ",
+       "value": "Biết (đã học), sẽ",
+       "example": "我会说汉语。"
+      },
+      {
+       "label": "能 + động từ",
+       "value": "Có thể, được phép",
+       "example": "你能来吗？"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Phân biệt 会 và 能",
+     "items": [
+      "Biết một kỹ năng đã học: dùng 会 (我会写汉字).",
+      "Điều kiện cho phép hoặc làm được lúc này: dùng 能 (我今天不能去).",
+      "Phủ định: 不想, 不会, 不能 đều đặt 不 trước từ năng nguyện."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "明天你能来吗？",
+       "translation": "Ngày mai bạn có thể đến không?",
+       "target": ""
+      },
+      {
+       "text": "他不会说汉语。",
+       "translation": "Anh ấy không biết nói tiếng Trung.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-g-le",
+   "topicId": "zt:topic:nguphap2",
+   "title": "Trợ từ 了",
+   "english": "The particle le",
+   "summary": "了 đứng sau động từ để báo hoàn thành, hoặc cuối câu để báo sự thay đổi.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Hai cách dùng đơn giản",
+     "rows": [
+      {
+       "label": "Động từ + 了",
+       "value": "Đã làm xong",
+       "example": "我吃了饭。"
+      },
+      {
+       "label": "Cuối câu + 了",
+       "value": "Thay đổi, tình trạng mới",
+       "example": "天气热了。"
+      },
+      {
+       "label": "太 + tính từ + 了",
+       "value": "Quá...",
+       "example": "太好了！"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Điều cần nhớ",
+     "items": [
+      "了 không phải thì quá khứ. Nó báo \"xong\" hoặc \"đổi trạng thái\".",
+      "Phủ định việc đã xảy ra: dùng 没, bỏ 了: 我没吃饭."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "他回家了。",
+       "translation": "Anh ấy về nhà rồi.",
+       "target": ""
+      },
+      {
+       "text": "你吃饭了吗？",
+       "translation": "Bạn ăn cơm chưa?",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-g-de",
+   "topicId": "zt:topic:nguphap2",
+   "title": "的: sở hữu và bổ nghĩa",
+   "english": "The particle de",
+   "summary": "的 nối định ngữ với danh từ, đứng sau chủ sở hữu. Với người thân thiết hoặc nơi chốn gần gũi có thể bỏ 的.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "Sở hữu + 的 + danh từ",
+       "value": "Của...",
+       "example": "我的书"
+      },
+      {
+       "label": "Tính từ + 的 + danh từ",
+       "value": "Bổ nghĩa",
+       "example": "漂亮的衣服"
+      },
+      {
+       "label": "Có thể bỏ 的",
+       "value": "Quan hệ gần gũi",
+       "example": "我妈妈, 我家"
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "这是我的杯子。",
+       "translation": "Đây là cốc của tôi.",
+       "target": ""
+      },
+      {
+       "text": "他是我的老师。",
+       "translation": "Ông ấy là thầy giáo của tôi.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-d-greet",
+   "topicId": "zt:topic:hoithoai",
+   "title": "Chào hỏi và lịch sự",
+   "english": "Greetings",
+   "summary": "Mẫu câu chào hỏi, cảm ơn, xin lỗi. Dùng 您 khi nói với người lớn tuổi hoặc cần tôn trọng.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Câu thông dụng",
+     "rows": [
+      {
+       "label": "你好！",
+       "value": "Xin chào",
+       "example": "Với người lạ dùng 您好."
+      },
+      {
+       "label": "谢谢！ / 不客气。",
+       "value": "Cảm ơn / Đừng khách sáo",
+       "example": "Đáp lại lời cảm ơn"
+      },
+      {
+       "label": "对不起。 / 没关系。",
+       "value": "Xin lỗi / Không sao",
+       "example": "Xin lỗi và đáp lại"
+      },
+      {
+       "label": "再见！",
+       "value": "Tạm biệt",
+       "example": "明天见！"
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Hội thoại",
+     "items": [
+      {
+       "text": "A：你好！B：你好！你好吗？",
+       "translation": "A: Xin chào! B: Xin chào! Bạn khỏe không?",
+       "target": ""
+      },
+      {
+       "text": "A：谢谢！B：不客气。",
+       "translation": "A: Cảm ơn! B: Đừng khách sáo.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-d-intro",
+   "topicId": "zt:topic:hoithoai",
+   "title": "Giới thiệu bản thân",
+   "english": "Introducing yourself",
+   "summary": "Hỏi và nói tên, quốc tịch, nghề nghiệp bằng 叫, 是, 请问.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "你叫什么名字？",
+       "value": "Bạn tên là gì?",
+       "example": "我叫小明。"
+      },
+      {
+       "label": "你是哪国人？",
+       "value": "Bạn là người nước nào?",
+       "example": "我是中国人。"
+      },
+      {
+       "label": "你做什么工作？",
+       "value": "Bạn làm nghề gì?",
+       "example": "我是老师。"
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Hội thoại",
+     "items": [
+      {
+       "text": "A：请问，你叫什么名字？B：我叫小明，你呢？",
+       "translation": "A: Xin hỏi, bạn tên là gì? B: Tôi tên Tiểu Minh, còn bạn?",
+       "target": ""
+      },
+      {
+       "text": "很高兴认识你。",
+       "translation": "Rất vui được làm quen với bạn.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-d-family",
+   "topicId": "zt:topic:hoithoai",
+   "title": "Gia đình và tuổi",
+   "english": "Family and age",
+   "summary": "Nói về người thân và hỏi tuổi. Số người trong nhà dùng lượng từ 口, tuổi dùng 岁.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "你家有几口人？",
+       "value": "Nhà bạn có mấy người?",
+       "example": "我家有四口人。"
+      },
+      {
+       "label": "你今年几岁？",
+       "value": "Năm nay bạn mấy tuổi?",
+       "example": "我今年二十岁。"
+      },
+      {
+       "label": "他是我的...",
+       "value": "Anh ấy là ... của tôi",
+       "example": "他是我爸爸。"
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Hội thoại",
+     "items": [
+      {
+       "text": "A：你家有几口人？B：我家有四口人：爸爸、妈妈、我和女儿。",
+       "translation": "A: Nhà bạn có mấy người? B: Nhà tôi có bốn người: bố, mẹ, tôi và con gái.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-d-shop",
+   "topicId": "zt:topic:hoithoai",
+   "title": "Mua sắm và giá tiền",
+   "english": "Shopping",
+   "summary": "Hỏi giá bằng 多少钱, đếm đồ bằng lượng từ. Nhân dân tệ nói miệng là 块.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "这个多少钱？",
+       "value": "Cái này bao nhiêu tiền?",
+       "example": "三块五。"
+      },
+      {
+       "label": "我想买...",
+       "value": "Tôi muốn mua...",
+       "example": "我想买五个苹果。"
+      },
+      {
+       "label": "太多了！",
+       "value": "Nhiều quá!",
+       "example": "Dùng khi thấy số lượng quá nhiều."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Hội thoại",
+     "items": [
+      {
+       "text": "A：苹果多少钱？B：一个三块。A：我想买两个。",
+       "translation": "A: Táo bao nhiêu tiền? B: Một quả ba tệ. A: Tôi muốn mua hai quả.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-d-time",
+   "topicId": "zt:topic:hoithoai",
+   "title": "Hỏi giờ và hẹn gặp",
+   "english": "Time and plans",
+   "summary": "Hỏi giờ, ngày, rồi hẹn nhau. Nhớ: thời gian đứng trước động từ.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "现在几点？",
+       "value": "Mấy giờ rồi?",
+       "example": "现在三点。"
+      },
+      {
+       "label": "你什么时候来？",
+       "value": "Khi nào bạn đến?",
+       "example": "我下午来。"
+      },
+      {
+       "label": "我们...见。",
+       "value": "Hẹn gặp",
+       "example": "我们明天见。"
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Hội thoại",
+     "items": [
+      {
+       "text": "A：明天你有时间吗？B：下午有。A：好，我们三点见。",
+       "translation": "A: Ngày mai bạn rảnh không? B: Buổi chiều thì rảnh. A: Được, chúng ta gặp lúc ba giờ.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-d-food",
+   "topicId": "zt:topic:hoithoai",
+   "title": "Ăn uống ở quán",
+   "english": "Eating out",
+   "summary": "Gọi món, nói thích hay không thích. 想 diễn tả điều muốn, 喜欢 diễn tả sở thích.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "你想吃什么？",
+       "value": "Bạn muốn ăn gì?",
+       "example": "我想吃米饭。"
+      },
+      {
+       "label": "你想喝什么？",
+       "value": "Bạn muốn uống gì?",
+       "example": "我想喝茶。"
+      },
+      {
+       "label": "很好吃！",
+       "value": "Rất ngon!",
+       "example": "这个菜很好吃。"
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Hội thoại",
+     "items": [
+      {
+       "text": "A：你想吃什么？B：我想吃米饭和菜。A：喝茶吗？B：好，谢谢。",
+       "translation": "A: Bạn muốn ăn gì? B: Tôi muốn ăn cơm và rau. A: Uống trà nhé? B: Vâng, cảm ơn.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-d-weather",
+   "topicId": "zt:topic:hoithoai",
+   "title": "Thời tiết và nơi chốn",
+   "english": "Weather and places",
+   "summary": "Nói về thời tiết, hỏi đường đơn giản và dùng từ phương vị: 上, 下, 里, 前面, 后面.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "今天天气怎么样？",
+       "value": "Hôm nay thời tiết thế nào?",
+       "example": "今天很热。"
+      },
+      {
+       "label": "...在哪儿？",
+       "value": "... ở đâu?",
+       "example": "医院在哪儿？"
+      },
+      {
+       "label": "...在...前面",
+       "value": "... ở phía trước ...",
+       "example": "商店在学校前面。"
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Hội thoại",
+     "items": [
+      {
+       "text": "A：今天天气怎么样？B：很冷，下雨了。",
+       "translation": "A: Hôm nay thời tiết thế nào? B: Rất lạnh, trời mưa rồi.",
+       "target": ""
+      },
+      {
+       "text": "A：请问，医院在哪儿？B：医院在商店后面。",
+       "translation": "A: Xin hỏi, bệnh viện ở đâu? B: Bệnh viện ở phía sau cửa hàng.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-exam-tips",
+   "topicId": "zt:topic:thithu",
+   "title": "Đề HSK1: cấu trúc và mẹo",
+   "english": "HSK1 exam tips",
+   "summary": "HSK1 gồm phần nghe và phần đọc, khoảng 40 câu, thường tổng điểm 200 và cần từ 120 điểm để đạt. Đề dùng khoảng 150 từ như trong app.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Cấu trúc",
+     "rows": [
+      {
+       "label": "Nghe",
+       "value": "20 câu, khoảng 15 phút",
+       "example": "Nhìn tranh, đúng/sai, chọn đáp án"
+      },
+      {
+       "label": "Đọc",
+       "value": "20 câu, khoảng 17 phút",
+       "example": "Ghép câu, chọn từ điền chỗ trống"
+      },
+      {
+       "label": "Điểm",
+       "value": "Tối đa 200",
+       "example": "Cần từ 120 để đạt"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Mẹo làm bài",
+     "items": [
+      "Đọc câu hỏi trước khi nghe để biết cần nghe gì.",
+      "Số và thời gian là bẫy thường gặp: nghe kỹ 点, 号, 岁.",
+      "Không đoán theo từ Hán Việt vì nghĩa có thể khác (电脑 là máy tính).",
+      "Phần đọc: để ý lượng từ và vị trí của từ chỉ thời gian."
+     ]
+    },
+    {
+     "type": "text",
+     "title": "Lưu ý của app",
+     "body": "Đề thật có thể thay đổi theo từng năm. Câu luyện của app mô phỏng dạng và độ khó, chưa phải đề chính thức. Hãy kiểm tra cấu trúc mới nhất trên trang chính thức của kỳ thi."
+    }
+   ]
+  },
+  {
+   "id": "zh-exam-review",
+   "topicId": "zt:topic:thithu",
+   "title": "Tổng ôn trước khi thi",
+   "english": "Final review",
+   "summary": "Danh sách kiểm tra nhanh toàn bộ lộ trình, từ phát âm đến ngữ pháp và hội thoại.",
+   "blocks": [
+    {
+     "type": "list",
+     "title": "Đã nắm chắc chưa?",
+     "items": [
+      "Phân biệt bốn thanh và biến điệu của 不, 一, hai thanh 3.",
+      "Đọc được pinyin của 150 từ HSK1.",
+      "Dùng đúng 吗, 呢, 什么, 几, 哪儿 để hỏi.",
+      "Đặt đúng thời gian trước động từ và dùng đúng lượng từ.",
+      "Phân biệt 不 với 没, 会 với 能, 有 với 在.",
+      "Đọc hiểu hội thoại ngắn: chào hỏi, giá tiền, giờ giấc, thời tiết."
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Việc nên làm tiếp",
+     "items": [
+      "Ôn lại các từ đã sai bằng Ôn tập thông minh.",
+      "Luyện nghe bằng cách bấm loa ở từng ví dụ.",
+      "Sau HSK1, chuyển sang HSK2 với 150 từ mới."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-g-num",
+   "topicId": "zt:topic:nguphap3",
+   "title": "Số đếm, tiền và số thứ tự",
+   "english": "Numbers and money",
+   "summary": "Số từ 11 trở lên ghép từ 十, 百. 零 đọc khi có số không ở giữa. Tiền nói bằng 块 (khẩu ngữ), 元 (văn viết); 第 đứng trước số để chỉ thứ tự.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Cách đọc số",
+     "rows": [
+      {
+       "label": "11 đến 19",
+       "value": "十 + số",
+       "example": "十五"
+      },
+      {
+       "label": "20, 30...",
+       "value": "số + 十",
+       "example": "二十, 三十"
+      },
+      {
+       "label": "21 đến 99",
+       "value": "số + 十 + số",
+       "example": "二十二, 九十九"
+      },
+      {
+       "label": "100 trở lên",
+       "value": "số + 百",
+       "example": "三百, 九百九十九"
+      },
+      {
+       "label": "Có số không ở giữa",
+       "value": "dùng 零",
+       "example": "一百零五"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "title": "Tiền và thứ tự",
+     "rows": [
+      {
+       "label": "Tiền (khẩu ngữ)",
+       "value": "số + 块",
+       "example": "这个五块, 三块二"
+      },
+      {
+       "label": "Tiền (văn viết)",
+       "value": "số + 元",
+       "example": "十五元"
+      },
+      {
+       "label": "Số thứ tự",
+       "value": "第 + số + lượng từ",
+       "example": "第一次, 第三个"
+      },
+      {
+       "label": "Trước lượng từ",
+       "value": "dùng 两, không dùng 二",
+       "example": "两个人, 两杯茶"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Dễ nhầm",
+     "items": [
+      "二 dùng khi đọc số, đếm; 两 dùng trước lượng từ: 两个, 两本.",
+      "Số điện thoại đọc từng chữ số; số 1 đọc là yāo trong khẩu ngữ, nhưng ở mức HSK1 vẫn có thể đọc yī."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "这个杯子二十八块。",
+       "translation": "Cái cốc này hai mươi tám tệ.",
+       "target": ""
+      },
+      {
+       "text": "我有两百块钱。",
+       "translation": "Tôi có hai trăm tệ.",
+       "target": ""
+      },
+      {
+       "text": "这是我第一次来这里。",
+       "translation": "Đây là lần đầu tiên tôi đến đây.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-g-nounpred",
+   "topicId": "zt:topic:nguphap3",
+   "title": "Câu vị ngữ danh từ và cách nói giờ giấc",
+   "english": "Nominal predicate and time",
+   "summary": "Với ngày tháng, thứ, tuổi, số lượng, có thể bỏ 是: vị ngữ là danh từ hoặc cụm số lượng. Giờ nói bằng 点, rưỡi là 半, phút là 分.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Bỏ 是 khi nào",
+     "rows": [
+      {
+       "label": "Thứ, ngày",
+       "value": "今天星期五。",
+       "example": "Hôm nay thứ Sáu"
+      },
+      {
+       "label": "Tuổi",
+       "value": "我二十岁。",
+       "example": "Tôi hai mươi tuổi"
+      },
+      {
+       "label": "Giờ",
+       "value": "现在八点半。",
+       "example": "Bây giờ tám giờ rưỡi"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "title": "Nói giờ",
+     "rows": [
+      {
+       "label": "Giờ chẵn",
+       "value": "số + 点",
+       "example": "七点"
+      },
+      {
+       "label": "Giờ rưỡi",
+       "value": "数 + 点半",
+       "example": "三点半"
+      },
+      {
+       "label": "Giờ và phút",
+       "value": "点 + số + 分",
+       "example": "八点十五分"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Lưu ý",
+     "items": [
+      "Câu vị ngữ danh từ chỉ dùng với thời gian, tuổi, giá tiền. Không bỏ 是 khi nói nghề nghiệp, quốc tịch.",
+      "Phủ định của câu bỏ 是 phải thêm 不是: 今天不是星期五."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "明天星期六。",
+       "translation": "Ngày mai là thứ Bảy.",
+       "target": ""
+      },
+      {
+       "text": "我妹妹今年九岁。",
+       "translation": "Em gái tôi năm nay chín tuổi.",
+       "target": ""
+      },
+      {
+       "text": "现在是六点半。",
+       "translation": "Bây giờ là sáu giờ rưỡi.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-g-serial",
+   "topicId": "zt:topic:nguphap3",
+   "title": "Câu liên động và 怎么 hỏi cách thức",
+   "english": "Serial verbs and zenme",
+   "summary": "Câu liên động có hai động từ cùng chủ ngữ, xếp theo thứ tự xảy ra. 怎么 + động từ hỏi cách làm.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "Chủ + động từ 1 + động từ 2",
+       "value": "làm A để làm B",
+       "example": "我去商店买水果。"
+      },
+      {
+       "label": "Phương tiện + 去",
+       "value": "đi bằng gì",
+       "example": "我坐火车去北京。"
+      },
+      {
+       "label": "怎么 + động từ",
+       "value": "làm thế nào",
+       "example": "这个字怎么写？"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "Thứ tự động từ trong tiếng Trung theo trình tự thật: đi trước, mua sau.",
+      "怎么 hỏi cách làm; 怎么样 hỏi tình hình (bài khác)."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "他去超市买鸡蛋。",
+       "translation": "Anh ấy đến siêu thị mua trứng.",
+       "target": ""
+      },
+      {
+       "text": "你怎么去机场？",
+       "translation": "Bạn đến sân bay bằng cách nào?",
+       "target": ""
+      },
+      {
+       "text": "我们坐出租车回家。",
+       "translation": "Chúng tôi đi taxi về nhà.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-g-ba",
+   "topicId": "zt:topic:nguphap3",
+   "title": "Các từ 吧, 别 và 比",
+   "english": "Ba, bie and bi",
+   "summary": "吧 làm câu nhẹ nhàng: đề nghị hoặc đoán. 别 nghĩa là đừng. 比 so sánh hơn.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Ba cách dùng",
+     "rows": [
+      {
+       "label": "Câu + 吧",
+       "value": "đề nghị, rủ rê",
+       "example": "我们走吧。"
+      },
+      {
+       "label": "Câu + 吧？",
+       "value": "đoán, xin xác nhận",
+       "example": "你是老师吧？"
+      },
+      {
+       "label": "别 + động từ",
+       "value": "đừng...",
+       "example": "别去外边。"
+      },
+      {
+       "label": "A 比 B + tính từ",
+       "value": "A hơn B",
+       "example": "我比他高。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Dễ nhầm",
+     "items": [
+      "吧 khác 吗: 吗 hỏi có hay không, 吧 đề nghị hoặc đoán nghiêng về đúng.",
+      "Với 比, thường không thêm 很: nói 他比我大, không nói 他比我很大.",
+      "别 là cách nói ngắn của 不要."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "我们一起吃饭吧。",
+       "translation": "Chúng ta cùng ăn cơm nhé.",
+       "target": ""
+      },
+      {
+       "text": "别在这儿说话。",
+       "translation": "Đừng nói chuyện ở đây.",
+       "target": ""
+      },
+      {
+       "text": "今天比昨天冷。",
+       "translation": "Hôm nay lạnh hơn hôm qua.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-g-adv",
+   "topicId": "zt:topic:nguphap3",
+   "title": "Phó từ: 也, 还, 都, 就, 再, 真",
+   "english": "Adverbs",
+   "summary": "Phó từ đứng trước động từ hoặc tính từ, sau chủ ngữ. Khi có 不 thì phó từ đứng trước 不 (trừ vài trường hợp).",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Ý nghĩa",
+     "rows": [
+      {
+       "label": "也",
+       "value": "cũng",
+       "example": "我也是学生。"
+      },
+      {
+       "label": "还",
+       "value": "còn, vẫn",
+       "example": "他还在学校。"
+      },
+      {
+       "label": "都",
+       "value": "đều",
+       "example": "我们都去。"
+      },
+      {
+       "label": "就",
+       "value": "ngay, đã, chính là",
+       "example": "我八点就到了。"
+      },
+      {
+       "label": "再",
+       "value": "lại (chưa xảy ra)",
+       "example": "明天再来。"
+      },
+      {
+       "label": "真",
+       "value": "thật, quá",
+       "example": "真漂亮！"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Thứ tự",
+     "items": [
+      "Chủ ngữ + phó từ + động từ: 我也去.",
+      "Có nhiều phó từ: 也 đứng trước 都: 我们也都去.",
+      "再 chỉ việc chưa xảy ra; việc đã lặp lại không dùng 再."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "他也不喝茶。",
+       "translation": "Anh ấy cũng không uống trà.",
+       "target": ""
+      },
+      {
+       "text": "你们都有手机吗？",
+       "translation": "Các bạn đều có điện thoại à?",
+       "target": ""
+      },
+      {
+       "text": "请再说一次。",
+       "translation": "Xin nói lại một lần nữa.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-g-loc",
+   "topicId": "zt:topic:nguphap3",
+   "title": "Phương vị, giới từ 在 và câu tồn tại",
+   "english": "Locations",
+   "summary": "Từ phương vị đứng sau danh từ. 在 + nơi chốn đặt trước động từ. Câu tồn tại: nơi chốn + 有 + vật.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "Danh từ + 上/下/里/外",
+       "value": "vị trí",
+       "example": "桌子上, 学校外边"
+      },
+      {
+       "label": "在 + nơi + động từ",
+       "value": "làm ở đâu",
+       "example": "我在家学习。"
+      },
+      {
+       "label": "Nơi + 有 + vật",
+       "value": "ở đó có gì",
+       "example": "书店里有很多书。"
+      },
+      {
+       "label": "Thời gian + nơi chốn + động từ",
+       "value": "thứ tự trạng ngữ",
+       "example": "明天上午我在学校学习。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Thứ tự trạng ngữ",
+     "items": [
+      "Thời gian đứng trước nơi chốn: 我明天在家休息.",
+      "Nơi chốn đứng trước động từ, không đứng sau như tiếng Việt: 我在家吃饭."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "我们在书店买书。",
+       "translation": "Chúng tôi mua sách ở hiệu sách.",
+       "target": ""
+      },
+      {
+       "text": "超市外边有很多车。",
+       "translation": "Bên ngoài siêu thị có rất nhiều xe.",
+       "target": ""
+      },
+      {
+       "text": "他明天下午在医院工作。",
+       "translation": "Chiều mai anh ấy làm việc ở bệnh viện.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-g-aff",
+   "topicId": "zt:topic:nguphap3",
+   "title": "Câu hỏi chính phản, 怎么样 và 在, 要",
+   "english": "Affirmative-negative questions",
+   "summary": "Hỏi chính phản đặt động từ khẳng định rồi phủ định liền nhau. 怎么样 hỏi nhận xét. 正在 hoặc 在 diễn tả đang diễn ra, 要 diễn tả sắp hoặc muốn.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "V + 不 + V",
+       "value": "có... không",
+       "example": "你去不去？"
+      },
+      {
+       "label": "Tính từ + 不 + tính từ",
+       "value": "có... không",
+       "example": "这个贵不贵？"
+      },
+      {
+       "label": "……怎么样？",
+       "value": "... thế nào",
+       "example": "今天天气怎么样？"
+      },
+      {
+       "label": "正在/在 + động từ",
+       "value": "đang",
+       "example": "我正在吃饭。"
+      },
+      {
+       "label": "要 + động từ",
+       "value": "muốn, sắp",
+       "example": "我要去超市。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Lưu ý",
+     "items": [
+      "Câu hỏi chính phản không thêm 吗.",
+      "要 vừa là muốn, vừa là sắp; phủ định của \"muốn\" là 不想, không dùng 不要.",
+      "在 vừa là giới từ vừa là phó từ chỉ đang diễn ra; xem ngữ cảnh."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "你喝不喝茶？",
+       "translation": "Bạn có uống trà không?",
+       "target": ""
+      },
+      {
+       "text": "你的工作怎么样？",
+       "translation": "Công việc của bạn thế nào?",
+       "target": ""
+      },
+      {
+       "text": "他正在看电视。",
+       "translation": "Anh ấy đang xem ti vi.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-g-keyi",
+   "topicId": "zt:topic:nguphap3",
+   "title": "可以, 一下 và câu hai tân ngữ",
+   "english": "Keyi, yixia, double objects",
+   "summary": "可以 xin hoặc cho phép. Động từ + 一下 làm hành động nhẹ nhàng, ngắn. Một số động từ mang hai tân ngữ: cho ai cái gì.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "可以 + động từ",
+       "value": "được phép, có thể",
+       "example": "我可以坐这儿吗？"
+      },
+      {
+       "label": "V + 一下",
+       "value": "làm một chút",
+       "example": "请等一下。"
+      },
+      {
+       "label": "V + người + vật",
+       "value": "cho ai cái gì",
+       "example": "他给我一杯茶。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Phân biệt",
+     "items": [
+      "可以 xin phép, 能 nói về khả năng, 会 nói về kỹ năng.",
+      "Phủ định của 可以 khi xin phép là 不可以 hoặc 不行.",
+      "Câu hai tân ngữ: người đứng trước, vật đứng sau."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "你可以看一下我的手机。",
+       "translation": "Bạn có thể xem qua điện thoại của tôi.",
+       "target": ""
+      },
+      {
+       "text": "老师问我一个问题。",
+       "translation": "Thầy giáo hỏi tôi một câu.",
+       "target": ""
+      },
+      {
+       "text": "请给我两杯水。",
+       "translation": "Cho tôi hai cốc nước.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-g-le2",
+   "topicId": "zt:topic:nguphap3",
+   "title": "了 chỉ hoàn thành, 太…了 và các câu đặc biệt",
+   "english": "Le and special sentences",
+   "summary": "了 sau động từ báo hoàn thành. 太…了 nhấn mạnh quá mức. Có câu không có chủ ngữ như 下雨了. Một số động từ tách (离合词) chèn thành phần ở giữa.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "V + 了 + số + lượng từ + N",
+       "value": "đã làm",
+       "example": "我看了一个电影。"
+      },
+      {
+       "label": "太 + adj + 了",
+       "value": "quá...",
+       "example": "太贵了！"
+      },
+      {
+       "label": "下雨了 / 下雪了",
+       "value": "câu không có chủ ngữ",
+       "example": "昨天下雪了。"
+      },
+      {
+       "label": "Động từ tách",
+       "value": "chèn thành phần vào giữa",
+       "example": "看病 → 看了一次病"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "了 sau động từ cần có số lượng hoặc đối tượng rõ ràng: 我买了一本书.",
+      "Phủ định việc đã xảy ra: 没 + động từ, bỏ 了.",
+      "Ví dụ động từ tách: 看病, 上课, 说话."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "我们昨天看了一个电影。",
+       "translation": "Hôm qua chúng tôi xem một bộ phim.",
+       "target": ""
+      },
+      {
+       "text": "今天太冷了。",
+       "translation": "Hôm nay lạnh quá.",
+       "target": ""
+      },
+      {
+       "text": "他们在上课。",
+       "translation": "Họ đang học.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh2-g-de",
+   "topicId": "zt:topic:h2gram1",
+   "title": "Bổ ngữ trạng thái: V + 得 + tính từ",
+   "english": "Complement of degree",
+   "summary": "Dùng 得 sau động từ để nói hành động diễn ra tốt hay không, nhanh hay chậm.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "V + 得 + 很 + adj",
+       "value": "hành động như thế nào",
+       "example": "他说得很好。"
+      },
+      {
+       "label": "V + 得 + 不 + adj",
+       "value": "không được…",
+       "example": "我写得不好。"
+      },
+      {
+       "label": "V + O + V + 得 + adj",
+       "value": "có tân ngữ thì lặp động từ",
+       "example": "他说汉语说得很好。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "Phủ định đặt 不 trước tính từ, không đặt trước động từ.",
+      "Với tính từ, thường có 很 phía trước: 跑得很快.",
+      "得 ở đây đọc nhẹ là de."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "她唱得很好听。",
+       "translation": "Cô ấy hát rất hay.",
+       "target": ""
+      },
+      {
+       "text": "你走得太快了。",
+       "translation": "Bạn đi nhanh quá.",
+       "target": ""
+      },
+      {
+       "text": "他做饭做得不太好。",
+       "translation": "Anh ấy nấu ăn không giỏi lắm.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh2-g-bi",
+   "topicId": "zt:topic:h2gram1",
+   "title": "So sánh: 比, 没有, 一样",
+   "english": "Comparisons",
+   "summary": "A 比 B + tính từ để nói hơn; A 没有 B + tính từ để nói không bằng; A 跟 B 一样 để nói giống nhau.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "A 比 B + adj",
+       "value": "A hơn B",
+       "example": "我比他高。"
+      },
+      {
+       "label": "A 比 B + adj + 一点儿",
+       "value": "hơn một chút",
+       "example": "今天比昨天冷一点儿。"
+      },
+      {
+       "label": "A 没有 B + adj",
+       "value": "A không bằng B",
+       "example": "我没有他高。"
+      },
+      {
+       "label": "A 跟 B 一样 + adj",
+       "value": "giống nhau",
+       "example": "这个跟那个一样大。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "Không thêm 很 sau 比: 比他很高 là sai.",
+      "Mức độ hơn đặt sau tính từ: 高两厘米, 好一点儿.",
+      "更 nhấn mạnh hơn nữa: 他比我更忙。"
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "妹妹比我高。",
+       "translation": "Em gái cao hơn tôi.",
+       "target": ""
+      },
+      {
+       "text": "北京没有上海热。",
+       "translation": "Bắc Kinh không nóng bằng Thượng Hải.",
+       "target": ""
+      },
+      {
+       "text": "我的手机跟你的一样。",
+       "translation": "Điện thoại của tôi giống của bạn.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh2-g-conj",
+   "topicId": "zt:topic:h2gram1",
+   "title": "Liên từ: 因为…所以, 虽然…但是, 如果…就",
+   "english": "Conjunctions",
+   "summary": "Nối hai vế câu: nguyên nhân – kết quả, nhượng bộ, giả thiết.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "因为 …, 所以 …",
+       "value": "vì… nên…",
+       "example": "因为下雨，所以我没去。"
+      },
+      {
+       "label": "虽然 …, 但是 …",
+       "value": "tuy… nhưng…",
+       "example": "虽然很贵，但是很好。"
+      },
+      {
+       "label": "如果 …, 就 …",
+       "value": "nếu… thì…",
+       "example": "如果有时间，我就去。"
+      },
+      {
+       "label": "不但 …, 而且 …",
+       "value": "không chỉ… mà còn…",
+       "example": "他不但会说，而且会写。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "Tiếng Trung dùng cả hai vế: 虽然 và 但是 đều xuất hiện, khác tiếng Việt thường bỏ một.",
+      "Vế sau của 如果 hay có 就 hoặc 也.",
+      "Có thể bỏ 因为 hoặc 所以 khi ngữ cảnh rõ."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "因为他生病了，所以没来。",
+       "translation": "Vì anh ấy ốm nên không đến.",
+       "target": ""
+      },
+      {
+       "text": "虽然累，但是很开心。",
+       "translation": "Tuy mệt nhưng rất vui.",
+       "target": ""
+      },
+      {
+       "text": "如果明天不下雨，我们就去公园。",
+       "translation": "Nếu mai không mưa thì chúng ta đi công viên.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh2-g-guo",
+   "topicId": "zt:topic:h2gram2",
+   "title": "过, 要…了, 快…了: từng làm và sắp làm",
+   "english": "Experience and imminent action",
+   "summary": "V + 过 nói từng làm; 要…了 hay 快…了 nói sắp xảy ra.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "V + 过",
+       "value": "từng làm",
+       "example": "我去过北京。"
+      },
+      {
+       "label": "没(有) + V + 过",
+       "value": "chưa từng",
+       "example": "我没吃过。"
+      },
+      {
+       "label": "要 + V + 了",
+       "value": "sắp",
+       "example": "火车要开了。"
+      },
+      {
+       "label": "快 + V + 了",
+       "value": "sắp (gấp)",
+       "example": "快下雨了。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "Phủ định của 过 dùng 没, không dùng 不.",
+      "要…了 có thể thêm thời gian: 明天就要考试了.",
+      "过 khác 了: 过 nhấn mạnh kinh nghiệm."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "你吃过饺子吗？",
+       "translation": "Bạn đã từng ăn sủi cảo chưa?",
+       "target": ""
+      },
+      {
+       "text": "我们快到了。",
+       "translation": "Chúng ta sắp đến rồi.",
+       "target": ""
+      },
+      {
+       "text": "他要毕业了。",
+       "translation": "Anh ấy sắp tốt nghiệp rồi.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh2-g-dir",
+   "topicId": "zt:topic:h2gram2",
+   "title": "Hướng đi: 来 và 去 sau động từ; câu 把",
+   "english": "Direction and ba",
+   "summary": "Thêm 来/去 sau động từ để chỉ hướng; câu 把 đưa tân ngữ lên trước để nói xử lý nó.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "V + 来/去",
+       "value": "hướng tới/ra xa người nói",
+       "example": "他走进来了。"
+      },
+      {
+       "label": "上来, 下去, 回来",
+       "value": "hướng cụ thể",
+       "example": "我回来了。"
+      },
+      {
+       "label": "A + 把 + N + V + kết quả",
+       "value": "xử lý vật",
+       "example": "请把门关上。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "来: về phía người nói; 去: xa người nói.",
+      "Sau 把 phải có thêm thành phần như kết quả, hướng hoặc 了.",
+      "Không dùng 把 với động từ như 是, 有."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "他从楼上下来了。",
+       "translation": "Anh ấy từ trên lầu xuống rồi.",
+       "target": ""
+      },
+      {
+       "text": "我把书放在桌子上了。",
+       "translation": "Tôi đặt sách lên bàn rồi.",
+       "target": ""
+      },
+      {
+       "text": "请把水拿过来。",
+       "translation": "Xin mang nước lại đây.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh2-g-adv",
+   "topicId": "zt:topic:h2gram2",
+   "title": "才 và 就, 先…再, 一边…一边",
+   "english": "Adverbs of timing",
+   "summary": "才 và 就 cho biết muộn hay sớm; 先…再 và 一边…一边 sắp xếp hành động.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "就",
+       "value": "sớm, nhanh",
+       "example": "我七点就到了。"
+      },
+      {
+       "label": "才",
+       "value": "muộn, khó khăn",
+       "example": "他十点才起床。"
+      },
+      {
+       "label": "先 …, 再 …",
+       "value": "trước… rồi…",
+       "example": "先吃饭，再看书。"
+      },
+      {
+       "label": "一边 … 一边 …",
+       "value": "vừa… vừa…",
+       "example": "他一边走一边听音乐。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "就 và 才 đều đứng trước động từ.",
+      "Cùng một thời gian có thể khác nghĩa tùy 就 hay 才.",
+      "一边…一边 dùng cho hai hành động cùng lúc."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "她六点就起床了。",
+       "translation": "Cô ấy sáu giờ đã dậy rồi.",
+       "target": ""
+      },
+      {
+       "text": "我昨天十二点才睡。",
+       "translation": "Hôm qua mười hai giờ tôi mới ngủ.",
+       "target": ""
+      },
+      {
+       "text": "先洗手，再吃饭。",
+       "translation": "Rửa tay trước rồi hãy ăn.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh2-g-shide",
+   "topicId": "zt:topic:h2gram3",
+   "title": "Câu 是…的: nhấn mạnh thời gian, nơi chốn, cách thức",
+   "english": "Shi...de",
+   "summary": "Khi việc đã xảy ra, dùng 是…的 để nhấn mạnh khi nào, ở đâu hay bằng cách nào.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "S + 是 + thời gian + V + 的",
+       "value": "khi nào",
+       "example": "我是昨天来的。"
+      },
+      {
+       "label": "S + 是 + nơi chốn + V + 的",
+       "value": "ở đâu",
+       "example": "他是在北京学的汉语。"
+      },
+      {
+       "label": "S + 是 + cách thức + V + 的",
+       "value": "bằng cách nào",
+       "example": "我是坐火车来的。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "Phần nhấn mạnh đặt ngay sau 是.",
+      "Phủ định dùng 不是…的.",
+      "Chỉ dùng cho việc đã xảy ra rồi."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "你是什么时候到的？",
+       "translation": "Bạn đến khi nào vậy?",
+       "target": ""
+      },
+      {
+       "text": "这本书是在书店买的。",
+       "translation": "Quyển sách này mua ở hiệu sách.",
+       "target": ""
+      },
+      {
+       "text": "他是一个人去的。",
+       "translation": "Anh ấy đi một mình.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh2-g-yue",
+   "topicId": "zt:topic:h2gram3",
+   "title": "越来越 và 越…越…",
+   "english": "More and more",
+   "summary": "越来越 diễn tả sự thay đổi theo thời gian; 越…越… diễn tả hai việc cùng tăng.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "越来越 + adj",
+       "value": "càng ngày càng",
+       "example": "天气越来越热。"
+      },
+      {
+       "label": "越 + V + 越 + adj",
+       "value": "càng… càng…",
+       "example": "他越说越快。"
+      },
+      {
+       "label": "越来越 + 喜欢/想",
+       "value": "càng thích/nhớ",
+       "example": "我越来越喜欢汉语。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "越来越 không thêm 很.",
+      "越…越… có thể cùng chủ ngữ hoặc khác chủ ngữ.",
+      "Vị trí đứng trước tính từ hoặc động từ."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "孩子越长越高。",
+       "translation": "Đứa trẻ càng lớn càng cao.",
+       "target": ""
+      },
+      {
+       "text": "雨越下越大。",
+       "translation": "Mưa càng rơi càng to.",
+       "target": ""
+      },
+      {
+       "text": "我的汉语越来越好。",
+       "translation": "Tiếng Trung của tôi ngày càng tốt.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh2-g-prep",
+   "topicId": "zt:topic:h2gram3",
+   "title": "Giới từ: 对, 给, 跟, 从…到, 离",
+   "english": "Prepositions",
+   "summary": "Giới từ đứng trước động từ; cụm giới từ đặt sau chủ ngữ.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "对 + N + adj/V",
+       "value": "đối với",
+       "example": "他对我很好。"
+      },
+      {
+       "label": "给 + N + V",
+       "value": "làm cho ai",
+       "example": "我给妈妈打电话。"
+      },
+      {
+       "label": "跟 + N + V",
+       "value": "cùng với",
+       "example": "我跟朋友去看电影。"
+      },
+      {
+       "label": "从 A 到 B",
+       "value": "từ A đến B",
+       "example": "从家到学校很近。"
+      },
+      {
+       "label": "A 离 B + 远/近",
+       "value": "A cách B",
+       "example": "学校离我家很近。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "Cụm giới từ luôn đứng trước động từ.",
+      "离 chỉ khoảng cách, 从 chỉ điểm xuất phát.",
+      "Phủ định đặt 不 trước giới từ: 我不跟他去."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "我给老师发了一个短信。",
+       "translation": "Tôi nhắn tin cho thầy giáo.",
+       "target": ""
+      },
+      {
+       "text": "他从早上到晚上都在学习。",
+       "translation": "Anh ấy học từ sáng đến tối.",
+       "target": ""
+      },
+      {
+       "text": "这儿离地铁站很近。",
+       "translation": "Chỗ này rất gần ga tàu điện ngầm.",
+       "target": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh2-g-quest",
+   "title": "Câu hỏi: 是不是, 几, 多, 每, 怎么",
+   "english": "Question words",
+   "summary": "Các cách hỏi thường gặp ở HSK 2: xác nhận, hỏi số lượng ít, hỏi mức độ, hỏi cách làm hoặc lý do.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "是不是 + câu",
+       "value": "có phải… không",
+       "example": "你是不是累了？"
+      },
+      {
+       "label": "几 + lượng từ + N",
+       "value": "mấy (dưới 10)",
+       "example": "你有几个朋友？"
+      },
+      {
+       "label": "多 + adj",
+       "value": "bao nhiêu (tuổi, cao, xa)",
+       "example": "你多大了？"
+      },
+      {
+       "label": "每 + lượng từ / thời gian",
+       "value": "mỗi",
+       "example": "我每天六点起床。"
+      },
+      {
+       "label": "怎么 + V",
+       "value": "làm thế nào / sao lại",
+       "example": "这个字怎么读？"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "是不是 có thể đứng đầu, giữa hoặc cuối câu.",
+      "几 chỉ dùng cho số nhỏ; số lớn dùng 多少.",
+      "每 thường đi với 都: 每天都…"
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "他是不是明天来？",
+       "translation": "Có phải ngày mai anh ấy đến không?",
+       "target": ""
+      },
+      {
+       "text": "这条路有多长？",
+       "translation": "Con đường này dài bao nhiêu?",
+       "target": ""
+      },
+      {
+       "text": "你怎么没吃饭？",
+       "translation": "Sao bạn lại chưa ăn cơm?",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h2gram4"
+  },
+  {
+   "id": "zh2-g-result",
+   "title": "Bổ ngữ kết quả, số lần và lặp động từ",
+   "english": "Result and frequency",
+   "summary": "Thêm 完, 好, 到, 见 sau động từ để nói kết quả; 次 chỉ số lần; lặp động từ làm hành động nhẹ nhàng.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "V + 完",
+       "value": "làm xong",
+       "example": "我写完作业了。"
+      },
+      {
+       "label": "V + 好",
+       "value": "làm xong tốt",
+       "example": "饭做好了。"
+      },
+      {
+       "label": "V + 到 / 见",
+       "value": "đạt được, thấy",
+       "example": "我看到他了。"
+      },
+      {
+       "label": "V + 了 + số + 次",
+       "value": "số lần",
+       "example": "我去了三次。"
+      },
+      {
+       "label": "V + V / V + 一下",
+       "value": "thử một chút",
+       "example": "你看看。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "Phủ định kết quả dùng 没: 我没看到.",
+      "Số lần đặt sau động từ, trước tân ngữ là người: 我见过他两次.",
+      "Lặp động từ một âm tiết: 听听, 看看."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "你吃完饭了吗？",
+       "translation": "Bạn ăn xong cơm chưa?",
+       "target": ""
+      },
+      {
+       "text": "我昨天没睡好。",
+       "translation": "Hôm qua tôi ngủ không ngon.",
+       "target": ""
+      },
+      {
+       "text": "请你说说你的想法。",
+       "translation": "Xin bạn nói một chút suy nghĩ của mình.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h2gram4"
+  },
+  {
+   "id": "zh2-g-adv2",
+   "title": "就, 还, 有点儿, 一…就…, 都…了",
+   "english": "Adverbs",
+   "summary": "Các phó từ thường gặp thể hiện thái độ, mức độ và trình tự.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "就 + V",
+       "value": "sớm, ngay, chính là",
+       "example": "他就是我的老师。"
+      },
+      {
+       "label": "还 + adj",
+       "value": "vẫn còn, tạm",
+       "example": "这个菜还可以。"
+      },
+      {
+       "label": "有点儿 + adj",
+       "value": "hơi (không hài lòng)",
+       "example": "今天有点儿冷。"
+      },
+      {
+       "label": "一 + V 就 + V",
+       "value": "vừa… liền…",
+       "example": "我一回家就吃饭。"
+      },
+      {
+       "label": "都 … 了",
+       "value": "đã… rồi",
+       "example": "都八点了。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "有点儿 thường mang nghĩa tiêu cực; 一点儿 đứng sau tính từ.",
+      "Chủ ngữ của 一…就… có thể khác nhau.",
+      "都…了 nhấn mạnh việc đã muộn hoặc đã quá mức."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "我一看就懂了。",
+       "translation": "Tôi vừa nhìn là hiểu ngay.",
+       "target": ""
+      },
+      {
+       "text": "这件衣服有点儿贵。",
+       "translation": "Bộ quần áo này hơi đắt.",
+       "target": ""
+      },
+      {
+       "text": "都十二点了，快睡吧。",
+       "translation": "Mười hai giờ rồi, ngủ nhanh đi.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h2gram4"
+  },
+  {
+   "id": "zh2-g-rang",
+   "title": "Câu kiêm ngữ 让/叫/请, câu cầu khiến 别/不要, 往",
+   "english": "Causative and imperative",
+   "summary": "让, 叫, 请 + người + động từ: bảo hoặc nhờ ai làm gì. 别 và 不要 dùng để ngăn cản. 往 chỉ hướng đi.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "请 + N + V",
+       "value": "mời, nhờ ai làm",
+       "example": "请你坐。"
+      },
+      {
+       "label": "让 / 叫 + N + V",
+       "value": "bảo, cho phép",
+       "example": "妈妈让我早点儿睡。"
+      },
+      {
+       "label": "别 / 不要 + V",
+       "value": "đừng",
+       "example": "别说话。"
+      },
+      {
+       "label": "往 + hướng + V",
+       "value": "đi về phía",
+       "example": "往前走。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "Người ở giữa vừa là tân ngữ của câu trước vừa là chủ ngữ của động từ sau.",
+      "Phủ định 不让 / 不叫 đặt trước 让/叫.",
+      "往 chỉ hướng, 到 chỉ đích đến."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "老师让我们读课文。",
+       "translation": "Thầy giáo bảo chúng tôi đọc bài khóa.",
+       "target": ""
+      },
+      {
+       "text": "请你别在这儿停车。",
+       "translation": "Xin đừng đỗ xe ở đây.",
+       "target": ""
+      },
+      {
+       "text": "往右走，就是银行。",
+       "translation": "Rẽ phải là đến ngân hàng.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h2gram4"
+  },
+  {
+   "id": "zh2-g-more",
+   "title": "最, 的 chỉ vật, 比 nâng cao, 可能 và 着",
+   "english": "Extra patterns",
+   "summary": "Các mẫu còn lại của HSK 2: mức cao nhất, cụm 的, so sánh có mức độ, phỏng đoán và trạng thái kéo dài.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "最 + adj / V",
+       "value": "nhất",
+       "example": "他最高。"
+      },
+      {
+       "label": "Adj/V/N + 的",
+       "value": "cái… (thay danh từ)",
+       "example": "这个杯子是我的。"
+      },
+      {
+       "label": "A 比 B + adj + 得多 / 一点儿",
+       "value": "hơn nhiều / hơn chút",
+       "example": "他比我高得多。"
+      },
+      {
+       "label": "可能 + V",
+       "value": "có lẽ",
+       "example": "他可能在家。"
+      },
+      {
+       "label": "V + 着",
+       "value": "đang ở trạng thái",
+       "example": "门开着。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "最 đứng trước tính từ hoặc động từ chỉ cảm xúc: 最喜欢.",
+      "得多 và 一点儿 đặt sau tính từ trong câu 比.",
+      "着 diễn tả trạng thái kéo dài, không phải hành động đang làm."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "我最喜欢吃面条。",
+       "translation": "Tôi thích ăn mì nhất.",
+       "target": ""
+      },
+      {
+       "text": "今天比昨天冷得多。",
+       "translation": "Hôm nay lạnh hơn hôm qua nhiều.",
+       "target": ""
+      },
+      {
+       "text": "他手里拿着一本书。",
+       "translation": "Trong tay anh ấy đang cầm một quyển sách.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h2gram5"
+  },
+  {
+   "id": "zh3-g-result",
+   "title": "Bổ ngữ kết quả 好/完/对/错 và phủ định tuyệt đối",
+   "english": "Result complements and total negation",
+   "summary": "Thêm 好, 完, 对, 错 sau động từ để nói kết quả; 一点儿也不, 一…也没 để phủ định hoàn toàn; 那 nối ý theo điều vừa nghe.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "V + 好",
+       "value": "xong và đạt yêu cầu",
+       "example": "饭做好了。"
+      },
+      {
+       "label": "V + 完 / 对 / 错",
+       "value": "xong / đúng / sai",
+       "example": "你写错了。"
+      },
+      {
+       "label": "一点儿 + N + 也/都 + 不/没",
+       "value": "không chút nào",
+       "example": "我一点儿钱也没有。"
+      },
+      {
+       "label": "一点儿也不 + adj",
+       "value": "không hề…",
+       "example": "他一点儿也不累。"
+      },
+      {
+       "label": "那 + câu",
+       "value": "vậy thì…",
+       "example": "那我们走吧。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "Phủ định kết quả dùng 没: 没写完.",
+      "一点儿也不 nhấn mạnh sự phủ định hoàn toàn.",
+      "那 đầu câu đáp lại ý người nói."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "你准备好了吗？",
+       "translation": "Bạn chuẩn bị xong chưa?",
+       "target": ""
+      },
+      {
+       "text": "这个字我写错了。",
+       "translation": "Chữ này tôi viết sai rồi.",
+       "target": ""
+      },
+      {
+       "text": "他一点儿也不紧张。",
+       "translation": "Anh ấy không hề căng thẳng.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h3gram1"
+  },
+  {
+   "id": "zh3-g-dir",
+   "title": "Bổ ngữ hướng đơn và kép: 上来, 下去, 进来, 出去",
+   "english": "Directional complements",
+   "summary": "Động từ + 上/下/进/出/回/过/起 + 来/去 để chỉ hướng; 来 là về phía người nói, 去 là xa người nói.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "V + 来 / 去",
+       "value": "hướng đơn",
+       "example": "他回来了。"
+      },
+      {
+       "label": "V + 上来 / 下去 / 进来 / 出去",
+       "value": "hướng kép",
+       "example": "请进来。"
+      },
+      {
+       "label": "V + 过去 / 回来 / 起来",
+       "value": "hướng kép khác",
+       "example": "我把书拿过去。"
+      },
+      {
+       "label": "Có tân ngữ nơi chốn",
+       "value": "tân ngữ nằm giữa",
+       "example": "他走进教室去了。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "Hướng đơn 上, 下, 进, 出, 回, 过, 起 đi trước 来/去.",
+      "Tân ngữ chỉ nơi chốn đặt giữa hướng và 来/去.",
+      "起来 còn nghĩa bắt đầu: 笑起来."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "你上来吧，我在楼上等你。",
+       "translation": "Bạn lên đây đi, tôi đợi trên lầu.",
+       "target": ""
+      },
+      {
+       "text": "他从房间里走出来了。",
+       "translation": "Anh ấy từ trong phòng đi ra.",
+       "target": ""
+      },
+      {
+       "text": "孩子们跑下去了。",
+       "translation": "Bọn trẻ chạy xuống rồi.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h3gram1"
+  },
+  {
+   "id": "zh3-g-chain",
+   "title": "Hành động nối tiếp: 了…就, 先…然后, 一…就",
+   "english": "Sequences",
+   "summary": "Diễn tả hai việc nối tiếp nhau bằng 了…就, 先…然后, 一…就, hoặc 又…又… cho hai tính chất.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "V1 + 了 + (O) + 就 + V2",
+       "value": "xong rồi liền",
+       "example": "我下了课就吃饭。"
+      },
+      {
+       "label": "先 … 然后 …",
+       "value": "trước… sau đó…",
+       "example": "先洗手，然后吃饭。"
+      },
+      {
+       "label": "一 + V1 + 就 + V2",
+       "value": "vừa… liền…",
+       "example": "他一到家就睡了。"
+      },
+      {
+       "label": "又 + adj + 又 + adj",
+       "value": "vừa… vừa…",
+       "example": "这个菜又好吃又便宜。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "了…就 dùng cho việc đã xảy ra hoặc thói quen.",
+      "又…又… nối hai tính chất cùng loại.",
+      "Có thể thêm 再 cho việc chưa xảy ra: 先…再…"
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "他吃了饭就去上班。",
+       "translation": "Anh ấy ăn xong cơm là đi làm.",
+       "target": ""
+      },
+      {
+       "text": "我先看书，然后写作业。",
+       "translation": "Tôi đọc sách trước, sau đó làm bài tập.",
+       "target": ""
+      },
+      {
+       "text": "这个孩子又聪明又可爱。",
+       "translation": "Đứa bé này vừa thông minh vừa đáng yêu.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h3gram1"
+  },
+  {
+   "id": "zh3-g-zhe",
+   "title": "着, 了 chỉ thay đổi và 越来越",
+   "english": "Zhe and change of state",
+   "summary": "着 chỉ trạng thái kéo dài; 了 cuối câu chỉ tình huống thay đổi; 越来越 chỉ thay đổi theo thời gian.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "V1 + 着 + V2",
+       "value": "vừa… vừa… / trong tình trạng…",
+       "example": "他笑着说。"
+      },
+      {
+       "label": "adj + 了",
+       "value": "trở nên",
+       "example": "天黑了。"
+      },
+      {
+       "label": "不 + V + 了",
+       "value": "không còn nữa",
+       "example": "我不去了。"
+      },
+      {
+       "label": "越来越 + adj",
+       "value": "càng ngày càng",
+       "example": "天气越来越冷。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "V1 + 着 mô tả cách thức của V2.",
+      "了 cuối câu báo thay đổi so với trước.",
+      "不…了 là thay đổi quyết định hoặc tình trạng."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "他站着看书。",
+       "translation": "Anh ấy đứng đọc sách.",
+       "target": ""
+      },
+      {
+       "text": "天气冷了，多穿点儿。",
+       "translation": "Trời lạnh rồi, mặc thêm chút nữa.",
+       "target": ""
+      },
+      {
+       "text": "我不想去了。",
+       "translation": "Tôi không muốn đi nữa.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h3gram2"
+  },
+  {
+   "id": "zh3-g-ability",
+   "title": "Bổ ngữ khả năng: 得 và 不 chen giữa động từ và kết quả",
+   "english": "Potential complements",
+   "summary": "V + 得 + kết quả nghĩa là làm được; V + 不 + kết quả nghĩa là không làm được.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "V + 得 + 了 / 完 / 到",
+       "value": "làm được",
+       "example": "我吃得完。"
+      },
+      {
+       "label": "V + 不 + 了 / 完 / 到",
+       "value": "không làm nổi",
+       "example": "我吃不完。"
+      },
+      {
+       "label": "V + 得 / 不 + 起",
+       "value": "có đủ khả năng",
+       "example": "我买不起。"
+      },
+      {
+       "label": "V + 得 + 不 + V + 得",
+       "value": "dạng câu hỏi",
+       "example": "你听得懂听不懂？"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "Khác với 能 + V: bổ ngữ khả năng nhấn mạnh kết quả có đạt được hay không.",
+      "听得懂 / 听不懂 là cặp thường dùng.",
+      "Câu hỏi: 做得完做不完?"
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "这么多菜，你吃得完吗？",
+       "translation": "Nhiều món thế này, bạn ăn hết không?",
+       "target": ""
+      },
+      {
+       "text": "太远了，我走不到。",
+       "translation": "Xa quá, tôi đi không tới.",
+       "target": ""
+      },
+      {
+       "text": "老师说得太快，我听不懂。",
+       "translation": "Thầy nói nhanh quá, tôi nghe không hiểu.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h3gram2"
+  },
+  {
+   "id": "zh3-g-ba",
+   "title": "Câu 把: đưa tân ngữ lên trước động từ",
+   "english": "Ba sentences",
+   "summary": "把 + tân ngữ + động từ + thành phần khác: nhấn mạnh việc xử lý tân ngữ và kết quả của nó.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "S + 把 + O + V + 在/到/给 + N",
+       "value": "đặt, đưa, giao",
+       "example": "我把书放在桌子上。"
+      },
+      {
+       "label": "S + 把 + O + V + 好/完/走",
+       "value": "kết quả",
+       "example": "请把门关好。"
+      },
+      {
+       "label": "S + 把 + O + V + 了",
+       "value": "đã xử lý xong",
+       "example": "他把饭吃了。"
+      },
+      {
+       "label": "没 / 别 + 把 + O + V",
+       "value": "phủ định đặt trước 把",
+       "example": "别把手机丢了。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "Tân ngữ sau 把 phải xác định (cái đã biết).",
+      "Động từ không đứng một mình, phải có thành phần phía sau.",
+      "Phủ định và trạng từ đặt trước 把."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "请把作业交给老师。",
+       "translation": "Hãy nộp bài tập cho thầy giáo.",
+       "target": ""
+      },
+      {
+       "text": "他把房间打扫干净了。",
+       "translation": "Anh ấy dọn phòng sạch rồi.",
+       "target": ""
+      },
+      {
+       "text": "我没把书带来。",
+       "translation": "Tôi không mang sách đến.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h3gram2"
+  },
+  {
+   "id": "zh3-g-bei",
+   "title": "Câu bị động với 被 và 叫/让",
+   "english": "Passive voice",
+   "summary": "被 (hoặc 叫, 让) + người gây ra + động từ: tân ngữ trở thành chủ ngữ và chịu tác động.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "O + 被 + (S) + V + thành phần",
+       "value": "bị / được",
+       "example": "我的手机被他拿走了。"
+      },
+      {
+       "label": "O + 叫 / 让 + S + V + thành phần",
+       "value": "khẩu ngữ",
+       "example": "杯子叫弟弟打破了。"
+      },
+      {
+       "label": "没 / 别 + 被 + V",
+       "value": "phủ định",
+       "example": "我没被老师批评。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "Sau 叫 và 让 phải nêu người gây ra; 被 có thể lược.",
+      "Động từ phải có thành phần phía sau như 了, 走, 坏.",
+      "Thường dùng khi việc không như ý."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "我的书被朋友借走了。",
+       "translation": "Sách của tôi bị bạn mượn đi rồi.",
+       "target": ""
+      },
+      {
+       "text": "窗户被风吹开了。",
+       "translation": "Cửa sổ bị gió thổi mở ra.",
+       "target": ""
+      },
+      {
+       "text": "他被老师批评了。",
+       "translation": "Anh ấy bị thầy giáo phê bình.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h3gram2"
+  },
+  {
+   "id": "zh3-g-cond",
+   "title": "Điều kiện và nhượng bộ: 如果…就, 只要…就, 只有…才, 不管…都, 即使…也",
+   "english": "Conditionals",
+   "summary": "Các cặp liên từ chỉ điều kiện, điều kiện đủ, điều kiện cần và bất chấp.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "如果 / 要是 … 就 …",
+       "value": "nếu… thì…",
+       "example": "如果下雨，我就不去。"
+      },
+      {
+       "label": "只要 … 就 …",
+       "value": "chỉ cần… là…",
+       "example": "只要努力就能成功。"
+      },
+      {
+       "label": "只有 … 才 …",
+       "value": "chỉ có… mới…",
+       "example": "只有多练习才能说好。"
+      },
+      {
+       "label": "不管 / 无论 … 都 …",
+       "value": "bất kể… đều…",
+       "example": "不管多忙，他都来。"
+      },
+      {
+       "label": "即使 … 也 …",
+       "value": "dù cho… cũng…",
+       "example": "即使下雨，我也去。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "只要 là điều kiện đủ, 只有 là điều kiện cần.",
+      "都 và 也 đứng ở vế sau.",
+      "不管 thường kèm từ nghi vấn: 不管谁, 不管怎么样."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "只要你来，我就高兴。",
+       "translation": "Chỉ cần bạn đến là tôi vui.",
+       "target": ""
+      },
+      {
+       "text": "只有坚持，才能学好汉语。",
+       "translation": "Chỉ có kiên trì mới học giỏi tiếng Trung.",
+       "target": ""
+      },
+      {
+       "text": "不管天气怎么样，我们都去。",
+       "translation": "Bất kể thời tiết thế nào, chúng ta đều đi.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h3gram3"
+  },
+  {
+   "id": "zh3-g-comp",
+   "title": "So sánh nâng cao: 跟…一样, 比 + 数量, 越…越…, 有…那么",
+   "english": "Comparison",
+   "summary": "Các dạng so sánh: giống nhau, hơn bao nhiêu, mức độ tăng theo nhau, bằng nhau.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "A 跟 B 一样 + adj",
+       "value": "giống nhau",
+       "example": "他跟我一样高。"
+      },
+      {
+       "label": "A 比 B + adj + số lượng",
+       "value": "hơn bao nhiêu",
+       "example": "他比我大三岁。"
+      },
+      {
+       "label": "A 有 B + 那么 + adj",
+       "value": "bằng B",
+       "example": "我有他那么高。"
+      },
+      {
+       "label": "越 A 越 B",
+       "value": "càng A càng B",
+       "example": "越学越有意思。"
+      },
+      {
+       "label": "A 不如 B",
+       "value": "A không bằng B",
+       "example": "走路不如坐车快。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "比 + số lượng đặt sau tính từ.",
+      "Phủ định của 有…那么 là 没有.",
+      "越…越… kết nối hai vế có quan hệ."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "我的手机跟你的一样。",
+       "translation": "Điện thoại của tôi giống của bạn.",
+       "target": ""
+      },
+      {
+       "text": "这本书比那本贵十块。",
+       "translation": "Quyển này đắt hơn quyển kia mười tệ.",
+       "target": ""
+      },
+      {
+       "text": "汉语越学越有意思。",
+       "translation": "Tiếng Trung càng học càng thú vị.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h3gram3"
+  },
+  {
+   "id": "zh3-g-prep",
+   "title": "Giới từ và liên từ: 关于, 对…来说, 除了…以外, 为了, 由于, 因此",
+   "english": "Prepositions and connectors",
+   "summary": "Các giới từ liên từ hay gặp ở HSK 3 khi nói về chủ đề, mục đích, ngoại lệ và nguyên nhân.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "关于 + N",
+       "value": "về",
+       "example": "关于这个问题，我有想法。"
+      },
+      {
+       "label": "对 + N + 来说",
+       "value": "đối với… mà nói",
+       "example": "对我来说，这很难。"
+      },
+      {
+       "label": "除了 … 以外，… 都/还/也 …",
+       "value": "ngoài… ra",
+       "example": "除了他以外，大家都来了。"
+      },
+      {
+       "label": "为了 + mục đích",
+       "value": "để",
+       "example": "为了学汉语，他来北京。"
+      },
+      {
+       "label": "由于 … 因此 …",
+       "value": "do… nên…",
+       "example": "由于下雨，因此比赛取消了。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "除了…以外 + 都 nghĩa trừ ra; + 还/也 nghĩa ngoài ra còn.",
+      "为了 đặt đầu câu hoặc trước động từ.",
+      "由于 và 因此 thường dùng trong văn viết."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "为了身体好，他每天跑步。",
+       "translation": "Để sức khỏe tốt, mỗi ngày anh ấy chạy bộ.",
+       "target": ""
+      },
+      {
+       "text": "除了英语，他还会说汉语。",
+       "translation": "Ngoài tiếng Anh, anh ấy còn nói được tiếng Trung.",
+       "target": ""
+      },
+      {
+       "text": "对学生来说，休息很重要。",
+       "translation": "Đối với học sinh, nghỉ ngơi rất quan trọng.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h3gram3"
+  },
+  {
+   "id": "zh-g-extra",
+   "title": "呢, 和, 前/后, câu vị ngữ chủ-vị, 啊",
+   "english": "Extra HSK 1 points",
+   "summary": "Các điểm nhỏ của HSK 1 hay bị sót: 呢 hỏi lại, 和 nối danh từ, 前/后 chỉ thời gian, câu có vị ngữ là cụm chủ-vị, 啊 làm câu mềm hơn.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "N + 呢？",
+       "value": "còn… thì sao?",
+       "example": "我很好，你呢？"
+      },
+      {
+       "label": "A 和 B",
+       "value": "A và B",
+       "example": "我和他是同学。"
+      },
+      {
+       "label": "… 以前 / 以后",
+       "value": "trước / sau",
+       "example": "三天以后见。"
+      },
+      {
+       "label": "S1 + S2 + adj",
+       "value": "chủ ngữ lớn + cụm chủ vị",
+       "example": "他身体很好。"
+      },
+      {
+       "label": "câu + 啊",
+       "value": "làm câu mềm hơn",
+       "example": "你好啊！"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "和 chỉ nối danh từ hoặc đại từ, không nối hai câu.",
+      "Câu chủ-vị: chủ ngữ lớn nói về chủ đề, vị ngữ là một câu nhỏ.",
+      "啊 thêm cảm xúc, không đổi nghĩa chính."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "我吃面条，你呢？",
+       "translation": "Tôi ăn mì, còn bạn?",
+       "target": ""
+      },
+      {
+       "text": "我和妈妈去超市。",
+       "translation": "Tôi và mẹ đi siêu thị.",
+       "target": ""
+      },
+      {
+       "text": "他工作很忙。",
+       "translation": "Công việc của anh ấy rất bận.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h1gram4"
+  }
+ ]
 }

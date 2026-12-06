@@ -30,6 +30,13 @@ object Furigana {
     fun spoken(text: String): String =
         parse(text).joinToString("") { it.reading ?: it.base }.replace("{", "").replace("}", "")
 
+    /**
+     * Chữ đưa cho bộ đọc theo ngôn ngữ: tiếng Nhật dùng cách đọc furigana; tiếng Trung và tiếng Anh giữ chữ gốc
+     * (đưa pinyin cho bộ đọc tiếng Trung sẽ bị đọc từng chữ cái, sai thanh điệu).
+     */
+    fun spokenFor(text: String, language: SpeechLanguage): String =
+        if (language == SpeechLanguage.JA) spoken(text) else plain(text)
+
     /** Ghép furigana cho từ đầu mục, tách phần kana đi kèm: (引っ掛かる, ひっかかる) → 引{ひ}っ掛{か}かる. */
     fun annotate(word: String, kana: String): String {
         val runs = kanjiRun.findAll(word).toList()

@@ -2799,6 +2799,15 @@ Công ty gom hàng của 6 chủ hàng nhỏ vào một container, mua chỗ c�
 - 我{wǒ}想{xiǎng}买{mǎi}水果{shuǐguǒ}，还{hái}想{xiǎng}买{mǎi}茶{chá}。
   - Tôi muốn mua hoa quả, còn muốn mua trà.
 
+### 换（huàn） — v
+- Hán Việt: HOÁN
+- Nghĩa: đổi
+- English: to change, to exchange
+- 我{wǒ}想{xiǎng}换{huàn}一{yí}个{gè}杯子{bēizi}。
+  - Tôi muốn đổi một cái cốc.
+- 你{nǐ}在{zài}这儿{zhèr}换{huàn}车{chē}。
+  - Bạn đổi xe ở đây.
+
 ### 它（tā） — pron
 - Hán Việt: THA
 - Nghĩa: nó (chỉ vật, con vật)
@@ -2907,6 +2916,33 @@ Công ty gom hàng của 6 chủ hàng nhỏ vào một container, mua chỗ c�
 - 米饭{mǐfàn}多少{duōshao}钱{qián}？
   - Cơm bao nhiêu tiền?
 
+### 公园（gōngyuán） — n
+- Hán Việt: CÔNG VIÊN
+- Nghĩa: công viên
+- English: park
+- 我们{wǒmen}去{qù}公园{gōngyuán}玩{wán}吧{ba}。
+  - Chúng ta đi công viên chơi nhé.
+- 公园{gōngyuán}里{lǐ}有{yǒu}很{hěn}多{duō}小朋友{xiǎopéngyou}。
+  - Trong công viên có rất nhiều trẻ nhỏ.
+
+### 鞋（xié） — n
+- Hán Việt: HÀI
+- Nghĩa: giày
+- English: shoe
+- 这{zhè}双{shuāng}鞋{xié}很{hěn}漂亮{piàoliang}。
+  - Đôi giày này rất đẹp.
+- 我{wǒ}想{xiǎng}买{mǎi}一{yì}双{shuāng}新{xīn}鞋{xié}。
+  - Tôi muốn mua một đôi giày mới.
+
+### 欢迎（huānyíng） — v
+- Hán Việt: HOAN NGHÊNH
+- Nghĩa: hoan nghênh, chào đón
+- English: to welcome
+- 欢迎{huānyíng}你{nǐ}来{lái}北京{Běijīng}！
+  - Chào mừng bạn đến Bắc Kinh!
+- 大家{dàjiā}都{dōu}欢迎{huānyíng}新{xīn}同学{tóngxué}。
+  - Mọi người đều chào đón bạn học mới.
+
 ### 晚上（wǎnshang） — n
 - Hán Việt: VÃN THƯỢNG
 - Nghĩa: buổi tối
@@ -2916,7 +2952,23 @@ Công ty gom hàng của 6 chủ hàng nhỏ vào một container, mua chỗ c�
 - 晚上{wǎnshang}你{nǐ}想{xiǎng}吃{chī}什么{shénme}？
   - Tối nay bạn muốn ăn gì?
 
+### 电话（diànhuà） — n
+- Hán Việt: ĐIỆN THOẠI
+- Nghĩa: điện thoại; cuộc gọi
+- English: telephone; call
+- 请{qǐng}给{gěi}我{wǒ}打{dǎ}电话{diànhuà}。
+  - Hãy gọi điện cho tôi.
+- 你{nǐ}的{de}电话{diànhuà}是{shì}多少{duōshao}？
+  - Số điện thoại của bạn là bao nhiêu?
+
 ## Câu tiếng Trung
+
+### zq:h2gram1-02
+Chọn câu đúng: "Hôm nay lạnh hơn hôm qua."
+- **今天{jīntiān}比{bǐ}昨天{zuótiān}冷{lěng}。** / 今天{jīntiān}比{bǐ}昨天{zuótiān}很{hěn}冷{lěng}。 / 今天{jīntiān}昨天{zuótiān}比{bǐ}冷{lěng}。 / 今天{jīntiān}冷{lěng}比{bǐ}昨天{zuótiān}。
+- 比{bǐ} đứng giữa hai vế.
+- Cấu trúc: A 比{bǐ} B + adj
+- Lưu ý: Không thêm 很{hěn}.
 
 ### zb:g-de-03
 "Bộ quần áo đẹp" nói thế nào?

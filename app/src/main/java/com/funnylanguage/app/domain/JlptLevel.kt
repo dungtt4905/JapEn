@@ -8,11 +8,17 @@ import kotlinx.serialization.Serializable
  */
 @Serializable
 enum class JlptLevel {
-    N2, N1;
+    N2, N1,
+
+    /** Chỗ lưu cấp HSK 3 của khu tiếng Trung (xem HskLevel); không phải cấp JLPT. */
+    Z3;
 
     companion object {
         /** Dùng khi người dùng chưa chọn; cũng là cấp của dữ liệu từ trước bản 1.8. */
         val DEFAULT = N2
+
+        /** Các cấp JLPT người dùng chọn được. */
+        val japanese: List<JlptLevel> = listOf(N2, N1)
 
         /** Cấp của mẫu hoặc câu hỏi ngữ pháp, nhận theo ID. */
         fun ofGrammarId(id: String): JlptLevel = if (id.startsWith("n:n1:")) N1 else N2

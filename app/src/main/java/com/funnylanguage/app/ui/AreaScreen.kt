@@ -131,7 +131,8 @@ fun AreaScreen(
         if (overview == null) return@AppScreen
 
         if (plan && guide != null) {
-            val day = GuidePlan.day(guide.order, guideRead, today, GuidePlan.perDay(chosen.level))
+            val order = if (area == Area.ZH) guide.order.filter { settings.studyHskLevel.owns(it) } else guide.order
+            val day = GuidePlan.day(order, guideRead, today, GuidePlan.perDay(chosen.level))
             GuidePlanCard(area, guide, day, review, onOpen = { guideLesson = it }, onGuide = onGuide, onReview = onGuideReview)
         }
 
@@ -408,7 +409,7 @@ private fun VocabCard(area: Area, overview: AreaOverview, onVocab: (extra: Boole
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Sprig()
             Text(
-                overview.level?.let { "Từ vựng $it hôm nay" } ?: "Từ vựng hôm nay",
+                overview.levelLabel?.let { "Từ vựng $it hôm nay" } ?: "Từ vựng hôm nay",
                 Modifier.weight(1f),
                 style = MaterialTheme.typography.titleLarge,
                 color = accent.onSoft,
@@ -533,7 +534,7 @@ private fun ProgressCard(area: Area, overview: AreaOverview) {
         Triple("Đã biết", overview.known, MaterialTheme.colorScheme.tertiary),
         Triple("Chưa học", overview.notStarted, MaterialTheme.colorScheme.surfaceContainerHighest),
     )
-    val level = overview.level?.let { " $it" }.orEmpty()
+    val level = overview.levelLabel?.let { " $it" }.orEmpty()
     SectionCard("Tiến độ$level", tree = 3, subtitle = "${overview.total} từ đang có") {
         Row(Modifier.fillMaxWidth().height(14.dp).clip(CircleShape)) {
             parts.filter { it.second > 0 }.forEach { (_, count, color) ->

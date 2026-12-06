@@ -13,11 +13,11 @@ export function buildZh({ errors, warnings, dir = 'content-src/zh' }) {
 
   // 1. Đọc từ vựng thô.
   const raw = [];
-  for (const file of files(/^words-\d+\.txt$/)) {
+  for (const file of files(/^words-(h[23]-)?\d+\.txt$/)) {
     read(`${dir}/${file}`).split(/\r?\n/).forEach((text, i) => {
       if (!text.trim() || text.startsWith('#')) return;
       try {
-        raw.push({ ...parseZhLine(text), where: `${file}:${i + 1}` });
+        raw.push({ ...parseZhLine(text), where: `${file}:${i + 1}`, hsk: file.startsWith('words-h3-') ? 'Z3' : file.startsWith('words-h2-') ? 'N1' : null });
       } catch (e) {
         errors.push(`zh/${file}:${i + 1}: ${e.message}`);
       }
@@ -57,7 +57,8 @@ export function buildZh({ errors, warnings, dir = 'content-src/zh' }) {
       if (examples.has(key)) errors.push(`${w.id}: trùng câu ví dụ "${key}"`);
       examples.add(key);
     }
-    words.push(done.word);
+    // Cấp lưu chung cột level với cấp JLPT: HSK 1 = N2 (mặc định), HSK 2 = N1 (xem HskLevel.kt).
+    words.push(w.hsk ? { ...done.word, level: w.hsk } : done.word);
   }
   // Trắc nghiệm cần ít nhất 3 đáp án nhiễu cùng nhóm từ loại.
   const groups = new Map();
@@ -88,7 +89,7 @@ export function buildZh({ errors, warnings, dir = 'content-src/zh' }) {
     prompts.add(key);
     annotated.push(context);
   };
-  for (const file of files(/^questions-\d+\.txt$/)) {
+  for (const file of files(/^questions-(h[23]-)?\d+\.txt$/)) {
     let parsed = [];
     try {
       parsed = parseBjtText(read(`${dir}/${file}`));
@@ -144,7 +145,7 @@ export function buildZh({ errors, warnings, dir = 'content-src/zh' }) {
     }
     // Quiz cuối bài: @topic ghi mã bài; câu lấy chủ điểm của bài và được gắn vào bài.
     const quizzed = new Set();
-    for (const file of files(/^review-\d+\.txt$/)) {
+    for (const file of files(/^review-(h[23]-)?\d+\.txt$/)) {
       let parsed = [];
       try {
         parsed = parseBjtText(read(`${dir}/${file}`));

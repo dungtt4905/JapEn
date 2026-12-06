@@ -1,0 +1,9 @@
+# Câu luyện HSK 2 (nhóm 3).
+
+@topic|h2gram3|HSK 2 · Ngữ pháp 3|是…的 nhấn mạnh việc đã xảy ra. 越来越, 越…越…. Giới từ 对, 给, 跟, 从…到, 离.
+1|Chọn câu đúng: "Bạn đến khi nào vậy?"|你是什么时候来的？;你什么时候是来的？;你来是什么时候的？;是你什么时候来的？|是 đứng trước phần nhấn mạnh.|Dùng 是…的 cho việc đã xảy ra.|是…的
+2|Chọn câu đúng: "Anh ấy học tiếng Trung ở Bắc Kinh."|他是在北京学的汉语。;他在是北京学的汉语。;他是北京在学的汉语。;他学汉语是在北京。|是 + nơi chốn + động từ + 的.|Nhấn mạnh địa điểm.|是 + nơi + V + 的
+3|Chọn câu đúng: "Trời càng ngày càng lạnh."|天气越来越冷。;天气越来越很冷。;天气来越来冷。;天气越冷越来。|越来越 + tính từ.|Không thêm 很.|越来越 + adj
+4|Chọn câu đúng: "Cậu ấy càng nói càng nhanh."|他越说越快。;他越来越说快。;他说越快越。;他越说快越。|越 + V + 越 + adj.|Hai 越 đi cùng nhau.|越…越…
+5|Chọn câu đúng: "Tôi gọi điện cho mẹ."|我给妈妈打电话。;我打电话给妈妈电话。;给我妈妈打。;我打给妈妈电话。|给 + người + động từ.|Cụm giới từ đứng trước động từ.|给 + N + V
+6|Chọn câu đúng: "Anh ấy rất tốt với tôi."|他对我很好。;他给我很好。;他跟我很好。;他从我很好。|对 nghĩa là đối với.|Đứng trước tính từ.|对 + N + adj

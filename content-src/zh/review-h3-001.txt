@@ -1,0 +1,56 @@
+# Quiz cuối bài HSK 3.
+
+@topic|zh3-g-result|-|-
+1|"Bạn chuẩn bị xong chưa?" là?|你准备好了吗？;你准备了好吗？;你好准备了吗？;你准备吗好了？|好 đứng ngay sau động từ báo kết quả.|V + 好 = xong tốt.|V + 好
+2|"Anh ấy không hề mệt" là?|他一点儿也不累。;他不一点儿也累。;他一点儿累也不。;他也一点儿不累。|一点儿也不 + tính từ.|Phủ định hoàn toàn.|一点儿也不
+3|Phủ định "viết chưa xong" là?|没写完;不写完;写没完;没完写|Phủ định kết quả dùng 没.|没 + V + 完.|没 + V + kết quả
+
+@topic|zh3-g-dir|-|-
+1|"Bạn lên đây đi" (tôi ở trên lầu) là?|你上来吧。;你上去吧。;你来上吧。;你去上吧。|来 là về phía người nói.|上来 = lên (về phía tôi).|来 gần, 去 xa
+2|"Anh ấy chạy xuống rồi" (xa người nói) là?|他跑下去了。;他跑下来了。;他下跑去了。;他跑去下了。|去 là hướng xa người nói.|Hướng + 去.|下去
+3|Có tân ngữ nơi chốn: "Anh ấy đi vào lớp học" là?|他走进教室去了。;他走进去教室了。;他进走教室去了。;他走教室进去了。|Tân ngữ nơi chốn nằm giữa 进 và 来/去.|进 + nơi + 去.|V + 进 + nơi + 去
+
+@topic|zh3-g-chain|-|-
+1|"Tan học là ăn cơm" là?|我下了课就吃饭。;我下课了就吃饭。;我下就课了吃饭。;我就下了课吃饭。|V + 了 + 就.|了 đứng sau động từ thứ nhất.|V1 了就 V2
+2|"Vừa ngon vừa rẻ" là?|又好吃又便宜;又好吃便宜;好吃又又便宜;又又好吃便宜|又 + adj + 又 + adj.|Hai tính chất cùng loại.|又…又…
+3|"Trước rửa tay, sau đó ăn cơm" là?|先洗手，然后吃饭。;洗手先，吃饭然后。;然后洗手，先吃饭。;先然后洗手吃饭。|先…然后….|先 đi trước.|先…然后…
+
+@topic|zh3-g-zhe|-|-
+1|"Anh ấy đứng đọc sách" là?|他站着看书。;他站了看书。;他着站看书。;他站过看书。|Động từ thứ nhất + 着 chỉ trạng thái đi kèm.|着 chỉ trạng thái đi kèm.|V1 着 V2
+2|"Trời tối rồi" là?|天黑了。;天黑着。;天黑过。;天黑在。|了 cuối câu báo thay đổi.|Tình huống mới.|adj + 了
+3|"Tôi không đi nữa" là?|我不去了。;我没去了。;我不去着。;我去不了。|不…了 diễn tả không còn nữa.|Thay đổi quyết định.|不 + V + 了
+
+@topic|zh3-g-ability|-|-
+1|"Tôi nghe không hiểu" là?|我听不懂。;我不听懂。;我听懂不。;我没听懂了。|V + 不 + kết quả.|Bổ ngữ khả năng phủ định.|V + 不 + kết quả
+2|"Bạn ăn hết không?" là?|你吃得完吗？;你得吃完吗？;你吃完得吗？;你吃了完吗？|V + 得 + kết quả.|Hỏi khả năng.|V + 得 + 完
+3|"Tôi mua không nổi" là?|我买不起。;我不买起。;我买起不。;我没买起。|V + 不 + 起.|Không đủ khả năng.|V + 不 + 起
+
+@topic|zh3-g-ba|-|-
+1|"Xin đóng cửa lại" là?|请把门关好。;请关把门好。;请门把关好。;请把关门好。|把 + tân ngữ + động từ + kết quả.|Sau động từ có thêm thành phần.|把 + O + V + 好
+2|Câu nào đúng?|我把书放在桌子上。;我把书放。;我放把书在桌子上。;我书把放在桌子上。|把 + O + V + 在 + nơi.|Động từ không đứng một mình.|把 + O + V + 在
+3|Phủ định đúng: "Tôi không mang sách đến"|我没把书带来。;我把书没带来。;我把没书带来。;没我把书带来。|没 đặt trước 把.|Phủ định đứng trước 把.|没 + 把
+
+@topic|zh3-g-bei|-|-
+1|"Sách của tôi bị bạn mượn đi" là?|我的书被朋友借走了。;我的书朋友被借走了。;被我的书朋友借走了。;我的书借被朋友走了。|O + 被 + S + V + thành phần.|被 đứng trước người gây ra.|O 被 S V
+2|Câu nào đúng khẩu ngữ?|杯子叫弟弟打破了。;杯子叫打破弟弟了。;叫杯子弟弟打破了。;杯子弟弟叫打破了。|叫 + người gây ra + động từ.|叫 và 让 phải có người gây ra.|叫 + S + V
+3|Động từ trong câu 被 cần?|Thành phần phía sau;Không cần gì;Chỉ 吗;Chỉ 不|Động từ không đứng một mình.|Thêm 了, 走, 坏...|Có thành phần sau V
+
+@topic|zh3-g-cond|-|-
+1|"Chỉ cần cố gắng là thành công" là?|只要努力就能成功。;只有努力就能成功。;只要努力才能成功。;如果努力但是成功。|只要…就….|Điều kiện đủ.|只要…就
+2|"Chỉ có kiên trì mới học giỏi" là?|只有坚持才能学好。;只要坚持才能学好。;只有坚持就能学好。;如果坚持就才学好。|只有…才….|Điều kiện cần.|只有…才
+3|"Bất kể thế nào cũng đi" là?|不管怎么样我都去。;不管怎么样我就去。;不管怎么样我才去。;不管我怎么样去。|不管…都….|Bất chấp điều kiện.|不管…都
+
+@topic|zh3-g-comp|-|-
+1|"Anh ấy lớn hơn tôi ba tuổi" là?|他比我大三岁。;他比我三岁大。;他三岁比我大。;他大比我三岁。|比 + số lượng đặt sau tính từ.|Số lượng đứng cuối.|A 比 B + adj + số lượng
+2|"Điện thoại tôi giống của bạn" là?|我的手机跟你的一样。;我的手机跟一样你的。;我的手机一样跟你的。;跟我的手机你的一样。|A 跟 B 一样.|Dùng để nói giống nhau.|跟…一样
+3|"Càng học càng thú vị" là?|越学越有意思。;越来学越有意思。;越学有意思越。;学越越有意思。|越 + V + 越 + adj.|Hai vế tăng theo nhau.|越…越…
+
+@topic|zh3-g-prep|-|-
+1|"Về vấn đề này, tôi có ý kiến" là?|关于这个问题，我有想法。;对于这个问题，关我有想法。;关这个问题于，我有想法。;这个问题关于，我有想法。|关于 + chủ đề.|Đứng đầu câu.|关于 + N
+2|"Ngoài anh ấy ra, mọi người đều đến" là?|除了他以外，大家都来了。;除了他以外，大家还来了。;除了他以外，大家也来了。;除他以外了，大家都来。|除了…以外，都….|Trừ ra dùng 都.|除了…都
+3|"Để học tiếng Trung, anh ấy đến Bắc Kinh" là?|为了学汉语，他来北京。;为学汉语了，他来北京。;因为学汉语，他来北京。;学汉语为了，他来北京。|为了 + mục đích.|Chỉ mục đích.|为了 + V
+
+@topic|zh-g-extra|-|-
+1|"Tôi khỏe, còn bạn thì sao?" là?|我很好，你呢？;我很好，你吗？;我很好，你了？;我很好，你吧？|呢 dùng hỏi lại.|Hỏi tiếp cùng chủ đề.|N + 呢？
+2|"Tôi và mẹ đi siêu thị" là?|我和妈妈去超市。;我和去妈妈超市。;我妈妈和去超市。;和我妈妈去超市。|和 nối hai danh từ.|Không nối hai động từ.|A 和 B
+3|"Sức khỏe anh ấy rất tốt" là?|他身体很好。;他的身体好很。;他很身体好。;身体他很好。|Câu chủ-vị: chủ ngữ lớn + cụm chủ vị.|Vị ngữ là một cụm nhỏ.|S1 + S2 + adj

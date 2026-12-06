@@ -84,8 +84,9 @@ private suspend fun load(container: AppContainer): HomeData {
         val practice = container.grammar.toeicOverview(bank)
         val guide = container.guide.guide(area)
         val review = container.grammar.guideReview(area)
+        val hsk = container.settings.settings.first().studyHskLevel
         val day = GuidePlan.day(
-            guide.order,
+            if (area == Area.ZH) guide.order.filter { hsk.owns(it) } else guide.order,
             container.settings.guideRead(area).first(),
             habits.today.toEpochDay(),
             GuidePlan.perDay(container.settings.settings.first().area(area).level),

@@ -1,0 +1,198 @@
+# Từ vựng HSK 2 (chuẩn HSK 3.0, cấp 2). Nghĩa lấy từ bảng từ vựng bạn cung cấp; câu ví dụ do người soạn tự viết.
+体育馆|tǐyùguǎn|n|THỂ DỤC QUÁN|Nhà thi đấu thể thao|gym|比赛在【体育馆】举行。|Trận đấu diễn ra ở nhà thi đấu.
+天上|tiānshàng|n|THIÊN THƯỢNG|Trên trời|in the sky|【天上】有很多星星。|Trên trời có nhiều ngôi sao.
+条|tiáo|mw|ĐIỀU|Cái, chiếc (dùng cho vật dài)|mw for long things|这有一【条】河。|Ở đây có một con sông.
+条件|tiáojiàn|n|ĐIỀU KIỆN|Điều kiện|condition|这里的学习【条件】很好。|Điều kiện học tập ở đây rất tốt.
+听讲|tīngjiǎng|v|THÍNH GIẢNG|Nghe giảng|to listen to a lecture|同学们认真【听讲】。|Các bạn chăm chú nghe giảng.
+听说|tīngshuō|v|THÍNH THUYẾT|Nghe nói|to hear (that)|我【听说】他回国了。|Tôi nghe nói anh ấy về nước rồi.
+停|tíng|v|ĐÌNH|Dừng lại|to stop|雨【停】了。|Mưa tạnh rồi.
+停车|tíngchē|v|ĐÌNH XA|Đỗ xe|to park|这里不能【停车】。|Ở đây không được đỗ xe.
+停车场|tíngchēchǎng|n|ĐÌNH XA TRƯỜNG|Bãi đỗ xe|parking lot|【停车场】在楼后面。|Bãi đỗ xe ở phía sau tòa nhà.
+挺|tǐng|adv|ĐĨNH|Khá, rất|quite|今天【挺】冷的。|Hôm nay khá lạnh.
+挺好|tǐng hǎo|adj|ĐĨNH HẢO|Khá tốt|quite good|这个办法【挺好】。|Cách này khá hay.
+通|tōng|v|THÔNG|Thông, thông suốt|to go through|这条路不【通】。|Con đường này không thông.
+通过|tōngguò|v|THÔNG QUÁ|Thông qua|to pass through|我【通过】了考试。|Tôi đã đỗ kỳ thi.
+通知|tōngzhī|v|THÔNG TRI|Thông báo|to notify|老师【通知】我们明天考试。|Thầy báo ngày mai thi.
+同时|tóngshí|adv|ĐỒNG THỜI|Đồng thời|at the same time|他们【同时】到了。|Họ đến cùng lúc.
+同事|tóngshì|n|ĐỒNG SỰ|Đồng nghiệp|colleague|他是我的【同事】。|Anh ấy là đồng nghiệp của tôi.
+同样|tóngyàng|adj|ĐỒNG DẠNG|Giống nhau|same|我们有【同样】的想法。|Chúng tôi có cùng suy nghĩ.
+头|tóu|n|ĐẦU|Đầu|head|【头】上有一顶帽子。|Trên đầu có một chiếc mũ.
+头发|tóufa|n|ĐẦU PHÁT|Tóc|hair|她的【头发】很长。|Tóc cô ấy rất dài.
+图片|túpiàn|n|ĐỒ PHIẾN|Hình ảnh|picture|这张【图片】很好看。|Bức ảnh này rất đẹp.
+推|tuī|v|SUY|Đẩy|to push|请把门【推】开。|Xin đẩy cửa ra.
+腿|tuǐ|n|THOÁI|Chân|leg|我的【腿】很疼。|Chân tôi rất đau.
+外地|wàidì|n|NGOẠI ĐỊA|Ngoại tỉnh, nơi khác|other places|他从【外地】来。|Anh ấy từ nơi khác đến.
+外卖|wàimài|n|NGOẠI MẠI|Đồ ăn mang đi|takeout|晚上我们点【外卖】吧。|Tối nay chúng ta gọi đồ ăn nhé.
+完|wán|v|HOÀN|Xong, hoàn thành|to finish|作业写【完】了。|Bài tập làm xong rồi.
+完成|wánchéng|v|HOÀN THÀNH|Hoàn thành|to complete|他【完成】了工作。|Anh ấy hoàn thành công việc rồi.
+完全|wánquán|adv|HOÀN TOÀN|Hoàn toàn|completely|我【完全】不知道。|Tôi hoàn toàn không biết.
+晚安|wǎn'ān|v|VÃN AN|Chúc ngủ ngon|good night|【晚安】，明天见。|Chúc ngủ ngon, mai gặp.
+晚报|wǎnbào|n|VÃN BÁO|Báo buổi tối|evening paper|爷爷在看【晚报】。|Ông nội đang đọc báo chiều.
+晚餐|wǎncān|n|VÃN XÚC|Bữa tối|dinner|我们一起吃【晚餐】吧。|Chúng ta cùng ăn bữa tối nhé.
+晚会|wǎnhuì|n|VÃN HỘI|Tiệc tối|evening party|今天有一个【晚会】。|Hôm nay có một buổi tiệc tối.
+万|wàn|num|VẠN|Mười nghìn|ten thousand|这里有一【万】人。|Ở đây có mười nghìn người.
+网|wǎng|n|VÕNG|Mạng, lưới|net|我在【网】上买了书。|Tôi mua sách trên mạng.
+网球|wǎngqiú|n|VÕNG CẦU|Quần vợt|tennis|他喜欢打【网球】。|Anh ấy thích chơi quần vợt.
+网站|wǎngzhàn|n|VÕNG TRẠM|Trang web|website|这个【网站】很有用。|Trang web này rất hữu ích.
+往|wǎng|prep|VÃNG|Hướng về|toward|你【往】前走。|Bạn đi về phía trước.
+为|wèi|prep|VỊ|Vì, để|for|他【为】我做了饭。|Anh ấy nấu cơm cho tôi.
+为什么|wèi shénme|pron|VỊ THẬP MA|Tại sao|why|你【为什么】不去？|Sao bạn không đi?
+位|wèi|mw|VỊ|Vị, ngài|polite mw for people|这【位】是我的老师。|Vị này là thầy giáo của tôi.
+味道|wèidào|n|VỊ ĐẠO|Hương vị|taste|这个菜的【味道】很好。|Món này có vị rất ngon.
+温度|wēndù|n|ÔN ĐỘ|Nhiệt độ|temperature|今天的【温度】很高。|Nhiệt độ hôm nay rất cao.
+问路|wènlù|v|VẤN LỘ|Hỏi đường|ask the way|他向我【问路】。|Anh ấy hỏi đường tôi.
+午餐|wǔcān|n|NGỌ XÚC|Bữa trưa|lunch|我们在公司吃【午餐】。|Chúng tôi ăn trưa ở công ty.
+午睡|wǔshuì|v|NGỌ THỤY|Ngủ trưa|nap|我每天【午睡】半小时。|Mỗi ngày tôi ngủ trưa nửa tiếng.
+西北|xīběi|n|TÂY BẮC|Tây bắc|northwest|他住在【西北】。|Anh ấy sống ở Tây Bắc.
+西方|xīfāng|n|TÂY PHƯƠNG|Phương tây|the West|【西方】人喜欢咖啡。|Người phương Tây thích cà phê.
+西南|xīnán|n|TÂY NAM|Tây nam|southwest|他的家在【西南】。|Nhà anh ấy ở Tây Nam.
+西医|xīyī|n|TÂY Y|Tây y|Western medicine|他是一名【西医】。|Ông ấy là bác sĩ tây y.
+习惯|xíguàn|v|TẬP QUÁN|Thói quen|habit|我不【习惯】这里的天气。|Tôi không quen thời tiết ở đây.
+洗衣机|xǐyījī|n|TẨY Y CƠ|Máy giặt|washing machine|【洗衣机】坏了。|Máy giặt hỏng rồi.
+洗澡|xǐzǎo|v|TẨY TẢO|Tắm|to bathe|我每天晚上【洗澡】。|Mỗi tối tôi đều tắm.
+下雪|xiàxuě|v|HẠ TUYẾT|Tuyết rơi|to snow|北京【下雪】了。|Bắc Kinh có tuyết rơi rồi.
+下周|xiàzhōu|n|HẠ CHU|Tuần sau|next week|【下周】我去北京。|Tuần sau tôi đi Bắc Kinh.
+相同|xiāngtóng|adj|TƯỚNG ĐỒNG|Giống nhau|same|我们的爱好【相同】。|Sở thích của chúng tôi giống nhau.
+相信|xiāngxìn|v|TƯỚNG TÍN|Tin tưởng|to believe|我【相信】你。|Tôi tin bạn.
+响|xiǎng|n|HƯỞNG|Tiếng, âm thanh|to sound|电话【响】了。|Điện thoại reo rồi.
+想到|xiǎngdào|v|TƯỞNG ĐÁO|Nghĩ đến, nhớ đến|to think of|我【想到】了一个办法。|Tôi nghĩ ra một cách.
+想法|xiǎng·fǎ|n|TƯỞNG PHÁP|Ý tưởng, suy nghĩ|idea|你有什么【想法】？|Bạn có ý tưởng gì?
+想起|xiǎngqǐ|v|TƯỞNG KHỞI|Nhớ lại, nghĩ ra|to recall|我【想起】来了。|Tôi nhớ ra rồi.
+向|xiàng|prep|HƯỚNG|Hướng về, về phía|toward|他【向】我走来。|Anh ấy đi về phía tôi.
+相机|xiàngjī|n|TƯỚNG CƠ|Máy ảnh|camera|他有一个新【相机】。|Anh ấy có một chiếc máy ảnh mới.
+像|xiàng|v|TƯỢNG|Giống như|to resemble|你【像】你妈妈。|Bạn giống mẹ bạn.
+小声|xiǎoshēng|n|TIỂU THANH|Giọng nhỏ|softly|请你【小声】说话。|Xin bạn nói nhỏ thôi.
+小时候|xiǎoshíhòu|n|TIỂU THỜI HẬU|Thời thơ ấu|in childhood|【小时候】我住在北京。|Hồi nhỏ tôi sống ở Bắc Kinh.
+小心|xiǎoxīn|v|TIỂU TÂM|Cẩn thận|careful|路上要【小心】。|Đi đường phải cẩn thận.
+小组|xiǎozǔ|n|TIỂU TỔ|Nhóm nhỏ|group|我们是一个【小组】。|Chúng tôi là một nhóm.
+校园|xiàoyuán|n|HIỆU VIÊN|Khuôn viên trường|campus|【校园】里有很多树。|Trong khuôn viên trường có nhiều cây.
+校长|xiàozhǎng|n|HIỆU TRƯỜNG|Hiệu trưởng|principal|【校长】在开会。|Hiệu trưởng đang họp.
+笑话|xiàohua|n|TIẾU THOẠI|Chuyện cười|joke|他讲了一个【笑话】。|Anh ấy kể một câu chuyện cười.
+笑话儿|xiàohuar|n|TIẾU THOẠI NHI|Chuyện cười|joke (spoken)|他爱讲【笑话儿】。|Anh ấy hay kể chuyện cười.
+心里|xīn·lǐ|n|TÂM LÝ|Trong lòng|in one's heart|我【心里】很高兴。|Trong lòng tôi rất vui.
+心情|xīnqíng|n|TÂM TÌNH|Tâm trạng|mood|我今天【心情】很好。|Hôm nay tâm trạng tôi rất tốt.
+心中|xīnzhōng|n|TÂM TRUNG|Trong lòng|in the heart|他【心中】有很多话。|Trong lòng anh ấy có nhiều điều muốn nói.
+信|xìn|n|TÍN|Thư, niềm tin|letter|我给妈妈写了一封【信】。|Tôi viết cho mẹ một bức thư.
+信号|xìnhào|n|TÍN HÀO|Tín hiệu|signal|这里的手机【信号】不好。|Ở đây sóng điện thoại không tốt.
+信息|xìnxī|n|TÍN TỨC|Thông tin|information|我收到他的【信息】了。|Tôi nhận được tin nhắn của anh ấy.
+信心|xìnxīn|n|TÍN TÂM|Lòng tin|confidence|我对你有【信心】。|Tôi có niềm tin ở bạn.
+信用卡|xìnyòngkǎ|n|TÍN DỤNG KHẢ|Thẻ tín dụng|credit card|我没有【信用卡】。|Tôi không có thẻ tín dụng.
+星星|xīngxing|n|TINH TINH|Ngôi sao|star|晚上【星星】很多。|Buổi tối có nhiều sao.
+行动|xíngdòng|n|HÀNH ĐỘNG|Hành động|action|我们要马上【行动】。|Chúng ta phải hành động ngay.
+行人|xíngrén|n|HÀNH NHÂN|Người đi bộ|pedestrian|【行人】要走人行道。|Người đi bộ phải đi vỉa hè.
+行为|xíngwéi|n|HÀNH VỊ|Hành vi|behavior|他的【行为】不好。|Hành vi của anh ấy không tốt.
+姓|xìng|n|TÍNH|Họ|surname|你【姓】什么？|Bạn họ gì?
+姓名|xìngmíng|n|TÍNH DANH|Họ và tên|full name|请写你的【姓名】。|Xin viết họ tên của bạn.
+休假|xiūjià|v|HƯU GIẢ|Nghỉ phép|take leave|我下周【休假】。|Tuần sau tôi nghỉ phép.
+许多|xǔduō|num|HỨA ĐA|Nhiều|many|桌子上有【许多】书。|Trên bàn có rất nhiều sách.
+选|xuǎn|v|TUYỂN|Chọn lựa|to choose|你【选】哪个？|Bạn chọn cái nào?
+学期|xuéqī|n|HỌC KỲ|Học kỳ|semester|这个【学期】我很忙。|Học kỳ này tôi rất bận.
+眼|yǎn|n|NHÃN|Mắt|eye|他的【眼】很大。|Mắt anh ấy rất to.
+眼睛|yǎnjing|n|NHÃN TINH|Đôi mắt|eyes|她的【眼睛】很漂亮。|Đôi mắt cô ấy rất đẹp.
+养|yǎng|v|DƯỠNG|Nuôi|to raise|我家【养】了一只猫。|Nhà tôi nuôi một con mèo.
+样子|yàngzi|n|DẠNG TỬ|Dáng vẻ, kiểu dáng|appearance|她的【样子】很可爱。|Dáng vẻ của cô ấy rất đáng yêu.
+要求|yāoqiú|n|YẾU CẦU|Yêu cầu|requirement|老师的【要求】很高。|Yêu cầu của thầy giáo rất cao.
+药店|yàodiàn|n|DƯỢC ĐIẾM|Hiệu thuốc|pharmacy|附近有【药店】吗？|Gần đây có hiệu thuốc không?
+药片|yàopiàn|n|DƯỢC PHIẾN|Viên thuốc|pill|你每天吃两次【药片】。|Mỗi ngày bạn uống thuốc viên hai lần.
+药水|yàoshuǐ|n|DƯỢC THỦY|Thuốc nước|liquid medicine|这个【药水】很苦。|Thuốc nước này rất đắng.
+也许|yěxǔ|adv|DÃ HỨA|Có lẽ, có thể|perhaps|他【也许】不来了。|Có lẽ anh ấy không đến nữa.
+夜|yè|n|DẠ|Đêm|night|【夜】很深了。|Đêm khuya rồi.
+夜里|yè lǐ|n|DẠ LÝ|Trong đêm|at night|【夜里】很安静。|Ban đêm rất yên tĩnh.
+一部分|yí bùfen|n|NHẤT BỘ PHÂN|Một phần|a part|这是书的【一部分】。|Đây là một phần của quyển sách.
+一共|yígòng|adv|NHẤT CỘNG|Tổng cộng|altogether|【一共】多少钱？|Tổng cộng bao nhiêu tiền?
+一路平安|yílù píng'ān|v|NHẤT LỘ BÌNH AN|Thượng lộ bình an|have a safe trip|祝你【一路平安】！|Chúc bạn thượng lộ bình an!
+一路顺风|yílù shùnfēng|v|NHẤT LỘ THUẬN PHONG|Thuận buồm xuôi gió|bon voyage|祝你【一路顺风】！|Chúc bạn thuận buồm xuôi gió!
+以上|yǐshàng|prep|DĨ THƯỢNG|Trở lên|above|十八岁【以上】的人可以来。|Người từ mười tám tuổi trở lên có thể đến.
+以下|yǐxià|prep|DĨ HẠ|Trở xuống|below|五岁【以下】的孩子不用买票。|Trẻ dưới năm tuổi không cần mua vé.
+以外|yǐwài|prep|DĨ NGOẠI|Ngoài ra|outside of|除了他【以外】，我们都去。|Ngoài anh ấy ra, chúng tôi đều đi.
+以为|yǐwéi|v|DĨ VỊ|Cho rằng, tưởng rằng|to think (wrongly)|我【以为】你不来了。|Tôi tưởng bạn không đến nữa.
+一点点|yì diǎndiǎn|adv|NHẤT ĐIỂM ĐIỂM|Một chút|a little bit|我只会说【一点点】汉语。|Tôi chỉ biết nói chút ít tiếng Trung.
+一生|yìshēng|n|NHẤT SINH|Cả đời|lifetime|他【一生】都在学校工作。|Cả đời ông ấy làm việc ở trường.
+亿|yì|num|ỨC|100 triệu|hundred million|这个城市有两【亿】人？|Thành phố này có hai trăm triệu người ư?
+意见|yìjiàn|n|Ý KIẾN|Ý kiến|opinion|你有什么【意见】？|Bạn có ý kiến gì?
+意思|yìsi|n|Ý TƯ|Ý nghĩa, ý tứ|meaning|这个字是什么【意思】？|Chữ này nghĩa là gì?
+阳|yáng|n|DƯƠNG|Dương, ánh nắng|sun|【阳】光很好。|Ánh nắng rất đẹp.
+音节|yīnjié|n|ÂM TIẾT|Âm tiết|syllable|这个词有两个【音节】。|Từ này có hai âm tiết.
+音乐会|yīnyuèhuì|n|ÂM NHẠC HỘI|Buổi hòa nhạc|concert|我们去听【音乐会】。|Chúng tôi đi nghe hòa nhạc.
+银行卡|yínhángkǎ|n|NGÂN HÀNH KHẢ|Thẻ ngân hàng|bank card|我的【银行卡】丢了。|Thẻ ngân hàng của tôi bị mất.
+英文|Yīngwén|n|ANH VĂN|Tiếng anh|English|他会写【英文】。|Anh ấy biết viết tiếng Anh.
+英语|Yīngyǔ|n|ANH NGỮ|Tiếng anh|English|我在学【英语】。|Tôi đang học tiếng Anh.
+影片|yǐngpiàn|n|ẢNH PHIẾN|Bộ phim|film|这部【影片】很有名。|Bộ phim này rất nổi tiếng.
+影响|yǐngxiǎng|v|ẢNH HƯỞNG|Ảnh hưởng|to influence|天气会【影响】心情。|Thời tiết ảnh hưởng đến tâm trạng.
+永远|yǒngyuǎn|adv|VĨNH VIỄN|Mãi mãi|forever|我【永远】爱你。|Anh yêu em mãi mãi.
+油|yóu|n|DU|Dầu|oil|菜里放了一点儿【油】。|Trong món ăn cho một ít dầu.
+游客|yóukè|n|DU KHÁCH|Du khách|tourist|【游客】们很多。|Du khách rất đông.
+友好|yǒuhǎo|adj|HỮU HẢO|Thân thiện|friendly|他对人很【友好】。|Anh ấy rất thân thiện với mọi người.
+有空儿|yǒu kòngr|v|HỮU KHÔNG NHI|Rảnh rỗi|to be free|你明天【有空儿】吗？|Mai bạn có rảnh không?
+有人|yǒu rén|n|HỮU NHÂN|Có người|someone|门口【有人】。|Ở cửa có người.
+有意思|yǒu yìsi|adj|HỮU Ý TƯ|Thú vị, có ý nghĩa|interesting|这本书很【有意思】。|Quyển sách này rất thú vị.
+语言|yǔyán|n|NGỮ NGÔN|Ngôn ngữ|language|学习【语言】需要时间。|Học ngôn ngữ cần thời gian.
+原来|yuánlái|adv|NGUYÊN LAI|Hóa ra, vốn dĩ|originally|【原来】是你！|Hóa ra là bạn!
+原因|yuányīn|n|NGUYÊN NHÂN|Nguyên nhân|reason|你说说【原因】吧。|Bạn hãy nói nguyên nhân đi.
+院|yuàn|n|VIỆN|Viện, sân|courtyard|【院】里有一棵树。|Trong sân có một cái cây.
+院长|yuànzhǎng|n|VIỆN TRƯỜNG|Viện trưởng|dean|【院长】来了。|Viện trưởng đến rồi.
+院子|yuànzi|n|VIỆN TỬ|Sân, sân vườn|yard|我家有一个大【院子】。|Nhà tôi có một cái sân lớn.
+月份|yuèfèn|n|NGUYỆT PHẬN|Tháng trong năm|month|你是几【月份】出生的？|Bạn sinh vào tháng mấy?
+越|yuè|adv|VIỆT|Càng… càng…|the more|雨越下【越】大。|Mưa càng lúc càng to.
+咱|zán|pron|TAN|Tôi, ta, mình|we (inclusive)|【咱】们走吧。|Chúng mình đi thôi.
+咱们|zánmen|pron|TAN MÔN|Chúng ta|we (inclusive)|【咱们】一起去吧。|Chúng ta cùng đi nhé.
+脏|zāng|adj|TANG|Bẩn|dirty|这件衣服很【脏】。|Bộ quần áo này rất bẩn.
+早餐|zǎocān|n|TẢO XÚC|Bữa sáng|breakfast|我每天吃【早餐】。|Ngày nào tôi cũng ăn sáng.
+早晨|zǎochén|n|TẢO THẦN|Buổi sáng sớm|early morning|【早晨】的空气很好。|Không khí buổi sáng sớm rất trong lành.
+早就|zǎo jiù|adv|TẢO TỰU|Đã sớm|long ago|我【早就】知道了。|Tôi biết từ lâu rồi.
+怎么办|zěnme bàn|v|CHẨM MA BIỆN|Làm sao bây giờ?|what to do|没有钱了，【怎么办】？|Hết tiền rồi, làm sao bây giờ?
+怎样|zěnyàng|pron|CHẨM DẠNG|Như thế nào|how|你想【怎样】做？|Bạn muốn làm thế nào?
+占|zhàn|v|CHIẾM|Chiếm|to occupy|这个桌子【占】了很大地方。|Cái bàn này chiếm nhiều chỗ.
+站住|zhànzhù|v|TRẠM TRÚ|Đứng lại|stop!|你【站住】！|Đứng lại!
+长大|zhǎngdà|v|TRƯỜNG ĐẠI|Trưởng thành|to grow up|孩子们都【长大】了。|Bọn trẻ đều lớn rồi.
+找出|zhǎochū|v|TRẢO XUẤT|Tìm ra|to find out|我【找出】了一本书。|Tôi tìm ra một quyển sách.
+照顾|zhàogù|v|CHIẾU CỐ|Chăm sóc|to take care of|她在【照顾】孩子。|Cô ấy đang chăm sóc con.
+这么|zhème|adv|GIÁ MA|Như vậy|so, this way|你怎么【这么】晚才来？|Sao bạn đến muộn thế?
+这样|zhèyàng|adv|GIÁ DẠNG|Như thế này|like this|你要【这样】做。|Bạn phải làm như thế này.
+真正|zhēnzhèng|adj|CHÂN CHÍNH|Thật sự|real|他是一个【真正】的朋友。|Anh ấy là một người bạn thật sự.
+正常|zhèngcháng|adj|CHÍNH THƯỜNG|Bình thường|normal|身体很【正常】。|Cơ thể rất bình thường.
+正好|zhènghǎo|adv|CHÍNH HẢO|Vừa hay, đúng lúc|just right|你来得【正好】。|Bạn đến vừa đúng lúc.
+正确|zhèngquè|adj|CHÍNH XÁC|Chính xác, đúng đắn|correct|这个答案很【正确】。|Đáp án này rất chính xác.
+正是|zhèngshì|adv|CHÍNH THỊ|Chính là|precisely|他【正是】我要找的人。|Anh ấy chính là người tôi cần tìm.
+直接|zhíjiē|adv|TRỰC TIẾP|Trực tiếp|directly|你【直接】去找他吧。|Bạn cứ đến thẳng chỗ anh ấy.
+只要|zhǐyào|conj|CHỈ YẾU|Chỉ cần|as long as|【只要】努力就能成功。|Chỉ cần cố gắng là sẽ thành công.
+只能|zhǐnéng|adv|CHỈ NĂNG|Chỉ có thể|can only|我【只能】明天去。|Tôi chỉ có thể đi vào ngày mai.
+纸|zhǐ|n|CHỈ|Giấy|paper|请给我一张【纸】。|Cho tôi một tờ giấy.
+中餐|zhōngcān|n|TRUNG XÚC|Món ăn trung quốc|Chinese food|我喜欢吃【中餐】。|Tôi thích ăn món Trung.
+中级|zhōngjí|adj|TRUNG CẤP|Trung cấp|intermediate|他在学【中级】汉语。|Anh ấy học tiếng Trung trung cấp.
+中年|zhōngnián|n|TRUNG NIÊN|Trung niên|middle age|他是【中年】人。|Ông ấy là người trung niên.
+中小学|zhōng xiǎoxué|n|TRUNG TIỂU HỌC|Trường tiểu học và trung học|primary and secondary schools|这是一所【中小学】。|Đây là trường tiểu học và trung học.
+中心|zhōngxīn|n|TRUNG TÂM|Trung tâm|center|这是城市的【中心】。|Đây là trung tâm thành phố.
+中医|zhōngyī|n|TRUNG Y|Đông y|Chinese medicine|我想看【中医】。|Tôi muốn đi khám đông y.
+重点|zhòngdiǎn|n|TRỌNG ĐIỂM|Trọng điểm|key point|这是今天的【重点】。|Đây là trọng tâm của hôm nay.
+重视|zhòngshì|v|TRỌNG THỊ|Coi trọng|to value|我们很【重视】学习。|Chúng tôi rất coi trọng việc học.
+周|zhōu|n|CHU|Tuần|week|一【周】有七天。|Một tuần có bảy ngày.
+周末|zhōumò|n|CHU MẠT|Cuối tuần|weekend|【周末】你有空吗？|Cuối tuần bạn có rảnh không?
+周年|zhōunián|n|CHU NIÊN|Kỷ niệm năm|anniversary|今天是学校成立十【周年】。|Hôm nay là kỷ niệm mười năm thành lập trường.
+主人|zhǔrén|n|CHỦ NHÂN|Chủ nhân|host|【主人】请我们喝茶。|Chủ nhà mời chúng tôi uống trà.
+主要|zhǔyào|adj|CHỦ YẾU|Chủ yếu|main|这是【主要】的问题。|Đây là vấn đề chính.
+住房|zhùfáng|n|TRÚ PHÒNG|Nhà ở|housing|这里的【住房】很贵。|Nhà ở chỗ này rất đắt.
+住院|zhùyuàn|v|TRÚ VIỆN|Nhập viện|be hospitalized|他在医院【住院】。|Anh ấy đang nằm viện.
+装|zhuāng|v|TRANG|Lắp đặt, giả vờ|to pack|她把书【装】进包里。|Cô ấy bỏ sách vào túi.
+准确|zhǔnquè|adj|CHUẨN XÁC|Chính xác|accurate|你的发音很【准确】。|Phát âm của bạn rất chuẩn.
+自己|zìjǐ|pron|TỰ KỶ|Bản thân|oneself|我【自己】做饭。|Tôi tự nấu cơm.
+自行车|zìxíngchē|n|TỰ HÀNH XA|Xe đạp|bicycle|我骑【自行车】上学。|Tôi đạp xe đi học.
+自由|zìyóu|adj|TỰ DO|Tự do|free|我今天很【自由】。|Hôm nay tôi rất rảnh rang.
+字典|zìdiǎn|n|TỰ ĐIỂN|Từ điển|dictionary|我想买一本【字典】。|Tôi muốn mua một cuốn từ điển chữ.
+走过|zǒuguò|v|TẨU QUÁ|Đi qua|to walk past|他从门口【走过】。|Anh ấy đi ngang qua cửa.
+走进|zǒujìn|v|TẨU TIẾN|Đi vào|to walk into|他【走进】了教室。|Anh ấy bước vào lớp học.
+走开|zǒukāi|v|TẨU KHAI|Đi ra xa|to go away|请你【走开】。|Xin bạn tránh ra.
+租|zū|v|TÔ|Thuê|to rent|我想【租】一间房子。|Tôi muốn thuê một căn phòng.
+组|zǔ|n|TỔ|Nhóm, tổ|group|我们分成两【组】。|Chúng tôi chia thành hai nhóm.
+组成|zǔchéng|v|TỔ THÀNH|Cấu thành|to form|这个班由二十人【组成】。|Lớp này gồm hai mươi người.
+组长|zǔzhǎng|n|TỔ TRƯỜNG|Tổ trưởng|group leader|他是我们的【组长】。|Anh ấy là tổ trưởng của chúng tôi.
+嘴|zuǐ|n|CHUỶ|Miệng|mouth|他的【嘴】很大。|Miệng anh ấy rất to.
+最近|zuìjìn|adj|TỐI CẬN|Gần đây|recently|【最近】你忙吗？|Dạo này bạn có bận không?
+作家|zuòjiā|n|TÁC GIA|Nhà văn|writer|他是一个【作家】。|Ông ấy là một nhà văn.
+作文|zuòwén|n|TÁC VĂN|Bài văn|composition|我写了一篇【作文】。|Tôi viết một bài văn.
+作业|zuòyè|n|TÁC NGHIỆP|Bài tập|homework|今天的【作业】很多。|Bài tập hôm nay rất nhiều.
+作用|zuòyòng|n|TÁC DỤNG|Tác dụng, ảnh hưởng|effect|这个药有【作用】。|Thuốc này có tác dụng.
+座|zuò|mw|TỌA|Tòa (dùng cho núi, cầu, công trình lớn)|mw for mountains, buildings|那是一【座】山。|Đó là một ngọn núi.
+座位|zuòwèi|n|TỌA VỊ|Chỗ ngồi|seat|这个【座位】有人吗？|Chỗ này có người ngồi không?
+做到|zuòdào|v|TÁC ĐÁO|Làm được|to accomplish|你说到就要【做到】。|Bạn đã nói thì phải làm được.
+做法|zuòfǎ|n|TÁC PHÁP|Cách làm, phương pháp|way of doing|你的【做法】不对。|Cách làm của bạn không đúng.

@@ -1,0 +1,17 @@
+# Câu luyện HSK 2. Định dạng như questions-002.txt.
+
+@topic|h2gram1|HSK 2 · Ngữ pháp 1|得 nối động từ với mức độ. 比 so sánh, 没有 không bằng. 因为…所以, 虽然…但是, 如果…就.
+1|Chọn câu đúng: "Anh ấy chạy rất nhanh."|他跑得很快。;他跑很快得。;他得跑很快。;他跑的快很。|Dùng 得 sau động từ.|V + 得 + adj.|V + 得 + adj
+2|Chọn câu đúng: "Hôm nay lạnh hơn hôm qua."|今天比昨天冷。;今天比昨天很冷。;今天昨天比冷。;今天冷比昨天。|比 đứng giữa hai vế.|Không thêm 很.|A 比 B + adj
+3|Chọn câu đúng: "Tôi không bận bằng anh ấy."|我没有他忙。;我不比他没忙。;我有没他忙。;我没他有忙。|没有 so sánh không bằng.|A 没有 B + adj.|没有 + adj
+4|Chọn câu đúng: "Vì mưa nên tôi không đi."|因为下雨，所以我不去。;因为下雨，但是我不去。;虽然下雨，所以我不去。;如果下雨，所以我不去。|因为 đi với 所以.|Cặp liên từ.|因为…所以…
+5|Chọn câu đúng: "Tuy đắt nhưng rất tốt."|虽然很贵，但是很好。;虽然很贵，所以很好。;因为很贵，但是很好。;如果很贵，但是很好。|虽然 đi với 但是.|Cặp liên từ.|虽然…但是…
+6|Chọn câu đúng: "Nếu có thời gian thì tôi đến."|如果有时间，我就来。;如果有时间，我但是来。;因为有时间，我就来。;虽然有时间，我就来。|如果 đi với 就.|Cặp liên từ.|如果…就…
+
+@topic|h2gram2|HSK 2 · Ngữ pháp 2|过 từng làm, 快…了 sắp, 把 xử lý vật, 就 sớm và 才 muộn, 先…再.
+1|Chọn câu đúng: "Bạn từng ăn sủi cảo chưa?"|你吃过饺子吗？;你吃了过饺子吗？;你过吃饺子吗？;你饺子吃过吗不？|过 sau động từ.|过 = từng.|V + 过
+2|Chọn câu đúng: "Tàu sắp chạy rồi."|火车快开了。;火车开快了。;快火车开了。;火车了快开。|快…了 = sắp.|快 đứng trước động từ.|快 + V + 了
+3|Chọn câu đúng: "Xin đặt sách lên bàn."|请把书放在桌子上。;请书把放在桌子上。;请放把书在桌子上。;请把放书在桌子上。|Câu 把 đặt tân ngữ trước động từ.|Tân ngữ đứng trước động từ.|把 + N + V
+4|Chọn câu đúng: "Tôi tám giờ mới đến."|我八点才到。;我才八点到。;我八点就到。;我八点到才。|才 đứng trước động từ, diễn tả muộn.|就 diễn tả sớm.|才 = muộn
+5|Chọn câu đúng: "Ăn cơm trước rồi xem sách."|先吃饭，再看书。;吃饭先，看书再。;再吃饭，先看书。;先再吃饭看书。|先…再… sắp xếp thứ tự.|先 trước, 再 sau.|先…再…
+6|Chọn câu đúng: "Anh ấy vừa đi vừa nghe nhạc."|他一边走一边听音乐。;他一边走听音乐。;他走一边一边听音乐。;他一边一边走听音乐。|一边…一边… cho hai hành động đồng thời.|Mỗi vế có một 一边.|一边…一边…

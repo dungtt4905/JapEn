@@ -177,7 +177,7 @@ class PackagedContentTest {
     @Test
     fun scrambleChunksRebuildEverySentence() {
         val bundle = bundle()
-        val sources = bundle.jaWords.flatMap { w -> w.examples.map { ScrambleSource(w.id, it.text, it.translation, it.target, SpeechLanguage.JA) } } +
+        val sources = bundle.jaWords.filterNot { it.id.startsWith("z:") }.flatMap { w -> w.examples.map { ScrambleSource(w.id, it.text, it.translation, it.target, SpeechLanguage.JA) } } +
             bundle.patterns.flatMap { p -> p.examples.map { ScrambleSource(p.id, it.text, it.translation, it.target, SpeechLanguage.JA) } } +
             bundle.enWords.flatMap { w -> w.examples.map { ScrambleSource(w.id, it.text, it.translation, it.target, SpeechLanguage.EN) } }
         var playable = 0

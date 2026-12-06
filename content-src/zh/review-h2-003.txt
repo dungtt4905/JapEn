@@ -1,0 +1,26 @@
+# Quiz cuối bài HSK 2 (nhóm 4).
+
+@topic|zh2-g-quest|-|-
+1|Chọn câu hỏi tuổi đúng: "Con trai anh ấy bao nhiêu tuổi?"|他儿子多大了？;他儿子几大了？;他儿子怎么大了？;他儿子是不是大？|多 + adj hỏi mức độ.|几 chỉ dùng với số nhỏ.|多 + adj
+2|"Mỗi ngày" nói thế nào?|每天;几天;多天;怎么天|每 + thời gian.|每天 = ngày nào cũng.|每 + N
+3|"Cách đọc chữ này thế nào?" dùng từ nào?|怎么;多;几;每|怎么 đứng trước động từ.|Hỏi cách làm.|怎么 + V
+
+@topic|zh2-g-result|-|-
+1|"Tôi làm xong bài tập rồi" là?|我写完作业了。;我写作业完了。;我完写作业了。;我写了完作业。|完 đứng sau động từ.|V + 完 = làm xong.|V + 完
+2|"Tôi không nhìn thấy anh ấy" là?|我没看到他。;我不看到他。;我没到看他。;我看没到他。|Phủ định kết quả dùng 没.|V + 到.|没 + V + 到
+3|"Bạn nói thử xem" thể hiện bằng?|你说说。;你说说说。;你说了说。;你说一说下。|Lặp động từ làm nhẹ hành động.|Động từ một âm tiết lặp lại.|V + V
+
+@topic|zh2-g-adv2|-|-
+1|"Hôm nay hơi lạnh" là?|今天有点儿冷。;今天一点儿冷。;今天点儿有冷。;今天有冷点儿。|有点儿 + tính từ.|一点儿 đứng sau tính từ.|有点儿 + adj
+2|"Vừa về nhà là ăn cơm" là?|我一回家就吃饭。;我一回家才吃饭。;我回家一就吃饭。;我就回家一吃饭。|一…就… nối hai việc liên tiếp.|Hai việc nối tiếp nhau.|一…就…
+3|"Mười hai giờ rồi" là?|都十二点了。;就十二点了。;才十二点了。;再十二点了。|都…了 nhấn mạnh đã muộn.|Có 了 ở cuối.|都…了
+
+@topic|zh2-g-rang|-|-
+1|"Mẹ bảo tôi ngủ sớm" là?|妈妈让我早点儿睡。;妈妈我让早点儿睡。;让妈妈我早点儿睡。;妈妈睡让我早点儿。|让 + người + động từ.|Người đứng giữa hai động từ.|让 + N + V
+2|"Xin đừng nói chuyện" là?|请别说话。;请别不说话。;请没说话。;请吧说话。|别 + động từ = đừng.|Có thể dùng 不要.|别 + V
+3|Từ nào chỉ hướng đi?|往;离;跟;对|往 + hướng + động từ.|往前走 = đi về phía trước.|往 + hướng
+
+@topic|zh2-g-more|-|-
+1|"Tôi thích ăn mì nhất" là?|我最喜欢吃面条。;我喜欢最吃面条。;我最吃喜欢面条。;最我喜欢吃面条。|最 đứng trước động từ chỉ sở thích.|最 = nhất.|最 + V
+2|"Hôm nay lạnh hơn hôm qua nhiều" là?|今天比昨天冷得多。;今天比昨天得多冷。;今天比得多昨天冷。;今天冷比昨天得多。|得多 đứng sau tính từ.|Không thêm 很.|比 + adj + 得多
+3|"Cửa đang mở" (trạng thái) là?|门开着。;门开了着。;门着开。;门在开着了。|着 sau động từ chỉ trạng thái kéo dài.|着 = đang ở trạng thái.|V + 着

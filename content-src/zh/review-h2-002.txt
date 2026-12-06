@@ -1,0 +1,16 @@
+# Quiz cuối bài HSK 2 (nhóm 3).
+
+@topic|zh2-g-shide|-|-
+1|Chọn câu đúng: "Tôi đi tàu hỏa đến" (nhấn mạnh phương tiện)|我是坐火车来的。;我坐火车是来的。;是我坐火车来的了。;我是坐火车来了。|是…的 bao quanh phần nhấn mạnh.|Đặt 是 trước phần nhấn mạnh.|是…的
+2|是…的 dùng cho việc nào?|Việc đã xảy ra;Việc sắp xảy ra;Việc đang xảy ra;Việc chưa xảy ra|Dùng nhấn mạnh việc đã xảy ra.|Không dùng với việc chưa làm.|Đã xảy ra
+3|Phủ định đúng của 是…的 là?|他不是昨天来的。;他是不昨天来的。;他没是昨天来的。;他不昨天来的。|Dùng 不是…的.|不 đứng trước 是.|不是…的
+
+@topic|zh2-g-yue|-|-
+1|"Thời tiết càng ngày càng nóng" là?|天气越来越热。;天气越来越很热。;天气越越来热。;天气来越越热。|越来越 + tính từ.|Không thêm 很.|越来越 + adj
+2|"Mưa càng rơi càng to" là?|雨越下越大。;雨越来下越大。;雨下越越大。;雨越下大越。|越 + V + 越 + adj.|Hai 越 đi cùng nhau.|越…越…
+3|Câu nào dùng sai?|我越来越很喜欢。;我越来越喜欢汉语。;他越来越高了。;天越来越冷。|越来越 không thêm 很.|Bỏ 很.|越来越 + adj
+
+@topic|zh2-g-prep|-|-
+1|"Trường cách nhà tôi rất gần" là?|学校离我家很近。;学校从我家很近。;学校到我家很近。;学校跟我家很近。|离 chỉ khoảng cách.|离 + địa điểm + 近.|A 离 B 近
+2|"Tôi đi xem phim với bạn" là?|我跟朋友去看电影。;我去跟朋友看电影。;我看电影去跟朋友。;跟我朋友去电影看。|跟 + người đứng trước động từ.|跟 = cùng với.|跟 + N + V
+3|"Từ sáng đến tối" là?|从早上到晚上;离早上到晚上;对早上到晚上;给早上到晚上|从 A 到 B nghĩa là từ… đến….|Chỉ khoảng thời gian.|从…到…
