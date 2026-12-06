@@ -1,0 +1,27 @@
+# Câu luyện bổ sung cho nhóm ngữ pháp theo giáo trình. Định dạng như questions-001.txt.
+
+@topic|nguphap3|Ngữ pháp theo giáo trình|Số và tiền: 零, 两, 第, 块. Thời gian: 点, 半, 分. Câu liên động: đi trước làm sau. 吧 đề nghị, 别 đừng, 比 so sánh. Phó từ: 也 还 都 就 再. Phương vị đứng sau danh từ. 正在 đang, 可以 xin phép, V + 一下, V + 了.
+1|Số 308 đọc thế nào?|三百零八;三百八;三零八;百三八|Có số không ở giữa phải đọc 零.|308 khác 380.|Số không ở giữa → 零
+2|Chọn câu đúng: "Tôi có hai quyển sách."|我有两本书。;我有二本书。;我有本两书。;我有书两本。|Trước lượng từ dùng 两.|本 là lượng từ của sách.|两 + lượng từ
+3|Chọn câu đúng: "Chiếc áo này ba mươi hai tệ."|这件衣服三十二块。;这件衣服三十二个。;这件衣服块三十二。;这件衣服二三十块。|Giá tiền: số + 块.|Số 32 đọc là 三十二.|Số + 块
+4|Chọn câu đúng: "Hôm nay thứ Tư."|今天星期三。;今天是不星期三。;今天星期是三。;星期三是今天不。|Thời gian có thể bỏ 是.|Thứ Tư là 星期三.|Thứ: bỏ 是
+5|Chọn câu đúng: "Bây giờ bảy giờ rưỡi."|现在七点半。;现在七半点。;现在半七点。;现在七点三十分半。|Giờ rưỡi nói 点半.|Bỏ 是 được với giờ.|点 + 半
+6|Chọn câu đúng: "Ba giờ mười phút."|三点十分。;三十分点。;三分十点。;十分三点。|Giờ + 点 rồi phút + 分.|Thứ tự: giờ trước phút sau.|点 + số + 分
+7|Chọn câu đúng: "Mẹ đi siêu thị mua rau."|妈妈去超市买菜。;妈妈买菜去超市。;妈妈超市去买菜。;去妈妈超市买菜。|Hai động từ xếp theo trình tự.|Đi trước, mua sau.|V1 + nơi + V2
+8|Chọn câu đúng: "Tôi đi taxi đến sân bay."|我坐出租车去机场。;我去机场坐出租车。;我出租车坐去机场。;坐出租车去机场我。|Phương tiện đứng trước động từ chính.|坐 + phương tiện + 去.|坐 + phương tiện + 去
+9|"Chữ này đọc thế nào?" dùng từ nào?|这个字怎么读？;这个字什么读？;这个字哪儿读？;这个字几读？|怎么 hỏi cách làm, đứng trước động từ.|Không dùng 什么.|怎么 + động từ
+10|Chọn từ điền vào chỗ trống: 我们一起去吃饭（　）。|吧;吗;呢;了|Cuối câu rủ rê dùng 吧.|吗 chỉ hỏi có không.|吧 = đề nghị
+11|Chọn câu đúng: "Đừng đi ra ngoài."|别去外边。;不别去外边。;去外边别。;吧去外边。|别 + động từ nghĩa là đừng.|Có thể dùng 不要.|别 + V
+12|Chọn câu đúng: "Chị tôi lớn hơn tôi."|我姐姐比我大。;我姐姐比我很大。;我姐姐我比大。;我比姐姐大我。|A 比 B + tính từ, không thêm 很.|比 đứng giữa A và B.|A 比 B + adj
+13|Chọn từ điền vào chỗ trống: 我（　）是学生。(Tôi cũng...)|也;还;就;再|也 nghĩa là cũng, đứng sau chủ ngữ.|还 là còn.|也 = cũng
+14|Chọn từ điền vào chỗ trống: 请你（　）说一次。|再;也;就;真|再 diễn tả lặp lại việc chưa xảy ra.|Xin nói thêm một lần nữa.|再 + động từ
+15|Chọn câu đúng: "Bên ngoài siêu thị có rất nhiều xe."|超市外边有很多车。;超市有外边很多车。;外边超市有很多车不。;有超市外边很多车。|Nơi chốn + 有 + vật, từ phương vị đứng sau danh từ.|超市外边 là bên ngoài siêu thị.|Nơi + 有 + vật
+16|Chọn câu đúng: "Ngày mai tôi học ở nhà."|明天我在家学习。;我在家明天学习。;我学习在家明天。;在家我明天学习。|Thời gian đứng trước nơi chốn.|Cả hai đều trước động từ.|Thời gian + nơi chốn + V
+17|"Bạn có uống trà không?" dạng chính phản là gì?|你喝不喝茶？;你喝茶不喝茶吗？;你不喝茶喝？;你喝了不喝茶？|V + 不 + V tạo câu hỏi chính phản.|Không thêm 吗.|V + 不 + V
+18|Chọn câu đúng: "Anh ấy đang gọi điện thoại."|他正在打电话。;他打电话正在。;他正打在电话。;他在了打电话。|正在 + động từ nghĩa là đang.|Cũng có thể dùng 在.|正在 + V
+19|Chọn câu đúng: "Tôi xem sách của bạn được không?"|我可以看你的书吗？;我会看你的书吗？;我想看你的书了？;我看你的书可以不？|可以 dùng để xin phép.|Câu hỏi có 吗.|可以 = được phép
+20|Chọn câu đúng: "Xin bạn xem một chút."|请你看一下。;请你一下看。;请你看一些。;请你看了一下。|V + 一下 làm hành động nhẹ nhàng.|Đứng sau động từ.|V + 一下
+21|Chọn câu đúng: "Mẹ cho tôi một quả táo."|妈妈给我一个苹果。;妈妈给一个苹果我。;妈妈我给一个苹果。;妈妈给苹果一个我。|Câu hai tân ngữ: người trước, vật sau.|给 + người + vật.|给 + người + vật
+22|Chọn câu đúng: "Hôm qua tôi mua một quyển sách."|我昨天买了一本书。;我昨天买一本了书。;我昨天了买一本书。;我买了昨天一本书。|了 đứng sau động từ.|Có số lượng thì dùng 了.|V + 了 + số lượng
+23|"Lạnh quá!" nói thế nào?|太冷了！;太冷！;很太冷了！;冷太！|太…了 diễn tả quá mức.|Thường nhấn mạnh.|太 + adj + 了
+24|Chọn câu đúng: "Hôm nay trời mưa rồi."|今天下雨了。;今天了下雨。;今天雨下了。;今天有下雨。|下雨了 báo hiện tượng mới xảy ra.|Câu không có chủ ngữ.|下雨了

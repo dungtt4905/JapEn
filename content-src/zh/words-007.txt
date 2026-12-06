@@ -1,0 +1,44 @@
+# Từ vựng bổ sung theo giáo trình New HSK Course 1 (HSK 3.0 cấp 1), nhóm 7: người, trường học, nơi chốn, phương tiện.
+# Câu ví dụ do người soạn tự viết, không chép từ giáo trình. Định dạng như words-001.txt.
+你们|nǐmen|pron|NHĨ MÔN|các bạn, các anh chị|you (plural)|【你们】去哪儿？|Các bạn đi đâu?|【你们】都是学生吗？|Các bạn đều là học sinh à?
+他们|tāmen|pron|THA MÔN|họ, các anh ấy|they (masculine or mixed)|【他们】在学校学习汉语。|Họ học tiếng Trung ở trường.|【他们】都有狗。|Họ đều có chó.
+她们|tāmen|pron|THA MÔN|các cô ấy, họ (nữ)|they (feminine)|【她们】是我的同学。|Các cô ấy là bạn học của tôi.|【她们】想去北京。|Họ muốn đi Bắc Kinh.
+它|tā|pron|THA|nó (chỉ vật, con vật)|it|【它】是我的狗。|Nó là con chó của tôi.|【它】很大。|Nó rất to.
+它们|tāmen|pron|THA MÔN|chúng nó|they (things, animals)|【它们】都很小。|Chúng đều rất nhỏ.|【它们】在桌子上。|Chúng ở trên bàn.
+大家|dàjiā|pron|ĐẠI GIA|mọi người, các bạn|everyone|【大家】好！|Chào mọi người!|【大家】都在学校。|Mọi người đều ở trường.
+您|nín|pron|NÂM|ngài, ông, bà (lịch sự)|you (polite)|【您】好！|Xin chào ngài!|【您】想喝茶吗？|Ngài muốn uống trà không ạ?
+请问|qǐngwèn|v|THỈNH VẤN|xin hỏi|excuse me, may I ask|【请问】，医院在哪儿？|Xin hỏi, bệnh viện ở đâu?|【请问】，现在几点？|Xin hỏi, bây giờ mấy giờ?
+孩子|háizi|n|HÀI TỬ|con, đứa trẻ|child|我有两个【孩子】。|Tôi có hai đứa con.|【孩子】们都在家。|Bọn trẻ đều ở nhà.
+小朋友|xiǎopéngyou|n|TIỂU BẰNG HỮU|bé, em nhỏ|child, little friend|【小朋友】们都很高兴。|Các bé đều rất vui.|这个【小朋友】喜欢狗。|Bé này thích chó.
+哥哥|gēge|n|CA CA|anh trai|older brother|我【哥哥】在北京工作。|Anh trai tôi làm việc ở Bắc Kinh.|他是我的【哥哥】。|Anh ấy là anh trai tôi.
+姐姐|jiějie|n|TỶ TỶ|chị gái|older sister|我【姐姐】是医生。|Chị gái tôi là bác sĩ.|【姐姐】在看电视。|Chị đang xem ti vi.
+妹妹|mèimei|n|MUỘI MUỘI|em gái|younger sister|我【妹妹】八岁。|Em gái tôi tám tuổi.|【妹妹】喜欢吃苹果。|Em gái thích ăn táo.
+家人|jiārén|n|GIA NHÂN|người nhà, gia đình|family members|我很爱我的【家人】。|Tôi rất yêu gia đình mình.|【家人】都在家。|Cả nhà đều ở nhà.
+爷爷|yéye|n|GIA GIA|ông nội|grandfather (paternal)|【爷爷】在家看电视。|Ông nội ở nhà xem ti vi.|我【爷爷】喜欢喝茶。|Ông nội tôi thích uống trà.
+大学|dàxué|n|ĐẠI HỌC|đại học|university|我在北京的【大学】学习。|Tôi học ở một trường đại học ở Bắc Kinh.|这个【大学】很大。|Trường đại học này rất lớn.
+大学生|dàxuéshēng|n|ĐẠI HỌC SINH|sinh viên|university student|他是【大学生】。|Anh ấy là sinh viên.|我姐姐是【大学生】。|Chị tôi là sinh viên.
+中学|zhōngxué|n|TRUNG HỌC|trường trung học|middle or high school|我哥哥在【中学】学习。|Anh trai tôi học ở trường trung học.|这个【中学】不大。|Trường trung học này không lớn.
+中学生|zhōngxuéshēng|n|TRUNG HỌC SINH|học sinh trung học|secondary school student|他是【中学生】。|Cậu ấy là học sinh trung học.|【中学生】都喜欢看电影。|Học sinh trung học đều thích xem phim.
+小学|xiǎoxué|n|TIỂU HỌC|trường tiểu học|primary school|我妹妹在【小学】学习。|Em gái tôi học ở trường tiểu học.|【小学】在医院后面。|Trường tiểu học ở phía sau bệnh viện.
+小学生|xiǎoxuéshēng|n|TIỂU HỌC SINH|học sinh tiểu học|primary school student|【小学生】八点去学校。|Học sinh tiểu học tám giờ đến trường.|这个【小学生】很高兴。|Em học sinh tiểu học này rất vui.
+课|kè|n|KHÓA|tiết học, bài học, môn học|class, lesson|我今天没有【课】。|Hôm nay tôi không có tiết nào.|下午有汉语【课】。|Buổi chiều có tiết tiếng Trung.
+上课|shàngkè|v|THƯỢNG KHÓA|vào học, lên lớp|to attend class|我们八点【上课】。|Tám giờ chúng tôi vào học.|老师在【上课】。|Thầy giáo đang dạy.
+下课|xiàkè|v|HẠ KHÓA|tan học, hết giờ|class is over|十点【下课】。|Mười giờ tan học.|【下课】了，我们去吃饭。|Hết giờ rồi, chúng ta đi ăn cơm.
+上班|shàngbān|v|THƯỢNG BAN|đi làm|to go to work|爸爸七点【上班】。|Bố bảy giờ đi làm.|我明天不【上班】。|Ngày mai tôi không đi làm.
+下班|xiàbān|v|HẠ BAN|tan làm|to finish work|妈妈六点【下班】。|Mẹ sáu giờ tan làm.|你几点【下班】？|Mấy giờ bạn tan làm?
+病|bìng|v|BỆNH|ốm, bệnh|to be ill|他有【病】，不能去学校。|Cậu ấy ốm nên không đến trường được.|我妈妈【病】了。|Mẹ tôi bị ốm rồi.
+病人|bìngrén|n|BỆNH NHÂN|bệnh nhân|patient|医院里有很多【病人】。|Trong bệnh viện có rất nhiều bệnh nhân.|医生在看【病人】。|Bác sĩ đang khám cho bệnh nhân.
+看病|kànbìng|v|KHÁN BỆNH|đi khám bệnh|to see a doctor|我想去医院【看病】。|Tôi muốn đến bệnh viện khám bệnh.|他明天去【看病】。|Ngày mai anh ấy đi khám bệnh.
+药|yào|n|DƯỢC|thuốc|medicine|我想买【药】。|Tôi muốn mua thuốc.|你要吃【药】。|Bạn phải uống thuốc.
+休息|xiūxi|v|HƯU TỨC|nghỉ ngơi|to rest|我今天【休息】。|Hôm nay tôi nghỉ.|你累了，请【休息】。|Bạn mệt rồi, hãy nghỉ ngơi đi.
+书店|shūdiàn|n|THƯ ĐIẾM|hiệu sách|bookstore|【书店】在学校后面。|Hiệu sách ở phía sau trường.|我想去【书店】买书。|Tôi muốn đến hiệu sách mua sách.
+超市|chāoshì|n|SIÊU THỊ|siêu thị|supermarket|【超市】里有很多水果。|Trong siêu thị có rất nhiều hoa quả.|我和妈妈去【超市】。|Tôi và mẹ đi siêu thị.
+机场|jīchǎng|n|CƠ TRƯỜNG|sân bay|airport|【机场】很大。|Sân bay rất lớn.|我坐出租车去【机场】。|Tôi đi taxi đến sân bay.
+火车|huǒchē|n|HỎA XA|tàu hỏa|train|我坐【火车】去北京。|Tôi đi tàu hỏa đến Bắc Kinh.|这个【火车】很大。|Con tàu này rất to.
+车|chē|n|XA|xe|vehicle, car|我家没有【车】。|Nhà tôi không có xe.|他的【车】很漂亮。|Xe của anh ấy rất đẹp.
+开车|kāichē|v|KHAI XA|lái xe|to drive|爸爸【开车】去医院。|Bố lái xe đến bệnh viện.|我不会【开车】。|Tôi không biết lái xe.
+汽车|qìchē|n|KHÍ XA|ô tô|automobile|这个【汽车】很大。|Chiếc ô tô này rất to.|我想买一个【汽车】。|Tôi muốn mua một chiếc ô tô.
+手机|shǒujī|n|THỦ CƠ|điện thoại di động|mobile phone|我的【手机】在桌子上。|Điện thoại của tôi ở trên bàn.|他有两个【手机】。|Anh ấy có hai chiếc điện thoại.
+电话|diànhuà|n|ĐIỆN THOẠI|điện thoại; cuộc gọi|telephone; call|请给我打【电话】。|Hãy gọi điện cho tôi.|你的【电话】是多少？|Số điện thoại của bạn là bao nhiêu?
+外|wài|n|NGOẠI|bên ngoài|outside|学校【外】有一个商店。|Bên ngoài trường có một cửa hàng.|书在桌子【外】吗？|Sách ở ngoài bàn à?
+外边|wàibian|n|NGOẠI BIÊN|phía ngoài, bên ngoài|outside|【外边】在下雨。|Bên ngoài đang mưa.|他在【外边】等你。|Anh ấy đang đợi bạn bên ngoài.

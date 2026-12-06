@@ -4,5 +4,6 @@
 {"id":"zt:topic:nguphap1","name":"Ngữ pháp nền tảng","structure":"Chủ + 是 + danh từ. Chủ + 很 + tính từ. Câu + 吗？ Số + lượng từ + danh từ. 不 phủ định thói quen, 没 phủ định đã xảy ra và có."},
 {"id":"zt:topic:nguphap2","name":"Ngữ pháp mở rộng","structure":"Thời gian trước động từ. 有: ở đó có gì; 在: ở đâu. 想, 会, 能 trước động từ. 了 báo hoàn thành hoặc thay đổi. 的 đứng sau chủ sở hữu."},
 {"id":"zt:topic:hoithoai","name":"Hội thoại hằng ngày","structure":"Chào hỏi: 你好, 谢谢, 不客气, 对不起, 没关系, 再见. Hỏi tên: 你叫什么名字? Hỏi giá: 多少钱? Hỏi giờ: 几点? Hỏi nơi chốn: 在哪儿?"},
-{"id":"zt:topic:thithu","name":"Ôn và thi thử HSK1","structure":"Đề HSK1 có nghe và đọc, tổng 200 điểm, đạt từ 120. Chú ý số, giờ, lượng từ, vị trí thời gian và 不/没."}
+{"id":"zt:topic:thithu","name":"Ôn và thi thử HSK1","structure":"Đề HSK1 có nghe và đọc, tổng 200 điểm, đạt từ 120. Chú ý số, giờ, lượng từ, vị trí thời gian và 不/没."},
+{"id":"zt:topic:nguphap3","name":"Ngữ pháp theo giáo trình","structure":"Số và tiền: 零, 两, 第, 块. Thời gian: 点, 半, 分. Câu liên động: đi trước làm sau. 吧 đề nghị, 别 đừng, 比 so sánh. Phó từ: 也 还 都 就 再. Phương vị đứng sau danh từ. 正在 đang, 可以 xin phép, V + 一下, V + 了."}
 ]}

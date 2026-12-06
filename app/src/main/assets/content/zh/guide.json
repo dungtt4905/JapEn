@@ -43,6 +43,21 @@
       ]
     },
     {
+      "topicId": "zt:topic:nguphap3",
+      "title": "3. Ngữ pháp theo giáo trình",
+      "lessons": [
+        "zh-g-num",
+        "zh-g-nounpred",
+        "zh-g-serial",
+        "zh-g-ba",
+        "zh-g-adv",
+        "zh-g-loc",
+        "zh-g-aff",
+        "zh-g-keyi",
+        "zh-g-le2"
+      ]
+    },
+    {
       "topicId": "zt:topic:hoithoai",
       "title": "4. Hội thoại hằng ngày",
       "lessons": [
@@ -745,7 +760,7 @@
               "target": ""
             },
             {
-              "text": "这{zhè}个{gè}杯子{bēizi}很{hěn}漂亮{piàoliang}。",
+              "text": "这个{zhège}杯子{bēizi}很{hěn}漂亮{piàoliang}。",
               "translation": "Cái cốc này rất đẹp.",
               "target": ""
             }
@@ -907,7 +922,7 @@
           "items": [
             "Tiếng Việt thường để thời gian ở cuối câu, tiếng Trung để trước động từ.",
             "Sai: 我{wǒ}去{qù}学校{xuéxiào}七{qī}点{diǎn}. Đúng: 我{wǒ}七{qī}点{diǎn}去{qù}学校{xuéxiào}.",
-            "Thứ trong tuần: 星期{xīngqī}一{yī} đến 星期{xīngqī}六{liù}, riêng Chủ nhật là 星期{xīngqī}天{tiān}."
+            "Thứ trong tuần: 星期{xīngqī}一{yī} đến 星期{xīngqī}六{liù}, riêng Chủ nhật là 星期天{xīngqītiān}."
           ]
         },
         {
@@ -1248,9 +1263,9 @@
               "example": "我{wǒ}家{jiā}有{yǒu}四{sì}口{kǒu}人{rén}。"
             },
             {
-              "label": "你{nǐ}今{jīn}年{nián}几{jǐ}岁{suì}？",
+              "label": "你{nǐ}今年{jīnnián}几{jǐ}岁{suì}？",
               "value": "Năm nay bạn mấy tuổi?",
-              "example": "我{wǒ}今{jīn}年{nián}二{èr}十{shí}岁{suì}。"
+              "example": "我{wǒ}今年{jīnnián}二{èr}十{shí}岁{suì}。"
             },
             {
               "label": "他{tā}是{shì}我{wǒ}的{de}...",
@@ -1284,7 +1299,7 @@
           "title": "Mẫu câu",
           "rows": [
             {
-              "label": "这{zhè}个{gè}多少{duōshao}钱{qián}？",
+              "label": "这个{zhège}多少{duōshao}钱{qián}？",
               "value": "Cái này bao nhiêu tiền?",
               "example": "三{sān}块{kuài}五{wǔ}。"
             },
@@ -1376,9 +1391,9 @@
               "example": "我{wǒ}想{xiǎng}喝{hē}茶{chá}。"
             },
             {
-              "label": "很{hěn}好{hǎo}吃{chī}！",
+              "label": "很{hěn}好吃{hǎochī}！",
               "value": "Rất ngon!",
-              "example": "这{zhè}个{gè}菜{cài}很{hěn}好{hǎo}吃{chī}。"
+              "example": "这个{zhège}菜{cài}很{hěn}好吃{hǎochī}。"
             }
           ]
         },
@@ -1515,6 +1530,639 @@
           ]
         }
       ]
+    },
+    {
+      "id": "zh-g-num",
+      "topicId": "zt:topic:nguphap3",
+      "title": "Số đếm, tiền và số thứ tự",
+      "english": "Numbers and money",
+      "summary": "Số từ 11 trở lên ghép từ 十{shí}, 百{bǎi}. 零{líng} đọc khi có số không ở giữa. Tiền nói bằng 块{kuài} (khẩu ngữ), 元{yuán} (văn viết); 第{dì} đứng trước số để chỉ thứ tự.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Cách đọc số",
+          "rows": [
+            {
+              "label": "11 đến 19",
+              "value": "十{shí} + số",
+              "example": "十{shí}五{wǔ}"
+            },
+            {
+              "label": "20, 30...",
+              "value": "số + 十{shí}",
+              "example": "二{èr}十{shí}, 三{sān}十{shí}"
+            },
+            {
+              "label": "21 đến 99",
+              "value": "số + 十{shí} + số",
+              "example": "二{èr}十{shí}二{èr}, 九{jiǔ}十{shí}九{jiǔ}"
+            },
+            {
+              "label": "100 trở lên",
+              "value": "số + 百{bǎi}",
+              "example": "三{sān}百{bǎi}, 九{jiǔ}百{bǎi}九{jiǔ}十{shí}九{jiǔ}"
+            },
+            {
+              "label": "Có số không ở giữa",
+              "value": "dùng 零{líng}",
+              "example": "一{yì}百{bǎi}零{líng}五{wǔ}"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Tiền và thứ tự",
+          "rows": [
+            {
+              "label": "Tiền (khẩu ngữ)",
+              "value": "số + 块{kuài}",
+              "example": "这个{zhège}五{wǔ}块{kuài}, 三{sān}块{kuài}二{èr}"
+            },
+            {
+              "label": "Tiền (văn viết)",
+              "value": "số + 元{yuán}",
+              "example": "十{shí}五{wǔ}元{yuán}"
+            },
+            {
+              "label": "Số thứ tự",
+              "value": "第{dì} + số + lượng từ",
+              "example": "第{dì}一{yī}次{cì}, 第{dì}三{sān}个{gè}"
+            },
+            {
+              "label": "Trước lượng từ",
+              "value": "dùng 两{liǎng}, không dùng 二{èr}",
+              "example": "两{liǎng}个{gè}人{rén}, 两{liǎng}杯{bēi}茶{chá}"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Dễ nhầm",
+          "items": [
+            "二{èr} dùng khi đọc số, đếm; 两{liǎng} dùng trước lượng từ: 两{liǎng}个{gè}, 两{liǎng}本{běn}.",
+            "Số điện thoại đọc từng chữ số; số 1 đọc là yāo trong khẩu ngữ, nhưng ở mức HSK1 vẫn có thể đọc yī."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "这个{zhège}杯子{bēizi}二{èr}十{shí}八{bā}块{kuài}。",
+              "translation": "Cái cốc này hai mươi tám tệ.",
+              "target": ""
+            },
+            {
+              "text": "我{wǒ}有{yǒu}两{liǎng}百{bǎi}块{kuài}钱{qián}。",
+              "translation": "Tôi có hai trăm tệ.",
+              "target": ""
+            },
+            {
+              "text": "这{zhè}是{shì}我{wǒ}第{dì}一{yī}次{cì}来{lái}这里{zhèlǐ}。",
+              "translation": "Đây là lần đầu tiên tôi đến đây.",
+              "target": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh-g-nounpred",
+      "topicId": "zt:topic:nguphap3",
+      "title": "Câu vị ngữ danh từ và cách nói giờ giấc",
+      "english": "Nominal predicate and time",
+      "summary": "Với ngày tháng, thứ, tuổi, số lượng, có thể bỏ 是{shì}: vị ngữ là danh từ hoặc cụm số lượng. Giờ nói bằng 点{diǎn}, rưỡi là 半{bàn}, phút là 分{fēn}.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Bỏ 是 khi nào",
+          "rows": [
+            {
+              "label": "Thứ, ngày",
+              "value": "今天{jīntiān}星期{xīngqī}五{wǔ}。",
+              "example": "Hôm nay thứ Sáu"
+            },
+            {
+              "label": "Tuổi",
+              "value": "我{wǒ}二{èr}十{shí}岁{suì}。",
+              "example": "Tôi hai mươi tuổi"
+            },
+            {
+              "label": "Giờ",
+              "value": "现在{xiànzài}八{bā}点{diǎn}半{bàn}。",
+              "example": "Bây giờ tám giờ rưỡi"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Nói giờ",
+          "rows": [
+            {
+              "label": "Giờ chẵn",
+              "value": "số + 点{diǎn}",
+              "example": "七{qī}点{diǎn}"
+            },
+            {
+              "label": "Giờ rưỡi",
+              "value": "数{shù} + 点{diǎn}半{bàn}",
+              "example": "三{sān}点{diǎn}半{bàn}"
+            },
+            {
+              "label": "Giờ và phút",
+              "value": "点{diǎn} + số + 分{fēn}",
+              "example": "八{bā}点{diǎn}十{shí}五{wǔ}分{fēn}"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Lưu ý",
+          "items": [
+            "Câu vị ngữ danh từ chỉ dùng với thời gian, tuổi, giá tiền. Không bỏ 是{shì} khi nói nghề nghiệp, quốc tịch.",
+            "Phủ định của câu bỏ 是{shì} phải thêm 不{bú}是{shì}: 今天{jīntiān}不{bú}是{shì}星期{xīngqī}五{wǔ}."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "明天{míngtiān}星期{xīngqī}六{liù}。",
+              "translation": "Ngày mai là thứ Bảy.",
+              "target": ""
+            },
+            {
+              "text": "我{wǒ}妹妹{mèimei}今年{jīnnián}九{jiǔ}岁{suì}。",
+              "translation": "Em gái tôi năm nay chín tuổi.",
+              "target": ""
+            },
+            {
+              "text": "现在{xiànzài}是{shì}六{liù}点{diǎn}半{bàn}。",
+              "translation": "Bây giờ là sáu giờ rưỡi.",
+              "target": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh-g-serial",
+      "topicId": "zt:topic:nguphap3",
+      "title": "Câu liên động và 怎么 hỏi cách thức",
+      "english": "Serial verbs and zenme",
+      "summary": "Câu liên động có hai động từ cùng chủ ngữ, xếp theo thứ tự xảy ra. 怎么{zěnme} + động từ hỏi cách làm.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "Chủ + động từ 1 + động từ 2",
+              "value": "làm A để làm B",
+              "example": "我{wǒ}去{qù}商店{shāngdiàn}买{mǎi}水果{shuǐguǒ}。"
+            },
+            {
+              "label": "Phương tiện + 去{qù}",
+              "value": "đi bằng gì",
+              "example": "我{wǒ}坐{zuò}火车{huǒchē}去{qù}北京{Běijīng}。"
+            },
+            {
+              "label": "怎么{zěnme} + động từ",
+              "value": "làm thế nào",
+              "example": "这个{zhège}字{zì}怎么{zěnme}写{xiě}？"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "Thứ tự động từ trong tiếng Trung theo trình tự thật: đi trước, mua sau.",
+            "怎么{zěnme} hỏi cách làm; 怎么样{zěnmeyàng} hỏi tình hình (bài khác)."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "他{tā}去{qù}超市{chāoshì}买{mǎi}鸡蛋{jīdàn}。",
+              "translation": "Anh ấy đến siêu thị mua trứng.",
+              "target": ""
+            },
+            {
+              "text": "你{nǐ}怎么{zěnme}去{qù}机场{jīchǎng}？",
+              "translation": "Bạn đến sân bay bằng cách nào?",
+              "target": ""
+            },
+            {
+              "text": "我们{wǒmen}坐{zuò}出租车{chūzūchē}回{huí}家{jiā}。",
+              "translation": "Chúng tôi đi taxi về nhà.",
+              "target": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh-g-ba",
+      "topicId": "zt:topic:nguphap3",
+      "title": "Các từ 吧, 别 và 比",
+      "english": "Ba, bie and bi",
+      "summary": "吧{ba} làm câu nhẹ nhàng: đề nghị hoặc đoán. 别{bié} nghĩa là đừng. 比{bǐ} so sánh hơn.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Ba cách dùng",
+          "rows": [
+            {
+              "label": "Câu + 吧{ba}",
+              "value": "đề nghị, rủ rê",
+              "example": "我们{wǒmen}走{zǒu}吧{ba}。"
+            },
+            {
+              "label": "Câu + 吧{ba}？",
+              "value": "đoán, xin xác nhận",
+              "example": "你{nǐ}是{shì}老师{lǎoshī}吧{ba}？"
+            },
+            {
+              "label": "别{bié} + động từ",
+              "value": "đừng...",
+              "example": "别{bié}去{qù}外边{wàibian}。"
+            },
+            {
+              "label": "A 比{bǐ} B + tính từ",
+              "value": "A hơn B",
+              "example": "我{wǒ}比{bǐ}他{tā}高{gāo}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Dễ nhầm",
+          "items": [
+            "吧{ba} khác 吗{ma}: 吗{ma} hỏi có hay không, 吧{ba} đề nghị hoặc đoán nghiêng về đúng.",
+            "Với 比{bǐ}, thường không thêm 很{hěn}: nói 他{tā}比{bǐ}我{wǒ}大{dà}, không nói 他{tā}比{bǐ}我{wǒ}很{hěn}大{dà}.",
+            "别{bié} là cách nói ngắn của 不要{búyào}."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "我们{wǒmen}一起{yìqǐ}吃{chī}饭{fàn}吧{ba}。",
+              "translation": "Chúng ta cùng ăn cơm nhé.",
+              "target": ""
+            },
+            {
+              "text": "别{bié}在{zài}这儿{zhèr}说话{shuōhuà}。",
+              "translation": "Đừng nói chuyện ở đây.",
+              "target": ""
+            },
+            {
+              "text": "今天{jīntiān}比{bǐ}昨天{zuótiān}冷{lěng}。",
+              "translation": "Hôm nay lạnh hơn hôm qua.",
+              "target": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh-g-adv",
+      "topicId": "zt:topic:nguphap3",
+      "title": "Phó từ: 也, 还, 都, 就, 再, 真",
+      "english": "Adverbs",
+      "summary": "Phó từ đứng trước động từ hoặc tính từ, sau chủ ngữ. Khi có 不{bù} thì phó từ đứng trước 不{bù} (trừ vài trường hợp).",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Ý nghĩa",
+          "rows": [
+            {
+              "label": "也{yě}",
+              "value": "cũng",
+              "example": "我{wǒ}也{yě}是{shì}学生{xuésheng}。"
+            },
+            {
+              "label": "还{hái}",
+              "value": "còn, vẫn",
+              "example": "他{tā}还{hái}在{zài}学校{xuéxiào}。"
+            },
+            {
+              "label": "都{dōu}",
+              "value": "đều",
+              "example": "我们{wǒmen}都{dōu}去{qù}。"
+            },
+            {
+              "label": "就{jiù}",
+              "value": "ngay, đã, chính là",
+              "example": "我{wǒ}八{bā}点{diǎn}就{jiù}到{dào}了{le}。"
+            },
+            {
+              "label": "再{zài}",
+              "value": "lại (chưa xảy ra)",
+              "example": "明天{míngtiān}再{zài}来{lái}。"
+            },
+            {
+              "label": "真{zhēn}",
+              "value": "thật, quá",
+              "example": "真{zhēn}漂亮{piàoliang}！"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Thứ tự",
+          "items": [
+            "Chủ ngữ + phó từ + động từ: 我{wǒ}也{yě}去{qù}.",
+            "Có nhiều phó từ: 也{yě} đứng trước 都{dōu}: 我们{wǒmen}也{yě}都{dōu}去{qù}.",
+            "再{zài} chỉ việc chưa xảy ra; việc đã lặp lại không dùng 再{zài}."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "他{tā}也{yě}不{bù}喝{hē}茶{chá}。",
+              "translation": "Anh ấy cũng không uống trà.",
+              "target": ""
+            },
+            {
+              "text": "你们{nǐmen}都{dōu}有{yǒu}手机{shǒujī}吗{ma}？",
+              "translation": "Các bạn đều có điện thoại à?",
+              "target": ""
+            },
+            {
+              "text": "请{qǐng}再{zài}说{shuō}一{yí}次{cì}。",
+              "translation": "Xin nói lại một lần nữa.",
+              "target": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh-g-loc",
+      "topicId": "zt:topic:nguphap3",
+      "title": "Phương vị, giới từ 在 và câu tồn tại",
+      "english": "Locations",
+      "summary": "Từ phương vị đứng sau danh từ. 在{zài} + nơi chốn đặt trước động từ. Câu tồn tại: nơi chốn + 有{yǒu} + vật.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "Danh từ + 上{shàng}/下{xià}/里{lǐ}/外{wài}",
+              "value": "vị trí",
+              "example": "桌子{zhuōzi}上{shàng}, 学校{xuéxiào}外边{wàibian}"
+            },
+            {
+              "label": "在{zài} + nơi + động từ",
+              "value": "làm ở đâu",
+              "example": "我{wǒ}在{zài}家{jiā}学习{xuéxí}。"
+            },
+            {
+              "label": "Nơi + 有{yǒu} + vật",
+              "value": "ở đó có gì",
+              "example": "书店{shūdiàn}里{lǐ}有{yǒu}很{hěn}多{duō}书{shū}。"
+            },
+            {
+              "label": "Thời gian + nơi chốn + động từ",
+              "value": "thứ tự trạng ngữ",
+              "example": "明天{míngtiān}上午{shàngwǔ}我{wǒ}在{zài}学校{xuéxiào}学习{xuéxí}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Thứ tự trạng ngữ",
+          "items": [
+            "Thời gian đứng trước nơi chốn: 我{wǒ}明天{míngtiān}在{zài}家{jiā}休息{xiūxi}.",
+            "Nơi chốn đứng trước động từ, không đứng sau như tiếng Việt: 我{wǒ}在{zài}家{jiā}吃{chī}饭{fàn}."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "我们{wǒmen}在{zài}书店{shūdiàn}买{mǎi}书{shū}。",
+              "translation": "Chúng tôi mua sách ở hiệu sách.",
+              "target": ""
+            },
+            {
+              "text": "超市{chāoshì}外边{wàibian}有{yǒu}很{hěn}多{duō}车{chē}。",
+              "translation": "Bên ngoài siêu thị có rất nhiều xe.",
+              "target": ""
+            },
+            {
+              "text": "他{tā}明天{míngtiān}下午{xiàwǔ}在{zài}医院{yīyuàn}工作{gōngzuò}。",
+              "translation": "Chiều mai anh ấy làm việc ở bệnh viện.",
+              "target": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh-g-aff",
+      "topicId": "zt:topic:nguphap3",
+      "title": "Câu hỏi chính phản, 怎么样 và 在, 要",
+      "english": "Affirmative-negative questions",
+      "summary": "Hỏi chính phản đặt động từ khẳng định rồi phủ định liền nhau. 怎么样{zěnmeyàng} hỏi nhận xét. 正在{zhèngzài} hoặc 在{zài} diễn tả đang diễn ra, 要{yào} diễn tả sắp hoặc muốn.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "V + 不{bù} + V",
+              "value": "có... không",
+              "example": "你{nǐ}去{qù}不{bú}去{qù}？"
+            },
+            {
+              "label": "Tính từ + 不{bù} + tính từ",
+              "value": "có... không",
+              "example": "这个{zhège}贵{guì}不{bú}贵{guì}？"
+            },
+            {
+              "label": "……怎么样{zěnmeyàng}？",
+              "value": "... thế nào",
+              "example": "今天{jīntiān}天气{tiānqì}怎么样{zěnmeyàng}？"
+            },
+            {
+              "label": "正在{zhèngzài}/在{zài} + động từ",
+              "value": "đang",
+              "example": "我{wǒ}正在{zhèngzài}吃{chī}饭{fàn}。"
+            },
+            {
+              "label": "要{yào} + động từ",
+              "value": "muốn, sắp",
+              "example": "我{wǒ}要{yào}去{qù}超市{chāoshì}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Lưu ý",
+          "items": [
+            "Câu hỏi chính phản không thêm 吗{ma}.",
+            "要{yào} vừa là muốn, vừa là sắp; phủ định của \"muốn\" là 不{bù}想{xiǎng}, không dùng 不要{búyào}.",
+            "在{zài} vừa là giới từ vừa là phó từ chỉ đang diễn ra; xem ngữ cảnh."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "你{nǐ}喝{hē}不{bù}喝{hē}茶{chá}？",
+              "translation": "Bạn có uống trà không?",
+              "target": ""
+            },
+            {
+              "text": "你{nǐ}的{de}工作{gōngzuò}怎么样{zěnmeyàng}？",
+              "translation": "Công việc của bạn thế nào?",
+              "target": ""
+            },
+            {
+              "text": "他{tā}正在{zhèngzài}看{kàn}电视{diànshì}。",
+              "translation": "Anh ấy đang xem ti vi.",
+              "target": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh-g-keyi",
+      "topicId": "zt:topic:nguphap3",
+      "title": "可以, 一下 và câu hai tân ngữ",
+      "english": "Keyi, yixia, double objects",
+      "summary": "可以{kěyǐ} xin hoặc cho phép. Động từ + 一下{yíxià} làm hành động nhẹ nhàng, ngắn. Một số động từ mang hai tân ngữ: cho ai cái gì.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "可以{kěyǐ} + động từ",
+              "value": "được phép, có thể",
+              "example": "我{wǒ}可以{kěyǐ}坐{zuò}这儿{zhèr}吗{ma}？"
+            },
+            {
+              "label": "V + 一下{yíxià}",
+              "value": "làm một chút",
+              "example": "请{qǐng}等{děng}一下{yíxià}。"
+            },
+            {
+              "label": "V + người + vật",
+              "value": "cho ai cái gì",
+              "example": "他{tā}给{gěi}我{wǒ}一{yì}杯{bēi}茶{chá}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Phân biệt",
+          "items": [
+            "可以{kěyǐ} xin phép, 能{néng} nói về khả năng, 会{huì} nói về kỹ năng.",
+            "Phủ định của 可以{kěyǐ} khi xin phép là 不{bù}可以{kěyǐ} hoặc 不{bù}行{xíng}.",
+            "Câu hai tân ngữ: người đứng trước, vật đứng sau."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "你{nǐ}可以{kěyǐ}看{kàn}一下{yíxià}我{wǒ}的{de}手机{shǒujī}。",
+              "translation": "Bạn có thể xem qua điện thoại của tôi.",
+              "target": ""
+            },
+            {
+              "text": "老师{lǎoshī}问{wèn}我{wǒ}一{yí}个{gè}问题{wèntí}。",
+              "translation": "Thầy giáo hỏi tôi một câu.",
+              "target": ""
+            },
+            {
+              "text": "请{qǐng}给{gěi}我{wǒ}两{liǎng}杯{bēi}水{shuǐ}。",
+              "translation": "Cho tôi hai cốc nước.",
+              "target": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh-g-le2",
+      "topicId": "zt:topic:nguphap3",
+      "title": "了 chỉ hoàn thành, 太…了 và các câu đặc biệt",
+      "english": "Le and special sentences",
+      "summary": "了{le} sau động từ báo hoàn thành. 太{tài}…了{le} nhấn mạnh quá mức. Có câu không có chủ ngữ như 下雨{xiàyǔ}了{le}. Một số động từ tách (离{lí}合{hé}词{cí}) chèn thành phần ở giữa.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "V + 了{le} + số + lượng từ + N",
+              "value": "đã làm",
+              "example": "我{wǒ}看{kàn}了{le}一{yí}个{gè}电影{diànyǐng}。"
+            },
+            {
+              "label": "太{tài} + adj + 了{le}",
+              "value": "quá...",
+              "example": "太{tài}贵{guì}了{le}！"
+            },
+            {
+              "label": "下雨{xiàyǔ}了{le} / 下{xià}雪{xuě}了{le}",
+              "value": "câu không có chủ ngữ",
+              "example": "昨天{zuótiān}下{xià}雪{xuě}了{le}。"
+            },
+            {
+              "label": "Động từ tách",
+              "value": "chèn thành phần vào giữa",
+              "example": "看病{kànbìng} → 看{kàn}了{le}一{yí}次{cì}病{bìng}"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "了{le} sau động từ cần có số lượng hoặc đối tượng rõ ràng: 我{wǒ}买{mǎi}了{le}一{yì}本{běn}书{shū}.",
+            "Phủ định việc đã xảy ra: 没{méi} + động từ, bỏ 了{le}.",
+            "Ví dụ động từ tách: 看病{kànbìng}, 上课{shàngkè}, 说话{shuōhuà}."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "我们{wǒmen}昨天{zuótiān}看{kàn}了{le}一{yí}个{gè}电影{diànyǐng}。",
+              "translation": "Hôm qua chúng tôi xem một bộ phim.",
+              "target": ""
+            },
+            {
+              "text": "今天{jīntiān}太{tài}冷{lěng}了{le}。",
+              "translation": "Hôm nay lạnh quá.",
+              "target": ""
+            },
+            {
+              "text": "他们{tāmen}在{zài}上课{shàngkè}。",
+              "translation": "Họ đang học.",
+              "target": ""
+            }
+          ]
+        }
+      ]
     }
   ],
   "questions": {
@@ -1614,6 +2262,30 @@
     "zq:thithu-14": "zh-exam-tips",
     "zq:thithu-15": "zh-exam-tips",
     "zq:thithu-16": "zh-exam-tips",
+    "zq:nguphap3-01": "zh-g-le2",
+    "zq:nguphap3-02": "zh-g-le2",
+    "zq:nguphap3-03": "zh-g-le2",
+    "zq:nguphap3-04": "zh-g-le2",
+    "zq:nguphap3-05": "zh-g-le2",
+    "zq:nguphap3-06": "zh-g-le2",
+    "zq:nguphap3-07": "zh-g-le2",
+    "zq:nguphap3-08": "zh-g-le2",
+    "zq:nguphap3-09": "zh-g-le2",
+    "zq:nguphap3-10": "zh-g-le2",
+    "zq:nguphap3-11": "zh-g-le2",
+    "zq:nguphap3-12": "zh-g-le2",
+    "zq:nguphap3-13": "zh-g-le2",
+    "zq:nguphap3-14": "zh-g-le2",
+    "zq:nguphap3-15": "zh-g-le2",
+    "zq:nguphap3-16": "zh-g-le2",
+    "zq:nguphap3-17": "zh-g-le2",
+    "zq:nguphap3-18": "zh-g-le2",
+    "zq:nguphap3-19": "zh-g-le2",
+    "zq:nguphap3-20": "zh-g-le2",
+    "zq:nguphap3-21": "zh-g-le2",
+    "zq:nguphap3-22": "zh-g-le2",
+    "zq:nguphap3-23": "zh-g-le2",
+    "zq:nguphap3-24": "zh-g-le2",
     "zb:pinyin-01": "zh-pinyin",
     "zb:pinyin-02": "zh-pinyin",
     "zb:pinyin-03": "zh-pinyin",
@@ -1694,6 +2366,33 @@
     "zb:exam-tips-03": "zh-exam-tips",
     "zb:exam-review-01": "zh-exam-review",
     "zb:exam-review-02": "zh-exam-review",
-    "zb:exam-review-03": "zh-exam-review"
+    "zb:exam-review-03": "zh-exam-review",
+    "zb:g-num-01": "zh-g-num",
+    "zb:g-num-02": "zh-g-num",
+    "zb:g-num-03": "zh-g-num",
+    "zb:g-nounpred-01": "zh-g-nounpred",
+    "zb:g-nounpred-02": "zh-g-nounpred",
+    "zb:g-nounpred-03": "zh-g-nounpred",
+    "zb:g-serial-01": "zh-g-serial",
+    "zb:g-serial-02": "zh-g-serial",
+    "zb:g-serial-03": "zh-g-serial",
+    "zb:g-ba-01": "zh-g-ba",
+    "zb:g-ba-02": "zh-g-ba",
+    "zb:g-ba-03": "zh-g-ba",
+    "zb:g-adv-01": "zh-g-adv",
+    "zb:g-adv-02": "zh-g-adv",
+    "zb:g-adv-03": "zh-g-adv",
+    "zb:g-loc-01": "zh-g-loc",
+    "zb:g-loc-02": "zh-g-loc",
+    "zb:g-loc-03": "zh-g-loc",
+    "zb:g-aff-01": "zh-g-aff",
+    "zb:g-aff-02": "zh-g-aff",
+    "zb:g-aff-03": "zh-g-aff",
+    "zb:g-keyi-01": "zh-g-keyi",
+    "zb:g-keyi-02": "zh-g-keyi",
+    "zb:g-keyi-03": "zh-g-keyi",
+    "zb:g-le2-01": "zh-g-le2",
+    "zb:g-le2-02": "zh-g-le2",
+    "zb:g-le2-03": "zh-g-le2"
   }
 }

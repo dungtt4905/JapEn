@@ -25,3 +25,9 @@ Khu mới `Area.ZH` cho người mới hoàn toàn. Mô hình giống khu Logist
 - Chưa có theme riêng (Scene.CHINA, cờ, màu); khu dùng giao diện chung.
 - Cấu trúc đề HSK1 ghi theo hiểu biết chung, cần đối chiếu thông báo chính thức mới nhất.
 - Nội dung HSK2 trở lên chưa có.
+
+## Cập nhật theo giáo trình New HSK Course 1 (HSK 3.0 cấp 1)
+- Tham khảo (không chép nguyên văn): `docs/tham-dinh/hsk-course-1.md`, `hsk-course-1-workbook.md`, `tong-hop-tu-vung.md`. Bảng từ cuối sách bị OCR mất dòng, chỉ đọc được khoảng 200 từ.
+- Từ vựng: 149 → 283 từ (words-007..009), thêm các từ trong sách còn thiếu và từ chức năng. Câu ví dụ tự soạn.
+- Ngữ pháp: thêm nhóm "Ngữ pháp theo giáo trình" 9 bài (số và tiền, câu vị ngữ danh từ, liên động, 吧/别/比, phó từ, phương vị, chính phản, 可以/一下/hai tân ngữ, 了/太…了), kèm 27 câu quiz và 24 câu luyện.
+- Còn thiếu so với sách: khoảng 160 từ trong tệp tổng hợp (440 từ), chưa có hội thoại theo từng bài của sách, chưa có bài tập kiểu workbook (nghe điền thanh mẫu, vận mẫu).

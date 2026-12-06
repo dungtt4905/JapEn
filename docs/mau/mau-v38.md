@@ -2790,6 +2790,24 @@ Công ty gom hàng của 6 chủ hàng nhỏ vào một container, mua chỗ c�
 - 他{tā}不{bú}是{shì}学生{xuésheng}。
   - Anh ấy không phải học sinh.
 
+### 还（hái） — adv
+- Hán Việt: HOÀN
+- Nghĩa: còn, vẫn
+- English: still, also
+- 他{tā}还{hái}在{zài}学校{xuéxiào}。
+  - Anh ấy vẫn còn ở trường.
+- 我{wǒ}想{xiǎng}买{mǎi}水果{shuǐguǒ}，还{hái}想{xiǎng}买{mǎi}茶{chá}。
+  - Tôi muốn mua hoa quả, còn muốn mua trà.
+
+### 它（tā） — pron
+- Hán Việt: THA
+- Nghĩa: nó (chỉ vật, con vật)
+- English: it
+- 它{tā}是{shì}我{wǒ}的{de}狗{gǒu}。
+  - Nó là con chó của tôi.
+- 它{tā}很{hěn}大{dà}。
+  - Nó rất to.
+
 ### 会（huì） — v
 - Hán Việt: HỘI
 - Nghĩa: biết (nhờ học); sẽ
@@ -2826,6 +2844,15 @@ Công ty gom hàng của 6 chủ hàng nhỏ vào một container, mua chỗ c�
 - 商店{shāngdiàn}八{bā}点{diǎn}开{kāi}门{mén}。
   - Tám giờ cửa hàng mở cửa.
 
+### 爷爷（yéye） — n
+- Hán Việt: GIA GIA
+- Nghĩa: ông nội
+- English: grandfather (paternal)
+- 爷爷{yéye}在{zài}家{jiā}看{kàn}电视{diànshì}。
+  - Ông nội ở nhà xem ti vi.
+- 我{wǒ}爷爷{yéye}喜欢{xǐhuan}喝{hē}茶{chá}。
+  - Ông nội tôi thích uống trà.
+
 ### 都（dōu） — adv
 - Hán Việt: ĐÔ
 - Nghĩa: đều, cả
@@ -2834,6 +2861,24 @@ Công ty gom hàng của 6 chủ hàng nhỏ vào một container, mua chỗ c�
   - Chúng tôi đều đi Bắc Kinh.
 - 他们{tāmen}都{dōu}喜欢{xǐhuan}吃{chī}苹果{píngguǒ}。
   - Họ đều thích ăn táo.
+
+### 手机（shǒujī） — n
+- Hán Việt: THỦ CƠ
+- Nghĩa: điện thoại di động
+- English: mobile phone
+- 我{wǒ}的{de}手机{shǒujī}在{zài}桌子{zhuōzi}上{shàng}。
+  - Điện thoại của tôi ở trên bàn.
+- 他{tā}有{yǒu}两{liǎng}个{gè}手机{shǒujī}。
+  - Anh ấy có hai chiếc điện thoại.
+
+### 早饭（zǎofàn） — n
+- Hán Việt: TẢO PHẠN
+- Nghĩa: bữa sáng
+- English: breakfast
+- 我{wǒ}七{qī}点{diǎn}吃{chī}早饭{zǎofàn}。
+  - Bảy giờ tôi ăn sáng.
+- 早饭{zǎofàn}有{yǒu}包子{bāozi}和{hé}茶{chá}。
+  - Bữa sáng có bánh bao và trà.
 
 ### 上午（shàngwǔ） — n
 - Hán Việt: THƯỢNG NGỌ
@@ -2852,6 +2897,24 @@ Công ty gom hàng của 6 chủ hàng nhỏ vào một container, mua chỗ c�
   - Mười giờ tôi đi ngủ.
 - 他{tā}在{zài}家{jiā}睡觉{shuìjiào}。
   - Anh ấy đang ngủ ở nhà.
+
+### 米饭（mǐfàn） — n
+- Hán Việt: MỄ PHẠN
+- Nghĩa: cơm
+- English: cooked rice
+- 我{wǒ}想{xiǎng}吃{chī}米饭{mǐfàn}。
+  - Tôi muốn ăn cơm.
+- 米饭{mǐfàn}多少{duōshao}钱{qián}？
+  - Cơm bao nhiêu tiền?
+
+### 晚上（wǎnshang） — n
+- Hán Việt: VÃN THƯỢNG
+- Nghĩa: buổi tối
+- English: evening
+- 我{wǒ}晚上{wǎnshang}在{zài}家{jiā}看{kàn}电视{diànshì}。
+  - Buổi tối tôi ở nhà xem ti vi.
+- 晚上{wǎnshang}你{nǐ}想{xiǎng}吃{chī}什么{shénme}？
+  - Tối nay bạn muốn ăn gì?
 
 ## Câu tiếng Trung
 
@@ -2890,6 +2953,13 @@ Chữ 三{sān} viết nét nào trước?
 - Cấu trúc: Động từ + 了{le}
 - Lưu ý: Không phải thì quá khứ nói chung.
 
+### zq:nguphap3-20
+Chọn câu đúng: "Xin bạn xem một chút."
+- **请{qǐng}你{nǐ}看{kàn}一下{yíxià}。** / 请{qǐng}你{nǐ}一下{yíxià}看{kàn}。 / 请{qǐng}你{nǐ}看{kàn}一些{yìxiē}。 / 请{qǐng}你{nǐ}看{kàn}了{le}一下{yíxià}。
+- V + 一下{yíxià} làm hành động nhẹ nhàng.
+- Cấu trúc: V + 一下{yíxià}
+- Lưu ý: Đứng sau động từ.
+
 ### zb:g-de-01
 "Sách của tôi" nói thế nào?
 - **我{wǒ}的{de}书{shū}** / 书{shū}我{wǒ}的{de} / 我{wǒ}书{shū}的{de} / 的{de}我{wǒ}书{shū}
@@ -2919,3 +2989,17 @@ Nghe hội thoại: Nhà B có mấy người?
 - B nói 四{sì}口{kǒu}人{rén}: bốn người.
 - Cấu trúc: 四{sì}口{kǒu}人{rén} = bốn người
 - Lưu ý: 口{kǒu} là lượng từ của người trong nhà.
+
+### zq:amthanh-03
+Chữ 骂{mà} (mắng) có thanh điệu nào?
+- **Thanh 4** / Thanh 1 / Thanh 2 / Thanh 3
+- 骂{mà} mà là thanh 4: rơi nhanh từ cao xuống.
+- Cấu trúc: 骂{mà} = mà (thanh 4)
+- Lưu ý: Thanh 4 dứt khoát.
+
+### zb:g-num-02
+Trước lượng từ, "hai" nói thế nào?
+- **两{liǎng}** / 二{èr} / 双{shuāng} / 对{duì}
+- Trước lượng từ dùng 两{liǎng}: 两{liǎng}个{gè}人{rén}.
+- Cấu trúc: 两{liǎng} + lượng từ
+- Lưu ý: 二{èr} dùng khi đếm hoặc đọc số.

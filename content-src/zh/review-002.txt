@@ -1,0 +1,46 @@
+# Quiz cuối bài cho 9 bài ngữ pháp theo giáo trình. Định dạng như review-001.txt.
+
+@topic|zh-g-num|-|-
+1|Số 105 đọc thế nào?|一百零五;一百五;一零五;百一五|Có số không ở giữa phải đọc 零: 一百零五.|105 không đọc là 一百五 (đó là 150).|Số không ở giữa → 零
+2|Trước lượng từ, "hai" nói thế nào?|两;二;双;对|Trước lượng từ dùng 两: 两个人.|二 dùng khi đếm hoặc đọc số.|两 + lượng từ
+3|"Lần đầu tiên" nói thế nào?|第一次;一第次;次第一;第次一|第 đứng trước số: 第一次.|第 + số + lượng từ|第 + số
+
+@topic|zh-g-nounpred|-|-
+1|Câu nào đúng (bỏ 是)?|今天星期五。;他中国人。;我老师。;这个我书。|Với thứ, ngày, tuổi, giờ có thể bỏ 是. Quốc tịch, nghề nghiệp không bỏ.|Phủ định thì dùng 不是.|Thời gian, tuổi: bỏ 是
+2|3 giờ rưỡi nói thế nào?|三点半;三半点;半三点;三点分半|Giờ rưỡi: 点 + 半.|半 đứng sau 点.|点 + 半
+3|8 giờ 15 phút nói thế nào?|八点十五分;八十五点分;十五分八点;八点十五点|Giờ + 点 rồi phút + 分.|分 chỉ số phút trong giờ.|点 + số + 分
+
+@topic|zh-g-serial|-|-
+1|"Tôi đến siêu thị mua trứng" nói thế nào?|我去超市买鸡蛋。;我买鸡蛋去超市。;我超市去买鸡蛋。;去我超市买鸡蛋。|Hai động từ xếp theo trình tự: đi trước, mua sau.|Chủ + V1 + nơi + V2|Đi trước mua sau
+2|"Tôi đi tàu hỏa đến Bắc Kinh" nói thế nào?|我坐火车去北京。;我去北京坐火车。;我火车坐去北京。;坐火车我去北京。|Phương tiện (坐火车) đứng trước 去.|坐 + phương tiện + 去|坐 + phương tiện + 去
+3|Từ nào hỏi cách làm ("làm thế nào")?|怎么;什么;哪儿;几|怎么 đứng trước động từ để hỏi cách làm.|Ví dụ: 这个字怎么读？|怎么 + động từ
+
+@topic|zh-g-ba|-|-
+1|吧 trong 我们走吧 mang nghĩa gì?|Đề nghị, rủ rê;Nghi vấn có/không;Phủ định;Hoàn thành|吧 cuối câu làm câu nhẹ nhàng, thường là đề nghị.|Khác 吗 là hỏi có không.|吧 = đề nghị hoặc đoán
+2|"Hôm nay lạnh hơn hôm qua" nói thế nào?|今天比昨天冷。;今天比昨天很冷。;今天昨天比冷。;今天冷比昨天。|A 比 B + tính từ, không thêm 很.|比 đứng giữa hai vế so sánh.|A 比 B + tính từ
+3|"Đừng nói chuyện" nói thế nào?|别说话。;不说话了。;没说话。;吧说话。|别 + động từ nghĩa là đừng.|Cũng có thể dùng 不要.|别 + động từ
+
+@topic|zh-g-adv|-|-
+1|"Tôi cũng là học sinh" nói thế nào?|我也是学生。;我是也学生。;也我是学生。;我是学生也。|也 đứng sau chủ ngữ, trước động từ.|也 = cũng|Chủ + 也 + V
+2|Trong "我们都去", 都 nghĩa là gì?|Đều;Cũng;Còn;Lại|都 chỉ tất cả đều làm.|Đứng sau chủ ngữ số nhiều.|都 = đều
+3|"Xin nói lại một lần nữa" cần phó từ nào?|再;也;就;真|再 diễn tả lặp lại việc chưa xảy ra.|再说一次 = nói thêm lần nữa.|再 = lại (chưa xảy ra)
+
+@topic|zh-g-loc|-|-
+1|Từ chỉ vị trí như 上 đứng ở đâu so với danh từ?|Sau danh từ;Trước danh từ;Đầu câu;Cuối câu|Từ phương vị đứng sau danh từ: 桌子上.|Ngược với tiếng Việt.|Danh từ + 上/下/里
+2|"Tôi học ở nhà" nói thế nào?|我在家学习。;我学习在家。;在我家学习我。;我学习家在。|在 + nơi chốn đặt trước động từ.|Không đặt sau động từ như tiếng Việt.|在 + nơi + V
+3|Thứ tự đúng của trạng ngữ là gì?|Thời gian trước nơi chốn;Nơi chốn trước thời gian;Tùy ý;Cuối câu|Thời gian đứng trước nơi chốn: 明天在家.|Cả hai đều trước động từ.|Thời gian + nơi chốn + V
+
+@topic|zh-g-aff|-|-
+1|"Bạn có đi không?" dạng chính phản là gì?|你去不去？;你去吗不去？;你不去去？;你去去不？|V + 不 + V tạo câu hỏi chính phản.|Không thêm 吗.|V + 不 + V
+2|"Công việc của bạn thế nào?" cần từ nào?|怎么样;怎么;什么;多少|怎么样 hỏi nhận xét, tình hình.|怎么 hỏi cách làm.|…怎么样？
+3|"Anh ấy đang xem ti vi" nói thế nào?|他正在看电视。;他看电视正在。;他正看在电视。;他在了看电视。|正在 + động từ diễn tả đang diễn ra.|Cũng có thể dùng 在 một mình.|正在 + V
+
+@topic|zh-g-keyi|-|-
+1|"Tôi ngồi đây được không?" nói thế nào?|我可以坐这儿吗？;我会坐这儿吗？;我想坐这儿吗？;我能坐这儿了？|可以 dùng để xin phép.|会 chỉ kỹ năng.|可以 = được phép
+2|"Xin đợi một chút" nói thế nào?|请等一下。;请一下等。;请等一下了。;请等一些。|V + 一下 làm hành động nhẹ nhàng.|一下 đứng sau động từ.|V + 一下
+3|"Cho tôi một cốc nước" nói thế nào?|给我一杯水。;给一杯水我。;我给一杯水。;给水我一杯。|Câu hai tân ngữ: người trước, vật sau.|给 + người + vật|给 + người + vật
+
+@topic|zh-g-le2|-|-
+1|"Hôm qua tôi xem một bộ phim" nói thế nào?|我昨天看了一个电影。;我昨天看一个了电影。;我昨天了看一个电影。;我看了昨天一个电影。|了 đứng sau động từ báo hoàn thành.|Có số lượng thì dùng 了.|V + 了 + số + lượng từ
+2|"Nóng quá!" nói thế nào?|太热了！;太热！很;热太了！;很太热。|太…了 diễn tả quá mức.|Thường nhấn mạnh.|太 + adj + 了
+3|"Hôm qua tuyết rơi" nói thế nào?|昨天下雪了。;昨天雪下了。;昨天有下雪。;昨天下了雪不。|下雪 là câu không chủ ngữ, thêm 了 báo hoàn thành.|Cũng như 下雨.|下雪了

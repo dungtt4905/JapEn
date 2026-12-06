@@ -1,0 +1,48 @@
+# Từ vựng bổ sung theo giáo trình New HSK Course 1, nhóm 9: từ chức năng, đại từ chỉ định, tính từ thường gặp.
+# Câu ví dụ do người soạn tự viết.
+吧|ba|part|BA|nhé, đi (gợi ý, đề nghị, đoán)|suggestion or guess particle|我们去商店【吧】。|Chúng ta đi cửa hàng nhé.|你是老师【吧】？|Bạn là giáo viên đúng không?
+比|bǐ|prep|TỈ|hơn, so với|than, compared with|我哥哥【比】我大。|Anh trai tôi lớn hơn tôi.|今天【比】昨天热。|Hôm nay nóng hơn hôm qua.
+别|bié|adv|BIỆT|đừng|don't|【别】说话，老师来了。|Đừng nói chuyện, thầy giáo đến rồi.|你【别】去外边。|Bạn đừng ra ngoài.
+不要|búyào|adv|BẤT YẾU|đừng; không muốn|don't; not want|请【不要】在这儿坐。|Xin đừng ngồi ở đây.|我【不要】茶，我要水。|Tôi không muốn trà, tôi muốn nước.
+不用|búyòng|adv|BẤT DỤNG|không cần|no need|你【不用】来学校。|Bạn không cần đến trường.|谢谢你，【不用】了。|Cảm ơn bạn, không cần đâu.
+从|cóng|prep|TÙNG|từ|from|我【从】家去学校。|Tôi đi từ nhà đến trường.|他【从】北京来。|Anh ấy từ Bắc Kinh đến.
+次|cì|mw|THỨ|lần|time (occurrence)|我去过一【次】北京。|Tôi từng đi Bắc Kinh một lần.|你想再来一【次】吗？|Bạn muốn đến thêm một lần nữa không?
+错|cuò|adj|THỐ|sai|wrong|这个字我写【错】了。|Chữ này tôi viết sai rồi.|你说得没【错】。|Bạn nói không sai.
+帮|bāng|v|BANG|giúp|to help|请你【帮】我。|Xin bạn giúp tôi.|我【帮】妈妈做饭。|Tôi giúp mẹ nấu cơm.
+就|jiù|adv|TỰU|ngay, liền; chính là|right away; just|我八点【就】到学校了。|Tám giờ tôi đã đến trường rồi.|他【就】是我的老师。|Ông ấy chính là thầy giáo của tôi.
+一起|yìqǐ|adv|NHẤT KHỞI|cùng nhau|together|我们【一起】去吃饭吧。|Chúng ta cùng đi ăn cơm nhé.|他和朋友【一起】看电影。|Anh ấy xem phim cùng bạn.
+也|yě|adv|DÃ|cũng|also|我【也】是学生。|Tôi cũng là học sinh.|他【也】不喝茶。|Anh ấy cũng không uống trà.
+还|hái|adv|HOÀN|còn, vẫn|still, also|他【还】在学校。|Anh ấy vẫn còn ở trường.|我想买水果，【还】想买茶。|Tôi muốn mua hoa quả, còn muốn mua trà.
+再|zài|adv|TÁI|lại, nữa|again|请你【再】说一次。|Xin bạn nói thêm một lần nữa.|明天我们【再】见。|Ngày mai chúng ta gặp lại.
+真|zhēn|adv|CHÂN|thật, quá|really|你的杯子【真】漂亮！|Cốc của bạn đẹp thật!|今天【真】热！|Hôm nay nóng quá!
+有点儿|yǒudiǎnr|adv|HỮU ĐIỂM NHI|hơi, một chút (thường mang ý không hài lòng)|a bit|今天【有点儿】冷。|Hôm nay hơi lạnh.|这个杯子【有点儿】小。|Cái cốc này hơi nhỏ.
+正在|zhèngzài|adv|CHÍNH TẠI|đang|in the process of|我【正在】看电视。|Tôi đang xem ti vi.|妈妈【正在】做饭。|Mẹ đang nấu cơm.
+要|yào|v|YẾU|muốn; cần; sắp|to want; to need; about to|我【要】一杯水。|Tôi muốn một cốc nước.|明天我【要】去医院。|Ngày mai tôi phải đi bệnh viện.
+可以|kěyǐ|v|KHẢ DĨ|có thể, được phép|may, can|我【可以】坐这儿吗？|Tôi ngồi đây được không?|你【可以】给我打电话。|Bạn có thể gọi điện cho tôi.
+一下|yíxià|mw|NHẤT HẠ|một chút, thử một lần|a bit, once|请你等【一下】。|Xin bạn đợi một chút.|我想看【一下】这本书。|Tôi muốn xem qua quyển sách này.
+一些|yìxiē|mw|NHẤT TA|một số, một vài|some|我想买【一些】茶。|Tôi muốn mua một ít trà.|桌子上有【一些】书。|Trên bàn có vài quyển sách.
+有的|yǒude|pron|HỮU ĐÍCH|có (người, cái), một số|some (of them)|【有的】人喜欢喝茶。|Có người thích uống trà.|桌子上【有的】书是新的。|Một số sách trên bàn là sách mới.
+这个|zhège|pron|GIÁ CÁ|cái này, người này|this one|你喜欢【这个】吗？|Bạn có thích cái này không?|我想买【这个】。|Tôi muốn mua cái này.
+这里|zhèlǐ|pron|GIÁ LÝ|ở đây|here|我家就在【这里】。|Nhà tôi ngay ở đây.|【这里】有一个书店。|Ở đây có một hiệu sách.
+这儿|zhèr|pron|GIÁ NHI|ở đây (khẩu ngữ)|here (spoken)|请你坐在【这儿】。|Mời bạn ngồi ở đây.|你住在【这儿】吗？|Bạn sống ở đây à?
+这边|zhèbiān|pron|GIÁ BIÊN|phía này, bên này|this side|超市在【这边】。|Siêu thị ở phía này.|请你到【这边】来。|Mời bạn qua bên này.
+这些|zhèxiē|pron|GIÁ TA|những cái này|these|【这些】都是我的书。|Những quyển này đều là sách của tôi.|你喜欢【这些】衣服吗？|Bạn có thích những bộ quần áo này không?
+没|méi|adv|MỘT|không, chưa|not (have)|我【没】去超市。|Tôi chưa đi siêu thị.|他【没】吃早饭。|Anh ấy chưa ăn sáng.
+没事|méishì|v|MỘT SỰ|không sao, rảnh|it's nothing|我【没事】，你不用来。|Tôi không sao, bạn không cần đến.|你今天【没事】吗？|Hôm nay bạn không bận gì à?
+两|liǎng|num|LƯỠNG|hai (trước lượng từ)|two (before a measure word)|我家有【两】只猫。|Nhà tôi có hai con mèo.|请给我【两】杯茶。|Cho tôi hai tách trà.
+零|líng|num|LINH|không, số 0|zero|我的电话是一三【零】五。|Số điện thoại của tôi là một ba không năm.|今年是二【零】二六年。|Năm nay là năm hai không hai sáu.
+第|dì|part|ĐỆ|thứ (số thứ tự)|ordinal prefix|这是我【第】一次来北京。|Đây là lần đầu tiên tôi đến Bắc Kinh.|我家在【第】三个门。|Nhà tôi ở cổng thứ ba.
+听见|tīngjiàn|v|THÍNH KIẾN|nghe thấy|to hear|我没【听见】你说话。|Tôi không nghe thấy bạn nói.|你【听见】外边的雨了吗？|Bạn có nghe thấy tiếng mưa bên ngoài không?
+累|lèi|adj|LỤY|mệt|tired|我今天很【累】。|Hôm nay tôi rất mệt.|你【累】不累？|Bạn có mệt không?
+忙|máng|adj|MANG|bận|busy|我哥哥今天很【忙】。|Hôm nay anh trai tôi rất bận.|你【忙】吗？|Bạn có bận không?
+快|kuài|adj|KHOÁI|nhanh|fast|火车很【快】。|Tàu hỏa rất nhanh.|你说得太【快】了。|Bạn nói nhanh quá.
+慢|màn|adj|MẠN|chậm|slow|请说得【慢】一点儿。|Xin hãy nói chậm một chút.|这个电脑太【慢】了。|Chiếc máy tính này chậm quá.
+远|yuǎn|adj|VIỄN|xa|far|学校离这里很【远】。|Trường cách đây rất xa.|书店不【远】。|Hiệu sách không xa.
+难|nán|adj|NAN|khó|difficult|汉语不【难】。|Tiếng Trung không khó.|这个字很【难】写。|Chữ này rất khó viết.
+起床|qǐchuáng|v|KHỞI SÀNG|thức dậy|to get up|我六点【起床】。|Sáu giờ tôi thức dậy.|你几点【起床】？|Mấy giờ bạn dậy?
+生日|shēngrì|n|SINH NHẬT|sinh nhật|birthday|今天是我的【生日】。|Hôm nay là sinh nhật tôi.|你的【生日】是几月几号？|Sinh nhật bạn là ngày mấy tháng mấy?
+介绍|jièshào|v|GIỚI THIỆU|giới thiệu|to introduce|我来【介绍】一下。|Để tôi giới thiệu một chút.|请你【介绍】你的家人。|Xin bạn giới thiệu gia đình mình.
+回答|huídá|v|HỒI ĐÁP|trả lời|to answer|请你【回答】我的问题。|Xin bạn trả lời câu hỏi của tôi.|老师在问，你来【回答】。|Thầy đang hỏi, bạn trả lời đi.
+考试|kǎoshì|n|KHẢO THÍ|kỳ thi, thi|exam|明天有汉语【考试】。|Ngày mai có kỳ thi tiếng Trung.|我今天不想【考试】。|Hôm nay tôi không muốn thi.
+身体|shēntǐ|n|THÂN THỂ|cơ thể, sức khỏe|body, health|你的【身体】好吗？|Sức khỏe của bạn tốt không?|爷爷的【身体】很好。|Sức khỏe của ông nội rất tốt.
+洗手间|xǐshǒujiān|n|TẨY THỦ GIAN|nhà vệ sinh|restroom|请问，【洗手间】在哪儿？|Xin hỏi, nhà vệ sinh ở đâu?|【洗手间】在书店后面。|Nhà vệ sinh ở phía sau hiệu sách.

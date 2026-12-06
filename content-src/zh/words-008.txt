@@ -1,0 +1,48 @@
+# Từ vựng bổ sung theo giáo trình New HSK Course 1, nhóm 8: thời gian, ăn uống, tính từ, động từ.
+# Câu ví dụ do người soạn tự viết.
+半|bàn|num|BÁN|rưỡi, một nửa|half|现在是三点【半】。|Bây giờ là ba giờ rưỡi.|我吃了【半】个苹果。|Tôi ăn nửa quả táo.
+一半|yíbàn|num|NHẤT BÁN|một nửa|half|这个苹果我吃【一半】。|Quả táo này tôi ăn một nửa.|书我只读了【一半】。|Sách tôi chỉ mới đọc được một nửa.
+小时|xiǎoshí|n|TIỂU THỜI|giờ đồng hồ|hour|我学习了两个【小时】。|Tôi đã học hai tiếng.|火车要三个【小时】。|Tàu hỏa mất ba tiếng.
+今年|jīnnián|n|KIM NIÊN|năm nay|this year|我【今年】二十岁。|Năm nay tôi hai mươi tuổi.|他【今年】去北京。|Năm nay anh ấy đi Bắc Kinh.
+天|tiān|n|THIÊN|ngày; trời|day; sky|一【天】有二十四个小时。|Một ngày có hai mươi bốn tiếng.|这几【天】我很忙。|Mấy ngày nay tôi rất bận.
+星期天|xīngqītiān|n|TINH KỲ THIÊN|Chủ nhật|Sunday|【星期天】我在家休息。|Chủ nhật tôi nghỉ ở nhà.|你【星期天】有时间吗？|Chủ nhật bạn có thời gian không?
+星期日|xīngqīrì|n|TINH KỲ NHẬT|Chủ nhật (văn viết)|Sunday (written)|今天是【星期日】。|Hôm nay là Chủ nhật.|【星期日】商店不开门。|Chủ nhật cửa hàng không mở cửa.
+早|zǎo|adj|TẢO|sớm|early|你来得真【早】！|Bạn đến sớm thật!|【早】，你好！|Chào buổi sáng!
+早上|zǎoshang|n|TẢO THƯỢNG|buổi sáng sớm|early morning|我【早上】喝茶。|Buổi sáng tôi uống trà.|【早上】天气很冷。|Sáng sớm trời rất lạnh.
+晚|wǎn|adj|VÃN|muộn, tối|late|你来得太【晚】了。|Bạn đến muộn quá.|现在不【晚】。|Bây giờ chưa muộn.
+晚上|wǎnshang|n|VÃN THƯỢNG|buổi tối|evening|我【晚上】在家看电视。|Buổi tối tôi ở nhà xem ti vi.|【晚上】你想吃什么？|Tối nay bạn muốn ăn gì?
+早饭|zǎofàn|n|TẢO PHẠN|bữa sáng|breakfast|我七点吃【早饭】。|Bảy giờ tôi ăn sáng.|【早饭】有包子和茶。|Bữa sáng có bánh bao và trà.
+午饭|wǔfàn|n|NGỌ PHẠN|bữa trưa|lunch|我们十二点吃【午饭】。|Mười hai giờ chúng tôi ăn trưa.|你想吃什么【午饭】？|Bạn muốn ăn trưa món gì?
+晚饭|wǎnfàn|n|VÃN PHẠN|bữa tối|dinner|妈妈在做【晚饭】。|Mẹ đang nấu bữa tối.|我们在饭店吃【晚饭】。|Chúng tôi ăn tối ở nhà hàng.
+做饭|zuòfàn|v|TÁC PHẠN|nấu cơm|to cook|我会【做饭】。|Tôi biết nấu cơm.|爸爸在家【做饭】。|Bố nấu cơm ở nhà.
+包子|bāozi|n|BAO TỬ|bánh bao|steamed stuffed bun|我早上吃了两个【包子】。|Sáng nay tôi ăn hai cái bánh bao.|这个【包子】很好吃。|Cái bánh bao này rất ngon.
+饺子|jiǎozi|n|GIẢO TỬ|sủi cảo|dumpling|妈妈做的【饺子】很好吃。|Sủi cảo mẹ làm rất ngon.|你想吃【饺子】吗？|Bạn muốn ăn sủi cảo không?
+鸡蛋|jīdàn|n|KÊ ĐÁN|trứng gà|egg|我想买十个【鸡蛋】。|Tôi muốn mua mười quả trứng.|早饭我吃了一个【鸡蛋】。|Bữa sáng tôi ăn một quả trứng.
+杯|bēi|mw|BÔI|cốc, ly (lượng từ)|cup, glass (measure word)|请给我一【杯】茶。|Cho tôi một tách trà.|他喝了两【杯】水。|Anh ấy uống hai cốc nước.
+斤|jīn|mw|CÂN|cân (500 gam)|jin (500 g)|我想买两【斤】苹果。|Tôi muốn mua hai cân táo.|这些水果三【斤】。|Chỗ hoa quả này ba cân.
+元|yuán|mw|NGUYÊN|nhân dân tệ (văn viết)|yuan (written)|这本书十五【元】。|Quyển sách này mười lăm tệ.|一个杯子二十【元】。|Một cái cốc hai mươi tệ.
+件|jiàn|mw|KIỆN|cái, chiếc (áo), việc|piece (clothes, matters)|我想买一【件】衣服。|Tôi muốn mua một bộ quần áo.|我想买两【件】衣服。|Tôi muốn mua hai bộ quần áo.
+口|kǒu|mw|KHẨU|nhân khẩu (lượng từ người trong nhà); miệng|mouth; people in a household|他家有五【口】人。|Nhà anh ấy có năm người.|妈妈家有三【口】人。|Nhà mẹ có ba người.
+只|zhī|mw|CHỈ|con (lượng từ con vật nhỏ)|measure word for animals|我有一【只】狗。|Tôi có một con chó.|桌子下有两【只】猫。|Dưới bàn có hai con mèo.
+猫|māo|n|MIÊU|con mèo|cat|我喜欢【猫】。|Tôi thích mèo.|【猫】在椅子上睡觉。|Con mèo ngủ trên ghế.
+雨|yǔ|n|VŨ|mưa|rain|外边有很大的【雨】。|Bên ngoài mưa rất to.|今天没有【雨】。|Hôm nay không có mưa.
+雪|xuě|n|TUYẾT|tuyết|snow|北京的【雪】很大。|Tuyết ở Bắc Kinh rất dày.|昨天下【雪】了。|Hôm qua tuyết rơi.
+新|xīn|adj|TÂN|mới|new|这是我的【新】手机。|Đây là điện thoại mới của tôi.|我想买一件【新】衣服。|Tôi muốn mua một bộ quần áo mới.
+贵|guì|adj|QUÝ|đắt|expensive|这个电脑太【贵】了。|Chiếc máy tính này đắt quá.|水果不【贵】。|Hoa quả không đắt.
+好吃|hǎochī|adj|HẢO NGẬT|ngon|delicious|这个菜真【好吃】。|Món này ngon thật.|你做的菜真【好吃】。|Món bạn nấu thật ngon.
+好看|hǎokàn|adj|HẢO KHÁN|đẹp, dễ nhìn|good-looking|这件衣服很【好看】。|Bộ quần áo này rất đẹp.|她的女儿很【好看】。|Con gái cô ấy rất xinh.
+好听|hǎotīng|adj|HẢO THÍNH|hay, nghe dễ chịu|pleasant to hear|这个名字很【好听】。|Cái tên này nghe rất hay.|她说汉语很【好听】。|Cô ấy nói tiếng Trung rất hay.
+好玩儿|hǎowánr|adj|HẢO NGOẠN NHI|vui, thú vị|fun|北京很【好玩儿】。|Bắc Kinh rất vui.|这个电影不【好玩儿】。|Bộ phim này không thú vị.
+玩|wán|v|NGOẠN|chơi|to play|我们去北京【玩】。|Chúng tôi đi Bắc Kinh chơi.|孩子们在外边【玩】。|Bọn trẻ chơi ở bên ngoài.
+唱|chàng|v|XƯỚNG|hát|to sing|我妹妹会【唱】汉语歌。|Em gái tôi biết hát tiếng Trung.|你想【唱】什么？|Bạn muốn hát bài gì?
+睡|shuì|v|THỤY|ngủ|to sleep|我晚上十点【睡】。|Tối tôi mười giờ ngủ.|孩子在椅子上【睡】了。|Đứa bé ngủ trên ghế rồi.
+找|zhǎo|v|TRẢO|tìm|to look for|我在【找】我的手机。|Tôi đang tìm điện thoại.|你【找】谁？|Bạn tìm ai?
+卖|mài|v|MẠI|bán|to sell|这个商店【卖】水果。|Cửa hàng này bán hoa quả.|他在书店【卖】书。|Anh ấy bán sách ở hiệu sách.
+穿|chuān|v|XUYÊN|mặc|to wear|今天很冷，请【穿】衣服。|Hôm nay lạnh, hãy mặc thêm áo.|她【穿】新衣服很漂亮。|Cô ấy mặc áo mới rất đẹp.
+接|jiē|v|TIẾP|đón; nhận|to pick up; to receive|我去机场【接】朋友。|Tôi ra sân bay đón bạn.|妈妈来学校【接】孩子。|Mẹ đến trường đón con.
+问|wèn|v|VẤN|hỏi|to ask|我想【问】你一个问题。|Tôi muốn hỏi bạn một câu.|他在【问】老师。|Anh ấy đang hỏi thầy giáo.
+问题|wèntí|n|VẤN ĐỀ|câu hỏi; vấn đề|question; problem|老师有一个【问题】。|Thầy giáo có một câu hỏi.|这个【问题】不难。|Câu hỏi này không khó.
+说话|shuōhuà|v|THUYẾT THOẠI|nói chuyện|to talk|他在和朋友【说话】。|Anh ấy đang nói chuyện với bạn.|请不要【说话】。|Xin đừng nói chuyện.
+知道|zhīdào|v|TRI ĐẠO|biết|to know|我不【知道】他的名字。|Tôi không biết tên anh ấy.|你【知道】医院在哪儿吗？|Bạn có biết bệnh viện ở đâu không?
+觉得|juéde|v|GIÁC ĐẮC|cảm thấy, thấy rằng|to feel, to think|我【觉得】今天很冷。|Tôi thấy hôm nay rất lạnh.|你【觉得】这个怎么样？|Bạn thấy cái này thế nào?
+到|dào|v|ĐÁO|đến|to arrive|我八点【到】学校。|Tám giờ tôi đến trường.|他什么时候【到】北京？|Khi nào anh ấy đến Bắc Kinh?
