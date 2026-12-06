@@ -12,3 +12,6 @@ local.properties
 *.jks
 *.keystore
 /dist
+
+# Giáo trình PDF quá nặng, chỉ giữ trên máy
+docs/hsk*/*.pdf
