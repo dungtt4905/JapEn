@@ -1,0 +1,61 @@
+# Quiz cuối bài HSK 5.
+
+@topic|zh5-g-time|-|-
+1|"Tôi đã từng đến Bắc Kinh hai lần" là?|我曾经去过北京两次。;我曾经去北京过两次。;我曾经去过两次北京了吗。;我去曾经过北京两次。|曾经 đứng trước động từ, đi với 过.|曾经 + V + 过.|曾经…过
+2|Chọn câu đúng: "Kể từ khi tốt nghiệp, chúng tôi chưa gặp nhau."|自从毕业以来，我们一直没见过面。;自从毕业以来，我们刚刚没见过面。;自从毕业，我们马上没见过面。;毕业自从以来，我们一直没见面。|自从…以来 chỉ khoảng thời gian từ mốc quá khứ đến nay.|自从 A 以来.|自从…以来
+3|Chọn từ điền vào: 这个问题____会解决的，不用担心。|迟早;立刻;至今;一旦|迟早 = sớm muộn gì cũng.|迟早 + 会.|迟早
+4|Chọn câu đúng: "Hoạt động ngày mai vẫn diễn ra như thường lệ."|明天的活动照常举行。;明天的活动照常不举行。;明天的活动照常了举行。;照常明天的活动举行了。|照常 đứng trước động từ.|照常 + V.|照常
+
+@topic|zh5-g-attitude|-|-
+1|"Không ngờ anh ấy lại quên cả sinh nhật mình" dùng từ nào?|居然;幸亏;反正;何必|居然 diễn tả sự bất ngờ.|居然 = không ngờ lại.|居然
+2|Chọn câu đúng: "May mà bạn nhắc tôi."|幸亏你提醒了我。;幸亏你提醒我了的。;你幸亏提醒了我了。;幸亏提醒你了我。|幸亏 + câu.|幸亏 + câu.|幸亏
+3|Chọn từ điền vào: 他天天熬夜，____这么累。|难怪;何况;毕竟;万一|难怪 = thảo nào.|难怪.|难怪
+4|Chọn câu đúng: "Uống thuốc rồi, bệnh ngược lại nặng hơn."|药吃了，病反而更重了。;药吃了，病反而不更重了。;药吃了，反而病就更重。;药吃了，病更重反而了。|反而 đứng trước vị ngữ, nêu kết quả trái dự đoán.|反而 + V/adj.|反而
+
+@topic|zh5-g-degree|-|-
+1|"Hôm nay tôi bận không chịu nổi" là?|我今天忙得不行。;我今天忙不行得。;我今天得忙不行。;我今天忙得不行了的。|adj + 得不行 chỉ mức độ rất cao.|adj + 得不行.|得不行
+2|Chọn câu đúng: "Anh ấy hoàn toàn không biết việc này."|他根本不知道这件事。;他根本知道这件事。;他不根本知道这件事。;根本他不知道了这件事。|根本 + phủ định.|根本 + 不/没.|根本
+3|Chọn câu đúng: "Thấy trời mưa, mọi người dồn dập chạy về nhà."|看到下雨，大家纷纷往家跑。;看到下雨，他纷纷往家跑。;看到下雨，大家往家纷纷跑。;看到下雨，大家纷纷跑往了家。|纷纷 đứng trước động từ, chủ ngữ số nhiều.|纷纷 + V.|纷纷
+4|Chọn từ điền vào: 这个问题____复杂，一时说不清楚。|相当;根本;直接;纷纷|相当 + adj = khá.|相当 + adj.|相当
+
+@topic|zh5-g-conj|-|-
+1|"Thay vì ở nhà lo lắng, chi bằng ra ngoài đi dạo" là?|与其在家发愁，不如出去走走。;与其在家发愁，宁可出去走走。;宁可在家发愁，不如出去走走。;与其在家发愁，除非出去走走。|与其 A，不如 B.|与其…不如….|与其…不如
+2|Chọn từ điền vào: ____明天下大雨，否则比赛照常进行。|除非;与其;万一;假设|除非…否则… nêu điều kiện duy nhất.|除非 A，否则 B.|除非
+3|Chọn câu đúng: "Nhỡ trời mưa thì sao?"|万一下雨怎么办？;万一下雨了吗？;下雨万一怎么办？;万一怎么办下雨？|万一 nêu khả năng nhỏ, thường bất lợi.|万一 + tình huống.|万一
+4|Chọn câu đúng: "Chúng ta cần giấy, bút cũng như từ điển."|我们需要纸、笔以及词典。;我们需要纸、以及笔、词典。;我们需要以及纸笔词典。;我们以及需要纸、笔、词典。|以及 nối các thành phần ngang hàng, đứng trước mục cuối.|A、B 以及 C.|以及
+
+@topic|zh5-g-prep|-|-
+1|Chọn câu đúng: "Bánh củ cải phải ăn lúc còn nóng."|萝卜饼要趁热吃。;萝卜饼要热趁吃。;萝卜饼要趁吃热。;萝卜饼趁要热吃。|趁 + điều kiện thuận lợi + động từ.|趁 + adj/N + V.|趁热
+2|Chọn câu đúng: "Là giáo viên, anh ấy rất nghiêm với học sinh."|作为老师，他对学生很严格。;作为是老师，他对学生很严格。;老师作为，他对学生很严格。;他作为老师的对学生很严格。|作为 + thân phận, đứng đầu câu.|作为 + N，….|作为
+3|Chọn câu đúng: "Tôi chỉ biết anh ấy là giáo viên, còn nhà ở đâu thì tôi không rõ."|我只知道他是老师，至于住在哪儿，我不清楚。;我只知道他是老师，至于哪儿住，我不清楚。;至于我只知道他是老师，住在哪儿不清楚。;我只知道他是老师，所以住在哪儿，我不清楚。|至于 mở sang chủ đề khác.|A，至于 B….|至于
+4|Chọn câu đúng: "Mọi người đều mừng cho bạn."|大家都替你高兴。;大家都替高兴你。;大家替都你高兴。;大家都你替高兴。|替 + người + động từ.|替 + 人 + V.|替
+
+@topic|zh5-g-refer|-|-
+1|"Mỗi học sinh đều có lý tưởng riêng" là?|学生们都有各自的理想。;学生们都有每自的理想。;学生们各自都有的理想。;学生们都有自各的理想。|各自 + 的 + danh từ.|各自的 + N.|各自
+2|Chọn câu đúng: "Đây là tình hình mà tôi biết."|这是我所知道的情况。;这是我知道所的情况。;这是所我知道的情况。;这是我所知道情况。|所 đứng trước động từ.|S + 所 + V + 的 + N.|所…的
+3|Chọn từ điền vào: 除了小李，____的人都同意。|其余;个别;某些;所谓|其余 = những người/việc còn lại.|其余的 + N.|其余
+4|Chọn câu đúng: "Chỉ có vài bạn cá biệt chưa đến."|只有个别同学没来。;只有个别个同学没来。;只有同学个别没来。;个别只有同学没来。|个别 + danh từ.|个别 + N.|个别
+
+@topic|zh5-g-written|-|-
+1|"Người không phận sự xin đừng vào" nói trong biển báo là?|非工作人员请勿入内。;非工作人员请别入内了。;不工作人员请勿入内。;工作人员非请勿入内。|勿 là "đừng" trong thông báo.|请勿 + V.|请勿
+2|Chọn câu đúng: "Bạn bị cảm, nhất định phải đi bệnh viện."|你感冒了，非去医院不可。;你感冒了，非去医院可不。;你感冒了，不去医院非可。;你感冒了，非不去医院可。|非…不可 = nhất định phải.|非 V 不可.|非…不可
+3|Chọn câu đúng: "Bắc khô ráo, còn Nam thì ẩm ướt."|北方干燥，而南方则潮湿。;北方干燥，而南方则不潮湿。;北方干燥，南方而则潮湿。;北方而干燥，南方则潮湿。|A，而 B 则… đối chiếu hai vế.|A，而 B 则….|而…则
+4|Chọn câu đúng: "Ý tưởng này được nhiều người chấp nhận."|这个想法为很多人所接受。;这个想法为很多人接受所。;这个想法所为很多人接受。;这个想法很多人为所接受。|为…所 là bị động văn viết.|为 N 所 V.|为…所
+
+@topic|zh5-g-dir|-|-
+1|"Kế hoạch đã định xong rồi" là?|计划已经定下来了。;计划已经下定来了。;计划已经定来下了。;计划已经定下了来。|V + 下来 chỉ kết quả cố định.|V + 下来.|定下来
+2|"Một mình tôi làm không xuể" là?|我一个人干不过来。;我一个人干过不来。;我一个人干不来过。;我一个人不干过来。|V + 不 + 过来 = không xuể.|V 不过来.|干不过来
+3|"Đầu óc anh ấy dần tỉnh táo trở lại" là?|他的脑子慢慢清醒过来了。;他的脑子慢慢清醒来过了。;他的脑子慢慢过来清醒了。;他的脑子慢慢清醒了过来的。|过来 chỉ trở lại trạng thái bình thường.|V + 过来.|清醒过来
+4|Chọn câu đúng: "Mời tránh ra một chút."|请你让开一下。;请你让一下开。;请你开让一下。;请让你开一下。|让开 = tránh ra.|V + 开.|让开
+
+@topic|zh5-g-pot|-|-
+1|"Cái áo này đắt quá, tôi không mua nổi" là?|这件衣服太贵，我买不起。;这件衣服太贵，我不买起。;这件衣服太贵，我买起不。;这件衣服太贵，我买得不起。|V 不起 = không đủ khả năng.|V + 不 + 起.|买不起
+2|Chọn câu đúng: "Tôi không nỡ rời xa nơi này."|我舍不得离开这里。;我不舍得离开这里的。;我舍不离开得这里。;我舍得不离开这里。|舍不得 + động từ.|舍不得 + V.|舍不得
+3|Chọn câu đúng: "Anh ấy nghĩ đi nghĩ lại vẫn chưa quyết định."|他想来想去，还是没决定。;他来想去想，还是没决定。;他想想来去，还是没决定。;他想去想来，还是没决定了吗。|V来V去 lặp lại hành động.|V 来 V 去.|想来想去
+4|Chọn câu đúng: "Biết đâu mai anh ấy sẽ về."|说不定他明天就回来了。;说不定的他明天回来了。;他说不定的明天回来。;不说定他明天回来了。|说不定 là phó từ "biết đâu".|说不定 + câu.|说不定
+
+@topic|zh5-g-mw|-|-
+1|"Anh ấy đội một cái mũ đỏ" là?|他戴着一顶红帽子。;他戴着一根红帽子。;他戴着一支红帽子。;他戴着一堆红帽子。|顶 là lượng từ của mũ, lều.|一顶 + 帽子.|一顶
+2|"Anh ấy mua khoảng hơn mười quả táo" là?|他买了十来个苹果。;他买了十个来苹果。;他来买了十个苹果。;他买了来十个苹果。|数词 + 来 + 量词 = khoảng.|十来个.|十来个
+3|Chọn câu đúng: "Tôi kể một câu chuyện thú vị."|我讲了一则有意思的故事。;我讲了一堆有意思的故事。;我讲了一根有意思的故事。;我讲了一片有意思的故事。|则 là lượng từ cho mẩu tin, câu chuyện ngắn.|一则 + 故事.|一则
+4|"Trên bàn có một đống sách" là?|桌子上有一堆书。;桌子上有一根书。;桌子上有一顶书。;桌子上有一则书。|堆 là lượng từ của đống.|一堆 + N.|一堆

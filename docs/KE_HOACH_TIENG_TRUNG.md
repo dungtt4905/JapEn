@@ -38,3 +38,21 @@ Khu mới `Area.ZH` cho người mới hoàn toàn. Mô hình giống khu Logist
 - Chưa có theme riêng, khối `sounds`/`tones` trong sổ tay.
 - Nội dung do Claude soạn, chưa thẩm định lần hai sau các đợt bổ sung (words-007..009, 9 bài ngữ pháp mới).
 - Bản đã cài trên máy: 2.10 (cấp 1, 283 từ, 36 bài).
+
+## HSK 4 (bản 2.15, ghi ngày 2026-12-06)
+- Từ vựng: 459 từ mới (`words-h4-001..003.txt`, cấp lưu `Z4`). Bảng HSK 4 bạn cung cấp có ~530 từ đã nằm ở HSK 2/3 nên giữ ở cấp cũ (ID `chữ:pinyin` không được trùng); bỏ 干, 着 (zháo), 重 (chóng) vì lệch cách đọc với bảng từ sẵn có, và 4 hậu tố (感, 性, 者, 之).
+- Ngữ pháp: 11 bài (`zh4-g-*`, 4 nhóm `h4gram1..4`) kèm 41 câu quiz và 54 câu luyện. Bảng ngữ pháp nguồn có vài lỗi (nhầm 山东/同学, 恨/很, chú giải lệch ở 仍然/是否) nên viết lại, không chép nguyên.
+- Nghĩa Việt lấy từ bảng nguồn (đã sửa chỗ sai như 不便); Hán Việt, nghĩa Anh do Claude soạn, chưa thẩm định. Hai giáo trình 4a/4b là ảnh scan, chưa dùng được (không có OCR).
+
+## HSK 5 (bản 2.16, ghi ngày 2026-12-06)
+- Từ vựng: 953 từ mới (`words-h5-001..006.txt`, cấp lưu `Z5`) từ bảng ~1.070 từ bạn cung cấp; bỏ các từ đã có ở HSK 1–4 và 2 mục lỗi định dạng (差（一）点儿, 打（介）). Một số mục có chú thích trong ngoặc được sửa thành từ thật (怪, 签, 工艺品, 一下儿).
+- Ngữ pháp: 10 bài (`zh5-g-*`, 4 nhóm `h5gram1..4`), 38 câu quiz và 47 câu luyện. Bảng nguồn có vài chỗ lệch ví dụ/chú giải nên viết lại.
+- Bảng pinyin (`lexicon.tsv`) thêm ~350 chữ lẻ cho HSK 4–5; chữ đa âm (蒙, 藏, 载, 散…) lấy theo cách đọc trong từ chứa nó, cần người xem lại.
+- Hai giáo trình HSK-5A/5B là văn bản đọc được nhưng chưa dùng để soạn bài hội thoại/đọc hiểu.
+- Hán Việt và nghĩa Anh do Claude soạn, chưa thẩm định.
+
+## HSK 6 (bản 2.17, ghi ngày 2026-12-06)
+- Từ vựng: 1.347 từ mới (`words-h6-001..007.txt`, cấp lưu `Z6`) từ bảng 1.800 từ bạn cung cấp; bỏ từ đã có ở HSK 1–5 và 7 từ một chữ đa âm trùng bảng pinyin (服, 划, 结, 求, 撒, 识, 中) vì bảng pinyin chỉ giữ một cách đọc cho mỗi chữ.
+- Ngữ pháp: 9 bài (`zh6-g-*`, 4 nhóm `h6gram1..4`), 36 câu quiz và 40 câu luyện; ví dụ viết mới, bảng nguồn có lỗi chính tả (尚末, 愈发愈) nên đã sửa.
+- Bảng pinyin thêm ~90 chữ lẻ; một số chữ đa âm lấy theo cách đọc phổ biến, cần người xem lại.
+- Hán Việt và nghĩa Anh do Claude soạn, chưa thẩm định. Hai giáo trình HSK-6A/6B là bản scan, chưa dùng.

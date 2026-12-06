@@ -1,0 +1,55 @@
+# Quiz cuối bài HSK 6.
+
+@topic|zh6-g-spoken|-|-
+1|Chọn câu đúng: "Tôi chỉ mong được nghỉ ngay bây giờ."|我巴不得现在就能休息。;我巴不得现在不能休息。;我不巴不得现在就休息。;我现在巴不得就休息了的。|巴不得 diễn tả điều rất mong muốn, đi với động từ khẳng định.|巴不得 + V.|巴不得
+2|Chọn câu đúng: "Hôm nay lạnh đến chết đi được."|今天冷得要命。;今天冷要命得。;今天得冷要命。;今天要命冷得。|adj + 得要命 là bổ ngữ mức độ.|adj + 得要命.|得要命
+3|Chọn câu đúng: "Hơi một tí là anh ấy lại nổi nóng."|他动不动就发脾气。;他动不动发脾气就。;他不动动就发脾气。;他动不动也发脾气不。|动不动 đi kèm 就 và chỉ sự việc xảy ra tùy tiện.|动不动就 + V.|动不动就
+4|Chọn câu đúng: "Cùng lắm là làm lại."|大不了重做一次。;大不了不重做一次。;大不了重做一次了不。;不大了重做一次。|大不了 nêu tình huống xấu nhất có thể chấp nhận.|大不了 + V.|大不了
+
+@topic|zh6-g-repeat|-|-
+1|Chọn câu đúng: "Có người hát, có người nhảy."|唱歌的唱歌，跳舞的跳舞。;唱歌唱歌的，跳舞跳舞的。;唱歌的跳舞的，唱歌跳舞。;唱歌，跳舞的的。|A 的 A，B 的 B: mỗi vế một việc.|A 的 A，B 的 B.|A的A
+2|Chọn câu đúng: "Dù đi hay không, bạn đều cần báo cho tôi."|去也好，不去也罢，都要告诉我。;去也好，不去也罢，才要告诉我。;去也好，也罢不去，都要告诉我。;去好也，不去罢也，都要告诉我。|…也好…也罢 đi với 都 ở vế sau.|A 也好，B 也罢，都….|也好…也罢
+3|Chọn câu đúng: "Anh ấy nghĩ tới nghĩ lui."|他左想右想。;他想左想右。;他左想想右。;他左右想想的。|左 V 右 V: hai động từ giống nhau.|左 V 右 V.|左…右…
+4|Chọn câu đúng: "Trời càng ngày càng tối, gió càng thổi mạnh."|天愈黑，风愈大。;天愈黑，风愈大了的。;天黑愈，风大愈。;愈天黑，愈风大。|愈…愈… đứng trước tính từ/động từ của mỗi vế.|愈 A 愈 B.|愈…愈…
+
+@topic|zh6-g-degree|-|-
+1|Chọn câu đúng: "Chất lượng được nâng cao đáng kể."|质量大大提高了。;质量提高大大了。;大大质量提高了。;质量提高了大大。|大大 đứng trước động từ.|大大 + V.|大大
+2|Chọn câu đúng: "Mức độ vượt xa dự kiến."|结果远远超出了预期。;结果超出远远了预期。;远远结果超出了预期。;结果超出了远远预期。|远远 đứng trước động từ.|远远 + V.|远远
+3|Chọn câu đúng: "Vấn đề ngày càng nghiêm trọng."|问题日益严重。;问题日益了严重。;日益问题严重。;问题严重日益。|日益 đứng trước tính từ/động từ.|日益 + adj.|日益
+4|Chọn câu đúng: "Anh ấy quá lo lắng."|他过于担心了。;他担心过于了。;过于他担心了。;他过于担心得很了。|过于 đứng trước động từ/tính từ.|过于 + V/adj.|过于
+
+@topic|zh6-g-attitude|-|-
+1|Chọn câu đúng: "Rõ ràng anh ấy biết, nhưng không nói."|他明明知道，却不说。;他明明不知道，却不说。;明明他知道，所以不说。;他明明知道，因此也说。|明明 nhấn mạnh sự thật rõ ràng, vế sau trái ngược.|明明 A，却 B.|明明
+2|Chọn câu đúng: "Mọi người đều đến, chỉ riêng cô ấy không đến."|大家都来了，唯独她没来。;大家都来了，唯独她来了。;大家都来了，唯独大家没来。;大家唯独来了，她没来。|唯独 chỉ trường hợp ngoại lệ.|唯独 + N.|唯独
+3|Chọn câu đúng: "Điều này không phải lỗi của bạn."|这并非你的错。;这并没非你的错。;这并非不是你的错。;这非并你的错。|并非 = không phải, văn viết.|并非 + N.|并非
+4|Chọn câu đúng: "Ai nghe cũng cảm động."|听到的人无不感动。;听到的人无不不感动。;听到的人不无感动。;听到的人无感动不。|无不 = ai cũng, phủ định kép.|无不 + V.|无不
+
+@topic|zh6-g-time|-|-
+1|Chọn câu đúng: "Hội nghị sắp bắt đầu."|会议即将开始。;会议即将开始了的。;即将会议开始。;会议开始即将。|即将 đứng trước động từ, nghĩa là sắp.|即将 + V.|即将
+2|Chọn câu đúng: "Trời lúc nắng lúc mưa."|天气时而晴，时而雨。;天气时而晴，也雨。;天气时而晴时而。;时而天气晴，雨。|时而 A，时而 B.|时而 A，时而 B.|时而…时而…
+3|Chọn câu đúng: "Việc này tạm thời chưa nhắc tới."|这件事暂且不提。;这件事不暂且提。;暂且这件事不提。;这件事暂且了提不。|暂且 đứng trước động từ.|暂且 + V.|暂且
+4|Chọn câu đúng: "Vấn đề vẫn chưa giải quyết."|问题尚未解决。;问题尚未没解决。;问题未尚解决。;问题解决尚未。|尚未 = 还没, văn viết.|尚未 + V.|尚未
+
+@topic|zh6-g-conj|-|-
+1|Chọn câu đúng: "Chúng tôi chuẩn bị rồi, không ngờ lại mưa."|我们准备好了，不料下雨了。;我们准备好了，不料我们下雨。;不料我们准备好了，下雨。;我们不料准备好了，下雨。|不料 mở đầu vế bất ngờ.|A，不料 B.|不料
+2|Chọn câu đúng: "Dù có khó khăn, chúng tôi cũng không bỏ cuộc."|哪怕很难，我们也不放弃。;哪怕很难，我们才不放弃。;哪怕很难，我们都放弃。;哪怕很难，我们却不放弃了。|哪怕…也… nhượng bộ giả định.|哪怕 A，也 B.|哪怕…也
+3|Chọn câu đúng: "Mang ô theo để tránh bị ướt."|带上伞，以免被淋湿。;带上伞，以免被不淋湿。;以免带上伞，被淋湿。;带上伞以免，淋湿。|以免 nói điều muốn tránh.|A，以免 B.|以免
+4|Chọn câu đúng: "Tiền quan trọng thật, nhưng sức khỏe quan trọng hơn."|钱固然重要，但是健康更重要。;钱固然重要，所以健康更重要。;钱固然重要，因为健康更重要。;钱固然不重要，但是健康更重要。|固然 thừa nhận, vế sau chuyển ý bằng 但是.|A 固然 X，但是 B.|固然
+
+@topic|zh6-g-cause|-|-
+1|Chọn câu đúng: "Căn cứ vào tình hình, cuộc họp hoãn lại."|鉴于情况特殊，会议推迟了。;鉴于情况特殊，因此会议推迟了了。;鉴于会议推迟，情况特殊。;情况鉴于特殊，会议推迟。|鉴于 mở đầu vế nêu căn cứ.|鉴于 + N，….|鉴于
+2|Chọn câu đúng: "Tôi đành phải đi."|我不得不去。;我不得去不。;我不不得去。;我得不不去。|不得不 + V: không thể không.|不得不 + V.|不得不
+3|Chọn câu đúng: "Vì an toàn, mời cài dây an toàn."|为安全起见，请系好安全带。;为起见安全，请系好安全带。;安全为起见，请系好安全带。;为安全起见请，系好安全带。|为…起见 bao quanh lý do.|为 A 起见，B.|为…起见
+4|Chọn câu đúng: "Vấn đề này cần được xử lý nghiêm túc."|这个问题需要认真加以处理。;这个问题需要认真加以处。;这个问题需要认真加以。;这个问题需要加以认真处。|加以 phải theo sau động từ hai âm tiết.|加以 + V2.|加以
+
+@topic|zh6-g-prep|-|-
+1|Chọn câu đúng: "Anh ấy sinh ở Hà Nội."|他生于河内。;他生在于河内。;他于生河内。;他生河内于。|于 đứng sau động từ một âm tiết trong văn viết.|生于 + nơi.|生于
+2|Chọn câu đúng: "Đối với tôi mà nói, gia đình quan trọng nhất."|对我而言，家人最重要。;对我而，家人最重要。;我对而言，家人最重要。;对而言我，家人最重要。|对…而言 bao quanh đối tượng.|对 A 而言.|对…而言
+3|Chọn câu đúng: "Cô ấy chê phòng quá nhỏ."|她嫌房间太小。;她嫌房间不太小。;她嫌太小房间。;她房间嫌太小了。|嫌 + adj/N = chê.|嫌 + N + adj.|嫌
+4|Chọn câu đúng: "Xin cung cấp tài liệu liên quan."|请提供有关资料。;请提供有关的的资料。;请有关提供资料。;请提供资料有关。|有关 + danh từ.|有关 + N.|有关
+
+@topic|zh6-g-advice|-|-
+1|Chọn câu đúng: "Bạn thử cách này xem."|你不妨试试这个办法。;你不妨不试这个办法。;你不妨办法试试这个。;不妨你试这个办法了。|不妨 đưa ra đề nghị nhẹ nhàng.|不妨 + V.|不妨
+2|Chọn câu đúng: "Ngày mai nhất thiết phải đúng giờ."|明天务必准时到。;明天务必不准时到。;务必明天准时到的。;明天准时务必到。|务必 = nhất thiết phải.|务必 + V.|务必
+3|Chọn câu đúng: "Nghe xong, cô ấy không kìm được cười."|听完，她不禁笑了。;听完，她不禁没笑。;听完，不禁她笑了不。;听完，她笑不禁了。|不禁 + V: không kìm được.|不禁 + V.|不禁
+4|Chọn câu đúng: "Thà chờ thêm một lát còn hơn bỏ cuộc."|宁愿多等一会儿，也不放弃。;宁愿多等一会儿，也放弃。;宁愿多等一会儿，就不放弃。;宁愿多等一会儿，才不放弃。|宁愿 A，也不 B.|宁愿 A，也不 B.|宁愿…也不

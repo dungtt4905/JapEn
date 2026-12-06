@@ -26,7 +26,7 @@ private val JlptLevel.summary: String
     get() = when (this) {
         JlptLevel.N2 -> "Trung cao cấp: từ vựng và ngữ pháp dùng trong công việc, báo chí hằng ngày."
         JlptLevel.N1 -> "Cao cấp: từ vựng và mẫu ngữ pháp khó, hợp khi đã nắm N2."
-        JlptLevel.Z3 -> ""
+        JlptLevel.Z3, JlptLevel.Z4, JlptLevel.Z5, JlptLevel.Z6 -> ""
     }
 
 /** Hỏi cấp độ ở lần mở app đầu tiên (người đang dùng được hỏi một lần sau khi cập nhật). */
@@ -71,6 +71,9 @@ private val HskLevel.summary: String
         HskLevel.HSK1 -> "Mới bắt đầu: phát âm, chữ Hán căn bản, khoảng 500 từ và câu đơn giản."
         HskLevel.HSK2 -> "Sơ cấp: hội thoại hằng ngày, thêm khoảng 700 từ và các mẫu câu phức tạp hơn. Hợp khi đã nắm HSK 1."
         HskLevel.HSK3 -> "Sơ trung cấp: bài đọc và hội thoại dài hơn, thêm khoảng 1000 từ. Hợp khi đã nắm HSK 2."
+        HskLevel.HSK4 -> "Trung cấp: văn viết và hội thoại phức tạp, thêm khoảng 450 từ và 11 bài ngữ pháp liên từ, giới từ, bổ ngữ. Hợp khi đã nắm HSK 3."
+        HskLevel.HSK5 -> "Trung cao cấp: bài đọc văn viết, thêm khoảng 950 từ và 10 bài ngữ pháp nâng cao (phó từ thái độ, liên từ, giới từ, văn viết). Hợp khi đã nắm HSK 4."
+        HskLevel.HSK6 -> "Cao cấp: bài đọc trang trọng và văn viết, thêm khoảng 1.350 từ và 9 bài ngữ pháp nâng cao (khẩu ngữ nhấn mạnh, liên từ, giới từ văn viết). Hợp khi đã nắm HSK 5."
     }
 
 /** Hỏi cấp HSK ở lần đầu mở khu tiếng Trung (cũng hỏi người đang dùng một lần sau khi cập nhật). */

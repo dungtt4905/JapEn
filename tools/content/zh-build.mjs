@@ -13,11 +13,11 @@ export function buildZh({ errors, warnings, dir = 'content-src/zh' }) {
 
   // 1. Đọc từ vựng thô.
   const raw = [];
-  for (const file of files(/^words-(h[23]-)?\d+\.txt$/)) {
+  for (const file of files(/^words-(h[23456]-)?\d+\.txt$/)) {
     read(`${dir}/${file}`).split(/\r?\n/).forEach((text, i) => {
       if (!text.trim() || text.startsWith('#')) return;
       try {
-        raw.push({ ...parseZhLine(text), where: `${file}:${i + 1}`, hsk: file.startsWith('words-h3-') ? 'Z3' : file.startsWith('words-h2-') ? 'N1' : null });
+        raw.push({ ...parseZhLine(text), where: `${file}:${i + 1}`, hsk: file.startsWith('words-h6-') ? 'Z6' : file.startsWith('words-h5-') ? 'Z5' : file.startsWith('words-h4-') ? 'Z4' : file.startsWith('words-h3-') ? 'Z3' : file.startsWith('words-h2-') ? 'N1' : null });
       } catch (e) {
         errors.push(`zh/${file}:${i + 1}: ${e.message}`);
       }
@@ -89,7 +89,7 @@ export function buildZh({ errors, warnings, dir = 'content-src/zh' }) {
     prompts.add(key);
     annotated.push(context);
   };
-  for (const file of files(/^questions-(h[23]-)?\d+\.txt$/)) {
+  for (const file of files(/^questions-(h[23456]-)?\d+\.txt$/)) {
     let parsed = [];
     try {
       parsed = parseBjtText(read(`${dir}/${file}`));
@@ -145,7 +145,7 @@ export function buildZh({ errors, warnings, dir = 'content-src/zh' }) {
     }
     // Quiz cuối bài: @topic ghi mã bài; câu lấy chủ điểm của bài và được gắn vào bài.
     const quizzed = new Set();
-    for (const file of files(/^review-(h[23]-)?\d+\.txt$/)) {
+    for (const file of files(/^review-(h[23456]-)?\d+\.txt$/)) {
       let parsed = [];
       try {
         parsed = parseBjtText(read(`${dir}/${file}`));

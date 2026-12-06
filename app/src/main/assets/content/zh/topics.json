@@ -14,5 +14,17 @@
 {"id":"zt:topic:h3gram1","name":"HSK 3 · Ngữ pháp 1","structure":"V + 好/完/对/错 báo kết quả. 一点儿也不 phủ định hoàn toàn. 上来, 下去, 进来, 出去 chỉ hướng. 了…就, 先…然后, 又…又…."},
 {"id":"zt:topic:h3gram2","name":"HSK 3 · Ngữ pháp 2","structure":"着 trạng thái. Bổ ngữ khả năng 得/不. Câu 把. Câu 被."},
 {"id":"zt:topic:h3gram3","name":"HSK 3 · Ngữ pháp 3","structure":"Câu điều kiện: 如果…就, 只要…就, 只有…才, 不管…都. So sánh: 跟…一样, 比 + số lượng, 越…越…. Giới từ: 关于, 除了, 为了."},
+{"id":"zt:topic:h4gram1","name":"HSK 4 · Ngữ pháp 1","structure":"Chuyển ý: 尽管, 却, 然而, 并不, 相反, 倒. Tăng tiến: 不仅…而且, 既…又, 其中, 甚至, 尤其. Điều kiện: 即使…也, 再…也, 无论…都, 只要…就, 既然, 否则, 连…也."},
+{"id":"zt:topic:h4gram2","name":"HSK 4 · Ngữ pháp 2","structure":"Nguyên nhân: 由于, 于是, 结果, 为了, 随着, 通过, 使. Thời gian: 刚, 从来, 往往, 偶尔, 本来, 原来, 仍然, 一…就…. Mức độ: 挺…的, 差不多, 大概, 恐怕, 肯定, 千万."},
+{"id":"zt:topic:h4gram3","name":"HSK 4 · Ngữ pháp 3","structure":"Ngữ khí: 以为, 竟然, 到底, 难道, 倒, 是否. Giới từ: 按照, 根据, 对于, 对…来说, 在…看来, 由. Khung: 在…下, 倍, 趟, 值得."},
+{"id":"zt:topic:h4gram4","name":"HSK 4 · Ngữ pháp 4","structure":"Bổ ngữ: 来不及, 来得及, 受不了, 想起来, 起来, V着V着就…, 把…叫做…. Ly hợp và lặp: 散散步, 见面, 帮忙, AA."},
+{"id":"zt:topic:h5gram1","name":"HSK 5 · Ngữ pháp 1","structure":"Thời gian: 曾经, 至今, 自从…以来, 从此, 逐渐, 尽快, 一旦. Thái độ: 居然, 毕竟, 反而, 反正, 难怪, 幸亏, 总算, 说不定. Mức độ: 相当, 根本, 纷纷, 得不行."},
+{"id":"zt:topic:h5gram2","name":"HSK 5 · Ngữ pháp 2","structure":"Liên từ: 从而, 以及, 要不, 除非, 与其…不如, 宁可, 万一. Giới từ: 趁, 凭, 作为, 至于, 替, 朝, 临. Từ chỉ thị: 各自, 其余, 某, 所, 个别, 包括."},
+{"id":"zt:topic:h5gram3","name":"HSK 5 · Ngữ pháp 3","structure":"Văn viết: 勿, 便, 即, 于, 为…所, 则, 非…不可. Bổ ngữ: 下来, 过来, 起来, V不过来. Khả năng: V不起, 舍不得, V来V去, 说不定, 算."},
+{"id":"zt:topic:h5gram4","name":"HSK 5 · Ngữ pháp 4","structure":"Lượng từ: 顶, 根, 支, 堆, 片, 则, 所. Số lượng: 十来个, 一来…二来…, 数. Tổng hợp."},
+{"id":"zt:topic:h6gram1","name":"HSK 6 · Ngữ pháp 1","structure":"Khẩu ngữ: 巴不得, 别提多…了, 得要命, 着呢, 说A就A, 动不动, 大不了. Cấu trúc lặp: 左…右…, A的A，B的B, 也好…也罢, 愈…愈…."},
+{"id":"zt:topic:h6gram2","name":"HSK 6 · Ngữ pháp 2","structure":"Mức độ: 过于, 大大, 远远, 日益, 越来越. Thái độ: 未免, 明明, 而已, 并非, 唯独, 无不, 统统, 终究, 向来."},
+{"id":"zt:topic:h6gram3","name":"HSK 6 · Ngữ pháp 3","structure":"Thời gian: 即将, 预先, 乘机, 一经, 暂且, 屡次, 不时, 时而, 尚未. Liên từ: 不料, 固然, 即便/哪怕, 反之, 尚且, 以免, 别说."},
+{"id":"zt:topic:h6gram4","name":"HSK 6 · Ngữ pháp 4","structure":"Căn cứ và nguyên nhân: 致使, 鉴于, 不得不, 为…起见, 本着, 依据, 加以. Giới từ: 于, 对…而言, 有关, 嫌. Dặn dò: 不妨, 务必, 不禁."},
 {"id":"zt:topic:h1gram4","name":"Ngữ pháp bổ sung HSK 1","structure":"Ngữ pháp bổ sung HSK 1"}
 ]}

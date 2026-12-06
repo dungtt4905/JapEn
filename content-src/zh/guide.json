@@ -156,6 +156,108 @@
    "lessons": [
     "zh-g-extra"
    ]
+  },
+  {
+   "topicId": "zt:topic:h4gram1",
+   "title": "HSK 4 · Ngữ pháp 1",
+   "lessons": [
+    "zh4-g-turn",
+    "zh4-g-add",
+    "zh4-g-cond"
+   ]
+  },
+  {
+   "topicId": "zt:topic:h4gram2",
+   "title": "HSK 4 · Ngữ pháp 2",
+   "lessons": [
+    "zh4-g-cause",
+    "zh4-g-time",
+    "zh4-g-degree"
+   ]
+  },
+  {
+   "topicId": "zt:topic:h4gram3",
+   "title": "HSK 4 · Ngữ pháp 3",
+   "lessons": [
+    "zh4-g-mood",
+    "zh4-g-prep",
+    "zh4-g-frame"
+   ]
+  },
+  {
+   "topicId": "zt:topic:h4gram4",
+   "title": "HSK 4 · Ngữ pháp 4",
+   "lessons": [
+    "zh4-g-comp",
+    "zh4-g-redup"
+   ]
+  },
+  {
+   "topicId": "zt:topic:h5gram1",
+   "title": "HSK 5 · Ngữ pháp 1",
+   "lessons": [
+    "zh5-g-time",
+    "zh5-g-attitude",
+    "zh5-g-degree"
+   ]
+  },
+  {
+   "topicId": "zt:topic:h5gram2",
+   "title": "HSK 5 · Ngữ pháp 2",
+   "lessons": [
+    "zh5-g-conj",
+    "zh5-g-prep",
+    "zh5-g-refer"
+   ]
+  },
+  {
+   "topicId": "zt:topic:h5gram3",
+   "title": "HSK 5 · Ngữ pháp 3",
+   "lessons": [
+    "zh5-g-written",
+    "zh5-g-dir",
+    "zh5-g-pot"
+   ]
+  },
+  {
+   "topicId": "zt:topic:h5gram4",
+   "title": "HSK 5 · Ngữ pháp 4",
+   "lessons": [
+    "zh5-g-mw"
+   ]
+  },
+  {
+   "topicId": "zt:topic:h6gram1",
+   "title": "HSK 6 · Ngữ pháp 1",
+   "lessons": [
+    "zh6-g-spoken",
+    "zh6-g-repeat"
+   ]
+  },
+  {
+   "topicId": "zt:topic:h6gram2",
+   "title": "HSK 6 · Ngữ pháp 2",
+   "lessons": [
+    "zh6-g-degree",
+    "zh6-g-attitude"
+   ]
+  },
+  {
+   "topicId": "zt:topic:h6gram3",
+   "title": "HSK 6 · Ngữ pháp 3",
+   "lessons": [
+    "zh6-g-time",
+    "zh6-g-conj"
+   ]
+  },
+  {
+   "topicId": "zt:topic:h6gram4",
+   "title": "HSK 6 · Ngữ pháp 4",
+   "lessons": [
+    "zh6-g-cause",
+    "zh6-g-prep",
+    "zh6-g-advice"
+   ]
   }
  ],
  "unlock": {
@@ -174,7 +276,19 @@
   "h3gram1": "zh3-g-chain",
   "h3gram2": "zh3-g-bei",
   "h3gram3": "zh3-g-prep",
-  "h1gram4": "zh-g-extra"
+  "h1gram4": "zh-g-extra",
+  "h4gram1": "zh4-g-cond",
+  "h4gram2": "zh4-g-degree",
+  "h4gram3": "zh4-g-frame",
+  "h4gram4": "zh4-g-redup",
+  "h5gram1": "zh5-g-degree",
+  "h5gram2": "zh5-g-refer",
+  "h5gram3": "zh5-g-pot",
+  "h5gram4": "zh5-g-mw",
+  "h6gram1": "zh6-g-repeat",
+  "h6gram2": "zh6-g-attitude",
+  "h6gram3": "zh6-g-conj",
+  "h6gram4": "zh6-g-advice"
  },
  "lessons": [
   {
@@ -3910,6 +4024,2796 @@
     }
    ],
    "topicId": "zt:topic:h1gram4"
+  },
+  {
+   "id": "zh4-g-turn",
+   "title": "Chuyển ý và đối lập: 尽管, 却, 然而, 并, 相反, 倒",
+   "english": "Contrast and concession",
+   "summary": "Các từ nói điều trái với dự đoán: 尽管…仍然, 却, 然而, 可是/不过, 而, 倒…就是, 并不, 相反.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "虽然/尽管 A，但是/可是/却 B",
+       "value": "tuy/mặc dù A nhưng B",
+       "example": "尽管很累，他还是去上班了。"
+      },
+      {
+       "label": "S + 却 + V",
+       "value": "lại, thế mà (nhẹ hơn 但是)",
+       "example": "他很聪明，却不爱学习。"
+      },
+      {
+       "label": "然而 / 可是 / 不过",
+       "value": "tuy nhiên / nhưng / có điều",
+       "example": "他失败了很多次，然而没有放弃。"
+      },
+      {
+       "label": "而",
+       "value": "mà (đối lập hai vế)",
+       "example": "他喜欢跑步，而我喜欢游泳。"
+      },
+      {
+       "label": "并 + 不/没",
+       "value": "hoàn toàn không (nhấn mạnh phủ định)",
+       "example": "这件事并不容易。"
+      },
+      {
+       "label": "相反",
+       "value": "ngược lại",
+       "example": "他没有生气，相反，还笑了。"
+      },
+      {
+       "label": "A 倒 A，就是…",
+       "value": "A thì đúng là A, có điều…",
+       "example": "这件衣服好看倒好看，就是太贵了。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "却 đứng sau chủ ngữ, trước động từ; 但是/可是/然而 đứng đầu vế sau.",
+      "并 chỉ đứng trước 不/没 để nhấn mạnh phủ định, không dùng với câu khẳng định.",
+      "然而 thiên về văn viết, 不过 nhẹ hơn 但是.",
+      "倒 trong \"A倒A，就是…\" là nhượng bộ trước khi nêu điều chưa hài lòng."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "他很累，却不想休息。",
+       "translation": "Anh ấy rất mệt mà lại không muốn nghỉ.",
+       "target": ""
+      },
+      {
+       "text": "我以为很难，其实并不难。",
+       "translation": "Tôi tưởng khó, thật ra không hề khó.",
+       "target": ""
+      },
+      {
+       "text": "这家饭馆好吃倒好吃，就是太远了。",
+       "translation": "Quán này ngon thì ngon thật, có điều xa quá.",
+       "target": ""
+      },
+      {
+       "text": "他不但没有生气，相反，还帮了我。",
+       "translation": "Anh ấy không những không giận mà ngược lại còn giúp tôi.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h4gram1"
+  },
+  {
+   "id": "zh4-g-add",
+   "title": "Tăng tiến và liệt kê: 不仅…而且, 既…又, 并且, 其中, 甚至, 尤其",
+   "english": "Addition and listing",
+   "summary": "Nối ý bổ sung: 不仅…而且, 并且, 既…又, 同时, 另外/此外, 其中, 甚至, 尤其, 首先…其次.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "不仅…，而且/还…",
+       "value": "không những… mà còn…",
+       "example": "他不仅会说汉语，而且会写汉字。"
+      },
+      {
+       "label": "A，并且 B",
+       "value": "hơn nữa, đồng thời",
+       "example": "他很聪明，并且很努力。"
+      },
+      {
+       "label": "既 A 又/也 B",
+       "value": "vừa A vừa B",
+       "example": "她既聪明又漂亮。"
+      },
+      {
+       "label": "同时",
+       "value": "đồng thời",
+       "example": "我们要发展经济，同时也要保护环境。"
+      },
+      {
+       "label": "另外 / 此外 / 除此以外",
+       "value": "ngoài ra",
+       "example": "我想买书，另外还想买笔。"
+      },
+      {
+       "label": "其中",
+       "value": "trong số đó",
+       "example": "我们班有二十个学生，其中十个是女生。"
+      },
+      {
+       "label": "甚至 / 尤其(是)",
+       "value": "thậm chí / đặc biệt là",
+       "example": "他很忙，甚至周末也工作。"
+      },
+      {
+       "label": "首先…，其次…",
+       "value": "trước hết… tiếp theo…",
+       "example": "首先要有好身体，其次要有好心情。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "既 A 又 B: A và B là hai tính chất cùng loại (cùng tốt hoặc cùng xấu).",
+      "其中 chỉ dùng sau khi đã nêu cả tập hợp.",
+      "尤其 thường đi với 是: 尤其是 + danh từ.",
+      "甚至 nhấn mạnh trường hợp cực đoan, hay đi với 都/也."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "这个城市既干净又安静。",
+       "translation": "Thành phố này vừa sạch vừa yên tĩnh.",
+       "target": ""
+      },
+      {
+       "text": "他会三种语言，其中一种是汉语。",
+       "translation": "Anh ấy biết ba thứ tiếng, trong đó có tiếng Trung.",
+       "target": ""
+      },
+      {
+       "text": "我喜欢运动，尤其是游泳。",
+       "translation": "Tôi thích thể thao, đặc biệt là bơi lội.",
+       "target": ""
+      },
+      {
+       "text": "他太忙了，甚至忘了吃饭。",
+       "translation": "Anh ấy bận quá, thậm chí quên ăn cơm.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h4gram1"
+  },
+  {
+   "id": "zh4-g-cond",
+   "title": "Giả thiết và điều kiện: 即使, 再…也, 无论, 只要, 既然, 否则, 连…也",
+   "english": "Conditions and hypotheses",
+   "summary": "Các cặp quan hệ điều kiện: 即使…也, 再…也, 无论/不管…都, 只要…就, 要是…就, 既然…就, 否则, 连…也.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "即使 A，也 B",
+       "value": "cho dù A cũng B",
+       "example": "即使明天下雨，我们也要去。"
+      },
+      {
+       "label": "再 + adj/V + 也 + …",
+       "value": "dù có… đến mấy cũng…",
+       "example": "这个字再难，我也要学会。"
+      },
+      {
+       "label": "无论/不管 + từ nghi vấn，都…",
+       "value": "bất kể… đều…",
+       "example": "无论多忙，他都坚持锻炼。"
+      },
+      {
+       "label": "只要 A，就 B",
+       "value": "chỉ cần A là B",
+       "example": "只要努力，就能成功。"
+      },
+      {
+       "label": "要是/如果 A，就 B",
+       "value": "nếu A thì B",
+       "example": "要是明天下雨，我们就不去了。"
+      },
+      {
+       "label": "既然 A，就 B",
+       "value": "đã A thì B",
+       "example": "既然你累了，就早点儿休息吧。"
+      },
+      {
+       "label": "A，否则 B",
+       "value": "A, nếu không thì B",
+       "example": "快点儿走，否则要迟到了。"
+      },
+      {
+       "label": "连 A 也/都 B",
+       "value": "ngay cả A cũng B",
+       "example": "他连自己的名字也不会写。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "无论/不管 thường đi với từ nghi vấn (谁, 什么, 多…) hoặc 还是 / A不A.",
+      "只要 chỉ điều kiện đủ; vế sau dùng 就.",
+      "既然 nêu sự thật đã có, vế sau là kết luận hoặc đề nghị.",
+      "否则 đứng đầu vế sau, nêu hậu quả xấu nếu vế trước không xảy ra."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "无论你去不去，都请告诉我一声。",
+       "translation": "Bất kể bạn đi hay không, cũng xin báo cho tôi một tiếng.",
+       "target": ""
+      },
+      {
+       "text": "只要你想去，我就带你去。",
+       "translation": "Chỉ cần bạn muốn đi, tôi sẽ dẫn bạn đi.",
+       "target": ""
+      },
+      {
+       "text": "天气再冷，他也每天跑步。",
+       "translation": "Trời lạnh đến mấy, ngày nào anh ấy cũng chạy bộ.",
+       "target": ""
+      },
+      {
+       "text": "我们要早点儿出发，否则会堵车。",
+       "translation": "Chúng ta phải xuất phát sớm, nếu không sẽ kẹt xe.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h4gram1"
+  },
+  {
+   "id": "zh4-g-cause",
+   "title": "Nguyên nhân, kết quả, mục đích: 由于, 于是, 结果, 为了…而, 随着, 通过, 使",
+   "english": "Cause, result and purpose",
+   "summary": "由于…因此, 于是, 结果, 为了…而…, 随着, 通过, A 使 B…, 以…为….",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "由于 A，因此/所以 B",
+       "value": "do A nên B",
+       "example": "由于下雨，比赛推迟了。"
+      },
+      {
+       "label": "A，于是 B",
+       "value": "thế là, rồi thì",
+       "example": "他饿了，于是去吃饭。"
+      },
+      {
+       "label": "A，结果 B",
+       "value": "kết quả là, rốt cuộc",
+       "example": "他没复习，结果没考好。"
+      },
+      {
+       "label": "为了 A (而) B",
+       "value": "vì A mà B / để A",
+       "example": "我们为了健康而锻炼。"
+      },
+      {
+       "label": "随着 + N，…",
+       "value": "cùng với, theo đà",
+       "example": "随着生活的变化，人们的想法也变了。"
+      },
+      {
+       "label": "通过 + N/V，…",
+       "value": "thông qua, bằng cách",
+       "example": "通过努力，他得到了奖学金。"
+      },
+      {
+       "label": "A 使 B + V/adj",
+       "value": "A khiến B…",
+       "example": "这个消息使大家很高兴。"
+      },
+      {
+       "label": "以 A 为 B",
+       "value": "lấy A làm B",
+       "example": "我们要以事实为根据。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "由于 có thể đứng ở vế đầu hoặc làm giới từ: 由于天气，…",
+      "于是 nối hai việc nối tiếp nhau, vế sau là hệ quả hợp lý của vế trước.",
+      "结果 làm liên từ thường nói kết cục bất ngờ.",
+      "使 là cách nói trang trọng của 让; chủ ngữ thường là sự việc, không phải người."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "由于身体不好，他没有来上班。",
+       "translation": "Do sức khỏe không tốt, anh ấy không đi làm.",
+       "target": ""
+      },
+      {
+       "text": "我们找了半天，结果钥匙就在口袋里。",
+       "translation": "Chúng tôi tìm mãi, rốt cuộc chìa khóa nằm ngay trong túi.",
+       "target": ""
+      },
+      {
+       "text": "她为了学汉语来到了中国。",
+       "translation": "Cô ấy vì học tiếng Trung mà đến Trung Quốc.",
+       "target": ""
+      },
+      {
+       "text": "这次旅行使我很难忘。",
+       "translation": "Chuyến đi này khiến tôi khó quên.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h4gram2"
+  },
+  {
+   "id": "zh4-g-time",
+   "title": "Thời gian và tần suất: 刚, 从来, 往往, 偶尔, 本来, 原来, 仍然, 接着, 一…就…",
+   "english": "Time and frequency adverbs",
+   "summary": "Phó từ chỉ thời điểm và tần suất: 刚/刚才, 从来, 往往, 偶尔, 本来, 原来, 仍然, 接着, 一…就….",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "S + 刚 + V",
+       "value": "vừa mới",
+       "example": "他刚到家。"
+      },
+      {
+       "label": "刚才 (danh từ thời gian)",
+       "value": "lúc nãy",
+       "example": "我刚才给你打了电话。"
+      },
+      {
+       "label": "从来 + 不/没",
+       "value": "từ trước đến nay chưa/không",
+       "example": "我从来没去过日本。"
+      },
+      {
+       "label": "往往",
+       "value": "thường (có quy luật)",
+       "example": "他往往工作到很晚。"
+      },
+      {
+       "label": "偶尔",
+       "value": "thỉnh thoảng",
+       "example": "他偶尔回家看看父母。"
+      },
+      {
+       "label": "本来 / 原来",
+       "value": "vốn dĩ / thì ra",
+       "example": "我本来想去，可是太忙了。"
+      },
+      {
+       "label": "仍然",
+       "value": "vẫn",
+       "example": "虽然很累，他仍然在学习。"
+      },
+      {
+       "label": "A，接着 B",
+       "value": "tiếp đó",
+       "example": "他吃完饭，接着去工作。"
+      },
+      {
+       "label": "一 A 就 B",
+       "value": "vừa A là B",
+       "example": "我一到家就做饭。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "刚 là phó từ đứng trước động từ; 刚才 là danh từ, có thể đứng trước chủ ngữ.",
+      "从来 hầu như chỉ dùng với phủ định: 从来不, 从来没.",
+      "往往 nói về quy luật đã thấy, không dùng cho tương lai hay mệnh lệnh.",
+      "原来 có hai nghĩa: ngạc nhiên phát hiện ra (原来是你!) hoặc ban đầu (原来的计划)."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "我刚到北京，还不太熟悉。",
+       "translation": "Tôi vừa đến Bắc Kinh, còn chưa quen lắm.",
+       "target": ""
+      },
+      {
+       "text": "他从来不喝酒。",
+       "translation": "Anh ấy xưa nay không uống rượu.",
+       "target": ""
+      },
+      {
+       "text": "原来是你，我还以为是小王呢。",
+       "translation": "Thì ra là bạn, tôi còn tưởng là Tiểu Vương.",
+       "target": ""
+      },
+      {
+       "text": "孩子一看见妈妈就笑了。",
+       "translation": "Đứa bé vừa thấy mẹ là cười.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h4gram2"
+  },
+  {
+   "id": "zh4-g-degree",
+   "title": "Mức độ và suy đoán: 挺…的, 差不多, 大概, 恐怕, 肯定, 确实, 千万",
+   "english": "Degree and speculation",
+   "summary": "Phó từ chỉ mức độ, ước chừng, chắc chắn: 挺…的, 差不多/几乎, 大概, 恐怕, 肯定, 确实, 千万, 够.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "挺 + adj + 的",
+       "value": "khá là",
+       "example": "这家饭馆挺好吃的。"
+      },
+      {
+       "label": "差不多 / 几乎",
+       "value": "gần như",
+       "example": "他们俩差不多高。"
+      },
+      {
+       "label": "大概",
+       "value": "khoảng, chắc là",
+       "example": "从这儿到机场大概要一个小时。"
+      },
+      {
+       "label": "恐怕",
+       "value": "e rằng (lo ngại)",
+       "example": "天这么黑，恐怕要下雨了。"
+      },
+      {
+       "label": "肯定",
+       "value": "chắc chắn",
+       "example": "你放心，我肯定准时到。"
+      },
+      {
+       "label": "确实",
+       "value": "quả thật",
+       "example": "这个办法确实不错。"
+      },
+      {
+       "label": "千万 + 要/别",
+       "value": "nhất định (phải / đừng)",
+       "example": "过马路千万要小心。"
+      },
+      {
+       "label": "够 + V/adj (+ 的)",
+       "value": "đủ; khá là",
+       "example": "这些钱够我们旅行吗？"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "挺…的 mang sắc thái khẩu ngữ, nhẹ nhàng hơn 很, thường có 的 ở cuối câu.",
+      "恐怕 nói điều không mong muốn; 大概 chỉ ước đoán trung tính.",
+      "千万 chỉ dùng trong lời dặn dò, kèm 要/别/不要.",
+      "肯定 làm phó từ đứng trước động từ; làm tính từ: 肯定的答复."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "他今天挺高兴的。",
+       "translation": "Hôm nay anh ấy khá vui.",
+       "target": ""
+      },
+      {
+       "text": "我几乎每天都去健身房。",
+       "translation": "Tôi gần như ngày nào cũng đến phòng tập.",
+       "target": ""
+      },
+      {
+       "text": "这么晚了，他恐怕不会来了。",
+       "translation": "Muộn thế này, e rằng anh ấy sẽ không đến nữa.",
+       "target": ""
+      },
+      {
+       "text": "你千万别忘了带护照。",
+       "translation": "Bạn nhất định đừng quên mang hộ chiếu.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h4gram2"
+  },
+  {
+   "id": "zh4-g-mood",
+   "title": "Ngữ khí: 以为, 竟然, 到底, 难道, 倒, 可不是, 是否, 敢",
+   "english": "Mood and attitude",
+   "summary": "Từ biểu thị thái độ người nói: 以为 (tưởng nhầm), 竟然 (không ngờ), 到底/究竟 (rốt cuộc), 难道 (chẳng lẽ), 倒, 可不是, 是否, 敢, 再说.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "以为 + câu",
+       "value": "tưởng rằng (thực tế không phải)",
+       "example": "我以为你不来了。"
+      },
+      {
+       "label": "竟然",
+       "value": "không ngờ lại",
+       "example": "他竟然忘了自己的生日。"
+      },
+      {
+       "label": "到底 / 究竟",
+       "value": "rốt cuộc (câu hỏi truy vấn)",
+       "example": "你到底想说什么？"
+      },
+      {
+       "label": "难道…吗？",
+       "value": "chẳng lẽ…?",
+       "example": "难道你不知道吗？"
+      },
+      {
+       "label": "可不是",
+       "value": "chứ còn gì (đồng tình)",
+       "example": "今天真冷。——可不是！"
+      },
+      {
+       "label": "倒",
+       "value": "lại (trái với dự đoán)",
+       "example": "你说他笨？我倒觉得他很聪明。"
+      },
+      {
+       "label": "是否 / 能否",
+       "value": "có… hay không (văn viết)",
+       "example": "请告诉我你是否同意。"
+      },
+      {
+       "label": "敢 + V",
+       "value": "dám",
+       "example": "他不敢一个人去。"
+      },
+      {
+       "label": "A，再说 B",
+       "value": "hơn nữa B",
+       "example": "天气不好，再说你也累了，别去了。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "以为 hàm ý điều tưởng là sai; 认为/觉得 chỉ nêu ý kiến thông thường.",
+      "究竟 thiên về văn viết hơn 到底.",
+      "难道 thường kết thúc bằng 吗 hoặc 不成, mang giọng phản vấn mạnh.",
+      "是否 tương đương 是不是 nhưng trang trọng hơn."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "我以为他是老师，原来他是医生。",
+       "translation": "Tôi tưởng anh ấy là giáo viên, hóa ra là bác sĩ.",
+       "target": ""
+      },
+      {
+       "text": "他三年没练琴，竟然弹得这么好。",
+       "translation": "Ba năm không tập đàn mà anh ấy lại chơi hay thế.",
+       "target": ""
+      },
+      {
+       "text": "你到底去不去？",
+       "translation": "Rốt cuộc bạn có đi không?",
+       "target": ""
+      },
+      {
+       "text": "难道你一点儿也不担心吗？",
+       "translation": "Chẳng lẽ bạn chẳng lo chút nào sao?",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h4gram3"
+  },
+  {
+   "id": "zh4-g-prep",
+   "title": "Giới từ và cấu trúc dẫn ý: 按照, 根据, 对于, 对…来说, 在…看来, 由, 在于",
+   "english": "Prepositions and framing phrases",
+   "summary": "按照/根据, 对于, 对…来说, 拿…来说, 在…看来, 由, 总的来说, 在于: các cụm đặt đầu câu để nêu căn cứ, đối tượng, quan điểm.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "按照/根据 + N，…",
+       "value": "theo, căn cứ vào",
+       "example": "按照规定，这里不能停车。"
+      },
+      {
+       "label": "对于 + N，…",
+       "value": "đối với (sự việc)",
+       "example": "对于这件事，大家的看法不同。"
+      },
+      {
+       "label": "对 + người + 来说",
+       "value": "đối với ai mà nói",
+       "example": "对学生来说，时间很重要。"
+      },
+      {
+       "label": "拿 A 来说",
+       "value": "lấy A làm ví dụ",
+       "example": "拿我来说，我就很喜欢跑步。"
+      },
+      {
+       "label": "在 + người + 看来",
+       "value": "theo quan điểm của ai",
+       "example": "在我看来，这个办法很好。"
+      },
+      {
+       "label": "由 + người + V",
+       "value": "do ai (phụ trách)",
+       "example": "这件事由王经理负责。"
+      },
+      {
+       "label": "总的来说",
+       "value": "nhìn chung",
+       "example": "总的来说，这次旅行很愉快。"
+      },
+      {
+       "label": "A 在于 B",
+       "value": "cốt ở, nằm ở",
+       "example": "成功的关键在于坚持。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "对于 thường đi với sự việc; 对…来说 thường đi với người hoặc nhóm người.",
+      "按照 + quy định/kế hoạch, 根据 + căn cứ/số liệu.",
+      "在于 dùng trong văn viết để chỉ trọng tâm hay nguyên nhân sâu xa.",
+      "由 trước người chịu trách nhiệm hoặc tác nhân thực hiện."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "根据天气预报，明天有大雨。",
+       "translation": "Theo dự báo thời tiết, ngày mai có mưa to.",
+       "target": ""
+      },
+      {
+       "text": "对我来说，这个工作太难了。",
+       "translation": "Đối với tôi, công việc này quá khó.",
+       "target": ""
+      },
+      {
+       "text": "在他看来，健康比钱更重要。",
+       "translation": "Theo anh ấy, sức khỏe quan trọng hơn tiền.",
+       "target": ""
+      },
+      {
+       "text": "这次活动由我们公司负责。",
+       "translation": "Hoạt động lần này do công ty chúng tôi phụ trách.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h4gram3"
+  },
+  {
+   "id": "zh4-g-frame",
+   "title": "Khung 在…上/下/中, lượng từ 倍, 趟, và 值得",
+   "english": "Frames, measure words and worth",
+   "summary": "(在)…上/下/中 chỉ phạm vi hoặc điều kiện; 倍 (gấp bội), 趟 (chuyến), 值得 (đáng).",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "(在)…上",
+       "value": "về mặt, trong lĩnh vực",
+       "example": "在学习上，他很努力。"
+      },
+      {
+       "label": "在…下",
+       "value": "dưới (sự giúp đỡ, điều kiện)",
+       "example": "在大家的帮助下，他进步很快。"
+      },
+      {
+       "label": "在…中",
+       "value": "trong (quá trình, phạm vi)",
+       "example": "在学习中，他遇到了很多问题。"
+      },
+      {
+       "label": "A 是 B 的 + số + 倍",
+       "value": "A gấp B n lần",
+       "example": "他的工资是我的两倍。"
+      },
+      {
+       "label": "去/来 + 一趟 + nơi",
+       "value": "đi một chuyến",
+       "example": "我去了一趟上海。"
+      },
+      {
+       "label": "值得 + V",
+       "value": "đáng để",
+       "example": "这本书很值得一读。"
+      },
+      {
+       "label": "量词重叠: 个个, 天天",
+       "value": "mỗi (mỗi cái/ngày)",
+       "example": "个个都很高兴。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "在…下 thường có 帮助, 影响, 领导, 条件… ở giữa.",
+      "倍 là số lần gấp lên: 两倍 = gấp đôi.",
+      "趟 đếm số lần đi hoặc đến (rồi quay về): 去一趟, 来一趟; địa điểm đứng sau 趟: 去了一趟上海.",
+      "Lượng từ lặp AA nghĩa là \"mỗi\", câu thường có 都."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "在老师的帮助下，我的汉语进步了。",
+       "translation": "Dưới sự giúp đỡ của thầy cô, tiếng Trung của tôi đã tiến bộ.",
+       "target": ""
+      },
+      {
+       "text": "今年的价格是去年的三倍。",
+       "translation": "Giá năm nay gấp ba lần năm ngoái.",
+       "target": ""
+      },
+      {
+       "text": "这部电影值得看。",
+       "translation": "Bộ phim này đáng xem.",
+       "target": ""
+      },
+      {
+       "text": "人人都应该遵守规定。",
+       "translation": "Ai cũng nên tuân thủ quy định.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h4gram3"
+  },
+  {
+   "id": "zh4-g-comp",
+   "title": "Bổ ngữ khả năng và xu hướng: 来不及, 受不了, 起来, V着V着, 把…叫做",
+   "english": "Potential and directional complements",
+   "summary": "来得及/来不及, 受不了, 想起来/想不起来, 起来, 说起, V着V着就…, 把…叫做….",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "来得及 / 来不及 + V",
+       "value": "kịp / không kịp",
+       "example": "现在去还来得及。"
+      },
+      {
+       "label": "V + 不了 (受不了)",
+       "value": "không chịu nổi",
+       "example": "太热了，我受不了。"
+      },
+      {
+       "label": "想起来 / 想不起来",
+       "value": "nhớ ra / không nhớ ra",
+       "example": "我想不起来他的名字。"
+      },
+      {
+       "label": "V + 起来",
+       "value": "bắt đầu; xét về mặt",
+       "example": "说起来容易，做起来难。"
+      },
+      {
+       "label": "V + 起 + N",
+       "value": "nhắc đến",
+       "example": "他说起了小时候的事。"
+      },
+      {
+       "label": "V着V着，就…",
+       "value": "đang… thì bỗng…",
+       "example": "她看着看着书就睡着了。"
+      },
+      {
+       "label": "把 A 叫做 B",
+       "value": "gọi A là B",
+       "example": "我们把这种菜叫做麻婆豆腐。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "来不及 + V: không đủ thời gian để làm việc đó.",
+      "想起来 phủ định bằng cách chèn 不: 想不起来.",
+      "起来 chỉ \"bắt đầu\" khi theo động từ/tính từ: 笑起来, 热起来.",
+      "把…叫做… là câu 把 để định nghĩa hoặc đặt tên."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "别等了，现在去已经来不及了。",
+       "translation": "Đừng chờ nữa, bây giờ đi đã không kịp rồi.",
+       "target": ""
+      },
+      {
+       "text": "听到这首歌，我想起了大学时的朋友。",
+       "translation": "Nghe bài hát này, tôi nhớ đến bạn thời đại học.",
+       "target": ""
+      },
+      {
+       "text": "天气慢慢热起来了。",
+       "translation": "Trời dần nóng lên.",
+       "target": ""
+      },
+      {
+       "text": "孩子玩着玩着就睡着了。",
+       "translation": "Đứa bé đang chơi thì ngủ thiếp đi.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h4gram4"
+  },
+  {
+   "id": "zh4-g-redup",
+   "title": "Lặp lại và động từ ly hợp: 散散步, 见面, 帮忙",
+   "english": "Reduplication and separable verbs",
+   "summary": "Động từ ly hợp AAB (散散步), cách chèn thành phần vào giữa (见过面, 帮个忙), lặp động từ và lượng từ.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "AAB: 散散步, 聊聊天",
+       "value": "làm việc đó một chút",
+       "example": "我们出去散散步吧。"
+      },
+      {
+       "label": "A + 过/了/个 + B",
+       "value": "chèn giữa động từ ly hợp",
+       "example": "我们见过一次面。"
+      },
+      {
+       "label": "帮 + người + 忙",
+       "value": "giúp ai một việc",
+       "example": "你能帮我一个忙吗？"
+      },
+      {
+       "label": "V + V / V 一 V",
+       "value": "làm thử, làm chút",
+       "example": "你看看这个。"
+      },
+      {
+       "label": "个个 / 件件 / 天天",
+       "value": "mỗi, từng",
+       "example": "天天都有新变化。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "Động từ ly hợp gồm động từ + tân ngữ (见面, 毕业, 打折); không thêm tân ngữ sau cả cụm.",
+      "Nói \"gặp bạn\" phải là 跟朋友见面, không phải 见面朋友.",
+      "Lặp ly hợp chỉ lặp phần động từ: 散步 → 散散步.",
+      "Lặp lượng từ nhấn mạnh toàn bộ, đi với 都."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "周末我想跟朋友聊聊天。",
+       "translation": "Cuối tuần tôi muốn trò chuyện với bạn.",
+       "target": ""
+      },
+      {
+       "text": "我们明天在公司见面。",
+       "translation": "Ngày mai chúng ta gặp nhau ở công ty.",
+       "target": ""
+      },
+      {
+       "text": "他帮了我一个大忙。",
+       "translation": "Anh ấy đã giúp tôi một việc lớn.",
+       "target": ""
+      },
+      {
+       "text": "件件衣服都很漂亮。",
+       "translation": "Món nào cũng đẹp.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h4gram4"
+  },
+  {
+   "id": "zh5-g-time",
+   "title": "Thời gian và mức độ tiến triển: 曾经, 至今, 自从, 以来, 一旦, 逐渐, 尽快",
+   "english": "Time and progression",
+   "summary": "Phó từ và giới từ chỉ mốc thời gian, tốc độ và thứ tự: 曾经, 至今, 自从/以来, 从此, 立刻, 迟早, 逐渐/逐步, 尽快/赶快, 尽量, 照常, 一旦, 再三.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "曾经 + V (过)",
+       "value": "đã từng",
+       "example": "我曾经去过北京两次。"
+      },
+      {
+       "label": "至今 / 自从…(以来)",
+       "value": "đến nay / kể từ khi…",
+       "example": "自从毕业以来，我们一直没见过面。"
+      },
+      {
+       "label": "从此 / 此后",
+       "value": "từ đó về sau",
+       "example": "那次误会以后，他们从此不再联系。"
+      },
+      {
+       "label": "立刻 / 马上",
+       "value": "ngay lập tức",
+       "example": "听到消息，他立刻出发了。"
+      },
+      {
+       "label": "迟早",
+       "value": "sớm muộn gì cũng",
+       "example": "这个问题迟早会解决的。"
+      },
+      {
+       "label": "逐渐 / 逐步",
+       "value": "dần dần / từng bước",
+       "example": "天色逐渐暗了下来。"
+      },
+      {
+       "label": "尽快 / 赶快 / 尽量",
+       "value": "càng sớm càng tốt / mau lên / cố hết sức",
+       "example": "你尽快把材料交上来。"
+      },
+      {
+       "label": "照常",
+       "value": "như thường lệ",
+       "example": "明天活动照常举行。"
+      },
+      {
+       "label": "一旦 A，就 B",
+       "value": "một khi A thì B",
+       "example": "一旦出了问题，就要马上报告。"
+      },
+      {
+       "label": "再三",
+       "value": "hết lần này đến lần khác",
+       "example": "他考虑再三，还是拒绝了。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "曾经 chỉ việc đã xảy ra trong quá khứ, thường kèm 过; không dùng cho hiện tại.",
+      "自从 là giới từ mở đầu vế câu, thường đi với 以来/以后; 以来 đứng sau mốc thời gian.",
+      "逐渐 miêu tả thay đổi tự nhiên; 逐步 miêu tả việc con người làm từng bước.",
+      "一旦 nêu giả thiết \"một khi\" xảy ra, hậu quả thường nghiêm trọng."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "改革开放以来，中国发生了巨大的变化。",
+       "translation": "Từ khi cải cách mở cửa đến nay, Trung Quốc đã thay đổi rất lớn.",
+       "target": ""
+      },
+      {
+       "text": "那件事的真相至今还是一个谜。",
+       "translation": "Sự thật của việc đó đến nay vẫn là một bí ẩn.",
+       "target": ""
+      },
+      {
+       "text": "天气逐渐变冷了。",
+       "translation": "Thời tiết dần dần lạnh đi.",
+       "target": ""
+      },
+      {
+       "text": "你一旦决定了，就不要后悔。",
+       "translation": "Một khi bạn đã quyết định thì đừng hối hận.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h5gram1"
+  },
+  {
+   "id": "zh5-g-attitude",
+   "title": "Thái độ và nhận định: 居然, 毕竟, 反而, 反正, 的确, 幸亏, 总算, 难怪, 何必",
+   "english": "Attitude adverbs",
+   "summary": "Phó từ biểu thị thái độ người nói: 居然, 毕竟, 反而, 反正, 的确, 简直, 难怪, 幸亏/多亏, 总算, 说不定/或许, 难免, 何必, 何况.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "居然",
+       "value": "không ngờ lại",
+       "example": "这么简单的题，你居然不会做？"
+      },
+      {
+       "label": "毕竟",
+       "value": "dù sao thì, rốt cuộc",
+       "example": "他毕竟是个孩子，别怪他。"
+      },
+      {
+       "label": "反而",
+       "value": "ngược lại (trái dự đoán)",
+       "example": "药吃了，病反而更重了。"
+      },
+      {
+       "label": "反正",
+       "value": "dù sao cũng",
+       "example": "你们去不去，反正我不去。"
+      },
+      {
+       "label": "的确 / 简直",
+       "value": "quả thật / quả là, cứ như",
+       "example": "他的确是最聪明的学生。"
+      },
+      {
+       "label": "难怪",
+       "value": "thảo nào",
+       "example": "他天天熬夜，难怪这么累。"
+      },
+      {
+       "label": "幸亏 / 多亏",
+       "value": "may mà / nhờ có",
+       "example": "幸亏你提醒了我。"
+      },
+      {
+       "label": "总算",
+       "value": "cuối cùng cũng",
+       "example": "等了两个小时，车总算来了。"
+      },
+      {
+       "label": "说不定 / 或许",
+       "value": "biết đâu / có lẽ",
+       "example": "别放弃，说不定下次会成功。"
+      },
+      {
+       "label": "难免",
+       "value": "khó tránh khỏi",
+       "example": "刚开始学，难免会犯错。"
+      },
+      {
+       "label": "何必 / 何况",
+       "value": "cần gì phải / huống chi",
+       "example": "你何必亲自去呢？"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "居然 mạnh hơn 竟然 (HSK 4) về sự bất ngờ; cả hai đứng trước động từ.",
+      "反而 đứng ở vế sau, nêu kết quả trái với điều dự đoán ở vế trước.",
+      "难怪 vế sau thường giải thích nguyên nhân hoặc câu trước nêu nguyên nhân.",
+      "幸亏 và 多亏 đều nói \"may nhờ\", 多亏 có thể trực tiếp theo sau là người: 多亏你."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "他一直在练习，今天的比赛居然赢了。",
+       "translation": "Anh ấy luôn luyện tập, không ngờ hôm nay thắng trận.",
+       "target": ""
+      },
+      {
+       "text": "路上没有堵车，我们总算准时到了。",
+       "translation": "Đường không kẹt xe, chúng tôi cuối cùng cũng đến đúng giờ.",
+       "target": ""
+      },
+      {
+       "text": "你不用说了，反正我已经决定了。",
+       "translation": "Bạn không cần nói nữa, dù sao tôi đã quyết định rồi.",
+       "target": ""
+      },
+      {
+       "text": "明天的天气不好，说不定会下雨。",
+       "translation": "Thời tiết ngày mai không tốt, biết đâu sẽ mưa.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h5gram1"
+  },
+  {
+   "id": "zh5-g-degree",
+   "title": "Mức độ và cách thức: 相当, 极其, 得不行, 似的, 根本, 硬, 直, 瞎, 纷纷",
+   "english": "Degree and manner",
+   "summary": "Cách nói mức độ và cách thức hành động: 相当, 极其, V得不行/得很, 什么似的, A般, 轻易, 根本, 硬, 直, 瞎, 纷纷, 偶然.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "相当 + adj",
+       "value": "khá, tương đối",
+       "example": "这个问题相当复杂。"
+      },
+      {
+       "label": "极其 + adj 2 âm tiết",
+       "value": "cực kỳ (văn viết)",
+       "example": "这种现象极其少见。"
+      },
+      {
+       "label": "adj/V + 得不行 / 得很",
+       "value": "đến mức không chịu nổi",
+       "example": "我今天忙得不行。"
+      },
+      {
+       "label": "A + 得 + 什么似的",
+       "value": "đến mức không tả xiết",
+       "example": "她高兴得什么似的。"
+      },
+      {
+       "label": "N + 似的 / 般",
+       "value": "như, cứ như là",
+       "example": "湖面平静得镜子似的。"
+      },
+      {
+       "label": "根本 + 不/没",
+       "value": "hoàn toàn không (từ đầu đến cuối)",
+       "example": "他根本没听我说话。"
+      },
+      {
+       "label": "硬 + V",
+       "value": "cứ khăng khăng, cố",
+       "example": "医生让他休息，他硬要上班。"
+      },
+      {
+       "label": "直 + V",
+       "value": "thẳng, liên tục",
+       "example": "这趟车可以直达北京。"
+      },
+      {
+       "label": "瞎 + V",
+       "value": "làm/nói bừa",
+       "example": "别听他瞎说。"
+      },
+      {
+       "label": "纷纷 + V",
+       "value": "dồn dập (nhiều người)",
+       "example": "下雨了，大家纷纷往家跑。"
+      },
+      {
+       "label": "轻易 + 不/没",
+       "value": "không dễ dàng",
+       "example": "他很要强，轻易不求人。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "极其 chỉ đi với tính từ hai âm tiết trở lên, thường dùng trong văn viết.",
+      "根本 thường đi với phủ định để nhấn mạnh \"hoàn toàn không\".",
+      "纷纷 miêu tả nhiều người/vật cùng làm, chủ ngữ là số nhiều.",
+      "硬 chỉ ý chí cố chấp, mang sắc thái hơi tiêu cực."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "这家餐厅的服务相当好。",
+       "translation": "Dịch vụ của nhà hàng này khá tốt.",
+       "target": ""
+      },
+      {
+       "text": "听说明天不用上班，大家高兴得不行。",
+       "translation": "Nghe nói mai không phải đi làm, mọi người vui không chịu nổi.",
+       "target": ""
+      },
+      {
+       "text": "他根本不知道这件事。",
+       "translation": "Anh ấy hoàn toàn không biết việc này.",
+       "target": ""
+      },
+      {
+       "text": "看到有人摔倒，路人纷纷跑过去帮忙。",
+       "translation": "Thấy có người ngã, người đi đường dồn dập chạy lại giúp.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h5gram1"
+  },
+  {
+   "id": "zh5-g-conj",
+   "title": "Liên từ và lựa chọn: 从而, 以及, 要不, 除非, 与其…不如, 宁可, 万一, 假设, 可见",
+   "english": "Conjunctions and choices",
+   "summary": "Liên từ nối ý nâng cao: 从而, 以及, 要不(然), 除非…否则, 与其…不如, 宁可…也, 万一, 假设, 可见, 不如.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "A，从而 B",
+       "value": "A, từ đó B (kết quả/mục đích)",
+       "example": "多运动可以增强体质，从而减少生病。"
+      },
+      {
+       "label": "A、B 以及 C",
+       "value": "A, B cũng như C",
+       "example": "我们需要笔、本子以及词典。"
+      },
+      {
+       "label": "要不(然)",
+       "value": "nếu không thì / hay là",
+       "example": "快走吧，要不然就迟到了。"
+      },
+      {
+       "label": "除非 A，否则/不然 B",
+       "value": "trừ phi A, nếu không thì B",
+       "example": "除非你道歉，否则他不会原谅你。"
+      },
+      {
+       "label": "与其 A，不如 B",
+       "value": "thay vì A, chi bằng B",
+       "example": "与其在家发愁，不如出去走走。"
+      },
+      {
+       "label": "宁可 A，也不 B",
+       "value": "thà A còn hơn B",
+       "example": "我宁可走路，也不坐那辆车。"
+      },
+      {
+       "label": "万一 A，就 B",
+       "value": "nhỡ A xảy ra thì B",
+       "example": "带把伞吧，万一下雨呢。"
+      },
+      {
+       "label": "假设 A，那么 B",
+       "value": "giả sử A thì B",
+       "example": "假设你是我，你会怎么办？"
+      },
+      {
+       "label": "A，可见 B",
+       "value": "A, có thể thấy B",
+       "example": "他一直没回信，可见他很忙。"
+      },
+      {
+       "label": "A 不如 B",
+       "value": "A không bằng B",
+       "example": "坐车不如骑车快。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "要不 có hai nghĩa: \"nếu không thì\" (như 要不然) và \"hay là\" đề nghị phương án khác.",
+      "与其 nêu điều bị bỏ, 不如/宁可 nêu điều được chọn.",
+      "除非 nêu điều kiện duy nhất; vế sau dùng 否则/不然 nói hậu quả nếu điều kiện đó không có.",
+      "万一 chỉ khả năng rất nhỏ và thường không mong muốn."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "你最好带上地图，要不然会迷路。",
+       "translation": "Bạn tốt nhất mang theo bản đồ, nếu không sẽ lạc đường.",
+       "target": ""
+      },
+      {
+       "text": "与其浪费时间，不如好好休息。",
+       "translation": "Thay vì lãng phí thời gian, chi bằng nghỉ ngơi cho tốt.",
+       "target": ""
+      },
+      {
+       "text": "除非明天下大雨，否则比赛照常进行。",
+       "translation": "Trừ phi ngày mai mưa to, nếu không trận đấu vẫn diễn ra.",
+       "target": ""
+      },
+      {
+       "text": "这次考试很重要，万一没通过怎么办？",
+       "translation": "Kỳ thi này rất quan trọng, nhỡ không đậu thì sao?",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h5gram2"
+  },
+  {
+   "id": "zh5-g-prep",
+   "title": "Giới từ nâng cao: 于, 替, 趁, 朝, 凭, 作为, 至于, 如何, 靠, 临",
+   "english": "Prepositions",
+   "summary": "Giới từ thường gặp trong đề HSK 5: 于, 替, 趁, 朝, 凭, 作为, 至于, 如何, 临, 靠, 以.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "V + 于 + N",
+       "value": "ở, tại, vào (văn viết)",
+       "example": "这家公司成立于一九九七年。"
+      },
+      {
+       "label": "替 + người + V",
+       "value": "thay / vì ai",
+       "example": "大家都替你高兴。"
+      },
+      {
+       "label": "趁 + (điều kiện) + V",
+       "value": "nhân lúc",
+       "example": "萝卜饼要趁热吃。"
+      },
+      {
+       "label": "朝 + hướng + V",
+       "value": "hướng về, quay về",
+       "example": "他朝我走过来。"
+      },
+      {
+       "label": "凭 + N + V",
+       "value": "dựa vào, căn cứ",
+       "example": "凭票进站。"
+      },
+      {
+       "label": "作为 + N，…",
+       "value": "với tư cách là",
+       "example": "作为老师，他对学生很严格。"
+      },
+      {
+       "label": "A，至于 B…",
+       "value": "còn về B",
+       "example": "我只知道他是老师，至于住在哪儿我不清楚。"
+      },
+      {
+       "label": "…如何？",
+       "value": "…thế nào?",
+       "example": "这个计划如何？"
+      },
+      {
+       "label": "临 + V",
+       "value": "sắp, trước lúc",
+       "example": "临走前，他又检查了一遍。"
+      },
+      {
+       "label": "靠 + N / V",
+       "value": "dựa vào, nhờ vào",
+       "example": "在家靠父母，出门靠朋友。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "趁 đi với điều kiện thuận lợi đang có: 趁热, 趁年轻, 趁早.",
+      "作为 nêu thân phận/vai trò, câu sau thường nói trách nhiệm hay đặc điểm tương ứng.",
+      "至于 mở đầu chủ đề mới, không phải để nối nguyên nhân.",
+      "朝 đi với phương hướng; 向 cũng đi với hướng nhưng 朝 thiên về hướng nhìn/mặt quay."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "你应该趁年轻多学一点儿东西。",
+       "translation": "Bạn nên nhân lúc còn trẻ học thêm nhiều điều.",
+       "target": ""
+      },
+      {
+       "text": "作为学生，我们应该尊敬老师。",
+       "translation": "Là học sinh, chúng ta nên kính trọng thầy cô.",
+       "target": ""
+      },
+      {
+       "text": "成功不能光凭运气。",
+       "translation": "Thành công không thể chỉ dựa vào may mắn.",
+       "target": ""
+      },
+      {
+       "text": "临睡前，他喜欢读一会儿书。",
+       "translation": "Trước khi ngủ, anh ấy thích đọc sách một lúc.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h5gram2"
+  },
+  {
+   "id": "zh5-g-refer",
+   "title": "Đại từ và danh từ chỉ thị: 各自, 其余, 某, 所谓, 个别, 其, 所, 包括",
+   "english": "Referential words",
+   "summary": "Từ chỉ đối tượng trong văn bản trang trọng: 各自, 其余, 某, 所谓, 个别, 其, 所(+V), 包括, 程度, 时刻.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "各自 + (的) + N / V",
+       "value": "riêng của mỗi người",
+       "example": "学生们都有各自的理想。"
+      },
+      {
+       "label": "其余 / 其他",
+       "value": "phần còn lại",
+       "example": "你先走，其余的人在这儿等。"
+      },
+      {
+       "label": "某 + N / 某些",
+       "value": "nào đó, một số",
+       "example": "在某种程度上，我同意你的看法。"
+      },
+      {
+       "label": "所谓…",
+       "value": "cái gọi là",
+       "example": "所谓成功，就是做自己喜欢的事。"
+      },
+      {
+       "label": "个别 + N",
+       "value": "một vài (trường hợp riêng)",
+       "example": "只有个别同学没来。"
+      },
+      {
+       "label": "其",
+       "value": "của nó, của họ (văn viết)",
+       "example": "这家公司以质量著称，其产品卖到国外。"
+      },
+      {
+       "label": "S + 所 + V + 的 + N",
+       "value": "điều mà…",
+       "example": "这就是我所知道的一切。"
+      },
+      {
+       "label": "包括 + A、B…",
+       "value": "bao gồm",
+       "example": "我们班所有人，包括小王都去了。"
+      },
+      {
+       "label": "…的程度 / 在…程度上",
+       "value": "mức độ",
+       "example": "问题已经到了很严重的程度。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "所 đứng trước động từ để biến cả cụm thành danh từ/định ngữ: 我所知道的, 他所说的.",
+      "某 + họ: 张某 là cách gọi khi không nêu rõ tên; 某 + 种/些 chỉ loại không xác định.",
+      "个别 chỉ số ít, khác 个个 (từng cái).",
+      "包括 liệt kê bộ phận nằm trong tổng thể, có thể thêm 在内."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "每个人都有各自的优点。",
+       "translation": "Mỗi người đều có ưu điểm riêng.",
+       "target": ""
+      },
+      {
+       "text": "这个活动包括比赛和表演两部分。",
+       "translation": "Hoạt động này gồm hai phần là thi đấu và biểu diễn.",
+       "target": ""
+      },
+      {
+       "text": "这些就是我所了解的情况。",
+       "translation": "Đây là tình hình mà tôi biết.",
+       "target": ""
+      },
+      {
+       "text": "除了小李，其余的人都同意。",
+       "translation": "Ngoài Tiểu Lý, những người còn lại đều đồng ý.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h5gram2"
+  },
+  {
+   "id": "zh5-g-written",
+   "title": "Từ văn viết: 勿, 便, 即, 于, 为…所, 则, 般, 以, 非…不可",
+   "english": "Written-style words",
+   "summary": "Các từ trang trọng hay gặp trong bài đọc: 勿, 便, 即, 于, 为…所…, 则, 般, 以, 非…不可, 可见, 以来.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "请勿 + V",
+       "value": "xin đừng (thông báo)",
+       "example": "请勿吸烟。"
+      },
+      {
+       "label": "便 = 就",
+       "value": "thì, liền",
+       "example": "只要坚持，便能成功。"
+      },
+      {
+       "label": "即 = 就是",
+       "value": "tức là; liền",
+       "example": "不懂即问。"
+      },
+      {
+       "label": "A 于 B",
+       "value": "ở/so với/đối với",
+       "example": "这种药主要用于治疗感冒。"
+      },
+      {
+       "label": "为 N 所 V",
+       "value": "bị/được N làm gì",
+       "example": "他的故事为大家所熟知。"
+      },
+      {
+       "label": "A，而 B 则…",
+       "value": "A thì…, còn B thì…",
+       "example": "北方干燥，而南方则潮湿。"
+      },
+      {
+       "label": "N + 般",
+       "value": "như, tựa như",
+       "example": "眼泪雨点般落下。"
+      },
+      {
+       "label": "以 + N + 为 + N",
+       "value": "lấy… làm…",
+       "example": "我们以健康为第一。"
+      },
+      {
+       "label": "非 V 不可",
+       "value": "nhất định phải V",
+       "example": "这件事非你去不可。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "勿 chỉ dùng trong biển báo, thông báo; khẩu ngữ dùng 别, 不要.",
+      "为…所 là cấu trúc bị động văn viết, thay cho 被.",
+      "则 trong \"A…，B 则…\" dùng để đối chiếu hai vế.",
+      "非…不可 nhấn mạnh sự bắt buộc hoặc quyết tâm."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "非工作人员请勿入内。",
+       "translation": "Người không phận sự xin đừng vào.",
+       "target": ""
+      },
+      {
+       "text": "这个想法为很多人所接受。",
+       "translation": "Ý tưởng này được nhiều người chấp nhận.",
+       "target": ""
+      },
+      {
+       "text": "他说话声音小，我则相反。",
+       "translation": "Anh ấy nói giọng nhỏ, còn tôi thì ngược lại.",
+       "target": ""
+      },
+      {
+       "text": "你感冒了，非去医院不可。",
+       "translation": "Bạn bị cảm, nhất định phải đi bệnh viện.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h5gram3"
+  },
+  {
+   "id": "zh5-g-dir",
+   "title": "Bổ ngữ xu hướng mở rộng: 起来, 下来, 过来, 过, 开, 起",
+   "english": "Extended directional complements",
+   "summary": "Nghĩa mở rộng của 起来, 下来, 过来, 过, 开: tập trung, hoàn thành, trở lại bình thường, đổi hướng, mở ra.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "V + 起来",
+       "value": "tập hợp lại; bắt đầu",
+       "example": "他把玩具捡起来放进箱子。"
+      },
+      {
+       "label": "V + 下来",
+       "value": "hoàn thành, cố định; tĩnh lại",
+       "example": "计划已经定下来了。"
+      },
+      {
+       "label": "V + 过来",
+       "value": "trở lại trạng thái bình thường",
+       "example": "他慢慢清醒过来。"
+      },
+      {
+       "label": "V + 得/不 + 过来",
+       "value": "làm kịp / không xuể",
+       "example": "事情太多，我忙不过来。"
+      },
+      {
+       "label": "V + 过",
+       "value": "qua, quay (hướng)",
+       "example": "他转过身，什么也没说。"
+      },
+      {
+       "label": "V + 开",
+       "value": "tách ra, mở ra",
+       "example": "请你让开一下。"
+      },
+      {
+       "label": "V + 起 + (N)",
+       "value": "dựng lên, lập nên",
+       "example": "他们建立起一套新的制度。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "下来 chỉ kết quả đã cố định (定下来, 记下来) hoặc từ cao xuống thấp.",
+      "过来 ở nghĩa mở rộng dùng khi trở lại trạng thái cũ: 醒过来, 清醒过来.",
+      "忙不过来 = bận không xuể; V得过来 = làm xuể, kịp.",
+      "开 chỉ sự tách rời, mở rộng không gian."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "听完他的解释，我明白过来了。",
+       "translation": "Nghe anh ấy giải thích xong, tôi đã hiểu ra.",
+       "target": ""
+      },
+      {
+       "text": "别急，先安静下来。",
+       "translation": "Đừng vội, hãy bình tĩnh lại trước.",
+       "target": ""
+      },
+      {
+       "text": "这么多活儿，我一个人干不过来。",
+       "translation": "Nhiều việc thế này, một mình tôi làm không xuể.",
+       "target": ""
+      },
+      {
+       "text": "他一进门就把窗户打开了。",
+       "translation": "Anh ấy vừa vào cửa đã mở cửa sổ ra.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h5gram3"
+  },
+  {
+   "id": "zh5-g-pot",
+   "title": "Khả năng và cấu trúc lặp: V得/不起, V得/不过, 舍不得, 说不定, 来…去, 算",
+   "english": "Potential patterns and set phrases",
+   "summary": "V得/不起, V得/不过, 舍得/舍不得, 说不定, V来V去, 算 / 算了, 数 (shǔ).",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "V + 得/不 + 起",
+       "value": "có/không đủ khả năng (chịu, mua…)",
+       "example": "这件衣服太贵，我买不起。"
+      },
+      {
+       "label": "V + 得/不 + 过 (+ N)",
+       "value": "hơn/không hơn được",
+       "example": "论说话，没有人说得过他。"
+      },
+      {
+       "label": "舍得 / 舍不得 + V",
+       "value": "nỡ / không nỡ",
+       "example": "我舍不得离开这里。"
+      },
+      {
+       "label": "说不定",
+       "value": "biết đâu; chưa nói chắc",
+       "example": "他说不定已经到家了。"
+      },
+      {
+       "label": "V来V去",
+       "value": "làm đi làm lại",
+       "example": "他想来想去，还是没决定。"
+      },
+      {
+       "label": "算 + N",
+       "value": "coi như",
+       "example": "这顿饭就算我请客。"
+      },
+      {
+       "label": "算了 / 算了吧",
+       "value": "thôi bỏ đi",
+       "example": "算了，不要再说了。"
+      },
+      {
+       "label": "数 shǔ …最…",
+       "value": "tính ra… nhất",
+       "example": "要说跑得快，就数他了。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "V得起 / V不起 thường đi với 买, 吃, 住, 付, 经, 对: 买不起, 经得起, 对不起.",
+      "V不过 so sánh năng lực: 说不过, 打不过, 比不过.",
+      "说不定 vừa là động từ (không chắc) vừa là phó từ (biết đâu).",
+      "V来V去 thường lặp cùng động từ hoặc hai động từ gần nghĩa."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "这个价格我们付不起。",
+       "translation": "Mức giá này chúng tôi không trả nổi.",
+       "target": ""
+      },
+      {
+       "text": "他在房间里走来走去，好像很着急。",
+       "translation": "Anh ấy đi đi lại lại trong phòng, hình như rất sốt ruột.",
+       "target": ""
+      },
+      {
+       "text": "这次就算我输了。",
+       "translation": "Lần này coi như tôi thua.",
+       "target": ""
+      },
+      {
+       "text": "说不定他明天就回来了。",
+       "translation": "Biết đâu ngày mai anh ấy sẽ về.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h5gram3"
+  },
+  {
+   "id": "zh5-g-mw",
+   "title": "Lượng từ và cách nói số lượng: 顶, 根, 支, 堆, 片, 则, 所, 来",
+   "english": "Measure words and quantity",
+   "summary": "顶, 根, 支, 堆, 片, 则, 所, 颗, 册 và cách nói ước lượng với 来, 一来…二来….",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "一顶 + 帽子/帐篷",
+       "value": "một cái (mũ, lều)",
+       "example": "他戴着一顶红帽子。"
+      },
+      {
+       "label": "一根 + 绳子/头发",
+       "value": "một sợi, cây (dài nhỏ)",
+       "example": "这根绳子很结实。"
+      },
+      {
+       "label": "一支 + 笔/歌/队伍",
+       "value": "một cây, một bài, một đội",
+       "example": "他唱了一支歌。"
+      },
+      {
+       "label": "一堆 + N",
+       "value": "một đống",
+       "example": "桌子上有一堆书。"
+      },
+      {
+       "label": "一片 + N",
+       "value": "một mảnh, một vùng",
+       "example": "窗外是一片绿色。"
+      },
+      {
+       "label": "一则 + 新闻/故事",
+       "value": "một mẩu (tin, truyện)",
+       "example": "我看到了一则新闻。"
+      },
+      {
+       "label": "一所 + 学校/医院",
+       "value": "một ngôi (trường, viện)",
+       "example": "这所学校很有名。"
+      },
+      {
+       "label": "数词 + 来 + 量词",
+       "value": "khoảng (hơn)",
+       "example": "他买了十来个苹果。"
+      },
+      {
+       "label": "一来…，二来…",
+       "value": "một là… hai là…",
+       "example": "一来省钱，二来方便。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "来 sau số tròn (十, 百, 千) chỉ \"khoảng hơn\": 二十来个 = khoảng hai mươi mấy cái.",
+      "根 đếm vật dài mảnh; 支 đếm bút, bài hát, đội; 所 đếm ngôi nhà, trường học.",
+      "堆 dùng cho cả đống đồ lẫn đám người.",
+      "一来…二来… liệt kê lý do hoặc mục đích."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "桌子上放着一堆书。",
+       "translation": "Trên bàn có một đống sách.",
+       "target": ""
+      },
+      {
+       "text": "他讲了一则很有意思的故事。",
+       "translation": "Anh ấy kể một câu chuyện rất thú vị.",
+       "target": ""
+      },
+      {
+       "text": "这所医院有三百来张病床。",
+       "translation": "Bệnh viện này có chừng ba trăm giường bệnh.",
+       "target": ""
+      },
+      {
+       "text": "我想搬家，一来房子太小，二来离公司太远。",
+       "translation": "Tôi muốn chuyển nhà, một là nhà quá nhỏ, hai là xa công ty.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h5gram4"
+  },
+  {
+   "id": "zh6-g-spoken",
+   "title": "Khẩu ngữ nhấn mạnh: 巴不得, 别提多…了, 得要命, 着呢, 说A就A, 能A就A, 动不动, 大不了",
+   "english": "Colloquial emphasis",
+   "summary": "Những cách nói đời thường để nhấn mạnh cảm xúc và mức độ: 巴不得, 别提多…了, V得要命, …着呢, 说A就A, 能A就A, 动不动, 大不了, 不瞒你说, …不成.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "巴不得 + V",
+       "value": "mong sao, chỉ ước",
+       "example": "我巴不得明天就放假。"
+      },
+      {
+       "label": "别提多 + adj + 了",
+       "value": "vui/đẹp… không tả xiết",
+       "example": "听到这个消息，她别提多高兴了。"
+      },
+      {
+       "label": "adj/V + 得要命",
+       "value": "…đến chết đi được",
+       "example": "今天热得要命。"
+      },
+      {
+       "label": "adj + 着呢",
+       "value": "…lắm đấy",
+       "example": "这条路远着呢。"
+      },
+      {
+       "label": "说 A 就 A",
+       "value": "nói A là A ngay",
+       "example": "他说走就走，一点儿也不犹豫。"
+      },
+      {
+       "label": "能 A 就 A",
+       "value": "A được thì cứ A",
+       "example": "能省就省，别乱花钱。"
+      },
+      {
+       "label": "动不动就 + V",
+       "value": "hơi một chút là…",
+       "example": "他动不动就生气。"
+      },
+      {
+       "label": "大不了 + V",
+       "value": "cùng lắm thì",
+       "example": "大不了重新做一遍。"
+      },
+      {
+       "label": "不瞒你说，…",
+       "value": "nói thật với bạn",
+       "example": "不瞒你说，我有点儿紧张。"
+      },
+      {
+       "label": "难道…不成？",
+       "value": "chẳng lẽ…sao?",
+       "example": "难道你想放弃不成？"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "巴不得 chỉ mong ước rất mạnh, thường là điều trái với hiện tại; không dùng cho điều không muốn.",
+      "着呢 đứng cuối câu, đi sau tính từ/động từ tâm lý, mang giọng khoa trương; không dùng với phủ định.",
+      "说A就A, 能A就A: A lặp lại cùng một động từ hay tính từ.",
+      "动不动 luôn đi với 就 và mang sắc thái chê trách."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "弟弟巴不得今天就是周末。",
+       "translation": "Em trai chỉ mong hôm nay là cuối tuần.",
+       "target": ""
+      },
+      {
+       "text": "这次考试难着呢，你得好好准备。",
+       "translation": "Kỳ thi lần này khó lắm đấy, bạn phải chuẩn bị kỹ.",
+       "target": ""
+      },
+      {
+       "text": "这孩子动不动就哭，真让人头疼。",
+       "translation": "Đứa bé này hơi tí là khóc, thật đau đầu.",
+       "target": ""
+      },
+      {
+       "text": "大不了从头再来，我们不怕。",
+       "translation": "Cùng lắm làm lại từ đầu, chúng tôi không sợ.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h6gram1"
+  },
+  {
+   "id": "zh6-g-repeat",
+   "title": "Lặp từ và đối xứng: 来来回回, 左…右…, A的A，B的B, 也好…也罢, 愈…愈…, 多多少少",
+   "english": "Repetition patterns",
+   "summary": "Các kiểu cấu trúc lặp: 来来回回, 左…右…, A 的 A B 的 B, …也好…也罢, 愈…愈…, 多多少少, 一一, V了个….",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "来来回回 / 多多少少",
+       "value": "lặp lại AABB",
+       "example": "他来来回回走了好几趟。"
+      },
+      {
+       "label": "左 V 右 V",
+       "value": "V đi V lại",
+       "example": "她左看右看，还是不满意。"
+      },
+      {
+       "label": "A 的 A，B 的 B",
+       "value": "người này làm A, người kia làm B",
+       "example": "大家聊天的聊天，看书的看书。"
+      },
+      {
+       "label": "A 也好，B 也罢，都…",
+       "value": "dù A hay B đều…",
+       "example": "去也好，不去也罢，都得告诉我。"
+      },
+      {
+       "label": "愈 A 愈 B",
+       "value": "càng A càng B",
+       "example": "雨愈下愈大。"
+      },
+      {
+       "label": "V + 了 + 个 + adj",
+       "value": "V cho thỏa (nhanh)",
+       "example": "周末我们玩了个痛快。"
+      },
+      {
+       "label": "多多少少",
+       "value": "ít nhiều",
+       "example": "他多多少少知道一点儿。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "左…右… cần hai động từ giống hoặc gần nghĩa: 左想右想, 左劝右劝.",
+      "A的A，B的B dùng \"的\" sau động từ, không cần chủ ngữ riêng cho từng vế.",
+      "也好…也罢 dùng ở đầu câu, vế sau thường có 都/总.",
+      "愈…愈… là văn viết, khẩu ngữ hay dùng 越…越…."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "孩子们在公园里跑的跑，跳的跳，玩得很开心。",
+       "translation": "Bọn trẻ trong công viên đứa chạy đứa nhảy, chơi rất vui.",
+       "target": ""
+      },
+      {
+       "text": "成功也好，失败也罢，他都不后悔。",
+       "translation": "Thành công hay thất bại, anh ấy đều không hối hận.",
+       "target": ""
+      },
+      {
+       "text": "他左想右想，终于想出了办法。",
+       "translation": "Anh ấy nghĩ tới nghĩ lui, cuối cùng nghĩ ra cách.",
+       "target": ""
+      },
+      {
+       "text": "天愈黑，风愈大。",
+       "translation": "Trời càng tối, gió càng lớn.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h6gram1"
+  },
+  {
+   "id": "zh6-g-degree",
+   "title": "Mức độ nâng cao: 过于, 大大, 远远, 日益, 越来越, 极为, 毫无",
+   "english": "Degree expressions",
+   "summary": "Phó từ chỉ mức độ trong văn bản trang trọng: 过于, 大大, 远远, 日益, 越来越, 极为, 毫不/毫无, 尤其.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "过于 + adj/V",
+       "value": "quá (mức)",
+       "example": "他过于谨慎，错过了机会。"
+      },
+      {
+       "label": "大大 + V",
+       "value": "rất nhiều, đáng kể",
+       "example": "新方法大大提高了效率。"
+      },
+      {
+       "label": "远远 + V",
+       "value": "vượt xa",
+       "example": "结果远远超出了预期。"
+      },
+      {
+       "label": "日益 + adj/V",
+       "value": "ngày càng",
+       "example": "环境问题日益严重。"
+      },
+      {
+       "label": "越来越 + adj/V",
+       "value": "càng ngày càng",
+       "example": "天气越来越冷了。"
+      },
+      {
+       "label": "极为 + adj",
+       "value": "vô cùng",
+       "example": "这项工作极为重要。"
+      },
+      {
+       "label": "毫不 / 毫无 + N/V",
+       "value": "không chút nào",
+       "example": "他毫无怨言。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "过于 mang ý \"vượt mức cần thiết\", thường có sắc thái tiêu cực.",
+      "大大 và 远远 chỉ đi trước động từ (提高, 减少, 超过, 落后…).",
+      "日益 là văn viết; 越来越 dùng được cả khẩu ngữ.",
+      "毫不 + động từ/tính từ hai âm tiết, 毫无 + danh từ."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "这个计划过于理想，很难实现。",
+       "translation": "Kế hoạch này quá lý tưởng, khó thực hiện.",
+       "target": ""
+      },
+      {
+       "text": "新系统大大缩短了等待的时间。",
+       "translation": "Hệ thống mới rút ngắn đáng kể thời gian chờ đợi.",
+       "target": ""
+      },
+      {
+       "text": "他的水平远远高于同龄人。",
+       "translation": "Trình độ của anh ấy vượt xa những người cùng tuổi.",
+       "target": ""
+      },
+      {
+       "text": "人们对健康的重视日益增加。",
+       "translation": "Mọi người ngày càng coi trọng sức khỏe.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h6gram2"
+  },
+  {
+   "id": "zh6-g-attitude",
+   "title": "Thái độ và nhận định: 未免, 明明, 而已, 并非, 唯独, 无不, 统统, 终究, 向来",
+   "english": "Attitude and judgment adverbs",
+   "summary": "Phó từ biểu thị đánh giá của người nói: 未免, 明明, 而已, 并非, 唯独, 无不, 统统, 终究, 向来, 归根到底.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "未免 + adj/V",
+       "value": "hơi quá, chưa khỏi…",
+       "example": "你这样说未免太严厉了。"
+      },
+      {
+       "label": "明明 …，（却/可）…",
+       "value": "rõ ràng là…vậy mà…",
+       "example": "他明明知道，却不说。"
+      },
+      {
+       "label": "…而已",
+       "value": "mà thôi",
+       "example": "我只是随便问问而已。"
+      },
+      {
+       "label": "并非 + N/adj",
+       "value": "không phải",
+       "example": "这并非我的本意。"
+      },
+      {
+       "label": "唯独 + N",
+       "value": "riêng… (ngoại lệ)",
+       "example": "大家都来了，唯独他没来。"
+      },
+      {
+       "label": "无不 + V",
+       "value": "không ai/gì không",
+       "example": "听到这个消息，大家无不高兴。"
+      },
+      {
+       "label": "统统 + V",
+       "value": "tất cả, toàn bộ",
+       "example": "旧书统统扔掉吧。"
+      },
+      {
+       "label": "终究 / 归根到底",
+       "value": "rốt cuộc, suy cho cùng",
+       "example": "真相终究会大白。"
+      },
+      {
+       "label": "向来 + V",
+       "value": "từ trước đến nay",
+       "example": "他向来守时。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "明明 nhấn mạnh sự thật rõ ràng nhưng kết quả trái ngược, vế sau hay có 却, 怎么.",
+      "并非 = 并不是, văn viết; đi với danh từ hoặc tính từ.",
+      "无不 là phủ định kép, nghĩa khẳng định tuyệt đối: 无不赞叹 = ai cũng khen.",
+      "向来 dùng cho thói quen, đặc điểm lâu dài, thường kèm 都/一直 hoặc phủ định."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "这件事明明是他做的，他却不承认。",
+       "translation": "Việc này rõ ràng do anh ấy làm, vậy mà anh ấy không nhận.",
+       "target": ""
+      },
+      {
+       "text": "这并非一件容易的事。",
+       "translation": "Đây không phải là việc dễ.",
+       "target": ""
+      },
+      {
+       "text": "同事们无不佩服他的勇气。",
+       "translation": "Đồng nghiệp ai cũng khâm phục dũng khí của anh ấy.",
+       "target": ""
+      },
+      {
+       "text": "他向来不迟到。",
+       "translation": "Anh ấy xưa nay không đi muộn.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h6gram2"
+  },
+  {
+   "id": "zh6-g-time",
+   "title": "Thời điểm và tần suất: 即将, 预先, 乘机, 一经, 暂且, 屡次, 不时, 时而, 一时, 尚未, 当",
+   "english": "Time and frequency",
+   "summary": "Từ chỉ thời điểm, tần suất, thứ tự trong văn viết: 即将, 预先, 乘机, 一经, 暂且, 屡次, 不时, 时而…时而…, 一时, 尚未, 当….",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "即将 + V",
+       "value": "sắp, sắp sửa",
+       "example": "比赛即将开始。"
+      },
+      {
+       "label": "预先 + V",
+       "value": "trước, sẵn",
+       "example": "请预先通知我们。"
+      },
+      {
+       "label": "乘机 / 趁机 + V",
+       "value": "nhân cơ hội",
+       "example": "他乘机提出了要求。"
+      },
+      {
+       "label": "一经 + V，就/便 + …",
+       "value": "hễ… là…",
+       "example": "一经发现，立即处理。"
+      },
+      {
+       "label": "暂且 + V",
+       "value": "tạm thời",
+       "example": "这件事暂且不提。"
+      },
+      {
+       "label": "屡次 + V",
+       "value": "nhiều lần",
+       "example": "他屡次迟到。"
+      },
+      {
+       "label": "不时 + V",
+       "value": "thỉnh thoảng",
+       "example": "他不时看看手表。"
+      },
+      {
+       "label": "时而 A，时而 B",
+       "value": "lúc thì A, lúc thì B",
+       "example": "天气时而晴，时而阴。"
+      },
+      {
+       "label": "一时 + V",
+       "value": "nhất thời, tạm",
+       "example": "我一时想不起来了。"
+      },
+      {
+       "label": "尚未 / 尚且",
+       "value": "vẫn chưa; còn",
+       "example": "问题尚未解决。"
+      },
+      {
+       "label": "当 + 时间/地点",
+       "value": "khi, lúc đó",
+       "example": "当时我正在开会。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "即将 chỉ dùng trước động từ không có 了 trong câu hướng về tương lai gần; thường văn viết.",
+      "一经…，就… chỉ điều kiện đủ: chỉ cần xảy ra thì kết quả đến ngay.",
+      "时而…时而… dùng cho các trạng thái thay đổi không theo quy luật.",
+      "尚未 = 还没, văn viết, đứng trước động từ."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "新产品即将上市，消费者十分期待。",
+       "translation": "Sản phẩm mới sắp ra mắt, người tiêu dùng rất mong chờ.",
+       "target": ""
+      },
+      {
+       "text": "消息一经公布，立刻引起了讨论。",
+       "translation": "Tin vừa công bố là gây tranh luận ngay.",
+       "target": ""
+      },
+      {
+       "text": "海面时而平静，时而波涛汹涌。",
+       "translation": "Mặt biển lúc yên ả, lúc sóng dữ.",
+       "target": ""
+      },
+      {
+       "text": "他的病情尚未稳定，需要继续观察。",
+       "translation": "Bệnh tình của anh ấy chưa ổn định, cần tiếp tục theo dõi.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h6gram3"
+  },
+  {
+   "id": "zh6-g-conj",
+   "title": "Liên từ chuyển ý và nhượng bộ: 不料, 固然, 即便, 哪怕, 反之, 尚且, 以免, 别说",
+   "english": "Contrast and concession",
+   "summary": "Liên từ quan hệ nhượng bộ, chuyển ngược và ngăn ngừa: 不料, 固然…但是, 即便/哪怕…也, 反之, 尚且…何况, 以免, 别说….",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "A，不料 B",
+       "value": "A, không ngờ B",
+       "example": "我们准备好了，不料下起了大雨。"
+      },
+      {
+       "label": "A 固然…，但是 B",
+       "value": "A tuy đúng nhưng B",
+       "example": "钱固然重要，但是健康更重要。"
+      },
+      {
+       "label": "即便/哪怕 A，也 B",
+       "value": "dù cho A cũng B",
+       "example": "哪怕只有一个人，我们也要办。"
+      },
+      {
+       "label": "A；反之，B",
+       "value": "A; ngược lại B",
+       "example": "多练习就能进步；反之，就会退步。"
+      },
+      {
+       "label": "A 尚且…，何况 B",
+       "value": "A còn…huống chi B",
+       "example": "大人尚且做不到，何况孩子。"
+      },
+      {
+       "label": "A，以免 B",
+       "value": "A để tránh B",
+       "example": "带上雨伞，以免淋湿。"
+      },
+      {
+       "label": "别说 A，就是 B 也…",
+       "value": "đừng nói A, ngay cả B cũng…",
+       "example": "别说一百块，一块我都没有。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "不料 chỉ dùng cho điều ngoài dự đoán, không dùng khi kết quả mong chờ.",
+      "固然 thừa nhận một mặt rồi chuyển hướng với 但是/可是/不过.",
+      "以免 đứng đầu vế sau, nói điều không muốn xảy ra; không dùng cho điều tích cực.",
+      "尚且…何况… dùng so sánh: điều nhỏ còn như vậy, điều lớn càng khó nói."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "我本想早点儿出门，不料路上堵车了。",
+       "translation": "Tôi định ra khỏi nhà sớm, không ngờ đường kẹt xe.",
+       "target": ""
+      },
+      {
+       "text": "坚持固然辛苦，但是值得。",
+       "translation": "Kiên trì đúng là vất vả, nhưng đáng giá.",
+       "target": ""
+      },
+      {
+       "text": "即便下雪，我们也照常出发。",
+       "translation": "Dù có tuyết rơi chúng tôi vẫn lên đường như thường.",
+       "target": ""
+      },
+      {
+       "text": "多检查几遍，以免出错。",
+       "translation": "Kiểm tra thêm vài lần để tránh sai sót.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h6gram3"
+  },
+  {
+   "id": "zh6-g-cause",
+   "title": "Nguyên nhân và căn cứ: 致使, 鉴于, 不得已, 不得不, 为…起见, 本着, 依据, 加以",
+   "english": "Cause, basis and compulsion",
+   "summary": "Từ ngữ văn viết nói về nguyên nhân, căn cứ, bắt buộc: 致使, 鉴于, 不得已/不得不, 为…起见, 本着, 依据, 加以, 以…为….",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "A 致使 B",
+       "value": "A khiến B (kết quả xấu)",
+       "example": "大雨致使航班取消。"
+      },
+      {
+       "label": "鉴于 + N/câu，…",
+       "value": "xét thấy, căn cứ vào",
+       "example": "鉴于情况特殊，会议推迟。"
+      },
+      {
+       "label": "不得已 / 不得不 + V",
+       "value": "bất đắc dĩ / không thể không",
+       "example": "他不得不离开家乡。"
+      },
+      {
+       "label": "为 A 起见，B",
+       "value": "vì A mà B",
+       "example": "为安全起见，请系好安全带。"
+      },
+      {
+       "label": "本着 + N，…",
+       "value": "theo tinh thần",
+       "example": "本着诚信的原则合作。"
+      },
+      {
+       "label": "依据 + N",
+       "value": "căn cứ vào",
+       "example": "依据法律处理问题。"
+      },
+      {
+       "label": "加以 + V (2 âm tiết)",
+       "value": "tiến hành (xử lý)",
+       "example": "问题已经加以解决。"
+      },
+      {
+       "label": "以 A 为 B",
+       "value": "lấy A làm B",
+       "example": "我们以质量为生命。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "致使 thường dùng cho hậu quả không mong muốn; chủ ngữ là nguyên nhân.",
+      "不得不 nhấn mạnh bị buộc; 不得已 thường đứng trước động từ như 才, 只好.",
+      "加以 phải theo sau là động từ hai âm tiết (处理, 考虑, 解决…), tân ngữ thường lên đầu câu.",
+      "为…起见 hay dùng với 安全, 方便, 保险."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "信号中断致使比赛无法直播。",
+       "translation": "Tín hiệu bị gián đoạn khiến trận đấu không thể phát trực tiếp.",
+       "target": ""
+      },
+      {
+       "text": "为方便起见，我们把会议改在线上进行。",
+       "translation": "Để thuận tiện, chúng tôi chuyển cuộc họp sang trực tuyến.",
+       "target": ""
+      },
+      {
+       "text": "票已经卖完了，我们不得不改天再来。",
+       "translation": "Vé đã bán hết, chúng tôi đành đổi ngày khác đến.",
+       "target": ""
+      },
+      {
+       "text": "这些问题需要认真加以分析。",
+       "translation": "Những vấn đề này cần được phân tích kỹ.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h6gram4"
+  },
+  {
+   "id": "zh6-g-prep",
+   "title": "Giới từ và cấu trúc trang trọng: 于, 对…而言, 有关, 逐, 当, 嫌, 甲乙丙丁",
+   "english": "Formal prepositions",
+   "summary": "Giới từ và cụm cố định văn viết: 于, 对…而言, 有关/关于, 逐, 当…时, 嫌, 甲乙丙丁, 特意, 任意.",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "V + 于 + N",
+       "value": "ở, tại, vào, tới",
+       "example": "他生于北京，长于上海。"
+      },
+      {
+       "label": "对 A 而言",
+       "value": "đối với A mà nói",
+       "example": "对学生而言，时间最宝贵。"
+      },
+      {
+       "label": "有关 + N",
+       "value": "liên quan đến",
+       "example": "请提供有关资料。"
+      },
+      {
+       "label": "逐 + 字/步/年…",
+       "value": "từng…",
+       "example": "我们逐步改进方法。"
+      },
+      {
+       "label": "当 + …时",
+       "value": "khi",
+       "example": "当他回到家时，天已经黑了。"
+      },
+      {
+       "label": "嫌 + N/adj",
+       "value": "chê, ngại",
+       "example": "她嫌房间太小。"
+      },
+      {
+       "label": "甲、乙、丙、丁",
+       "value": "A, B, C, D (thứ tự)",
+       "example": "甲方和乙方签了合同。"
+      },
+      {
+       "label": "特意 / 任意 + V",
+       "value": "cố ý / tùy ý",
+       "example": "他特意来看你。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "于 chỉ thời gian, nơi chốn, đối tượng; thường sau động từ một âm tiết: 生于, 位于, 属于, 用于.",
+      "对…而言 nêu góc nhìn của đối tượng, khác với 对…来说 chỉ ở khẩu ngữ hơn.",
+      "嫌 mang nghĩa không hài lòng, chê: 嫌贵, 嫌麻烦.",
+      "甲乙丙丁 dùng đánh dấu thứ tự hoặc các bên trong hợp đồng."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "这家公司位于上海的中心。",
+       "translation": "Công ty này nằm ở trung tâm Thượng Hải.",
+       "target": ""
+      },
+      {
+       "text": "对老年人而言，健康比什么都重要。",
+       "translation": "Đối với người già, sức khỏe quan trọng hơn mọi thứ.",
+       "target": ""
+      },
+      {
+       "text": "他嫌这件衣服太贵，没买。",
+       "translation": "Anh ấy chê cái áo này đắt nên không mua.",
+       "target": ""
+      },
+      {
+       "text": "这份合同由甲方和乙方共同签订。",
+       "translation": "Bản hợp đồng này do bên A và bên B cùng ký.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h6gram4"
+  },
+  {
+   "id": "zh6-g-advice",
+   "title": "Đề nghị và dặn dò: 不妨, 务必, 不禁, 以免, 紧缩句, 宁愿",
+   "english": "Advice and short sentences",
+   "summary": "Cách khuyên nhủ, dặn dò và câu rút gọn: 不妨, 务必, 不禁, 否则, 紧缩句 (越…越…, 不…不…, 一…就…), 宁可…也….",
+   "blocks": [
+    {
+     "type": "formula",
+     "title": "Mẫu câu",
+     "rows": [
+      {
+       "label": "不妨 + V",
+       "value": "cứ thử, chẳng ngại",
+       "example": "你不妨试试这个方法。"
+      },
+      {
+       "label": "务必 + V",
+       "value": "nhất thiết phải",
+       "example": "明天务必准时到。"
+      },
+      {
+       "label": "不禁 + V",
+       "value": "không kìm được",
+       "example": "他不禁笑了起来。"
+      },
+      {
+       "label": "越 A 越 B",
+       "value": "càng A càng B (câu rút gọn)",
+       "example": "越想越生气。"
+      },
+      {
+       "label": "不 A 不 B",
+       "value": "không A thì không B",
+       "example": "不见不散。"
+      },
+      {
+       "label": "一 A 就 B",
+       "value": "hễ A là B",
+       "example": "一说就懂。"
+      },
+      {
+       "label": "宁愿 A，也不 B",
+       "value": "thà A còn hơn B",
+       "example": "宁愿多等一会儿，也不放弃。"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Chú ý",
+     "items": [
+      "不妨 mang giọng đề nghị nhẹ nhàng, không dùng với người trên khi muốn nói thẳng.",
+      "务必 mạnh hơn 一定, dùng trong thông báo, dặn dò.",
+      "紧缩句 là câu đơn có nghĩa như câu phức, bỏ liên từ để ngắn gọn.",
+      "不禁 diễn tả phản ứng tự nhiên, không chủ ý: 不禁笑, 不禁想起."
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Ví dụ",
+     "items": [
+      {
+       "text": "遇到困难时，不妨向朋友求助。",
+       "translation": "Khi gặp khó khăn, bạn cứ thử nhờ bạn bè giúp.",
+       "target": ""
+      },
+      {
+       "text": "出发前务必检查好行李。",
+       "translation": "Trước khi xuất phát nhất thiết phải kiểm tra hành lý.",
+       "target": ""
+      },
+      {
+       "text": "看到老照片，她不禁红了眼睛。",
+       "translation": "Nhìn ảnh cũ, cô ấy không kìm được mà đỏ mắt.",
+       "target": ""
+      },
+      {
+       "text": "你不说我不知道，一说我就明白了。",
+       "translation": "Bạn không nói thì tôi không biết, nói một cái là tôi hiểu ngay.",
+       "target": ""
+      }
+     ]
+    }
+   ],
+   "topicId": "zt:topic:h6gram4"
   }
  ]
 }

@@ -1,0 +1,67 @@
+# Quiz cuối bài HSK 4.
+
+@topic|zh4-g-turn|-|-
+1|"Anh ấy rất thông minh nhưng lại không thích học" là?|他很聪明，却不爱学习。;他很聪明，不爱却学习。;他却很聪明，不爱学习。;他很聪明，不爱学习却。|却 đứng sau chủ ngữ, trước động từ.|Chủ ngữ + 却 + động từ.|却 + V
+2|"Việc này không hề dễ" là?|这件事并不容易。;这件事并容易。;这件事不并容易。;并这件事不容易。|并 đứng ngay trước 不 để nhấn mạnh phủ định.|并 + 不/没.|并不
+3|Chọn câu đúng: "Cái áo này đẹp thì đẹp, chỉ có điều đắt quá."|这件衣服好看倒好看，就是太贵了。;这件衣服倒好看好看，就是太贵了。;这件衣服好看好看倒，就是太贵了。;这件衣服好看倒，好看就是太贵了。|Mẫu "A倒A，就是…": nhượng bộ rồi nêu điều chưa hài lòng.|A倒A，就是….|A倒A，就是
+4|Chọn từ điền vào: 他没有生气，____，还笑了。|相反;其中;往往;大概|相反 mở vế ngược lại với điều vừa nói.|相反 = ngược lại.|相反
+
+@topic|zh4-g-add|-|-
+1|"Cô ấy vừa thông minh vừa xinh đẹp" là?|她既聪明又漂亮。;她既聪明也不漂亮。;她既又聪明漂亮。;她聪明既漂亮又。|既 A 又 B nối hai tính chất cùng tồn tại.|既…又….|既…又
+2|"Lớp tôi có 20 người, trong đó 10 người là nữ" là?|我们班有二十个人，其中十个是女生。;我们班有二十个人，其实十个是女生。;我们班有二十个人，其次十个是女生。;我们班有二十个人，另外十个是女生。|其中 = trong số đó.|其中 + phần của tập hợp.|其中
+3|Cặp từ nào nghĩa là "không những… mà còn…"?|不仅…而且;虽然…而且;只要…而且;不管…而且|不仅…而且 = không những… mà còn….|不仅…而且….|不仅…而且
+4|Chọn câu đúng: "Tôi thích trái cây, đặc biệt là táo."|我喜欢水果，尤其是苹果。;我喜欢水果，尤其苹果是。;我尤其是喜欢水果，苹果。;我喜欢水果，是尤其苹果。|尤其是 + danh từ.|尤其是….|尤其是
+
+@topic|zh4-g-cond|-|-
+1|"Chỉ cần bạn cố gắng, bạn sẽ thành công" là?|只要你努力，就能成功。;只要你努力，才能成功。;只有你努力，就能成功。;只要你努力，也能成功。|只要…就… biểu thị điều kiện đủ.|只要 A，就 B.|只要…就
+2|"Dù mai trời mưa, chúng tôi cũng đi" là?|即使明天下雨，我们也去。;即使明天下雨，我们才去。;即使明天下雨，我们却去。;即使明天下雨，我们就去。|即使 đi cặp với 也.|即使 A，也 B.|即使…也
+3|"Anh ấy ngay cả tên mình cũng không biết viết" là?|他连自己的名字也不会写。;他连自己的名字都会不写。;他自己的名字连也不会写。;连他自己的名字写也不会。|连 + danh từ + 也/都 + vị ngữ.|连 A 也 B.|连…也
+4|Chọn từ điền vào: 快点儿走，____会迟到。|否则;既然;只要;尽管|否则 nêu hậu quả nếu không làm theo vế trước.|否则 = nếu không thì.|否则
+
+@topic|zh4-g-cause|-|-
+1|"Khiến mọi người rất vui" nói là?|使大家很高兴;使很高兴大家;大家使很高兴;使高兴很大家|使 + người + động từ/tính từ.|A 使 B + V.|使 + B
+2|Chọn câu đúng: "Do trời mưa nên trận đấu bị hoãn."|由于下雨，比赛推迟了。;由于下雨，比赛了推迟。;由于下雨，所以因此比赛推迟了。;下雨由于，比赛推迟了。|由于 mở vế nguyên nhân.|由于 A，因此/所以 B.|由于
+3|"Cô ấy vì học tiếng Trung mà đến Trung Quốc" là?|她为了学汉语来到了中国。;她为了来到了中国学汉语。;她学汉语为了来到了中国。;为了她来到了中国学汉语。|为了 + mục đích đứng trước động từ chính.|为了 A (而) B.|为了
+4|Chọn từ điền vào: 他没复习，____没考好。|结果;因此;于是;为了|结果 nói kết cục của việc đã xảy ra.|结果 = rốt cuộc là.|结果
+
+@topic|zh4-g-time|-|-
+1|"Tôi chưa từng đi Nhật" là?|我从来没去过日本。;我从来去过日本。;我没从来去过日本。;我去过从来没日本。|从来 thường đi với phủ định.|从来 + 没/不.|从来没
+2|"Anh ấy thường làm việc đến khuya" là?|他往往工作到深夜。;他往往明天工作到深夜。;往往他工作了深夜。;他工作往往到深夜了。|往往 đứng trước động từ, nói quy luật.|往往 + V.|往往
+3|Chọn câu đúng: "Tôi vừa về đến nhà là nấu cơm ngay."|我一到家就做饭。;我一到家才做饭。;我到一家就做饭。;我就到家一做饭。|一…就… nối hai việc nối tiếp.|一 A 就 B.|一…就
+4|Chọn từ điền vào: ____是你！我还以为是小王呢。|原来;本来;往往;刚才|原来 diễn tả sự ngạc nhiên khi phát hiện sự thật.|原来 = thì ra.|原来
+
+@topic|zh4-g-degree|-|-
+1|"Quán này khá ngon" là?|这家饭馆挺好吃的。;这家饭馆挺的好吃。;这家饭馆很挺好吃的。;这家饭馆好吃挺的。|挺 + tính từ + 的.|挺…的.|挺…的
+2|"Từ đây đến sân bay khoảng một tiếng" là?|从这儿到机场大概要一个小时。;从这儿到机场一个小时要大概。;从这儿大概到机场一个小时要。;大概从这儿到机场一个小时要。|大概 = khoảng, đứng trước 要/需要.|大概 + số lượng.|大概
+3|Chọn từ điền vào: 你放心，我____准时到。|肯定;恐怕;几乎;千万|肯定 diễn tả sự chắc chắn của người nói.|肯定 + V.|肯定
+4|Chọn câu đúng: "Sang đường nhất định phải cẩn thận."|过马路千万要小心。;过马路千万不小心。;千万过马路小心要。;过马路小心千万要。|千万 dùng trong lời dặn dò, kèm 要/别.|千万 + 要/别.|千万
+
+@topic|zh4-g-mood|-|-
+1|"Tôi tưởng anh ấy là giáo viên (nhưng không phải)" là?|我以为他是老师。;我以为他不是老师。;我认为他是老师。;我觉得他是老师。|以为 hàm ý điều người nói tưởng là sai.|以为 + câu.|以为
+2|"Ba năm không tập đàn mà anh ấy chơi hay thế" dùng từ nào?|竟然;仍然;到底;大概|竟然 diễn tả sự không ngờ.|竟然 = không ngờ lại.|竟然
+3|"Rốt cuộc bạn có đi không?" là?|你到底去不去？;你去不去到底了？;到底你去不去吗？;你去到底不去？|到底 đứng trước vị ngữ trong câu hỏi.|到底 + câu hỏi.|到底
+4|Chọn câu đúng: "Chẳng lẽ bạn không biết sao?"|难道你不知道吗？;你难道不知道。;难道吗你不知道？;你不知道难道吗？|难道 đứng trước vị ngữ, thường kết thúc bằng 吗.|难道…吗？|难道…吗
+
+@topic|zh4-g-prep|-|-
+1|"Đối với tôi, công việc này quá khó" là?|对我来说，这个工作太难了。;对我来说这个工作太难了的。;来说对我，这个工作太难了。;对来说我，这个工作太难了。|对 + người + 来说, đặt ở đầu câu.|对 A 来说，….|对…来说
+2|"Theo quy định, nơi này không được đỗ xe" là?|按照规定，这里不能停车。;按照规定的，这里不能停车。;规定按照，这里不能停车。;按照规定，不能这里停车。|按照 + quy định/kế hoạch.|按照 + N，….|按照
+3|"Theo tôi thấy, cách này rất hay" là?|在我看来，这个办法很好。;我看来在，这个办法很好。;在看来我，这个办法很好。;看来在我，这个办法很好。|在 + người + 看来.|在 A 看来，….|在…看来
+4|Chọn câu đúng: "Việc này do anh Vương phụ trách."|这件事由王先生负责。;这件事王先生由负责。;由这件事王先生负责。;这件事负责由王先生。|由 + người + động từ.|由 A + V.|由
+
+@topic|zh4-g-frame|-|-
+1|"Dưới sự giúp đỡ của mọi người, anh ấy tiến bộ nhanh" là?|在大家的帮助下，他进步很快。;在大家的帮助上，他进步很快。;在大家帮助的下，他进步很快。;大家的帮助在下，他进步很快。|在…下 nêu điều kiện, hoàn cảnh.|在 + N + 下，….|在…下
+2|"Lương anh ấy gấp hai lần lương tôi" là?|他的工资是我的两倍。;他的工资是我的倍两。;他的工资有两倍我的。;他的工资是两倍我的。|是 A 的 + số + 倍.|A 是 B 的 n 倍.|是…的…倍
+3|Chọn câu đúng: "Cuốn sách này rất đáng đọc."|这本书很值得一读。;这本书很得值一读。;这本书值得很一读。;这本书一读很值得。|值得 + động từ.|值得 + V.|值得
+4|"Ai cũng nên tuân thủ quy định" là?|人人都应该遵守规定。;人都人应该遵守规定。;人人应该都遵守规定。;每人人都应该遵守规定。|Lượng từ lặp AA nghĩa là "mỗi", hay đi với 都.|AA + 都.|人人都
+
+@topic|zh4-g-comp|-|-
+1|"Bây giờ đi không kịp nữa" là?|现在去已经来不及了。;现在去已经不来及了。;现在去来不已经及了。;现在已经去来不及。|来不及 = không kịp.|来得及/来不及 + V.|来不及
+2|"Tôi không nhớ ra tên anh ấy" là?|我想不起来他的名字。;我不想起来他的名字。;我想起不来他的名字。;我想不他的名字起来。|想不起来: chèn 不 giữa 想 và 起来.|想起来 / 想不起来.|想不起来
+3|"Cô ấy đang xem sách thì ngủ thiếp đi" là?|她看着看着书就睡着了。;她看着书看着就睡着了。;她看看着书就睡着了。;她看着看着就睡着书了。|V着V着，就….|V着V着，就….|V着V着
+4|Chọn câu đúng: "Chúng tôi gọi món này là mì xào."|我们把这个菜叫做炒面。;我们这个菜把叫做炒面。;我们把叫做这个菜炒面。;我们叫做把这个菜炒面。|把 A 叫做 B.|把 A 叫做 B.|把…叫做…
+
+@topic|zh4-g-redup|-|-
+1|"Chúng ta ra ngoài đi dạo một chút" là?|我们出去散散步吧。;我们出去散步散吧。;我们出去散散步步吧。;我们出去散步散步吧。|Động từ ly hợp lặp dạng AAB.|散散步 = 散步 lặp phần động từ.|AAB
+2|"Chúng ta gặp nhau ở công ty" là?|我们在公司见面。;我们见面公司在。;我们见面在公司朋友。;我们在公司见面朋友。|见面 không mang tân ngữ trực tiếp.|见面 là ly hợp.|见面
+3|"Anh ấy đã giúp tôi một việc lớn" là?|他帮了我一个大忙。;他帮忙了我一个大。;他帮了忙我一个大。;他一个大忙帮了我。|帮 + người + 忙 (chèn tân ngữ giữa 帮 và 忙).|帮 + 人 + 忙.|帮…忙
+4|"Món nào cũng đẹp" là?|件件衣服都很漂亮。;件衣服件都很漂亮。;每件件衣服很漂亮。;衣服件件都漂亮很。|Lượng từ lặp 件件 = từng món.|AA + 都.|件件都

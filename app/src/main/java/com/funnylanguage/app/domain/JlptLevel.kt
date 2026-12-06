@@ -10,8 +10,11 @@ import kotlinx.serialization.Serializable
 enum class JlptLevel {
     N2, N1,
 
-    /** Chỗ lưu cấp HSK 3 của khu tiếng Trung (xem HskLevel); không phải cấp JLPT. */
-    Z3;
+    /** Chỗ lưu cấp HSK 3 đến 6 của khu tiếng Trung (xem HskLevel); không phải cấp JLPT. */
+    Z3,
+    Z4,
+    Z5,
+    Z6;
 
     companion object {
         /** Dùng khi người dùng chưa chọn; cũng là cấp của dữ liệu từ trước bản 1.8. */

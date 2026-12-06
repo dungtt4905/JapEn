@@ -156,6 +156,108 @@
       "lessons": [
         "zh-g-extra"
       ]
+    },
+    {
+      "topicId": "zt:topic:h4gram1",
+      "title": "HSK 4 · Ngữ pháp 1",
+      "lessons": [
+        "zh4-g-turn",
+        "zh4-g-add",
+        "zh4-g-cond"
+      ]
+    },
+    {
+      "topicId": "zt:topic:h4gram2",
+      "title": "HSK 4 · Ngữ pháp 2",
+      "lessons": [
+        "zh4-g-cause",
+        "zh4-g-time",
+        "zh4-g-degree"
+      ]
+    },
+    {
+      "topicId": "zt:topic:h4gram3",
+      "title": "HSK 4 · Ngữ pháp 3",
+      "lessons": [
+        "zh4-g-mood",
+        "zh4-g-prep",
+        "zh4-g-frame"
+      ]
+    },
+    {
+      "topicId": "zt:topic:h4gram4",
+      "title": "HSK 4 · Ngữ pháp 4",
+      "lessons": [
+        "zh4-g-comp",
+        "zh4-g-redup"
+      ]
+    },
+    {
+      "topicId": "zt:topic:h5gram1",
+      "title": "HSK 5 · Ngữ pháp 1",
+      "lessons": [
+        "zh5-g-time",
+        "zh5-g-attitude",
+        "zh5-g-degree"
+      ]
+    },
+    {
+      "topicId": "zt:topic:h5gram2",
+      "title": "HSK 5 · Ngữ pháp 2",
+      "lessons": [
+        "zh5-g-conj",
+        "zh5-g-prep",
+        "zh5-g-refer"
+      ]
+    },
+    {
+      "topicId": "zt:topic:h5gram3",
+      "title": "HSK 5 · Ngữ pháp 3",
+      "lessons": [
+        "zh5-g-written",
+        "zh5-g-dir",
+        "zh5-g-pot"
+      ]
+    },
+    {
+      "topicId": "zt:topic:h5gram4",
+      "title": "HSK 5 · Ngữ pháp 4",
+      "lessons": [
+        "zh5-g-mw"
+      ]
+    },
+    {
+      "topicId": "zt:topic:h6gram1",
+      "title": "HSK 6 · Ngữ pháp 1",
+      "lessons": [
+        "zh6-g-spoken",
+        "zh6-g-repeat"
+      ]
+    },
+    {
+      "topicId": "zt:topic:h6gram2",
+      "title": "HSK 6 · Ngữ pháp 2",
+      "lessons": [
+        "zh6-g-degree",
+        "zh6-g-attitude"
+      ]
+    },
+    {
+      "topicId": "zt:topic:h6gram3",
+      "title": "HSK 6 · Ngữ pháp 3",
+      "lessons": [
+        "zh6-g-time",
+        "zh6-g-conj"
+      ]
+    },
+    {
+      "topicId": "zt:topic:h6gram4",
+      "title": "HSK 6 · Ngữ pháp 4",
+      "lessons": [
+        "zh6-g-cause",
+        "zh6-g-prep",
+        "zh6-g-advice"
+      ]
     }
   ],
   "lessons": [
@@ -1976,7 +2078,7 @@
               "target": ""
             },
             {
-              "text": "请{qǐng}再{zài}说{shuō}一{yí}次{cì}。",
+              "text": "请{qǐng}再说{zàishuō}一{yí}次{cì}。",
               "translation": "Xin nói lại một lần nữa.",
               "target": ""
             }
@@ -2490,7 +2592,7 @@
               "target": ""
             },
             {
-              "text": "他{tā}要{yào}毕{bì}业{yè}了{le}。",
+              "text": "他{tā}要{yào}毕业{bìyè}了{le}。",
               "translation": "Anh ấy sắp tốt nghiệp rồi.",
               "target": ""
             }
@@ -2540,7 +2642,7 @@
           "title": "Ví dụ",
           "items": [
             {
-              "text": "他{tā}从{cóng}楼{lóu}上{shàng}下来{xiàlái}了{le}。",
+              "text": "他{tā}从{cóng}楼{lóu}上下{shàngxià}来{lái}了{le}。",
               "translation": "Anh ấy từ trên lầu xuống rồi.",
               "target": ""
             },
@@ -3349,7 +3451,7 @@
               "target": ""
             },
             {
-              "text": "这个{zhège}孩子{háizi}又{yòu}聪{cōng}明{míng}又{yòu}可爱{kě'ài}。",
+              "text": "这个{zhège}孩子{háizi}又{yòu}聪明{cōngming}又{yòu}可爱{kě'ài}。",
               "translation": "Đứa bé này vừa thông minh vừa đáng yêu.",
               "target": ""
             }
@@ -3599,7 +3701,7 @@
               "target": ""
             },
             {
-              "text": "窗{chuāng}户{hù}被{bèi}风{fēng}吹{chuī}开{kāi}了{le}。",
+              "text": "窗户{chuānghu}被{bèi}风{fēng}吹{chuī}开{kāi}了{le}。",
               "translation": "Cửa sổ bị gió thổi mở ra.",
               "target": ""
             },
@@ -3639,14 +3741,14 @@
               "example": "只有{zhǐyǒu}多{duō}练习{liànxí}才能{cáinéng}说{shuō}好{hǎo}。"
             },
             {
-              "label": "不{bù}管{guǎn} / 无{wú}论{lùn} … 都{dōu} …",
+              "label": "不管{bùguǎn} / 无论{wúlùn} … 都{dōu} …",
               "value": "bất kể… đều…",
-              "example": "不{bù}管{guǎn}多{duō}忙{máng}，他{tā}都{dōu}来{lái}。"
+              "example": "不管{bùguǎn}多{duō}忙{máng}，他{tā}都{dōu}来{lái}。"
             },
             {
-              "label": "即{jí}使{shǐ} … 也{yě} …",
+              "label": "即使{jíshǐ} … 也{yě} …",
               "value": "dù cho… cũng…",
-              "example": "即{jí}使{shǐ}下雨{xiàyǔ}，我{wǒ}也{yě}去{qù}。"
+              "example": "即使{jíshǐ}下雨{xiàyǔ}，我{wǒ}也{yě}去{qù}。"
             }
           ]
         },
@@ -3656,7 +3758,7 @@
           "items": [
             "只要{zhǐyào} là điều kiện đủ, 只有{zhǐyǒu} là điều kiện cần.",
             "都{dōu} và 也{yě} đứng ở vế sau.",
-            "不{bù}管{guǎn} thường kèm từ nghi vấn: 不{bù}管{guǎn}谁{shéi}, 不{bù}管{guǎn}怎么样{zěnmeyàng}."
+            "不管{bùguǎn} thường kèm từ nghi vấn: 不管{bùguǎn}谁{shéi}, 不管{bùguǎn}怎么样{zěnmeyàng}."
           ]
         },
         {
@@ -3674,7 +3776,7 @@
               "target": ""
             },
             {
-              "text": "不{bù}管{guǎn}天气{tiānqì}怎么样{zěnmeyàng}，我们{wǒmen}都{dōu}去{qù}。",
+              "text": "不管{bùguǎn}天气{tiānqì}怎么样{zěnmeyàng}，我们{wǒmen}都{dōu}去{qù}。",
               "translation": "Bất kể thời tiết thế nào, chúng ta đều đi.",
               "target": ""
             }
@@ -3892,6 +3994,2796 @@
         }
       ],
       "topicId": "zt:topic:h1gram4"
+    },
+    {
+      "id": "zh4-g-turn",
+      "title": "Chuyển ý và đối lập: 尽管, 却, 然而, 并, 相反, 倒",
+      "english": "Contrast and concession",
+      "summary": "Các từ nói điều trái với dự đoán: 尽管{jǐnguǎn}…仍然{réngrán}, 却{què}, 然而{rán'ér}, 可是{kěshì}/不过{búguò}, 而{ér}, 倒{dǎo}…就是{jiùshì}, 并{bìng}不{bù}, 相反{xiāngfǎn}.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "虽然{suīrán}/尽管{jǐnguǎn} A，但是{dànshì}/可是{kěshì}/却{què} B",
+              "value": "tuy/mặc dù A nhưng B",
+              "example": "尽管{jǐnguǎn}很{hěn}累{lèi}，他{tā}还{hái}是{shì}去{qù}上班{shàngbān}了{le}。"
+            },
+            {
+              "label": "S + 却{què} + V",
+              "value": "lại, thế mà (nhẹ hơn 但是{dànshì})",
+              "example": "他{tā}很{hěn}聪明{cōngming}，却{què}不{bú}爱{ài}学习{xuéxí}。"
+            },
+            {
+              "label": "然而{rán'ér} / 可是{kěshì} / 不过{búguò}",
+              "value": "tuy nhiên / nhưng / có điều",
+              "example": "他{tā}失败{shībài}了{le}很{hěn}多{duō}次{cì}，然而{rán'ér}没有{méiyǒu}放弃{fàngqì}。"
+            },
+            {
+              "label": "而{ér}",
+              "value": "mà (đối lập hai vế)",
+              "example": "他{tā}喜欢{xǐhuan}跑步{pǎobù}，而{ér}我{wǒ}喜欢{xǐhuan}游泳{yóuyǒng}。"
+            },
+            {
+              "label": "并{bìng} + 不{bù}/没{méi}",
+              "value": "hoàn toàn không (nhấn mạnh phủ định)",
+              "example": "这{zhè}件{jiàn}事{shì}并{bìng}不{bù}容易{róngyì}。"
+            },
+            {
+              "label": "相反{xiāngfǎn}",
+              "value": "ngược lại",
+              "example": "他{tā}没有{méiyǒu}生{shēng}气{qì}，相反{xiāngfǎn}，还{hái}笑{xiào}了{le}。"
+            },
+            {
+              "label": "A 倒{dǎo} A，就是{jiùshì}…",
+              "value": "A thì đúng là A, có điều…",
+              "example": "这{zhè}件{jiàn}衣服{yīfu}好看{hǎokàn}倒{dǎo}好看{hǎokàn}，就是{jiùshì}太{tài}贵{guì}了{le}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "却{què} đứng sau chủ ngữ, trước động từ; 但是{dànshì}/可是{kěshì}/然而{rán'ér} đứng đầu vế sau.",
+            "并{bìng} chỉ đứng trước 不{bù}/没{méi} để nhấn mạnh phủ định, không dùng với câu khẳng định.",
+            "然而{rán'ér} thiên về văn viết, 不过{búguò} nhẹ hơn 但是{dànshì}.",
+            "倒{dǎo} trong \"A倒{dǎo}A，就是{jiùshì}…\" là nhượng bộ trước khi nêu điều chưa hài lòng."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "他{tā}很{hěn}累{lèi}，却{què}不{bù}想{xiǎng}休息{xiūxi}。",
+              "translation": "Anh ấy rất mệt mà lại không muốn nghỉ.",
+              "target": ""
+            },
+            {
+              "text": "我{wǒ}以为{yǐwéi}很{hěn}难{nán}，其实{qíshí}并{bìng}不{bù}难{nán}。",
+              "translation": "Tôi tưởng khó, thật ra không hề khó.",
+              "target": ""
+            },
+            {
+              "text": "这{zhè}家{jiā}饭馆{fànguǎn}好吃{hǎochī}倒{dǎo}好吃{hǎochī}，就是{jiùshì}太{tài}远{yuǎn}了{le}。",
+              "translation": "Quán này ngon thì ngon thật, có điều xa quá.",
+              "target": ""
+            },
+            {
+              "text": "他{tā}不但{búdàn}没有{méiyǒu}生{shēng}气{qì}，相反{xiāngfǎn}，还{hái}帮{bāng}了{le}我{wǒ}。",
+              "translation": "Anh ấy không những không giận mà ngược lại còn giúp tôi.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h4gram1"
+    },
+    {
+      "id": "zh4-g-add",
+      "title": "Tăng tiến và liệt kê: 不仅…而且, 既…又, 并且, 其中, 甚至, 尤其",
+      "english": "Addition and listing",
+      "summary": "Nối ý bổ sung: 不仅{bùjǐn}…而且{érqiě}, 并且{bìngqiě}, 既{jì}…又{yòu}, 同时{tóngshí}, 另外{lìngwài}/此外{cǐwài}, 其中{qízhōng}, 甚至{shènzhì}, 尤其{yóuqí}, 首先{shǒuxiān}…其次{qícì}.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "不仅{bùjǐn}…，而且{érqiě}/还{hái}…",
+              "value": "không những… mà còn…",
+              "example": "他{tā}不仅{bùjǐn}会{huì}说{shuō}汉语{Hànyǔ}，而且{érqiě}会{huì}写{xiě}汉字{hànzì}。"
+            },
+            {
+              "label": "A，并且{bìngqiě} B",
+              "value": "hơn nữa, đồng thời",
+              "example": "他{tā}很{hěn}聪明{cōngming}，并且{bìngqiě}很{hěn}努力{nǔlì}。"
+            },
+            {
+              "label": "既{jì} A 又{yòu}/也{yě} B",
+              "value": "vừa A vừa B",
+              "example": "她{tā}既{jì}聪明{cōngming}又{yòu}漂亮{piàoliang}。"
+            },
+            {
+              "label": "同时{tóngshí}",
+              "value": "đồng thời",
+              "example": "我们{wǒmen}要{yào}发展{fāzhǎn}经济{jīngjì}，同时{tóngshí}也{yě}要{yào}保护{bǎohù}环境{huánjìng}。"
+            },
+            {
+              "label": "另外{lìngwài} / 此外{cǐwài} / 除{chú}此{cǐ}以外{yǐwài}",
+              "value": "ngoài ra",
+              "example": "我{wǒ}想{xiǎng}买{mǎi}书{shū}，另外{lìngwài}还{hái}想{xiǎng}买{mǎi}笔{bǐ}。"
+            },
+            {
+              "label": "其中{qízhōng}",
+              "value": "trong số đó",
+              "example": "我们{wǒmen}班{bān}有{yǒu}二{èr}十{shí}个{gè}学生{xuésheng}，其中{qízhōng}十{shí}个{gè}是{shì}女{nǚ}生{shēng}。"
+            },
+            {
+              "label": "甚至{shènzhì} / 尤其{yóuqí}(是{shì})",
+              "value": "thậm chí / đặc biệt là",
+              "example": "他{tā}很{hěn}忙{máng}，甚至{shènzhì}周末{zhōumò}也{yě}工作{gōngzuò}。"
+            },
+            {
+              "label": "首先{shǒuxiān}…，其次{qícì}…",
+              "value": "trước hết… tiếp theo…",
+              "example": "首先{shǒuxiān}要{yào}有{yǒu}好{hǎo}身体{shēntǐ}，其次{qícì}要{yào}有{yǒu}好{hǎo}心情{xīnqíng}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "既{jì} A 又{yòu} B: A và B là hai tính chất cùng loại (cùng tốt hoặc cùng xấu).",
+            "其中{qízhōng} chỉ dùng sau khi đã nêu cả tập hợp.",
+            "尤其{yóuqí} thường đi với 是{shì}: 尤其{yóuqí}是{shì} + danh từ.",
+            "甚至{shènzhì} nhấn mạnh trường hợp cực đoan, hay đi với 都{dōu}/也{yě}."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "这个{zhège}城市{chéngshì}既{jì}干{gàn}净{jìng}又{yòu}安静{ānjìng}。",
+              "translation": "Thành phố này vừa sạch vừa yên tĩnh.",
+              "target": ""
+            },
+            {
+              "text": "他{tā}会{huì}三{sān}种{zhǒng}语言{yǔyán}，其中{qízhōng}一{yì}种{zhǒng}是{shì}汉语{Hànyǔ}。",
+              "translation": "Anh ấy biết ba thứ tiếng, trong đó có tiếng Trung.",
+              "target": ""
+            },
+            {
+              "text": "我{wǒ}喜欢{xǐhuan}运动{yùndòng}，尤其{yóuqí}是{shì}游泳{yóuyǒng}。",
+              "translation": "Tôi thích thể thao, đặc biệt là bơi lội.",
+              "target": ""
+            },
+            {
+              "text": "他{tā}太{tài}忙{máng}了{le}，甚至{shènzhì}忘{wàng}了{le}吃{chī}饭{fàn}。",
+              "translation": "Anh ấy bận quá, thậm chí quên ăn cơm.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h4gram1"
+    },
+    {
+      "id": "zh4-g-cond",
+      "title": "Giả thiết và điều kiện: 即使, 再…也, 无论, 只要, 既然, 否则, 连…也",
+      "english": "Conditions and hypotheses",
+      "summary": "Các cặp quan hệ điều kiện: 即使{jíshǐ}…也{yě}, 再{zài}…也{yě}, 无论{wúlùn}/不管{bùguǎn}…都{dōu}, 只要{zhǐyào}…就{jiù}, 要是{yàoshì}…就{jiù}, 既然{jìrán}…就{jiù}, 否则{fǒuzé}, 连{lián}…也{yě}.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "即使{jíshǐ} A，也{yě} B",
+              "value": "cho dù A cũng B",
+              "example": "即使{jíshǐ}明天{míngtiān}下雨{xiàyǔ}，我们{wǒmen}也{yě}要{yào}去{qù}。"
+            },
+            {
+              "label": "再{zài} + adj/V + 也{yě} + …",
+              "value": "dù có… đến mấy cũng…",
+              "example": "这个{zhège}字{zì}再{zài}难{nán}，我{wǒ}也{yě}要{yào}学会{xuéhuì}。"
+            },
+            {
+              "label": "无论{wúlùn}/不管{bùguǎn} + từ nghi vấn，都{dōu}…",
+              "value": "bất kể… đều…",
+              "example": "无论{wúlùn}多{duō}忙{máng}，他{tā}都{dōu}坚持{jiānchí}锻{duàn}炼{liàn}。"
+            },
+            {
+              "label": "只要{zhǐyào} A，就{jiù} B",
+              "value": "chỉ cần A là B",
+              "example": "只要{zhǐyào}努力{nǔlì}，就{jiù}能{néng}成功{chénggōng}。"
+            },
+            {
+              "label": "要是{yàoshì}/如果{rúguǒ} A，就{jiù} B",
+              "value": "nếu A thì B",
+              "example": "要是{yàoshì}明天{míngtiān}下雨{xiàyǔ}，我们{wǒmen}就{jiù}不{bú}去{qù}了{le}。"
+            },
+            {
+              "label": "既然{jìrán} A，就{jiù} B",
+              "value": "đã A thì B",
+              "example": "既然{jìrán}你{nǐ}累{lèi}了{le}，就{jiù}早{zǎo}点{diǎn}儿{ér}休息{xiūxi}吧{ba}。"
+            },
+            {
+              "label": "A，否则{fǒuzé} B",
+              "value": "A, nếu không thì B",
+              "example": "快点儿{kuài diǎnr}走{zǒu}，否则{fǒuzé}要{yào}迟{chí}到{dào}了{le}。"
+            },
+            {
+              "label": "连{lián} A 也{yě}/都{dōu} B",
+              "value": "ngay cả A cũng B",
+              "example": "他{tā}连{lián}自己{zìjǐ}的{de}名字{míngzi}也{yě}不{bú}会{huì}写{xiě}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "无论{wúlùn}/不管{bùguǎn} thường đi với từ nghi vấn (谁{shéi}, 什么{shénme}, 多{duō}…) hoặc 还{hái}是{shì} / A不{bù}A.",
+            "只要{zhǐyào} chỉ điều kiện đủ; vế sau dùng 就{jiù}.",
+            "既然{jìrán} nêu sự thật đã có, vế sau là kết luận hoặc đề nghị.",
+            "否则{fǒuzé} đứng đầu vế sau, nêu hậu quả xấu nếu vế trước không xảy ra."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "无论{wúlùn}你{nǐ}去{qù}不{bú}去{qù}，都{dōu}请{qǐng}告{gào}诉{sù}我{wǒ}一{yì}声{shēng}。",
+              "translation": "Bất kể bạn đi hay không, cũng xin báo cho tôi một tiếng.",
+              "target": ""
+            },
+            {
+              "text": "只要{zhǐyào}你{nǐ}想{xiǎng}去{qù}，我{wǒ}就{jiù}带{dài}你{nǐ}去{qù}。",
+              "translation": "Chỉ cần bạn muốn đi, tôi sẽ dẫn bạn đi.",
+              "target": ""
+            },
+            {
+              "text": "天气{tiānqì}再{zài}冷{lěng}，他{tā}也{yě}每{měi}天{tiān}跑步{pǎobù}。",
+              "translation": "Trời lạnh đến mấy, ngày nào anh ấy cũng chạy bộ.",
+              "target": ""
+            },
+            {
+              "text": "我们{wǒmen}要{yào}早{zǎo}点{diǎn}儿{ér}出发{chūfā}，否则{fǒuzé}会{huì}堵车{dǔchē}。",
+              "translation": "Chúng ta phải xuất phát sớm, nếu không sẽ kẹt xe.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h4gram1"
+    },
+    {
+      "id": "zh4-g-cause",
+      "title": "Nguyên nhân, kết quả, mục đích: 由于, 于是, 结果, 为了…而, 随着, 通过, 使",
+      "english": "Cause, result and purpose",
+      "summary": "由于{yóuyú}…因此{yīncǐ}, 于是{yúshì}, 结果{jiéguǒ}, 为了{wèile}…而{ér}…, 随着{suízhe}, 通过{tōngguò}, A 使{shǐ} B…, 以{yǐ}…为{wèi}….",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "由于{yóuyú} A，因此{yīncǐ}/所以{suǒyǐ} B",
+              "value": "do A nên B",
+              "example": "由于{yóuyú}下雨{xiàyǔ}，比赛{bǐsài}推迟{tuīchí}了{le}。"
+            },
+            {
+              "label": "A，于是{yúshì} B",
+              "value": "thế là, rồi thì",
+              "example": "他{tā}饿{è}了{le}，于是{yúshì}去{qù}吃{chī}饭{fàn}。"
+            },
+            {
+              "label": "A，结果{jiéguǒ} B",
+              "value": "kết quả là, rốt cuộc",
+              "example": "他{tā}没{méi}复习{fùxí}，结果{jiéguǒ}没{méi}考{kǎo}好{hǎo}。"
+            },
+            {
+              "label": "为了{wèile} A (而{ér}) B",
+              "value": "vì A mà B / để A",
+              "example": "我们{wǒmen}为了{wèile}健康{jiànkāng}而{ér}锻{duàn}炼{liàn}。"
+            },
+            {
+              "label": "随着{suízhe} + N，…",
+              "value": "cùng với, theo đà",
+              "example": "随着{suízhe}生活{shēnghuó}的{de}变化{biànhuà}，人们{rénmen}的{de}想法{xiǎng·fǎ}也{yě}变{biàn}了{le}。"
+            },
+            {
+              "label": "通过{tōngguò} + N/V，…",
+              "value": "thông qua, bằng cách",
+              "example": "通过{tōngguò}努力{nǔlì}，他{tā}得{de}到{dào}了{le}奖学金{jiǎngxuéjīn}。"
+            },
+            {
+              "label": "A 使{shǐ} B + V/adj",
+              "value": "A khiến B…",
+              "example": "这个{zhège}消息{xiāoxi}使{shǐ}大家{dàjiā}很{hěn}高兴{gāoxìng}。"
+            },
+            {
+              "label": "以{yǐ} A 为{wèi} B",
+              "value": "lấy A làm B",
+              "example": "我们{wǒmen}要{yào}以{yǐ}事实{shìshí}为{wèi}根{gēn}据{jù}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "由于{yóuyú} có thể đứng ở vế đầu hoặc làm giới từ: 由于{yóuyú}天气{tiānqì}，…",
+            "于是{yúshì} nối hai việc nối tiếp nhau, vế sau là hệ quả hợp lý của vế trước.",
+            "结果{jiéguǒ} làm liên từ thường nói kết cục bất ngờ.",
+            "使{shǐ} là cách nói trang trọng của 让{ràng}; chủ ngữ thường là sự việc, không phải người."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "由于{yóuyú}身体{shēntǐ}不{bù}好{hǎo}，他{tā}没有{méiyǒu}来{lái}上班{shàngbān}。",
+              "translation": "Do sức khỏe không tốt, anh ấy không đi làm.",
+              "target": ""
+            },
+            {
+              "text": "我们{wǒmen}找{zhǎo}了{le}半{bàn}天{tiān}，结果{jiéguǒ}钥匙{yàoshi}就{jiù}在{zài}口{kǒu}袋{dài}里{lǐ}。",
+              "translation": "Chúng tôi tìm mãi, rốt cuộc chìa khóa nằm ngay trong túi.",
+              "target": ""
+            },
+            {
+              "text": "她{tā}为了{wèile}学{xué}汉语{Hànyǔ}来{lái}到{dào}了{le}中国{Zhōngguó}。",
+              "translation": "Cô ấy vì học tiếng Trung mà đến Trung Quốc.",
+              "target": ""
+            },
+            {
+              "text": "这{zhè}次{cì}旅行{lǚxíng}使{shǐ}我{wǒ}很{hěn}难忘{nánwàng}。",
+              "translation": "Chuyến đi này khiến tôi khó quên.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h4gram2"
+    },
+    {
+      "id": "zh4-g-time",
+      "title": "Thời gian và tần suất: 刚, 从来, 往往, 偶尔, 本来, 原来, 仍然, 接着, 一…就…",
+      "english": "Time and frequency adverbs",
+      "summary": "Phó từ chỉ thời điểm và tần suất: 刚{gāng}/刚才{gāngcái}, 从来{cónglái}, 往往{wǎngwǎng}, 偶尔{ǒu'ěr}, 本来{běnlái}, 原来{yuánlái}, 仍然{réngrán}, 接着{jiē zhe}, 一{yī}…就{jiù}….",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "S + 刚{gāng} + V",
+              "value": "vừa mới",
+              "example": "他{tā}刚{gāng}到{dào}家{jiā}。"
+            },
+            {
+              "label": "刚才{gāngcái} (danh từ thời gian)",
+              "value": "lúc nãy",
+              "example": "我{wǒ}刚才{gāngcái}给{gěi}你{nǐ}打{dǎ}了{le}电话{diànhuà}。"
+            },
+            {
+              "label": "从来{cónglái} + 不{bù}/没{méi}",
+              "value": "từ trước đến nay chưa/không",
+              "example": "我{wǒ}从来{cónglái}没{méi}去{qù}过{guo}日{rì}本{běn}。"
+            },
+            {
+              "label": "往往{wǎngwǎng}",
+              "value": "thường (có quy luật)",
+              "example": "他{tā}往往{wǎngwǎng}工作{gōngzuò}到{dào}很{hěn}晚{wǎn}。"
+            },
+            {
+              "label": "偶尔{ǒu'ěr}",
+              "value": "thỉnh thoảng",
+              "example": "他{tā}偶尔{ǒu'ěr}回{huí}家{jiā}看{kàn}看{kàn}父母{fùmǔ}。"
+            },
+            {
+              "label": "本来{běnlái} / 原来{yuánlái}",
+              "value": "vốn dĩ / thì ra",
+              "example": "我{wǒ}本来{běnlái}想{xiǎng}去{qù}，可是{kěshì}太{tài}忙{máng}了{le}。"
+            },
+            {
+              "label": "仍然{réngrán}",
+              "value": "vẫn",
+              "example": "虽然{suīrán}很{hěn}累{lèi}，他{tā}仍然{réngrán}在{zài}学习{xuéxí}。"
+            },
+            {
+              "label": "A，接着{jiē zhe} B",
+              "value": "tiếp đó",
+              "example": "他{tā}吃{chī}完{wán}饭{fàn}，接着{jiē zhe}去{qù}工作{gōngzuò}。"
+            },
+            {
+              "label": "一{yī} A 就{jiù} B",
+              "value": "vừa A là B",
+              "example": "我{wǒ}一{yí}到{dào}家{jiā}就{jiù}做饭{zuòfàn}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "刚{gāng} là phó từ đứng trước động từ; 刚才{gāngcái} là danh từ, có thể đứng trước chủ ngữ.",
+            "从来{cónglái} hầu như chỉ dùng với phủ định: 从来{cónglái}不{bù}, 从来{cónglái}没{méi}.",
+            "往往{wǎngwǎng} nói về quy luật đã thấy, không dùng cho tương lai hay mệnh lệnh.",
+            "原来{yuánlái} có hai nghĩa: ngạc nhiên phát hiện ra (原来{yuánlái}是{shì}你{nǐ}!) hoặc ban đầu (原来{yuánlái}的{de}计划{jìhuà})."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "我{wǒ}刚{gāng}到{dào}北京{Běijīng}，还{hái}不太{bú tài}熟悉{shúxi}。",
+              "translation": "Tôi vừa đến Bắc Kinh, còn chưa quen lắm.",
+              "target": ""
+            },
+            {
+              "text": "他{tā}从来{cónglái}不{bù}喝{hē}酒{jiǔ}。",
+              "translation": "Anh ấy xưa nay không uống rượu.",
+              "target": ""
+            },
+            {
+              "text": "原来{yuánlái}是{shì}你{nǐ}，我{wǒ}还{hái}以为{yǐwéi}是{shì}小{xiǎo}王{Wáng}呢{ne}。",
+              "translation": "Thì ra là bạn, tôi còn tưởng là Tiểu Vương.",
+              "target": ""
+            },
+            {
+              "text": "孩子{háizi}一{yí}看见{kànjiàn}妈妈{māma}就{jiù}笑{xiào}了{le}。",
+              "translation": "Đứa bé vừa thấy mẹ là cười.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h4gram2"
+    },
+    {
+      "id": "zh4-g-degree",
+      "title": "Mức độ và suy đoán: 挺…的, 差不多, 大概, 恐怕, 肯定, 确实, 千万",
+      "english": "Degree and speculation",
+      "summary": "Phó từ chỉ mức độ, ước chừng, chắc chắn: 挺{tǐng}…的{de}, 差不多{chàbuduō}/几{jǐ}乎{hū}, 大概{dàgài}, 恐怕{kǒngpà}, 肯定{kěndìng}, 确实{quèshí}, 千万{qiānwàn}, 够{gòu}.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "挺{tǐng} + adj + 的{de}",
+              "value": "khá là",
+              "example": "这{zhè}家{jiā}饭馆{fànguǎn}挺好{tǐng hǎo}吃{chī}的{de}。"
+            },
+            {
+              "label": "差不多{chàbuduō} / 几{jǐ}乎{hū}",
+              "value": "gần như",
+              "example": "他们{tāmen}俩{liǎ}差不多{chàbuduō}高{gāo}。"
+            },
+            {
+              "label": "大概{dàgài}",
+              "value": "khoảng, chắc là",
+              "example": "从{cóng}这儿{zhèr}到{dào}机场{jīchǎng}大概{dàgài}要{yào}一{yí}个{gè}小时{xiǎoshí}。"
+            },
+            {
+              "label": "恐怕{kǒngpà}",
+              "value": "e rằng (lo ngại)",
+              "example": "天{tiān}这么{zhème}黑{hēi}，恐怕{kǒngpà}要{yào}下雨{xiàyǔ}了{le}。"
+            },
+            {
+              "label": "肯定{kěndìng}",
+              "value": "chắc chắn",
+              "example": "你{nǐ}放心{fàngxīn}，我{wǒ}肯定{kěndìng}准时{zhǔnshí}到{dào}。"
+            },
+            {
+              "label": "确实{quèshí}",
+              "value": "quả thật",
+              "example": "这个{zhège}办法{bànfǎ}确实{quèshí}不错{búcuò}。"
+            },
+            {
+              "label": "千万{qiānwàn} + 要{yào}/别{bié}",
+              "value": "nhất định (phải / đừng)",
+              "example": "过{guo}马{mǎ}路{lù}千万{qiānwàn}要{yào}小心{xiǎoxīn}。"
+            },
+            {
+              "label": "够{gòu} + V/adj (+ 的{de})",
+              "value": "đủ; khá là",
+              "example": "这些{zhèxiē}钱{qián}够{gòu}我们{wǒmen}旅行{lǚxíng}吗{ma}？"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "挺{tǐng}…的{de} mang sắc thái khẩu ngữ, nhẹ nhàng hơn 很{hěn}, thường có 的{de} ở cuối câu.",
+            "恐怕{kǒngpà} nói điều không mong muốn; 大概{dàgài} chỉ ước đoán trung tính.",
+            "千万{qiānwàn} chỉ dùng trong lời dặn dò, kèm 要{yào}/别{bié}/不要{búyào}.",
+            "肯定{kěndìng} làm phó từ đứng trước động từ; làm tính từ: 肯定{kěndìng}的{de}答复{dáfù}."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "他{tā}今天{jīntiān}挺{tǐng}高兴{gāoxìng}的{de}。",
+              "translation": "Hôm nay anh ấy khá vui.",
+              "target": ""
+            },
+            {
+              "text": "我{wǒ}几{jǐ}乎{hū}每{měi}天{tiān}都{dōu}去{qù}健身房{jiànshēnfáng}。",
+              "translation": "Tôi gần như ngày nào cũng đến phòng tập.",
+              "target": ""
+            },
+            {
+              "text": "这么{zhème}晚{wǎn}了{le}，他{tā}恐怕{kǒngpà}不{bú}会{huì}来{lái}了{le}。",
+              "translation": "Muộn thế này, e rằng anh ấy sẽ không đến nữa.",
+              "target": ""
+            },
+            {
+              "text": "你{nǐ}千万{qiānwàn}别{bié}忘{wàng}了{le}带{dài}护照{hùzhào}。",
+              "translation": "Bạn nhất định đừng quên mang hộ chiếu.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h4gram2"
+    },
+    {
+      "id": "zh4-g-mood",
+      "title": "Ngữ khí: 以为, 竟然, 到底, 难道, 倒, 可不是, 是否, 敢",
+      "english": "Mood and attitude",
+      "summary": "Từ biểu thị thái độ người nói: 以为{yǐwéi} (tưởng nhầm), 竟然{jìngrán} (không ngờ), 到底{dàodǐ}/究竟{jiūjìng} (rốt cuộc), 难道{nándào} (chẳng lẽ), 倒{dǎo}, 可{kě}不{bú}是{shì}, 是否{shìfǒu}, 敢{gǎn}, 再说{zàishuō}.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "以为{yǐwéi} + câu",
+              "value": "tưởng rằng (thực tế không phải)",
+              "example": "我{wǒ}以为{yǐwéi}你{nǐ}不{bù}来{lái}了{le}。"
+            },
+            {
+              "label": "竟然{jìngrán}",
+              "value": "không ngờ lại",
+              "example": "他{tā}竟然{jìngrán}忘{wàng}了{le}自己{zìjǐ}的{de}生日{shēngrì}。"
+            },
+            {
+              "label": "到底{dàodǐ} / 究竟{jiūjìng}",
+              "value": "rốt cuộc (câu hỏi truy vấn)",
+              "example": "你{nǐ}到底{dàodǐ}想{xiǎng}说{shuō}什么{shénme}？"
+            },
+            {
+              "label": "难道{nándào}…吗{ma}？",
+              "value": "chẳng lẽ…?",
+              "example": "难道{nándào}你{nǐ}不{bù}知道{zhīdào}吗{ma}？"
+            },
+            {
+              "label": "可{kě}不{bú}是{shì}",
+              "value": "chứ còn gì (đồng tình)",
+              "example": "今天{jīntiān}真{zhēn}冷{lěng}。——可{kě}不{bú}是{shì}！"
+            },
+            {
+              "label": "倒{dǎo}",
+              "value": "lại (trái với dự đoán)",
+              "example": "你{nǐ}说{shuō}他{tā}笨{bèn}？我{wǒ}倒{dǎo}觉得{juéde}他{tā}很{hěn}聪明{cōngming}。"
+            },
+            {
+              "label": "是否{shìfǒu} / 能否{néng fǒu}",
+              "value": "có… hay không (văn viết)",
+              "example": "请{qǐng}告{gào}诉{sù}我{wǒ}你{nǐ}是否{shìfǒu}同意{tóngyì}。"
+            },
+            {
+              "label": "敢{gǎn} + V",
+              "value": "dám",
+              "example": "他{tā}不{bù}敢{gǎn}一{yí}个人{gèrén}去{qù}。"
+            },
+            {
+              "label": "A，再说{zàishuō} B",
+              "value": "hơn nữa B",
+              "example": "天气{tiānqì}不{bù}好{hǎo}，再说{zàishuō}你{nǐ}也{yě}累{lèi}了{le}，别{bié}去{qù}了{le}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "以为{yǐwéi} hàm ý điều tưởng là sai; 认为{rènwéi}/觉得{juéde} chỉ nêu ý kiến thông thường.",
+            "究竟{jiūjìng} thiên về văn viết hơn 到底{dàodǐ}.",
+            "难道{nándào} thường kết thúc bằng 吗{ma} hoặc 不成{bùchéng}, mang giọng phản vấn mạnh.",
+            "是否{shìfǒu} tương đương 是{shì}不{bú}是{shì} nhưng trang trọng hơn."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "我{wǒ}以为{yǐwéi}他{tā}是{shì}老师{lǎoshī}，原来{yuánlái}他{tā}是{shì}医生{yīshēng}。",
+              "translation": "Tôi tưởng anh ấy là giáo viên, hóa ra là bác sĩ.",
+              "target": ""
+            },
+            {
+              "text": "他{tā}三{sān}年{nián}没{méi}练{liàn}琴{qín}，竟然{jìngrán}弹{tán}得{de}这么{zhème}好{hǎo}。",
+              "translation": "Ba năm không tập đàn mà anh ấy lại chơi hay thế.",
+              "target": ""
+            },
+            {
+              "text": "你{nǐ}到底{dàodǐ}去{qù}不{bú}去{qù}？",
+              "translation": "Rốt cuộc bạn có đi không?",
+              "target": ""
+            },
+            {
+              "text": "难道{nándào}你{nǐ}一点儿{yìdiǎnr}也{yě}不{bù}担{dān}心{xīn}吗{ma}？",
+              "translation": "Chẳng lẽ bạn chẳng lo chút nào sao?",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h4gram3"
+    },
+    {
+      "id": "zh4-g-prep",
+      "title": "Giới từ và cấu trúc dẫn ý: 按照, 根据, 对于, 对…来说, 在…看来, 由, 在于",
+      "english": "Prepositions and framing phrases",
+      "summary": "按照{ànzhào}/根{gēn}据{jù}, 对于{duìyú}, 对{duì}…来{lái}说{shuō}, 拿{ná}…来{lái}说{shuō}, 在{zài}…看{kàn}来{lái}, 由{yóu}, 总{zǒng}的{de}来{lái}说{shuō}, 在{zài}于{yú}: các cụm đặt đầu câu để nêu căn cứ, đối tượng, quan điểm.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "按照{ànzhào}/根{gēn}据{jù} + N，…",
+              "value": "theo, căn cứ vào",
+              "example": "按照{ànzhào}规定{guīdìng}，这里{zhèlǐ}不{bù}能{néng}停车{tíngchē}。"
+            },
+            {
+              "label": "对于{duìyú} + N，…",
+              "value": "đối với (sự việc)",
+              "example": "对于{duìyú}这{zhè}件{jiàn}事{shì}，大家{dàjiā}的{de}看法{kànfǎ}不同{bù tóng}。"
+            },
+            {
+              "label": "对{duì} + người + 来{lái}说{shuō}",
+              "value": "đối với ai mà nói",
+              "example": "对{duì}学生{xuésheng}来{lái}说{shuō}，时间{shíjiān}很{hěn}重{zhòng}要{yào}。"
+            },
+            {
+              "label": "拿{ná} A 来{lái}说{shuō}",
+              "value": "lấy A làm ví dụ",
+              "example": "拿{ná}我{wǒ}来{lái}说{shuō}，我{wǒ}就{jiù}很{hěn}喜欢{xǐhuan}跑步{pǎobù}。"
+            },
+            {
+              "label": "在{zài} + người + 看{kàn}来{lái}",
+              "value": "theo quan điểm của ai",
+              "example": "在{zài}我{wǒ}看{kàn}来{lái}，这个{zhège}办法{bànfǎ}很{hěn}好{hǎo}。"
+            },
+            {
+              "label": "由{yóu} + người + V",
+              "value": "do ai (phụ trách)",
+              "example": "这{zhè}件{jiàn}事{shì}由{yóu}王{Wáng}经理{jīnglǐ}负责{fùzé}。"
+            },
+            {
+              "label": "总{zǒng}的{de}来{lái}说{shuō}",
+              "value": "nhìn chung",
+              "example": "总{zǒng}的{de}来{lái}说{shuō}，这{zhè}次{cì}旅行{lǚxíng}很{hěn}愉快{yúkuài}。"
+            },
+            {
+              "label": "A 在{zài}于{yú} B",
+              "value": "cốt ở, nằm ở",
+              "example": "成功{chénggōng}的{de}关键{guānjiàn}在{zài}于{yú}坚持{jiānchí}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "对于{duìyú} thường đi với sự việc; 对{duì}…来{lái}说{shuō} thường đi với người hoặc nhóm người.",
+            "按照{ànzhào} + quy định/kế hoạch, 根{gēn}据{jù} + căn cứ/số liệu.",
+            "在{zài}于{yú} dùng trong văn viết để chỉ trọng tâm hay nguyên nhân sâu xa.",
+            "由{yóu} trước người chịu trách nhiệm hoặc tác nhân thực hiện."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "根{gēn}据{jù}天气{tiānqì}预报{yùbào}，明天{míngtiān}有{yǒu}大{dà}雨{yǔ}。",
+              "translation": "Theo dự báo thời tiết, ngày mai có mưa to.",
+              "target": ""
+            },
+            {
+              "text": "对{duì}我{wǒ}来{lái}说{shuō}，这个{zhège}工作{gōngzuò}太{tài}难{nán}了{le}。",
+              "translation": "Đối với tôi, công việc này quá khó.",
+              "target": ""
+            },
+            {
+              "text": "在{zài}他{tā}看{kàn}来{lái}，健康{jiànkāng}比{bǐ}钱{qián}更{gèng}重{zhòng}要{yào}。",
+              "translation": "Theo anh ấy, sức khỏe quan trọng hơn tiền.",
+              "target": ""
+            },
+            {
+              "text": "这{zhè}次{cì}活动{huódòng}由{yóu}我们{wǒmen}公司{gōngsī}负责{fùzé}。",
+              "translation": "Hoạt động lần này do công ty chúng tôi phụ trách.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h4gram3"
+    },
+    {
+      "id": "zh4-g-frame",
+      "title": "Khung 在…上/下/中, lượng từ 倍, 趟, và 值得",
+      "english": "Frames, measure words and worth",
+      "summary": "(在{zài})…上{shàng}/下{xià}/中{zhōng} chỉ phạm vi hoặc điều kiện; 倍{bèi} (gấp bội), 趟{tàng} (chuyến), 值得{zhídé} (đáng).",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "(在{zài})…上{shàng}",
+              "value": "về mặt, trong lĩnh vực",
+              "example": "在{zài}学习{xuéxí}上{shàng}，他{tā}很{hěn}努力{nǔlì}。"
+            },
+            {
+              "label": "在{zài}…下{xià}",
+              "value": "dưới (sự giúp đỡ, điều kiện)",
+              "example": "在{zài}大家{dàjiā}的{de}帮助{bāngzhù}下{xià}，他{tā}进步{jìnbù}很{hěn}快{kuài}。"
+            },
+            {
+              "label": "在{zài}…中{zhōng}",
+              "value": "trong (quá trình, phạm vi)",
+              "example": "在{zài}学习{xuéxí}中{zhōng}，他{tā}遇{yù}到{dào}了{le}很{hěn}多{duō}问题{wèntí}。"
+            },
+            {
+              "label": "A 是{shì} B 的{de} + số + 倍{bèi}",
+              "value": "A gấp B n lần",
+              "example": "他{tā}的{de}工资{gōngzī}是{shì}我{wǒ}的{de}两{liǎng}倍{bèi}。"
+            },
+            {
+              "label": "去{qù}/来{lái} + 一{yí}趟{tàng} + nơi",
+              "value": "đi một chuyến",
+              "example": "我{wǒ}去{qù}了{le}一{yí}趟{tàng}上{shàng}海{hǎi}。"
+            },
+            {
+              "label": "值得{zhídé} + V",
+              "value": "đáng để",
+              "example": "这{zhè}本{běn}书{shū}很{hěn}值得{zhídé}一{yì}读{dú}。"
+            },
+            {
+              "label": "量{liáng}词{cí}重{zhòng}叠{dié}: 个{gè}个{gè}, 天{tiān}天{tiān}",
+              "value": "mỗi (mỗi cái/ngày)",
+              "example": "个{gè}个{gè}都{dōu}很{hěn}高兴{gāoxìng}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "在{zài}…下{xià} thường có 帮助{bāngzhù}, 影响{yǐngxiǎng}, 领导{lǐngdǎo}, 条件{tiáojiàn}… ở giữa.",
+            "倍{bèi} là số lần gấp lên: 两{liǎng}倍{bèi} = gấp đôi.",
+            "趟{tàng} đếm số lần đi hoặc đến (rồi quay về): 去{qù}一{yí}趟{tàng}, 来{lái}一{yí}趟{tàng}; địa điểm đứng sau 趟{tàng}: 去{qù}了{le}一{yí}趟{tàng}上{shàng}海{hǎi}.",
+            "Lượng từ lặp AA nghĩa là \"mỗi\", câu thường có 都{dōu}."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "在{zài}老师{lǎoshī}的{de}帮助{bāngzhù}下{xià}，我{wǒ}的{de}汉语{Hànyǔ}进步{jìnbù}了{le}。",
+              "translation": "Dưới sự giúp đỡ của thầy cô, tiếng Trung của tôi đã tiến bộ.",
+              "target": ""
+            },
+            {
+              "text": "今年{jīnnián}的{de}价格{jiàgé}是{shì}去{qù}年{nián}的{de}三{sān}倍{bèi}。",
+              "translation": "Giá năm nay gấp ba lần năm ngoái.",
+              "target": ""
+            },
+            {
+              "text": "这{zhè}部{bù}电影{diànyǐng}值得{zhídé}看{kàn}。",
+              "translation": "Bộ phim này đáng xem.",
+              "target": ""
+            },
+            {
+              "text": "人{rén}人{rén}都{dōu}应该{yīnggāi}遵守{zūnshǒu}规定{guīdìng}。",
+              "translation": "Ai cũng nên tuân thủ quy định.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h4gram3"
+    },
+    {
+      "id": "zh4-g-comp",
+      "title": "Bổ ngữ khả năng và xu hướng: 来不及, 受不了, 起来, V着V着, 把…叫做",
+      "english": "Potential and directional complements",
+      "summary": "来得及{láidejí}/来不及{láibují}, 受不了{shòubuliǎo}, 想起{xiǎngqǐ}来{lái}/想{xiǎng}不{bù}起{qǐ}来{lái}, 起{qǐ}来{lái}, 说{shuō}起{qǐ}, V着{zhe}V着{zhe}就{jiù}…, 把{bǎ}…叫{jiào}做{zuò}….",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "来得及{láidejí} / 来不及{láibují} + V",
+              "value": "kịp / không kịp",
+              "example": "现在{xiànzài}去{qù}还{hái}来得及{láidejí}。"
+            },
+            {
+              "label": "V + 不{bù}了{le} (受不了{shòubuliǎo})",
+              "value": "không chịu nổi",
+              "example": "太{tài}热{rè}了{le}，我{wǒ}受不了{shòubuliǎo}。"
+            },
+            {
+              "label": "想起{xiǎngqǐ}来{lái} / 想{xiǎng}不{bù}起{qǐ}来{lái}",
+              "value": "nhớ ra / không nhớ ra",
+              "example": "我{wǒ}想{xiǎng}不{bù}起{qǐ}来{lái}他{tā}的{de}名字{míngzi}。"
+            },
+            {
+              "label": "V + 起{qǐ}来{lái}",
+              "value": "bắt đầu; xét về mặt",
+              "example": "说{shuō}起{qǐ}来{lái}容易{róngyì}，做{zuò}起{qǐ}来{lái}难{nán}。"
+            },
+            {
+              "label": "V + 起{qǐ} + N",
+              "value": "nhắc đến",
+              "example": "他{tā}说{shuō}起{qǐ}了{le}小时候{xiǎoshíhòu}的{de}事{shì}。"
+            },
+            {
+              "label": "V着{zhe}V着{zhe}，就{jiù}…",
+              "value": "đang… thì bỗng…",
+              "example": "她{tā}看{kàn}着{zhe}看{kàn}着{zhe}书{shū}就{jiù}睡{shuì}着{zhe}了{le}。"
+            },
+            {
+              "label": "把{bǎ} A 叫{jiào}做{zuò} B",
+              "value": "gọi A là B",
+              "example": "我们{wǒmen}把{bǎ}这{zhè}种{zhǒng}菜{cài}叫{jiào}做{zuò}麻{má}婆{pó}豆{dòu}腐{fǔ}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "来不及{láibují} + V: không đủ thời gian để làm việc đó.",
+            "想起{xiǎngqǐ}来{lái} phủ định bằng cách chèn 不{bù}: 想{xiǎng}不{bù}起{qǐ}来{lái}.",
+            "起{qǐ}来{lái} chỉ \"bắt đầu\" khi theo động từ/tính từ: 笑{xiào}起{qǐ}来{lái}, 热{rè}起{qǐ}来{lái}.",
+            "把{bǎ}…叫{jiào}做{zuò}… là câu 把{bǎ} để định nghĩa hoặc đặt tên."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "别{bié}等{děng}了{le}，现在{xiànzài}去{qù}已经{yǐjīng}来不及{láibují}了{le}。",
+              "translation": "Đừng chờ nữa, bây giờ đi đã không kịp rồi.",
+              "target": ""
+            },
+            {
+              "text": "听{tīng}到{dào}这{zhè}首{shǒu}歌{gē}，我{wǒ}想起{xiǎngqǐ}了{le}大学{dàxué}时{shí}的{de}朋友{péngyou}。",
+              "translation": "Nghe bài hát này, tôi nhớ đến bạn thời đại học.",
+              "target": ""
+            },
+            {
+              "text": "天气{tiānqì}慢慢{mànmàn}热{rè}起{qǐ}来{lái}了{le}。",
+              "translation": "Trời dần nóng lên.",
+              "target": ""
+            },
+            {
+              "text": "孩子{háizi}玩{wán}着{zhe}玩{wán}着{zhe}就{jiù}睡{shuì}着{zhe}了{le}。",
+              "translation": "Đứa bé đang chơi thì ngủ thiếp đi.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h4gram4"
+    },
+    {
+      "id": "zh4-g-redup",
+      "title": "Lặp lại và động từ ly hợp: 散散步, 见面, 帮忙",
+      "english": "Reduplication and separable verbs",
+      "summary": "Động từ ly hợp AAB (散{sàn}散步{sànbù}), cách chèn thành phần vào giữa (见过{jiànguò}面{miàn}, 帮{bāng}个{gè}忙{máng}), lặp động từ và lượng từ.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "AAB: 散{sàn}散步{sànbù}, 聊{liáo}聊{liáo}天{tiān}",
+              "value": "làm việc đó một chút",
+              "example": "我们{wǒmen}出{chū}去{qù}散{sàn}散步{sànbù}吧{ba}。"
+            },
+            {
+              "label": "A + 过{guo}/了{le}/个{gè} + B",
+              "value": "chèn giữa động từ ly hợp",
+              "example": "我们{wǒmen}见过{jiànguò}一{yí}次{cì}面{miàn}。"
+            },
+            {
+              "label": "帮{bāng} + người + 忙{máng}",
+              "value": "giúp ai một việc",
+              "example": "你{nǐ}能{néng}帮{bāng}我{wǒ}一{yí}个{gè}忙{máng}吗{ma}？"
+            },
+            {
+              "label": "V + V / V 一{yī} V",
+              "value": "làm thử, làm chút",
+              "example": "你{nǐ}看{kàn}看{kàn}这个{zhège}。"
+            },
+            {
+              "label": "个{gè}个{gè} / 件{jiàn}件{jiàn} / 天{tiān}天{tiān}",
+              "value": "mỗi, từng",
+              "example": "天{tiān}天{tiān}都{dōu}有{yǒu}新{xīn}变化{biànhuà}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "Động từ ly hợp gồm động từ + tân ngữ (见{jiàn}面{miàn}, 毕业{bìyè}, 打折{dǎzhé}); không thêm tân ngữ sau cả cụm.",
+            "Nói \"gặp bạn\" phải là 跟{gēn}朋友{péngyou}见{jiàn}面{miàn}, không phải 见{jiàn}面{miàn}朋友{péngyou}.",
+            "Lặp ly hợp chỉ lặp phần động từ: 散步{sànbù} → 散{sàn}散步{sànbù}.",
+            "Lặp lượng từ nhấn mạnh toàn bộ, đi với 都{dōu}."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "周末{zhōumò}我{wǒ}想{xiǎng}跟{gēn}朋友{péngyou}聊{liáo}聊{liáo}天{tiān}。",
+              "translation": "Cuối tuần tôi muốn trò chuyện với bạn.",
+              "target": ""
+            },
+            {
+              "text": "我们{wǒmen}明天{míngtiān}在{zài}公司{gōngsī}见{jiàn}面{miàn}。",
+              "translation": "Ngày mai chúng ta gặp nhau ở công ty.",
+              "target": ""
+            },
+            {
+              "text": "他{tā}帮{bāng}了{le}我{wǒ}一{yí}个{gè}大{dà}忙{máng}。",
+              "translation": "Anh ấy đã giúp tôi một việc lớn.",
+              "target": ""
+            },
+            {
+              "text": "件{jiàn}件{jiàn}衣服{yīfu}都{dōu}很{hěn}漂亮{piàoliang}。",
+              "translation": "Món nào cũng đẹp.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h4gram4"
+    },
+    {
+      "id": "zh5-g-time",
+      "title": "Thời gian và mức độ tiến triển: 曾经, 至今, 自从, 以来, 一旦, 逐渐, 尽快",
+      "english": "Time and progression",
+      "summary": "Phó từ và giới từ chỉ mốc thời gian, tốc độ và thứ tự: 曾经{céngjīng}, 至今{zhìjīn}, 自从{zìcóng}/以来{yǐlái}, 从此{cóngcǐ}, 立刻{lìkè}, 迟{chí}早{zǎo}, 逐{zhú}渐{jiàn}/逐{zhú}步{bù}, 尽{jìn}快{kuài}/赶快{gǎnkuài}, 尽量{jǐnliàng}, 照{zhào}常{cháng}, 一旦{yídàn}, 再三{zàisān}.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "曾经{céngjīng} + V (过{guo})",
+              "value": "đã từng",
+              "example": "我{wǒ}曾经{céngjīng}去{qù}过{guo}北京{Běijīng}两{liǎng}次{cì}。"
+            },
+            {
+              "label": "至今{zhìjīn} / 自从{zìcóng}…(以来{yǐlái})",
+              "value": "đến nay / kể từ khi…",
+              "example": "自从{zìcóng}毕业{bìyè}以来{yǐlái}，我们{wǒmen}一直{yìzhí}没{méi}见过{jiànguò}面{miàn}。"
+            },
+            {
+              "label": "从此{cóngcǐ} / 此后{cǐhòu}",
+              "value": "từ đó về sau",
+              "example": "那{nà}次{cì}误会{wùhuì}以后{yǐhòu}，他们{tāmen}从此{cóngcǐ}不{bú}再{zài}联系{liánxì}。"
+            },
+            {
+              "label": "立刻{lìkè} / 马{mǎ}上{shàng}",
+              "value": "ngay lập tức",
+              "example": "听{tīng}到{dào}消息{xiāoxi}，他{tā}立刻{lìkè}出发{chūfā}了{le}。"
+            },
+            {
+              "label": "迟{chí}早{zǎo}",
+              "value": "sớm muộn gì cũng",
+              "example": "这个{zhège}问题{wèntí}迟{chí}早{zǎo}会{huì}解决{jiějué}的{de}。"
+            },
+            {
+              "label": "逐{zhú}渐{jiàn} / 逐{zhú}步{bù}",
+              "value": "dần dần / từng bước",
+              "example": "天{tiān}色{sè}逐{zhú}渐{jiàn}暗{àn}了{le}下来{xiàlái}。"
+            },
+            {
+              "label": "尽{jìn}快{kuài} / 赶快{gǎnkuài} / 尽量{jǐnliàng}",
+              "value": "càng sớm càng tốt / mau lên / cố hết sức",
+              "example": "你{nǐ}尽{jìn}快{kuài}把{bǎ}材料{cáiliào}交{jiāo}上来{shànglái}。"
+            },
+            {
+              "label": "照{zhào}常{cháng}",
+              "value": "như thường lệ",
+              "example": "明天{míngtiān}活动{huódòng}照{zhào}常{cháng}举行{jǔxíng}。"
+            },
+            {
+              "label": "一旦{yídàn} A，就{jiù} B",
+              "value": "một khi A thì B",
+              "example": "一旦{yídàn}出{chū}了{le}问题{wèntí}，就要{jiùyào}马{mǎ}上{shàng}报告{bàogào}。"
+            },
+            {
+              "label": "再三{zàisān}",
+              "value": "hết lần này đến lần khác",
+              "example": "他{tā}考虑{kǎolǜ}再三{zàisān}，还{hái}是{shì}拒绝{jùjué}了{le}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "曾经{céngjīng} chỉ việc đã xảy ra trong quá khứ, thường kèm 过{guo}; không dùng cho hiện tại.",
+            "自从{zìcóng} là giới từ mở đầu vế câu, thường đi với 以来{yǐlái}/以后{yǐhòu}; 以来{yǐlái} đứng sau mốc thời gian.",
+            "逐{zhú}渐{jiàn} miêu tả thay đổi tự nhiên; 逐{zhú}步{bù} miêu tả việc con người làm từng bước.",
+            "一旦{yídàn} nêu giả thiết \"một khi\" xảy ra, hậu quả thường nghiêm trọng."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "改革{gǎigé}开放{kāifàng}以来{yǐlái}，中国{Zhōngguó}发生{fāshēng}了{le}巨{jù}大{dà}的{de}变化{biànhuà}。",
+              "translation": "Từ khi cải cách mở cửa đến nay, Trung Quốc đã thay đổi rất lớn.",
+              "target": ""
+            },
+            {
+              "text": "那{nà}件{jiàn}事{shì}的{de}真相{zhēnxiàng}至今{zhìjīn}还{hái}是{shì}一{yí}个{gè}谜{mí}。",
+              "translation": "Sự thật của việc đó đến nay vẫn là một bí ẩn.",
+              "target": ""
+            },
+            {
+              "text": "天气{tiānqì}逐{zhú}渐{jiàn}变{biàn}冷{lěng}了{le}。",
+              "translation": "Thời tiết dần dần lạnh đi.",
+              "target": ""
+            },
+            {
+              "text": "你{nǐ}一旦{yídàn}决定{juédìng}了{le}，就{jiù}不要{búyào}后悔{hòuhuǐ}。",
+              "translation": "Một khi bạn đã quyết định thì đừng hối hận.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h5gram1"
+    },
+    {
+      "id": "zh5-g-attitude",
+      "title": "Thái độ và nhận định: 居然, 毕竟, 反而, 反正, 的确, 幸亏, 总算, 难怪, 何必",
+      "english": "Attitude adverbs",
+      "summary": "Phó từ biểu thị thái độ người nói: 居然{jūrán}, 毕竟{bìjìng}, 反{fǎn}而{ér}, 反正{fǎnzhèng}, 的{de}确{què}, 简直{jiǎnzhí}, 难{nán}怪{guài}, 幸{xìng}亏{kuī}/多亏{duōkuī}, 总算{zǒngsuàn}, 说{shuō}不{bú}定{dìng}/或{huò}许{xǔ}, 难免{nánmiǎn}, 何{hé}必{bì}, 何{hé}况{kuàng}.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "居然{jūrán}",
+              "value": "không ngờ lại",
+              "example": "这么{zhème}简单{jiǎndān}的{de}题{tí}，你{nǐ}居然{jūrán}不{bú}会{huì}做{zuò}？"
+            },
+            {
+              "label": "毕竟{bìjìng}",
+              "value": "dù sao thì, rốt cuộc",
+              "example": "他{tā}毕竟{bìjìng}是{shì}个{gè}孩子{háizi}，别{bié}怪{guài}他{tā}。"
+            },
+            {
+              "label": "反{fǎn}而{ér}",
+              "value": "ngược lại (trái dự đoán)",
+              "example": "药{yào}吃{chī}了{le}，病{bìng}反{fǎn}而{ér}更{gèng}重{zhòng}了{le}。"
+            },
+            {
+              "label": "反正{fǎnzhèng}",
+              "value": "dù sao cũng",
+              "example": "你们{nǐmen}去{qù}不{bú}去{qù}，反正{fǎnzhèng}我{wǒ}不{bú}去{qù}。"
+            },
+            {
+              "label": "的{de}确{què} / 简直{jiǎnzhí}",
+              "value": "quả thật / quả là, cứ như",
+              "example": "他{tā}的{de}确{què}是{shì}最{zuì}聪明{cōngming}的{de}学生{xuésheng}。"
+            },
+            {
+              "label": "难{nán}怪{guài}",
+              "value": "thảo nào",
+              "example": "他{tā}天{tiān}天{tiān}熬{áo}夜{yè}，难{nán}怪{guài}这么{zhème}累{lèi}。"
+            },
+            {
+              "label": "幸{xìng}亏{kuī} / 多亏{duōkuī}",
+              "value": "may mà / nhờ có",
+              "example": "幸{xìng}亏{kuī}你{nǐ}提醒{tíxǐng}了{le}我{wǒ}。"
+            },
+            {
+              "label": "总算{zǒngsuàn}",
+              "value": "cuối cùng cũng",
+              "example": "等{děng}了{le}两{liǎng}个{gè}小时{xiǎoshí}，车{chē}总算{zǒngsuàn}来{lái}了{le}。"
+            },
+            {
+              "label": "说{shuō}不{bú}定{dìng} / 或{huò}许{xǔ}",
+              "value": "biết đâu / có lẽ",
+              "example": "别{bié}放弃{fàngqì}，说{shuō}不{bú}定{dìng}下{xià}次{cì}会{huì}成功{chénggōng}。"
+            },
+            {
+              "label": "难免{nánmiǎn}",
+              "value": "khó tránh khỏi",
+              "example": "刚{gāng}开始{kāishǐ}学{xué}，难免{nánmiǎn}会{huì}犯{fàn}错{cuò}。"
+            },
+            {
+              "label": "何{hé}必{bì} / 何{hé}况{kuàng}",
+              "value": "cần gì phải / huống chi",
+              "example": "你{nǐ}何{hé}必{bì}亲自{qīnzì}去{qù}呢{ne}？"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "居然{jūrán} mạnh hơn 竟然{jìngrán} (HSK 4) về sự bất ngờ; cả hai đứng trước động từ.",
+            "反{fǎn}而{ér} đứng ở vế sau, nêu kết quả trái với điều dự đoán ở vế trước.",
+            "难{nán}怪{guài} vế sau thường giải thích nguyên nhân hoặc câu trước nêu nguyên nhân.",
+            "幸{xìng}亏{kuī} và 多亏{duōkuī} đều nói \"may nhờ\", 多亏{duōkuī} có thể trực tiếp theo sau là người: 多亏{duōkuī}你{nǐ}."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "他{tā}一直{yìzhí}在{zài}练习{liànxí}，今天{jīntiān}的{de}比赛{bǐsài}居然{jūrán}赢{yíng}了{le}。",
+              "translation": "Anh ấy luôn luyện tập, không ngờ hôm nay thắng trận.",
+              "target": ""
+            },
+            {
+              "text": "路{lù}上{shàng}没有{méiyǒu}堵车{dǔchē}，我们{wǒmen}总算{zǒngsuàn}准时{zhǔnshí}到{dào}了{le}。",
+              "translation": "Đường không kẹt xe, chúng tôi cuối cùng cũng đến đúng giờ.",
+              "target": ""
+            },
+            {
+              "text": "你{nǐ}不用{búyòng}说{shuō}了{le}，反正{fǎnzhèng}我{wǒ}已经{yǐjīng}决定{juédìng}了{le}。",
+              "translation": "Bạn không cần nói nữa, dù sao tôi đã quyết định rồi.",
+              "target": ""
+            },
+            {
+              "text": "明天{míngtiān}的{de}天气{tiānqì}不{bù}好{hǎo}，说{shuō}不{bú}定{dìng}会{huì}下雨{xiàyǔ}。",
+              "translation": "Thời tiết ngày mai không tốt, biết đâu sẽ mưa.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h5gram1"
+    },
+    {
+      "id": "zh5-g-degree",
+      "title": "Mức độ và cách thức: 相当, 极其, 得不行, 似的, 根本, 硬, 直, 瞎, 纷纷",
+      "english": "Degree and manner",
+      "summary": "Cách nói mức độ và cách thức hành động: 相当{xiāngdāng}, 极{jí}其{qí}, V得{de}不行{bùxíng}/得{de}很{hěn}, 什么{shénme}似{sì}的{de}, A般{bān}, 轻{qīng}易{yì}, 根本{gēnběn}, 硬{yìng}, 直{zhí}, 瞎{xiā}, 纷{fēn}纷{fēn}, 偶然{ǒurán}.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "相当{xiāngdāng} + adj",
+              "value": "khá, tương đối",
+              "example": "这个{zhège}问题{wèntí}相当{xiāngdāng}复杂{fùzá}。"
+            },
+            {
+              "label": "极{jí}其{qí} + adj 2 âm tiết",
+              "value": "cực kỳ (văn viết)",
+              "example": "这{zhè}种{zhǒng}现象{xiànxiàng}极{jí}其{qí}少见{shǎojiàn}。"
+            },
+            {
+              "label": "adj/V + 得{de}不行{bùxíng} / 得{de}很{hěn}",
+              "value": "đến mức không chịu nổi",
+              "example": "我{wǒ}今天{jīntiān}忙{máng}得{de}不行{bùxíng}。"
+            },
+            {
+              "label": "A + 得{de} + 什么{shénme}似{sì}的{de}",
+              "value": "đến mức không tả xiết",
+              "example": "她{tā}高兴{gāoxìng}得{de}什么{shénme}似{sì}的{de}。"
+            },
+            {
+              "label": "N + 似{sì}的{de} / 般{bān}",
+              "value": "như, cứ như là",
+              "example": "湖{hú}面{miàn}平{píng}静{jìng}得{de}镜子{jìngzi}似{sì}的{de}。"
+            },
+            {
+              "label": "根本{gēnběn} + 不{bù}/没{méi}",
+              "value": "hoàn toàn không (từ đầu đến cuối)",
+              "example": "他{tā}根本{gēnběn}没{méi}听{tīng}我{wǒ}说话{shuōhuà}。"
+            },
+            {
+              "label": "硬{yìng} + V",
+              "value": "cứ khăng khăng, cố",
+              "example": "医生{yīshēng}让{ràng}他{tā}休息{xiūxi}，他{tā}硬{yìng}要{yào}上班{shàngbān}。"
+            },
+            {
+              "label": "直{zhí} + V",
+              "value": "thẳng, liên tục",
+              "example": "这{zhè}趟{tàng}车{chē}可以{kěyǐ}直{zhí}达{dá}北京{Běijīng}。"
+            },
+            {
+              "label": "瞎{xiā} + V",
+              "value": "làm/nói bừa",
+              "example": "别{bié}听{tīng}他{tā}瞎{xiā}说{shuō}。"
+            },
+            {
+              "label": "纷{fēn}纷{fēn} + V",
+              "value": "dồn dập (nhiều người)",
+              "example": "下雨{xiàyǔ}了{le}，大家{dàjiā}纷{fēn}纷{fēn}往{wǎng}家{jiā}跑{pǎo}。"
+            },
+            {
+              "label": "轻{qīng}易{yì} + 不{bù}/没{méi}",
+              "value": "không dễ dàng",
+              "example": "他{tā}很{hěn}要{yào}强{qiáng}，轻{qīng}易{yì}不{bú}求{kè}人{rén}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "极{jí}其{qí} chỉ đi với tính từ hai âm tiết trở lên, thường dùng trong văn viết.",
+            "根本{gēnběn} thường đi với phủ định để nhấn mạnh \"hoàn toàn không\".",
+            "纷{fēn}纷{fēn} miêu tả nhiều người/vật cùng làm, chủ ngữ là số nhiều.",
+            "硬{yìng} chỉ ý chí cố chấp, mang sắc thái hơi tiêu cực."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "这{zhè}家{jiā}餐厅{cāntīng}的{de}服务{fúwù}相当{xiāngdāng}好{hǎo}。",
+              "translation": "Dịch vụ của nhà hàng này khá tốt.",
+              "target": ""
+            },
+            {
+              "text": "听说{tīngshuō}明天{míngtiān}不用{búyòng}上班{shàngbān}，大家{dàjiā}高兴{gāoxìng}得{de}不行{bùxíng}。",
+              "translation": "Nghe nói mai không phải đi làm, mọi người vui không chịu nổi.",
+              "target": ""
+            },
+            {
+              "text": "他{tā}根本{gēnběn}不{bù}知道{zhīdào}这{zhè}件{jiàn}事{shì}。",
+              "translation": "Anh ấy hoàn toàn không biết việc này.",
+              "target": ""
+            },
+            {
+              "text": "看{kàn}到{dào}有人{yǒu rén}摔倒{shuāidǎo}，路{lù}人{rén}纷{fēn}纷{fēn}跑{pǎo}过去{guòqu}帮{bāng}忙{máng}。",
+              "translation": "Thấy có người ngã, người đi đường dồn dập chạy lại giúp.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h5gram1"
+    },
+    {
+      "id": "zh5-g-conj",
+      "title": "Liên từ và lựa chọn: 从而, 以及, 要不, 除非, 与其…不如, 宁可, 万一, 假设, 可见",
+      "english": "Conjunctions and choices",
+      "summary": "Liên từ nối ý nâng cao: 从而{cóng'ér}, 以{yǐ}及{jí}, 要{yào}不{bù}(然{rán}), 除非{chúfēi}…否则{fǒuzé}, 与其{yǔqí}…不如{bùrú}, 宁{nìng}可{kě}…也{yě}, 万{wàn}一{yī}, 假设{jiǎshè}, 可{kě}见{jiàn}, 不如{bùrú}.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "A，从而{cóng'ér} B",
+              "value": "A, từ đó B (kết quả/mục đích)",
+              "example": "多{duō}运动{yùndòng}可以{kěyǐ}增强{zēngqiáng}体{tǐ}质{zhì}，从而{cóng'ér}减少{jiǎnshǎo}生{shēng}病{bìng}。"
+            },
+            {
+              "label": "A、B 以{yǐ}及{jí} C",
+              "value": "A, B cũng như C",
+              "example": "我们{wǒmen}需要{xūyào}笔{bǐ}、本{běn}子{zi}以{yǐ}及{jí}词典{cídiǎn}。"
+            },
+            {
+              "label": "要{yào}不{bù}(然{rán})",
+              "value": "nếu không thì / hay là",
+              "example": "快{kuài}走{zǒu}吧{ba}，要{yào}不{bù}然{rán}就{jiù}迟{chí}到{dào}了{le}。"
+            },
+            {
+              "label": "除非{chúfēi} A，否则{fǒuzé}/不{bù}然{rán} B",
+              "value": "trừ phi A, nếu không thì B",
+              "example": "除非{chúfēi}你{nǐ}道歉{dàoqiàn}，否则{fǒuzé}他{tā}不{bú}会{huì}原谅{yuánliàng}你{nǐ}。"
+            },
+            {
+              "label": "与其{yǔqí} A，不如{bùrú} B",
+              "value": "thay vì A, chi bằng B",
+              "example": "与其{yǔqí}在{zài}家{jiā}发愁{fāchóu}，不如{bùrú}出{chū}去{qù}走{zǒu}走{zǒu}。"
+            },
+            {
+              "label": "宁{nìng}可{kě} A，也{yě}不{bù} B",
+              "value": "thà A còn hơn B",
+              "example": "我{wǒ}宁{nìng}可{kě}走{zǒu}路{lù}，也{yě}不{bú}坐{zuò}那{nà}辆{liàng}车{chē}。"
+            },
+            {
+              "label": "万{wàn}一{yī} A，就{jiù} B",
+              "value": "nhỡ A xảy ra thì B",
+              "example": "带{dài}把{bǎ}伞{sǎn}吧{ba}，万{wàn}一下{yíxià}雨{yǔ}呢{ne}。"
+            },
+            {
+              "label": "假设{jiǎshè} A，那么{nàme} B",
+              "value": "giả sử A thì B",
+              "example": "假设{jiǎshè}你{nǐ}是{shì}我{wǒ}，你{nǐ}会{huì}怎么办{zěnme bàn}？"
+            },
+            {
+              "label": "A，可{kě}见{jiàn} B",
+              "value": "A, có thể thấy B",
+              "example": "他{tā}一直{yìzhí}没{méi}回信{huíxìn}，可{kě}见{jiàn}他{tā}很{hěn}忙{máng}。"
+            },
+            {
+              "label": "A 不如{bùrú} B",
+              "value": "A không bằng B",
+              "example": "坐{zuò}车{chē}不如{bùrú}骑车{qí chē}快{kuài}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "要{yào}不{bù} có hai nghĩa: \"nếu không thì\" (như 要{yào}不{bù}然{rán}) và \"hay là\" đề nghị phương án khác.",
+            "与其{yǔqí} nêu điều bị bỏ, 不如{bùrú}/宁{nìng}可{kě} nêu điều được chọn.",
+            "除非{chúfēi} nêu điều kiện duy nhất; vế sau dùng 否则{fǒuzé}/不{bù}然{rán} nói hậu quả nếu điều kiện đó không có.",
+            "万{wàn}一{yī} chỉ khả năng rất nhỏ và thường không mong muốn."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "你{nǐ}最{zuì}好{hǎo}带{dài}上{shàng}地{dì}图{tú}，要{yào}不{bù}然{rán}会{huì}迷{mí}路{lù}。",
+              "translation": "Bạn tốt nhất mang theo bản đồ, nếu không sẽ lạc đường.",
+              "target": ""
+            },
+            {
+              "text": "与其{yǔqí}浪费{làngfèi}时间{shíjiān}，不如{bùrú}好好{hǎohǎo}休息{xiūxi}。",
+              "translation": "Thay vì lãng phí thời gian, chi bằng nghỉ ngơi cho tốt.",
+              "target": ""
+            },
+            {
+              "text": "除非{chúfēi}明天{míngtiān}下{xià}大{dà}雨{yǔ}，否则{fǒuzé}比赛{bǐsài}照{zhào}常{cháng}进行{jìnxíng}。",
+              "translation": "Trừ phi ngày mai mưa to, nếu không trận đấu vẫn diễn ra.",
+              "target": ""
+            },
+            {
+              "text": "这{zhè}次{cì}考试{kǎoshì}很{hěn}重{zhòng}要{yào}，万{wàn}一{yī}没{méi}通过{tōngguò}怎么办{zěnme bàn}？",
+              "translation": "Kỳ thi này rất quan trọng, nhỡ không đậu thì sao?",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h5gram2"
+    },
+    {
+      "id": "zh5-g-prep",
+      "title": "Giới từ nâng cao: 于, 替, 趁, 朝, 凭, 作为, 至于, 如何, 靠, 临",
+      "english": "Prepositions",
+      "summary": "Giới từ thường gặp trong đề HSK 5: 于{yú}, 替{tì}, 趁{chèn}, 朝{cháo}, 凭{píng}, 作为{zuòwéi}, 至于{zhìyú}, 如何{rúhé}, 临{lín}, 靠{kào}, 以{yǐ}.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "V + 于{yú} + N",
+              "value": "ở, tại, vào (văn viết)",
+              "example": "这{zhè}家{jiā}公司{gōngsī}成立{chénglì}于{yú}一{yì}九{jiǔ}九{jiǔ}七{qī}年{nián}。"
+            },
+            {
+              "label": "替{tì} + người + V",
+              "value": "thay / vì ai",
+              "example": "大家{dàjiā}都{dōu}替{tì}你{nǐ}高兴{gāoxìng}。"
+            },
+            {
+              "label": "趁{chèn} + (điều kiện) + V",
+              "value": "nhân lúc",
+              "example": "萝{luó}卜{bo}饼{bǐng}要{yào}趁{chèn}热{rè}吃{chī}。"
+            },
+            {
+              "label": "朝{cháo} + hướng + V",
+              "value": "hướng về, quay về",
+              "example": "他{tā}朝{cháo}我{wǒ}走过{zǒuguò}来{lái}。"
+            },
+            {
+              "label": "凭{píng} + N + V",
+              "value": "dựa vào, căn cứ",
+              "example": "凭{píng}票{piào}进{jìn}站{zhàn}。"
+            },
+            {
+              "label": "作为{zuòwéi} + N，…",
+              "value": "với tư cách là",
+              "example": "作为{zuòwéi}老师{lǎoshī}，他{tā}对{duì}学生{xuésheng}很{hěn}严格{yángé}。"
+            },
+            {
+              "label": "A，至于{zhìyú} B…",
+              "value": "còn về B",
+              "example": "我{wǒ}只{zhī}知道{zhīdào}他{tā}是{shì}老师{lǎoshī}，至于{zhìyú}住{zhù}在{zài}哪儿{nǎr}我{wǒ}不{bù}清楚{qīngchǔ}。"
+            },
+            {
+              "label": "…如何{rúhé}？",
+              "value": "…thế nào?",
+              "example": "这个{zhège}计划{jìhuà}如何{rúhé}？"
+            },
+            {
+              "label": "临{lín} + V",
+              "value": "sắp, trước lúc",
+              "example": "临{lín}走{zǒu}前{qián}，他{tā}又{yòu}检查{jiǎnchá}了{le}一{yí}遍{biàn}。"
+            },
+            {
+              "label": "靠{kào} + N / V",
+              "value": "dựa vào, nhờ vào",
+              "example": "在{zài}家{jiā}靠{kào}父母{fùmǔ}，出门{chūmén}靠{kào}朋友{péngyou}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "趁{chèn} đi với điều kiện thuận lợi đang có: 趁{chèn}热{rè}, 趁{chèn}年轻{niánqīng}, 趁{chèn}早{zǎo}.",
+            "作为{zuòwéi} nêu thân phận/vai trò, câu sau thường nói trách nhiệm hay đặc điểm tương ứng.",
+            "至于{zhìyú} mở đầu chủ đề mới, không phải để nối nguyên nhân.",
+            "朝{cháo} đi với phương hướng; 向{xiàng} cũng đi với hướng nhưng 朝{cháo} thiên về hướng nhìn/mặt quay."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "你{nǐ}应该{yīnggāi}趁{chèn}年轻{niánqīng}多{duō}学{xué}一点儿{yìdiǎnr}东西{dōngxi}。",
+              "translation": "Bạn nên nhân lúc còn trẻ học thêm nhiều điều.",
+              "target": ""
+            },
+            {
+              "text": "作为{zuòwéi}学生{xuésheng}，我们{wǒmen}应该{yīnggāi}尊敬{zūnjìng}老师{lǎoshī}。",
+              "translation": "Là học sinh, chúng ta nên kính trọng thầy cô.",
+              "target": ""
+            },
+            {
+              "text": "成功{chénggōng}不{bù}能{néng}光{guāng}凭{píng}运{yùn}气{qì}。",
+              "translation": "Thành công không thể chỉ dựa vào may mắn.",
+              "target": ""
+            },
+            {
+              "text": "临{lín}睡{shuì}前{qián}，他{tā}喜欢{xǐhuan}读{dú}一{yí}会{huì}儿{ér}书{shū}。",
+              "translation": "Trước khi ngủ, anh ấy thích đọc sách một lúc.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h5gram2"
+    },
+    {
+      "id": "zh5-g-refer",
+      "title": "Đại từ và danh từ chỉ thị: 各自, 其余, 某, 所谓, 个别, 其, 所, 包括",
+      "english": "Referential words",
+      "summary": "Từ chỉ đối tượng trong văn bản trang trọng: 各自{gèzì}, 其{qí}余{yú}, 某{mǒu}, 所{suǒ}谓{wèi}, 个{gè}别{bié}, 其{qí}, 所{suǒ}(+V), 包{bāo}括{kuò}, 程度{chéngdù}, 时刻{shíkè}.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "各自{gèzì} + (的{de}) + N / V",
+              "value": "riêng của mỗi người",
+              "example": "学生{xuésheng}们{men}都{dōu}有{yǒu}各自{gèzì}的{de}理想{lǐxiǎng}。"
+            },
+            {
+              "label": "其{qí}余{yú} / 其他{qítā}",
+              "value": "phần còn lại",
+              "example": "你{nǐ}先{xiān}走{zǒu}，其{qí}余{yú}的{de}人{rén}在{zài}这儿{zhèr}等{děng}。"
+            },
+            {
+              "label": "某{mǒu} + N / 某{mǒu}些{xiē}",
+              "value": "nào đó, một số",
+              "example": "在{zài}某{mǒu}种{zhǒng}程度{chéngdù}上{shàng}，我{wǒ}同意{tóngyì}你{nǐ}的{de}看法{kànfǎ}。"
+            },
+            {
+              "label": "所{suǒ}谓{wèi}…",
+              "value": "cái gọi là",
+              "example": "所{suǒ}谓{wèi}成功{chénggōng}，就是{jiùshì}做{zuò}自己{zìjǐ}喜欢{xǐhuan}的{de}事{shì}。"
+            },
+            {
+              "label": "个{gè}别{bié} + N",
+              "value": "một vài (trường hợp riêng)",
+              "example": "只有{zhǐyǒu}个{gè}别{bié}同学{tóngxué}没{méi}来{lái}。"
+            },
+            {
+              "label": "其{qí}",
+              "value": "của nó, của họ (văn viết)",
+              "example": "这{zhè}家{jiā}公司{gōngsī}以{yǐ}质量{zhìliàng}著{zhù}称{chēng}，其{qí}产{chǎn}品{pǐn}卖{mài}到{dào}国{guó}外{wài}。"
+            },
+            {
+              "label": "S + 所{suǒ} + V + 的{de} + N",
+              "value": "điều mà…",
+              "example": "这{zhè}就是{jiùshì}我{wǒ}所{suǒ}知道{zhīdào}的{de}一切{yīqiè}。"
+            },
+            {
+              "label": "包{bāo}括{kuò} + A、B…",
+              "value": "bao gồm",
+              "example": "我们{wǒmen}班{bān}所有{suǒyǒu}人{rén}，包{bāo}括{kuò}小{xiǎo}王{Wáng}都{dōu}去{qù}了{le}。"
+            },
+            {
+              "label": "…的{de}程度{chéngdù} / 在{zài}…程度{chéngdù}上{shàng}",
+              "value": "mức độ",
+              "example": "问题{wèntí}已经{yǐjīng}到{dào}了{le}很{hěn}严重{yánzhòng}的{de}程度{chéngdù}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "所{suǒ} đứng trước động từ để biến cả cụm thành danh từ/định ngữ: 我{wǒ}所{suǒ}知道{zhīdào}的{de}, 他{tā}所{suǒ}说{shuō}的{de}.",
+            "某{mǒu} + họ: 张{zhāng}某{mǒu} là cách gọi khi không nêu rõ tên; 某{mǒu} + 种{zhǒng}/些{xiē} chỉ loại không xác định.",
+            "个{gè}别{bié} chỉ số ít, khác 个{gè}个{gè} (từng cái).",
+            "包{bāo}括{kuò} liệt kê bộ phận nằm trong tổng thể, có thể thêm 在内{zàinèi}."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "每{měi}个人{gèrén}都{dōu}有{yǒu}各自{gèzì}的{de}优点{yōudiǎn}。",
+              "translation": "Mỗi người đều có ưu điểm riêng.",
+              "target": ""
+            },
+            {
+              "text": "这个{zhège}活动{huódòng}包{bāo}括{kuò}比赛{bǐsài}和{hé}表演{biǎoyǎn}两{liǎng}部分{bùfen}。",
+              "translation": "Hoạt động này gồm hai phần là thi đấu và biểu diễn.",
+              "target": ""
+            },
+            {
+              "text": "这些{zhèxiē}就是{jiùshì}我{wǒ}所{suǒ}了{le}解{jiě}的{de}情况{qíngkuàng}。",
+              "translation": "Đây là tình hình mà tôi biết.",
+              "target": ""
+            },
+            {
+              "text": "除了{chúle}小{xiǎo}李{Lǐ}，其{qí}余{yú}的{de}人{rén}都{dōu}同意{tóngyì}。",
+              "translation": "Ngoài Tiểu Lý, những người còn lại đều đồng ý.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h5gram2"
+    },
+    {
+      "id": "zh5-g-written",
+      "title": "Từ văn viết: 勿, 便, 即, 于, 为…所, 则, 般, 以, 非…不可",
+      "english": "Written-style words",
+      "summary": "Các từ trang trọng hay gặp trong bài đọc: 勿{wù}, 便{biàn}, 即{jí}, 于{yú}, 为{wèi}…所{suǒ}…, 则{zé}, 般{bān}, 以{yǐ}, 非{fēi}…不{bù}可{kě}, 可{kě}见{jiàn}, 以来{yǐlái}.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "请{qǐng}勿{wù} + V",
+              "value": "xin đừng (thông báo)",
+              "example": "请{qǐng}勿{wù}吸{xī}烟{yān}。"
+            },
+            {
+              "label": "便{biàn} = 就{jiù}",
+              "value": "thì, liền",
+              "example": "只要{zhǐyào}坚持{jiānchí}，便{biàn}能{néng}成功{chénggōng}。"
+            },
+            {
+              "label": "即{jí} = 就是{jiùshì}",
+              "value": "tức là; liền",
+              "example": "不{bù}懂{dǒng}即{jí}问{wèn}。"
+            },
+            {
+              "label": "A 于{yú} B",
+              "value": "ở/so với/đối với",
+              "example": "这{zhè}种{zhǒng}药{yào}主要{zhǔyào}用于{yòngyú}治{zhì}疗{liáo}感冒{gǎnmào}。"
+            },
+            {
+              "label": "为{wèi} N 所{suǒ} V",
+              "value": "bị/được N làm gì",
+              "example": "他{tā}的{de}故事{gùshi}为{wèi}大家{dàjiā}所{suǒ}熟{shú}知{zhī}。"
+            },
+            {
+              "label": "A，而{ér} B 则{zé}…",
+              "value": "A thì…, còn B thì…",
+              "example": "北方{běifāng}干燥{gānzào}，而{ér}南方{nánfāng}则{zé}潮湿{cháoshī}。"
+            },
+            {
+              "label": "N + 般{bān}",
+              "value": "như, tựa như",
+              "example": "眼{yǎn}泪{lèi}雨{yǔ}点{diǎn}般{bān}落{luò}下{xià}。"
+            },
+            {
+              "label": "以{yǐ} + N + 为{wèi} + N",
+              "value": "lấy… làm…",
+              "example": "我们{wǒmen}以{yǐ}健康{jiànkāng}为{wèi}第{dì}一{yī}。"
+            },
+            {
+              "label": "非{fēi} V 不{bù}可{kě}",
+              "value": "nhất định phải V",
+              "example": "这{zhè}件{jiàn}事{shì}非{fēi}你{nǐ}去{qù}不{bù}可{kě}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "勿{wù} chỉ dùng trong biển báo, thông báo; khẩu ngữ dùng 别{bié}, 不要{búyào}.",
+            "为{wèi}…所{suǒ} là cấu trúc bị động văn viết, thay cho 被{bèi}.",
+            "则{zé} trong \"A…，B 则{zé}…\" dùng để đối chiếu hai vế.",
+            "非{fēi}…不{bù}可{kě} nhấn mạnh sự bắt buộc hoặc quyết tâm."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "非{fēi}工作{gōngzuò}人员{rényuán}请{qǐng}勿{wù}入{rù}内{nèi}。",
+              "translation": "Người không phận sự xin đừng vào.",
+              "target": ""
+            },
+            {
+              "text": "这个{zhège}想法{xiǎng·fǎ}为{wèi}很{hěn}多{duō}人{rén}所{suǒ}接受{jiēshòu}。",
+              "translation": "Ý tưởng này được nhiều người chấp nhận.",
+              "target": ""
+            },
+            {
+              "text": "他{tā}说话{shuōhuà}声音{shēngyīn}小{xiǎo}，我{wǒ}则{zé}相反{xiāngfǎn}。",
+              "translation": "Anh ấy nói giọng nhỏ, còn tôi thì ngược lại.",
+              "target": ""
+            },
+            {
+              "text": "你{nǐ}感冒{gǎnmào}了{le}，非{fēi}去{qù}医院{yīyuàn}不{bù}可{kě}。",
+              "translation": "Bạn bị cảm, nhất định phải đi bệnh viện.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h5gram3"
+    },
+    {
+      "id": "zh5-g-dir",
+      "title": "Bổ ngữ xu hướng mở rộng: 起来, 下来, 过来, 过, 开, 起",
+      "english": "Extended directional complements",
+      "summary": "Nghĩa mở rộng của 起{qǐ}来{lái}, 下来{xiàlái}, 过来{guòlái}, 过{guo}, 开{kāi}: tập trung, hoàn thành, trở lại bình thường, đổi hướng, mở ra.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "V + 起{qǐ}来{lái}",
+              "value": "tập hợp lại; bắt đầu",
+              "example": "他{tā}把{bǎ}玩具{wánjù}捡{jiǎn}起{qǐ}来{lái}放{fàng}进{jìn}箱{xiāng}子{zi}。"
+            },
+            {
+              "label": "V + 下来{xiàlái}",
+              "value": "hoàn thành, cố định; tĩnh lại",
+              "example": "计划{jìhuà}已经{yǐjīng}定{dìng}下来{xiàlái}了{le}。"
+            },
+            {
+              "label": "V + 过来{guòlái}",
+              "value": "trở lại trạng thái bình thường",
+              "example": "他{tā}慢慢{mànmàn}清醒{qīngxǐng}过来{guòlái}。"
+            },
+            {
+              "label": "V + 得{de}/不{bù} + 过来{guòlái}",
+              "value": "làm kịp / không xuể",
+              "example": "事情{shìqíng}太{tài}多{duō}，我{wǒ}忙{máng}不过{búguò}来{lái}。"
+            },
+            {
+              "label": "V + 过{guo}",
+              "value": "qua, quay (hướng)",
+              "example": "他{tā}转{zhuǎn}过{guo}身{shēn}，什么{shénme}也{yě}没{méi}说{shuō}。"
+            },
+            {
+              "label": "V + 开{kāi}",
+              "value": "tách ra, mở ra",
+              "example": "请{qǐng}你{nǐ}让{ràng}开{kāi}一下{yíxià}。"
+            },
+            {
+              "label": "V + 起{qǐ} + (N)",
+              "value": "dựng lên, lập nên",
+              "example": "他们{tāmen}建立{jiànlì}起{qǐ}一{yí}套{tào}新{xīn}的{de}制度{zhìdù}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "下来{xiàlái} chỉ kết quả đã cố định (定{dìng}下来{xiàlái}, 记{jì}下来{xiàlái}) hoặc từ cao xuống thấp.",
+            "过来{guòlái} ở nghĩa mở rộng dùng khi trở lại trạng thái cũ: 醒{xǐng}过来{guòlái}, 清醒{qīngxǐng}过来{guòlái}.",
+            "忙{máng}不过{búguò}来{lái} = bận không xuể; V得{de}过来{guòlái} = làm xuể, kịp.",
+            "开{kāi} chỉ sự tách rời, mở rộng không gian."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "听{tīng}完{wán}他{tā}的{de}解释{jiěshì}，我{wǒ}明{míng}白{bái}过来{guòlái}了{le}。",
+              "translation": "Nghe anh ấy giải thích xong, tôi đã hiểu ra.",
+              "target": ""
+            },
+            {
+              "text": "别{bié}急{jí}，先{xiān}安静{ānjìng}下来{xiàlái}。",
+              "translation": "Đừng vội, hãy bình tĩnh lại trước.",
+              "target": ""
+            },
+            {
+              "text": "这么{zhème}多{duō}活{huó}儿{ér}，我{wǒ}一{yí}个人{gèrén}干{gàn}不过{búguò}来{lái}。",
+              "translation": "Nhiều việc thế này, một mình tôi làm không xuể.",
+              "target": ""
+            },
+            {
+              "text": "他{tā}一{yí}进{jìn}门{mén}就{jiù}把{bǎ}窗户{chuānghu}打{dǎ}开{kāi}了{le}。",
+              "translation": "Anh ấy vừa vào cửa đã mở cửa sổ ra.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h5gram3"
+    },
+    {
+      "id": "zh5-g-pot",
+      "title": "Khả năng và cấu trúc lặp: V得/不起, V得/不过, 舍不得, 说不定, 来…去, 算",
+      "english": "Potential patterns and set phrases",
+      "summary": "V得{de}/不{bù}起{qǐ}, V得{de}/不过{búguò}, 舍得{shěde}/舍不得{shěbude}, 说{shuō}不{bú}定{dìng}, V来{lái}V去{qù}, 算{suàn} / 算了{suànle}, 数{shù} (shǔ).",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "V + 得{de}/不{bù} + 起{qǐ}",
+              "value": "có/không đủ khả năng (chịu, mua…)",
+              "example": "这{zhè}件{jiàn}衣服{yīfu}太{tài}贵{guì}，我{wǒ}买{mǎi}不{bù}起{qǐ}。"
+            },
+            {
+              "label": "V + 得{de}/不{bù} + 过{guo} (+ N)",
+              "value": "hơn/không hơn được",
+              "example": "论{lùn}说话{shuōhuà}，没有{méiyǒu}人{rén}说{shuō}得{de}过{guo}他{tā}。"
+            },
+            {
+              "label": "舍得{shěde} / 舍不得{shěbude} + V",
+              "value": "nỡ / không nỡ",
+              "example": "我{wǒ}舍不得{shěbude}离开{líkāi}这里{zhèlǐ}。"
+            },
+            {
+              "label": "说{shuō}不{bú}定{dìng}",
+              "value": "biết đâu; chưa nói chắc",
+              "example": "他{tā}说{shuō}不{bú}定{dìng}已经{yǐjīng}到{dào}家{jiā}了{le}。"
+            },
+            {
+              "label": "V来{lái}V去{qù}",
+              "value": "làm đi làm lại",
+              "example": "他{tā}想{xiǎng}来{lái}想{xiǎng}去{qù}，还{hái}是{shì}没{méi}决定{juédìng}。"
+            },
+            {
+              "label": "算{suàn} + N",
+              "value": "coi như",
+              "example": "这{zhè}顿{dùn}饭{fàn}就算{jiùsuàn}我{wǒ}请客{qǐngkè}。"
+            },
+            {
+              "label": "算了{suànle} / 算了{suànle}吧{ba}",
+              "value": "thôi bỏ đi",
+              "example": "算了{suànle}，不要{búyào}再说{zàishuō}了{le}。"
+            },
+            {
+              "label": "数{shù} shǔ …最{zuì}…",
+              "value": "tính ra… nhất",
+              "example": "要{yào}说{shuō}跑{pǎo}得{de}快{kuài}，就{jiù}数{shù}他{tā}了{le}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "V得{de}起{qǐ} / V不{bù}起{qǐ} thường đi với 买{mǎi}, 吃{chī}, 住{zhù}, 付{fù}, 经{jīng}, 对{duì}: 买{mǎi}不{bù}起{qǐ}, 经{jīng}得{de}起{qǐ}, 对不起{duìbuqǐ}.",
+            "V不过{búguò} so sánh năng lực: 说{shuō}不过{búguò}, 打{dǎ}不过{búguò}, 比{bǐ}不过{búguò}.",
+            "说{shuō}不{bú}定{dìng} vừa là động từ (không chắc) vừa là phó từ (biết đâu).",
+            "V来{lái}V去{qù} thường lặp cùng động từ hoặc hai động từ gần nghĩa."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "这个{zhège}价格{jiàgé}我们{wǒmen}付{fù}不{bù}起{qǐ}。",
+              "translation": "Mức giá này chúng tôi không trả nổi.",
+              "target": ""
+            },
+            {
+              "text": "他{tā}在{zài}房{fáng}间{jiān}里{lǐ}走{zǒu}来{lái}走{zǒu}去{qù}，好像{hǎoxiàng}很{hěn}着{zhe}急{jí}。",
+              "translation": "Anh ấy đi đi lại lại trong phòng, hình như rất sốt ruột.",
+              "target": ""
+            },
+            {
+              "text": "这{zhè}次{cì}就算{jiùsuàn}我{wǒ}输{shū}了{le}。",
+              "translation": "Lần này coi như tôi thua.",
+              "target": ""
+            },
+            {
+              "text": "说{shuō}不{bú}定{dìng}他{tā}明天{míngtiān}就{jiù}回{huí}来{lái}了{le}。",
+              "translation": "Biết đâu ngày mai anh ấy sẽ về.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h5gram3"
+    },
+    {
+      "id": "zh5-g-mw",
+      "title": "Lượng từ và cách nói số lượng: 顶, 根, 支, 堆, 片, 则, 所, 来",
+      "english": "Measure words and quantity",
+      "summary": "顶{dǐng}, 根{gēn}, 支{zhī}, 堆{duī}, 片{piàn}, 则{zé}, 所{suǒ}, 颗{kē}, 册{cè} và cách nói ước lượng với 来{lái}, 一{yì}来{lái}…二{èr}来{lái}….",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "一{yì}顶{dǐng} + 帽子{màozi}/帐{zhàng}篷{péng}",
+              "value": "một cái (mũ, lều)",
+              "example": "他{tā}戴{dài}着{zhe}一{yì}顶{dǐng}红{hóng}帽子{màozi}。"
+            },
+            {
+              "label": "一{yì}根{gēn} + 绳{shéng}子{zi}/头发{tóufa}",
+              "value": "một sợi, cây (dài nhỏ)",
+              "example": "这{zhè}根{gēn}绳{shéng}子{zi}很{hěn}结实{jiēshi}。"
+            },
+            {
+              "label": "一{yì}支{zhī} + 笔{bǐ}/歌{gē}/队{duì}伍{wǔ}",
+              "value": "một cây, một bài, một đội",
+              "example": "他{tā}唱{chàng}了{le}一{yì}支{zhī}歌{gē}。"
+            },
+            {
+              "label": "一{yì}堆{duī} + N",
+              "value": "một đống",
+              "example": "桌子{zhuōzi}上{shàng}有{yǒu}一{yì}堆{duī}书{shū}。"
+            },
+            {
+              "label": "一{yí}片{piàn} + N",
+              "value": "một mảnh, một vùng",
+              "example": "窗{chuāng}外{wài}是{shì}一{yí}片{piàn}绿色{lǜsè}。"
+            },
+            {
+              "label": "一{yì}则{zé} + 新闻{xīnwén}/故事{gùshi}",
+              "value": "một mẩu (tin, truyện)",
+              "example": "我{wǒ}看{kàn}到{dào}了{le}一{yì}则{zé}新闻{xīnwén}。"
+            },
+            {
+              "label": "一{yì}所{suǒ} + 学校{xuéxiào}/医院{yīyuàn}",
+              "value": "một ngôi (trường, viện)",
+              "example": "这{zhè}所{suǒ}学校{xuéxiào}很{hěn}有{yǒu}名{míng}。"
+            },
+            {
+              "label": "数{shù}词{cí} + 来{lái} + 量{liáng}词{cí}",
+              "value": "khoảng (hơn)",
+              "example": "他{tā}买{mǎi}了{le}十{shí}来{lái}个{gè}苹果{píngguǒ}。"
+            },
+            {
+              "label": "一{yì}来{lái}…，二{èr}来{lái}…",
+              "value": "một là… hai là…",
+              "example": "一{yì}来{lái}省{shěng}钱{qián}，二{èr}来{lái}方便{fāngbiàn}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "来{lái} sau số tròn (十{shí}, 百{bǎi}, 千{qiān}) chỉ \"khoảng hơn\": 二{èr}十{shí}来{lái}个{gè} = khoảng hai mươi mấy cái.",
+            "根{gēn} đếm vật dài mảnh; 支{zhī} đếm bút, bài hát, đội; 所{suǒ} đếm ngôi nhà, trường học.",
+            "堆{duī} dùng cho cả đống đồ lẫn đám người.",
+            "一{yì}来{lái}…二{èr}来{lái}… liệt kê lý do hoặc mục đích."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "桌子{zhuōzi}上{shàng}放{fàng}着{zhe}一{yì}堆{duī}书{shū}。",
+              "translation": "Trên bàn có một đống sách.",
+              "target": ""
+            },
+            {
+              "text": "他{tā}讲{jiǎng}了{le}一{yì}则{zé}很{hěn}有意思{yǒu yìsi}的{de}故事{gùshi}。",
+              "translation": "Anh ấy kể một câu chuyện rất thú vị.",
+              "target": ""
+            },
+            {
+              "text": "这{zhè}所{suǒ}医院{yīyuàn}有{yǒu}三{sān}百{bǎi}来{lái}张{zhāng}病{bìng}床{chuáng}。",
+              "translation": "Bệnh viện này có chừng ba trăm giường bệnh.",
+              "target": ""
+            },
+            {
+              "text": "我{wǒ}想{xiǎng}搬家{bānjiā}，一{yì}来{lái}房{fáng}子{zi}太{tài}小{xiǎo}，二{èr}来{lái}离{lí}公司{gōngsī}太{tài}远{yuǎn}。",
+              "translation": "Tôi muốn chuyển nhà, một là nhà quá nhỏ, hai là xa công ty.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h5gram4"
+    },
+    {
+      "id": "zh6-g-spoken",
+      "title": "Khẩu ngữ nhấn mạnh: 巴不得, 别提多…了, 得要命, 着呢, 说A就A, 能A就A, 动不动, 大不了",
+      "english": "Colloquial emphasis",
+      "summary": "Những cách nói đời thường để nhấn mạnh cảm xúc và mức độ: 巴{bā}不得{bùdé}, 别{bié}提{tí}多{duō}…了{le}, V得{de}要{yào}命{mìng}, …着{zhe}呢{ne}, 说{shuō}A就{jiù}A, 能{néng}A就{jiù}A, 动{dòng}不{bú}动{dòng}, 大{dà}不{bù}了{le}, 不{bù}瞒{mán}你{nǐ}说{shuō}, …不成{bùchéng}.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "巴{bā}不得{bùdé} + V",
+              "value": "mong sao, chỉ ước",
+              "example": "我{wǒ}巴{bā}不得{bùdé}明天{míngtiān}就{jiù}放{fàng}假{jiǎ}。"
+            },
+            {
+              "label": "别{bié}提{tí}多{duō} + adj + 了{le}",
+              "value": "vui/đẹp… không tả xiết",
+              "example": "听{tīng}到{dào}这个{zhège}消息{xiāoxi}，她{tā}别{bié}提{tí}多{duō}高兴{gāoxìng}了{le}。"
+            },
+            {
+              "label": "adj/V + 得{de}要{yào}命{mìng}",
+              "value": "…đến chết đi được",
+              "example": "今天{jīntiān}热{rè}得{de}要{yào}命{mìng}。"
+            },
+            {
+              "label": "adj + 着{zhe}呢{ne}",
+              "value": "…lắm đấy",
+              "example": "这{zhè}条{tiáo}路{lù}远{yuǎn}着{zhe}呢{ne}。"
+            },
+            {
+              "label": "说{shuō} A 就{jiù} A",
+              "value": "nói A là A ngay",
+              "example": "他{tā}说{shuō}走{zǒu}就{jiù}走{zǒu}，一点儿{yìdiǎnr}也{yě}不{bù}犹豫{yóuyù}。"
+            },
+            {
+              "label": "能{néng} A 就{jiù} A",
+              "value": "A được thì cứ A",
+              "example": "能{néng}省{shěng}就{jiù}省{shěng}，别{bié}乱{luàn}花{huā}钱{qián}。"
+            },
+            {
+              "label": "动{dòng}不{bú}动{dòng}就{jiù} + V",
+              "value": "hơi một chút là…",
+              "example": "他{tā}动{dòng}不{bú}动{dòng}就{jiù}生{shēng}气{qì}。"
+            },
+            {
+              "label": "大{dà}不{bù}了{le} + V",
+              "value": "cùng lắm thì",
+              "example": "大{dà}不{bù}了{le}重新{chóngxīn}做{zuò}一{yí}遍{biàn}。"
+            },
+            {
+              "label": "不{bù}瞒{mán}你{nǐ}说{shuō}，…",
+              "value": "nói thật với bạn",
+              "example": "不{bù}瞒{mán}你{nǐ}说{shuō}，我{wǒ}有点儿{yǒudiǎnr}紧张{jǐnzhāng}。"
+            },
+            {
+              "label": "难道{nándào}…不成{bùchéng}？",
+              "value": "chẳng lẽ…sao?",
+              "example": "难道{nándào}你{nǐ}想{xiǎng}放弃{fàngqì}不成{bùchéng}？"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "巴{bā}不得{bùdé} chỉ mong ước rất mạnh, thường là điều trái với hiện tại; không dùng cho điều không muốn.",
+            "着{zhe}呢{ne} đứng cuối câu, đi sau tính từ/động từ tâm lý, mang giọng khoa trương; không dùng với phủ định.",
+            "说{shuō}A就{jiù}A, 能{néng}A就{jiù}A: A lặp lại cùng một động từ hay tính từ.",
+            "动{dòng}不{bú}动{dòng} luôn đi với 就{jiù} và mang sắc thái chê trách."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "弟{dì}弟{dì}巴{bā}不得{bùdé}今天{jīntiān}就是{jiùshì}周末{zhōumò}。",
+              "translation": "Em trai chỉ mong hôm nay là cuối tuần.",
+              "target": ""
+            },
+            {
+              "text": "这{zhè}次{cì}考试{kǎoshì}难{nán}着{zhe}呢{ne}，你{nǐ}得{de}好好{hǎohǎo}准{zhǔn}备{bèi}。",
+              "translation": "Kỳ thi lần này khó lắm đấy, bạn phải chuẩn bị kỹ.",
+              "target": ""
+            },
+            {
+              "text": "这{zhè}孩子{háizi}动{dòng}不{bú}动{dòng}就{jiù}哭{kū}，真{zhēn}让{ràng}人{rén}头{tóu}疼{téng}。",
+              "translation": "Đứa bé này hơi tí là khóc, thật đau đầu.",
+              "target": ""
+            },
+            {
+              "text": "大{dà}不{bù}了{le}从{cóng}头{tóu}再{zài}来{lái}，我们{wǒmen}不{bú}怕{pà}。",
+              "translation": "Cùng lắm làm lại từ đầu, chúng tôi không sợ.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h6gram1"
+    },
+    {
+      "id": "zh6-g-repeat",
+      "title": "Lặp từ và đối xứng: 来来回回, 左…右…, A的A，B的B, 也好…也罢, 愈…愈…, 多多少少",
+      "english": "Repetition patterns",
+      "summary": "Các kiểu cấu trúc lặp: 来{lái}来{lái}回{huí}回{huí}, 左{zuǒ}…右{yòu}…, A 的{de} A B 的{de} B, …也好{yěhǎo}…也{yě}罢{bà}, 愈{yù}…愈{yù}…, 多{duō}多少{duōshao}少{shǎo}, 一一{yīyī}, V了{le}个{gè}….",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "来{lái}来{lái}回{huí}回{huí} / 多{duō}多少{duōshao}少{shǎo}",
+              "value": "lặp lại AABB",
+              "example": "他{tā}来{lái}来{lái}回{huí}回{huí}走{zǒu}了{le}好{hǎo}几{jǐ}趟{tàng}。"
+            },
+            {
+              "label": "左{zuǒ} V 右{yòu} V",
+              "value": "V đi V lại",
+              "example": "她{tā}左{zuǒ}看{kàn}右{yòu}看{kàn}，还{hái}是{shì}不满{bùmǎn}意{yì}。"
+            },
+            {
+              "label": "A 的{de} A，B 的{de} B",
+              "value": "người này làm A, người kia làm B",
+              "example": "大家{dàjiā}聊{liáo}天{tiān}的{de}聊{liáo}天{tiān}，看{kàn}书{shū}的{de}看{kàn}书{shū}。"
+            },
+            {
+              "label": "A 也好{yěhǎo}，B 也{yě}罢{bà}，都{dōu}…",
+              "value": "dù A hay B đều…",
+              "example": "去{qù}也好{yěhǎo}，不{bú}去{qù}也{yě}罢{bà}，都{dōu}得{de}告{gào}诉{sù}我{wǒ}。"
+            },
+            {
+              "label": "愈{yù} A 愈{yù} B",
+              "value": "càng A càng B",
+              "example": "雨{yǔ}愈{yù}下{xià}愈{yù}大{dà}。"
+            },
+            {
+              "label": "V + 了{le} + 个{gè} + adj",
+              "value": "V cho thỏa (nhanh)",
+              "example": "周末{zhōumò}我们{wǒmen}玩{wán}了{le}个{gè}痛快{tòngkuài}。"
+            },
+            {
+              "label": "多{duō}多少{duōshao}少{shǎo}",
+              "value": "ít nhiều",
+              "example": "他{tā}多{duō}多少{duōshao}少{shǎo}知道{zhīdào}一点儿{yìdiǎnr}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "左{zuǒ}…右{yòu}… cần hai động từ giống hoặc gần nghĩa: 左{zuǒ}想{xiǎng}右{yòu}想{xiǎng}, 左{zuǒ}劝{quàn}右{yòu}劝{quàn}.",
+            "A的{de}A，B的{de}B dùng \"的{de}\" sau động từ, không cần chủ ngữ riêng cho từng vế.",
+            "也好{yěhǎo}…也{yě}罢{bà} dùng ở đầu câu, vế sau thường có 都{dōu}/总{zǒng}.",
+            "愈{yù}…愈{yù}… là văn viết, khẩu ngữ hay dùng 越{yuè}…越{yuè}…."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "孩子{háizi}们{men}在{zài}公园{gōngyuán}里{lǐ}跑{pǎo}的{de}跑{pǎo}，跳{tiào}的{de}跳{tiào}，玩{wán}得{de}很{hěn}开心{kāixīn}。",
+              "translation": "Bọn trẻ trong công viên đứa chạy đứa nhảy, chơi rất vui.",
+              "target": ""
+            },
+            {
+              "text": "成功{chénggōng}也好{yěhǎo}，失败{shībài}也{yě}罢{bà}，他{tā}都{dōu}不{bú}后悔{hòuhuǐ}。",
+              "translation": "Thành công hay thất bại, anh ấy đều không hối hận.",
+              "target": ""
+            },
+            {
+              "text": "他{tā}左{zuǒ}想{xiǎng}右{yòu}想{xiǎng}，终于{zhōngyú}想{xiǎng}出{chū}了{le}办法{bànfǎ}。",
+              "translation": "Anh ấy nghĩ tới nghĩ lui, cuối cùng nghĩ ra cách.",
+              "target": ""
+            },
+            {
+              "text": "天{tiān}愈{yù}黑{hēi}，风{fēng}愈{yù}大{dà}。",
+              "translation": "Trời càng tối, gió càng lớn.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h6gram1"
+    },
+    {
+      "id": "zh6-g-degree",
+      "title": "Mức độ nâng cao: 过于, 大大, 远远, 日益, 越来越, 极为, 毫无",
+      "english": "Degree expressions",
+      "summary": "Phó từ chỉ mức độ trong văn bản trang trọng: 过于{guòyú}, 大大{dàdà}, 远{yuǎn}远{yuǎn}, 日益{rìyì}, 越来越{yuèláiyuè}, 极为{jíwéi}, 毫不{háobù}/毫无{háowú}, 尤其{yóuqí}.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "过于{guòyú} + adj/V",
+              "value": "quá (mức)",
+              "example": "他{tā}过于{guòyú}谨{jǐn}慎{shèn}，错过{cuòguò}了{le}机会{jīhuì}。"
+            },
+            {
+              "label": "大大{dàdà} + V",
+              "value": "rất nhiều, đáng kể",
+              "example": "新{xīn}方法{fāngfǎ}大大{dàdà}提高{tígāo}了{le}效{xiào}率{lǜ}。"
+            },
+            {
+              "label": "远{yuǎn}远{yuǎn} + V",
+              "value": "vượt xa",
+              "example": "结果{jiéguǒ}远{yuǎn}远{yuǎn}超{chāo}出{chū}了{le}预期{yùqī}。"
+            },
+            {
+              "label": "日益{rìyì} + adj/V",
+              "value": "ngày càng",
+              "example": "环境{huánjìng}问题{wèntí}日益{rìyì}严重{yánzhòng}。"
+            },
+            {
+              "label": "越来越{yuèláiyuè} + adj/V",
+              "value": "càng ngày càng",
+              "example": "天气{tiānqì}越来越{yuèláiyuè}冷{lěng}了{le}。"
+            },
+            {
+              "label": "极为{jíwéi} + adj",
+              "value": "vô cùng",
+              "example": "这{zhè}项{xiàng}工作{gōngzuò}极为{jíwéi}重{zhòng}要{yào}。"
+            },
+            {
+              "label": "毫不{háobù} / 毫无{háowú} + N/V",
+              "value": "không chút nào",
+              "example": "他{tā}毫无{háowú}怨{yuàn}言{yán}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "过于{guòyú} mang ý \"vượt mức cần thiết\", thường có sắc thái tiêu cực.",
+            "大大{dàdà} và 远{yuǎn}远{yuǎn} chỉ đi trước động từ (提高{tígāo}, 减少{jiǎnshǎo}, 超过{chāoguò}, 落后{luòhòu}…).",
+            "日益{rìyì} là văn viết; 越来越{yuèláiyuè} dùng được cả khẩu ngữ.",
+            "毫不{háobù} + động từ/tính từ hai âm tiết, 毫无{háowú} + danh từ."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "这个{zhège}计划{jìhuà}过于{guòyú}理想{lǐxiǎng}，很{hěn}难{nán}实现{shíxiàn}。",
+              "translation": "Kế hoạch này quá lý tưởng, khó thực hiện.",
+              "target": ""
+            },
+            {
+              "text": "新{xīn}系{xi}统{tǒng}大大{dàdà}缩{suō}短{duǎn}了{le}等待{děngdài}的{de}时间{shíjiān}。",
+              "translation": "Hệ thống mới rút ngắn đáng kể thời gian chờ đợi.",
+              "target": ""
+            },
+            {
+              "text": "他{tā}的{de}水平{shuǐpíng}远{yuǎn}远{yuǎn}高于{gāoyú}同{tóng}龄{líng}人{rén}。",
+              "translation": "Trình độ của anh ấy vượt xa những người cùng tuổi.",
+              "target": ""
+            },
+            {
+              "text": "人们{rénmen}对{duì}健康{jiànkāng}的{de}重视{zhòngshì}日益{rìyì}增加{zēngjiā}。",
+              "translation": "Mọi người ngày càng coi trọng sức khỏe.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h6gram2"
+    },
+    {
+      "id": "zh6-g-attitude",
+      "title": "Thái độ và nhận định: 未免, 明明, 而已, 并非, 唯独, 无不, 统统, 终究, 向来",
+      "english": "Attitude and judgment adverbs",
+      "summary": "Phó từ biểu thị đánh giá của người nói: 未{wèi}免{miǎn}, 明明{míngmíng}, 而{ér}已{yǐ}, 并{bìng}非{fēi}, 唯{wéi}独{dú}, 无{wú}不{bù}, 统{tǒng}统{tǒng}, 终{zhōng}究{jiū}, 向{xiàng}来{lái}, 归{guī}根{gēn}到底{dàodǐ}.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "未{wèi}免{miǎn} + adj/V",
+              "value": "hơi quá, chưa khỏi…",
+              "example": "你{nǐ}这样{zhèyàng}说{shuō}未{wèi}免{miǎn}太{tài}严厉{yánlì}了{le}。"
+            },
+            {
+              "label": "明明{míngmíng} …，（却{què}/可{kě}）…",
+              "value": "rõ ràng là…vậy mà…",
+              "example": "他{tā}明明{míngmíng}知道{zhīdào}，却{què}不{bù}说{shuō}。"
+            },
+            {
+              "label": "…而{ér}已{yǐ}",
+              "value": "mà thôi",
+              "example": "我{wǒ}只是{zhǐshì}随便{suíbiàn}问{wèn}问{wèn}而{ér}已{yǐ}。"
+            },
+            {
+              "label": "并{bìng}非{fēi} + N/adj",
+              "value": "không phải",
+              "example": "这{zhè}并{bìng}非{fēi}我{wǒ}的{de}本{běn}意{yì}。"
+            },
+            {
+              "label": "唯{wéi}独{dú} + N",
+              "value": "riêng… (ngoại lệ)",
+              "example": "大家{dàjiā}都{dōu}来{lái}了{le}，唯{wéi}独{dú}他{tā}没{méi}来{lái}。"
+            },
+            {
+              "label": "无{wú}不{bù} + V",
+              "value": "không ai/gì không",
+              "example": "听{tīng}到{dào}这个{zhège}消息{xiāoxi}，大家{dàjiā}无{wú}不{bù}高兴{gāoxìng}。"
+            },
+            {
+              "label": "统{tǒng}统{tǒng} + V",
+              "value": "tất cả, toàn bộ",
+              "example": "旧{jiù}书{shū}统{tǒng}统{tǒng}扔{rēng}掉{diào}吧{ba}。"
+            },
+            {
+              "label": "终{zhōng}究{jiū} / 归{guī}根{gēn}到底{dàodǐ}",
+              "value": "rốt cuộc, suy cho cùng",
+              "example": "真相{zhēnxiàng}终{zhōng}究{jiū}会{huì}大{dà}白{bái}。"
+            },
+            {
+              "label": "向{xiàng}来{lái} + V",
+              "value": "từ trước đến nay",
+              "example": "他{tā}向{xiàng}来{lái}守{shǒu}时{shí}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "明明{míngmíng} nhấn mạnh sự thật rõ ràng nhưng kết quả trái ngược, vế sau hay có 却{què}, 怎么{zěnme}.",
+            "并{bìng}非{fēi} = 并{bìng}不{bú}是{shì}, văn viết; đi với danh từ hoặc tính từ.",
+            "无{wú}不{bù} là phủ định kép, nghĩa khẳng định tuyệt đối: 无{wú}不{bú}赞{zàn}叹{tàn} = ai cũng khen.",
+            "向{xiàng}来{lái} dùng cho thói quen, đặc điểm lâu dài, thường kèm 都{dōu}/一直{yìzhí} hoặc phủ định."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "这{zhè}件{jiàn}事{shì}明明{míngmíng}是{shì}他{tā}做{zuò}的{de}，他{tā}却{què}不{bù}承{chéng}认{rèn}。",
+              "translation": "Việc này rõ ràng do anh ấy làm, vậy mà anh ấy không nhận.",
+              "target": ""
+            },
+            {
+              "text": "这{zhè}并{bìng}非{fēi}一{yí}件{jiàn}容易{róngyì}的{de}事{shì}。",
+              "translation": "Đây không phải là việc dễ.",
+              "target": ""
+            },
+            {
+              "text": "同事{tóngshì}们{men}无{wú}不{bú}佩服{pèifú}他{tā}的{de}勇{yǒng}气{qì}。",
+              "translation": "Đồng nghiệp ai cũng khâm phục dũng khí của anh ấy.",
+              "target": ""
+            },
+            {
+              "text": "他{tā}向{xiàng}来{lái}不{bù}迟{chí}到{dào}。",
+              "translation": "Anh ấy xưa nay không đi muộn.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h6gram2"
+    },
+    {
+      "id": "zh6-g-time",
+      "title": "Thời điểm và tần suất: 即将, 预先, 乘机, 一经, 暂且, 屡次, 不时, 时而, 一时, 尚未, 当",
+      "english": "Time and frequency",
+      "summary": "Từ chỉ thời điểm, tần suất, thứ tự trong văn viết: 即{jí}将{jiāng}, 预{yù}先{xiān}, 乘{chéng}机{jī}, 一{yì}经{jīng}, 暂{zàn}且{qiě}, 屡{lǚ}次{cì}, 不时{bùshí}, 时{shí}而{ér}…时{shí}而{ér}…, 一时{yìshí}, 尚{shàng}未{wèi}, 当{dāng}….",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "即{jí}将{jiāng} + V",
+              "value": "sắp, sắp sửa",
+              "example": "比赛{bǐsài}即{jí}将{jiāng}开始{kāishǐ}。"
+            },
+            {
+              "label": "预{yù}先{xiān} + V",
+              "value": "trước, sẵn",
+              "example": "请{qǐng}预{yù}先{xiān}通知{tōngzhī}我们{wǒmen}。"
+            },
+            {
+              "label": "乘{chéng}机{jī} / 趁{chèn}机{jī} + V",
+              "value": "nhân cơ hội",
+              "example": "他{tā}乘{chéng}机{jī}提出{tíchū}了{le}要求{yāoqiú}。"
+            },
+            {
+              "label": "一{yì}经{jīng} + V，就{jiù}/便{biàn} + …",
+              "value": "hễ… là…",
+              "example": "一{yì}经{jīng}发现{fāxiàn}，立{lì}即{jí}处理{chǔlǐ}。"
+            },
+            {
+              "label": "暂{zàn}且{qiě} + V",
+              "value": "tạm thời",
+              "example": "这{zhè}件{jiàn}事{shì}暂{zàn}且{qiě}不{bù}提{tí}。"
+            },
+            {
+              "label": "屡{lǚ}次{cì} + V",
+              "value": "nhiều lần",
+              "example": "他{tā}屡{lǚ}次{cì}迟{chí}到{dào}。"
+            },
+            {
+              "label": "不时{bùshí} + V",
+              "value": "thỉnh thoảng",
+              "example": "他{tā}不时{bùshí}看{kàn}看{kàn}手表{shǒubiǎo}。"
+            },
+            {
+              "label": "时{shí}而{ér} A，时{shí}而{ér} B",
+              "value": "lúc thì A, lúc thì B",
+              "example": "天气{tiānqì}时{shí}而{ér}晴{qíng}，时{shí}而{ér}阴{yīn}。"
+            },
+            {
+              "label": "一时{yìshí} + V",
+              "value": "nhất thời, tạm",
+              "example": "我{wǒ}一时{yìshí}想{xiǎng}不{bù}起{qǐ}来{lái}了{le}。"
+            },
+            {
+              "label": "尚{shàng}未{wèi} / 尚{shàng}且{qiě}",
+              "value": "vẫn chưa; còn",
+              "example": "问题{wèntí}尚{shàng}未{wèi}解决{jiějué}。"
+            },
+            {
+              "label": "当{dāng} + 时间{shíjiān}/地{dì}点{diǎn}",
+              "value": "khi, lúc đó",
+              "example": "当时{dāngshí}我{wǒ}正在{zhèngzài}开{kāi}会{huì}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "即{jí}将{jiāng} chỉ dùng trước động từ không có 了{le} trong câu hướng về tương lai gần; thường văn viết.",
+            "一{yì}经{jīng}…，就{jiù}… chỉ điều kiện đủ: chỉ cần xảy ra thì kết quả đến ngay.",
+            "时{shí}而{ér}…时{shí}而{ér}… dùng cho các trạng thái thay đổi không theo quy luật.",
+            "尚{shàng}未{wèi} = 还{hái}没{méi}, văn viết, đứng trước động từ."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "新{xīn}产{chǎn}品{pǐn}即{jí}将{jiāng}上市{shàngshì}，消费者{xiāofèizhě}十分{shífēn}期{qī}待{dāi}。",
+              "translation": "Sản phẩm mới sắp ra mắt, người tiêu dùng rất mong chờ.",
+              "target": ""
+            },
+            {
+              "text": "消息{xiāoxi}一{yì}经{jīng}公布{gōngbù}，立刻{lìkè}引起{yǐnqǐ}了{le}讨论{tǎolùn}。",
+              "translation": "Tin vừa công bố là gây tranh luận ngay.",
+              "target": ""
+            },
+            {
+              "text": "海面{hǎimiàn}时{shí}而{ér}平{píng}静{jìng}，时{shí}而{ér}波{bō}涛{tāo}汹{xiōng}涌{yǒng}。",
+              "translation": "Mặt biển lúc yên ả, lúc sóng dữ.",
+              "target": ""
+            },
+            {
+              "text": "他{tā}的{de}病{bìng}情{qíng}尚{shàng}未{wèi}稳{wěn}定{dìng}，需要{xūyào}继续{jìxù}观察{guānchá}。",
+              "translation": "Bệnh tình của anh ấy chưa ổn định, cần tiếp tục theo dõi.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h6gram3"
+    },
+    {
+      "id": "zh6-g-conj",
+      "title": "Liên từ chuyển ý và nhượng bộ: 不料, 固然, 即便, 哪怕, 反之, 尚且, 以免, 别说",
+      "english": "Contrast and concession",
+      "summary": "Liên từ quan hệ nhượng bộ, chuyển ngược và ngăn ngừa: 不料{búliào}, 固{gù}然{rán}…但是{dànshì}, 即便{jíbiàn}/哪{nǎ}怕{pà}…也{yě}, 反{fǎn}之{zhī}, 尚{shàng}且{qiě}…何{hé}况{kuàng}, 以免{yǐmiǎn}, 别{bié}说{shuō}….",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "A，不料{búliào} B",
+              "value": "A, không ngờ B",
+              "example": "我们{wǒmen}准{zhǔn}备{bèi}好{hǎo}了{le}，不料{búliào}下{xià}起{qǐ}了{le}大{dà}雨{yǔ}。"
+            },
+            {
+              "label": "A 固{gù}然{rán}…，但是{dànshì} B",
+              "value": "A tuy đúng nhưng B",
+              "example": "钱{qián}固{gù}然{rán}重{zhòng}要{yào}，但是{dànshì}健康{jiànkāng}更{gèng}重{zhòng}要{yào}。"
+            },
+            {
+              "label": "即便{jíbiàn}/哪{nǎ}怕{pà} A，也{yě} B",
+              "value": "dù cho A cũng B",
+              "example": "哪{nǎ}怕{pà}只有{zhǐyǒu}一{yí}个人{gèrén}，我们{wǒmen}也{yě}要{yào}办{bàn}。"
+            },
+            {
+              "label": "A；反{fǎn}之{zhī}，B",
+              "value": "A; ngược lại B",
+              "example": "多{duō}练习{liànxí}就{jiù}能{néng}进步{jìnbù}；反{fǎn}之{zhī}，就{jiù}会{huì}退{tuì}步{bù}。"
+            },
+            {
+              "label": "A 尚{shàng}且{qiě}…，何{hé}况{kuàng} B",
+              "value": "A còn…huống chi B",
+              "example": "大人{dàrén}尚{shàng}且{qiě}做{zuò}不{bú}到{dào}，何{hé}况{kuàng}孩子{háizi}。"
+            },
+            {
+              "label": "A，以免{yǐmiǎn} B",
+              "value": "A để tránh B",
+              "example": "带{dài}上{shàng}雨{yǔ}伞{sǎn}，以免{yǐmiǎn}淋{lín}湿{shī}。"
+            },
+            {
+              "label": "别{bié}说{shuō} A，就是{jiùshì} B 也{yě}…",
+              "value": "đừng nói A, ngay cả B cũng…",
+              "example": "别{bié}说{shuō}一{yì}百{bǎi}块{kuài}，一{yí}块{kuài}我{wǒ}都{dōu}没有{méiyǒu}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "不料{búliào} chỉ dùng cho điều ngoài dự đoán, không dùng khi kết quả mong chờ.",
+            "固{gù}然{rán} thừa nhận một mặt rồi chuyển hướng với 但是{dànshì}/可是{kěshì}/不过{búguò}.",
+            "以免{yǐmiǎn} đứng đầu vế sau, nói điều không muốn xảy ra; không dùng cho điều tích cực.",
+            "尚{shàng}且{qiě}…何{hé}况{kuàng}… dùng so sánh: điều nhỏ còn như vậy, điều lớn càng khó nói."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "我{wǒ}本{běn}想{xiǎng}早{zǎo}点{diǎn}儿{ér}出门{chūmén}，不料{búliào}路{lù}上{shàng}堵车{dǔchē}了{le}。",
+              "translation": "Tôi định ra khỏi nhà sớm, không ngờ đường kẹt xe.",
+              "target": ""
+            },
+            {
+              "text": "坚持{jiānchí}固{gù}然{rán}辛苦{xīnkǔ}，但是{dànshì}值得{zhídé}。",
+              "translation": "Kiên trì đúng là vất vả, nhưng đáng giá.",
+              "target": ""
+            },
+            {
+              "text": "即便{jíbiàn}下雪{xiàxuě}，我们{wǒmen}也{yě}照{zhào}常{cháng}出发{chūfā}。",
+              "translation": "Dù có tuyết rơi chúng tôi vẫn lên đường như thường.",
+              "target": ""
+            },
+            {
+              "text": "多{duō}检查{jiǎnchá}几{jǐ}遍{biàn}，以免{yǐmiǎn}出{chū}错{cuò}。",
+              "translation": "Kiểm tra thêm vài lần để tránh sai sót.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h6gram3"
+    },
+    {
+      "id": "zh6-g-cause",
+      "title": "Nguyên nhân và căn cứ: 致使, 鉴于, 不得已, 不得不, 为…起见, 本着, 依据, 加以",
+      "english": "Cause, basis and compulsion",
+      "summary": "Từ ngữ văn viết nói về nguyên nhân, căn cứ, bắt buộc: 致{zhì}使{shǐ}, 鉴{jiàn}于{yú}, 不得{bùdé}已{yǐ}/不得不{bùdébù}, 为{wèi}…起{qǐ}见{jiàn}, 本{běn}着{zhe}, 依据{yījù}, 加以{jiāyǐ}, 以{yǐ}…为{wèi}….",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "A 致{zhì}使{shǐ} B",
+              "value": "A khiến B (kết quả xấu)",
+              "example": "大{dà}雨{yǔ}致{zhì}使{shǐ}航班{hángbān}取消{qǔxiāo}。"
+            },
+            {
+              "label": "鉴{jiàn}于{yú} + N/câu，…",
+              "value": "xét thấy, căn cứ vào",
+              "example": "鉴{jiàn}于{yú}情况{qíngkuàng}特{tè}殊{shū}，会议{huìyì}推迟{tuīchí}。"
+            },
+            {
+              "label": "不得{bùdé}已{yǐ} / 不得不{bùdébù} + V",
+              "value": "bất đắc dĩ / không thể không",
+              "example": "他{tā}不得不{bùdébù}离开{líkāi}家乡{jiāxiāng}。"
+            },
+            {
+              "label": "为{wèi} A 起{qǐ}见{jiàn}，B",
+              "value": "vì A mà B",
+              "example": "为{wèi}安全{ānquán}起{qǐ}见{jiàn}，请{qǐng}系{xi}好{hǎo}安全{ānquán}带{dài}。"
+            },
+            {
+              "label": "本{běn}着{zhe} + N，…",
+              "value": "theo tinh thần",
+              "example": "本{běn}着{zhe}诚信{chéngxìn}的{de}原{yuán}则{zé}合作{hézuò}。"
+            },
+            {
+              "label": "依据{yījù} + N",
+              "value": "căn cứ vào",
+              "example": "依据{yījù}法律{fǎlǜ}处理{chǔlǐ}问题{wèntí}。"
+            },
+            {
+              "label": "加以{jiāyǐ} + V (2 âm tiết)",
+              "value": "tiến hành (xử lý)",
+              "example": "问题{wèntí}已经{yǐjīng}加以{jiāyǐ}解决{jiějué}。"
+            },
+            {
+              "label": "以{yǐ} A 为{wèi} B",
+              "value": "lấy A làm B",
+              "example": "我们{wǒmen}以{yǐ}质量{zhìliàng}为{wèi}生命{shēngmìng}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "致{zhì}使{shǐ} thường dùng cho hậu quả không mong muốn; chủ ngữ là nguyên nhân.",
+            "不得不{bùdébù} nhấn mạnh bị buộc; 不得{bùdé}已{yǐ} thường đứng trước động từ như 才{cái}, 只好{zhǐhǎo}.",
+            "加以{jiāyǐ} phải theo sau là động từ hai âm tiết (处理{chǔlǐ}, 考虑{kǎolǜ}, 解决{jiějué}…), tân ngữ thường lên đầu câu.",
+            "为{wèi}…起{qǐ}见{jiàn} hay dùng với 安全{ānquán}, 方便{fāngbiàn}, 保险{bǎoxiǎn}."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "信号{xìnhào}中断{zhōngduàn}致{zhì}使{shǐ}比赛{bǐsài}无法{wúfǎ}直播{zhíbō}。",
+              "translation": "Tín hiệu bị gián đoạn khiến trận đấu không thể phát trực tiếp.",
+              "target": ""
+            },
+            {
+              "text": "为{wèi}方便{fāngbiàn}起{qǐ}见{jiàn}，我们{wǒmen}把{bǎ}会议{huìyì}改{gǎi}在{zài}线上{xiànshàng}进行{jìnxíng}。",
+              "translation": "Để thuận tiện, chúng tôi chuyển cuộc họp sang trực tuyến.",
+              "target": ""
+            },
+            {
+              "text": "票{piào}已经{yǐjīng}卖{mài}完了{wánle}，我们{wǒmen}不得不{bùdébù}改{gǎi}天{tiān}再{zài}来{lái}。",
+              "translation": "Vé đã bán hết, chúng tôi đành đổi ngày khác đến.",
+              "target": ""
+            },
+            {
+              "text": "这些{zhèxiē}问题{wèntí}需要{xūyào}认{rèn}真{zhēn}加以{jiāyǐ}分析{fēnxī}。",
+              "translation": "Những vấn đề này cần được phân tích kỹ.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h6gram4"
+    },
+    {
+      "id": "zh6-g-prep",
+      "title": "Giới từ và cấu trúc trang trọng: 于, 对…而言, 有关, 逐, 当, 嫌, 甲乙丙丁",
+      "english": "Formal prepositions",
+      "summary": "Giới từ và cụm cố định văn viết: 于{yú}, 对{duì}…而{ér}言{yán}, 有{yǒu}关{guān}/关{guān}于{yú}, 逐{zhú}, 当{dāng}…时{shí}, 嫌{xián}, 甲{jiǎ}乙{yǐ}丙{bǐng}丁{dīng}, 特意{tèyì}, 任{rèn}意{yì}.",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "V + 于{yú} + N",
+              "value": "ở, tại, vào, tới",
+              "example": "他{tā}生{shēng}于{yú}北京{Běijīng}，长{cháng}于{yú}上{shàng}海{hǎi}。"
+            },
+            {
+              "label": "对{duì} A 而{ér}言{yán}",
+              "value": "đối với A mà nói",
+              "example": "对{duì}学生{xuésheng}而{ér}言{yán}，时间{shíjiān}最{zuì}宝{bǎo}贵{guì}。"
+            },
+            {
+              "label": "有{yǒu}关{guān} + N",
+              "value": "liên quan đến",
+              "example": "请{qǐng}提供{tígōng}有{yǒu}关{guān}资料{zīliào}。"
+            },
+            {
+              "label": "逐{zhú} + 字{zì}/步{bù}/年{nián}…",
+              "value": "từng…",
+              "example": "我们{wǒmen}逐{zhú}步{bù}改进{gǎijìn}方法{fāngfǎ}。"
+            },
+            {
+              "label": "当{dāng} + …时{shí}",
+              "value": "khi",
+              "example": "当{dāng}他{tā}回{huí}到{dào}家{jiā}时{shí}，天{tiān}已经{yǐjīng}黑{hēi}了{le}。"
+            },
+            {
+              "label": "嫌{xián} + N/adj",
+              "value": "chê, ngại",
+              "example": "她{tā}嫌{xián}房{fáng}间{jiān}太{tài}小{xiǎo}。"
+            },
+            {
+              "label": "甲{jiǎ}、乙{yǐ}、丙{bǐng}、丁{dīng}",
+              "value": "A, B, C, D (thứ tự)",
+              "example": "甲{jiǎ}方{fāng}和{hé}乙{yǐ}方{fāng}签{qiān}了{le}合{hé}同{tóng}。"
+            },
+            {
+              "label": "特意{tèyì} / 任{rèn}意{yì} + V",
+              "value": "cố ý / tùy ý",
+              "example": "他{tā}特意{tèyì}来{lái}看{kàn}你{nǐ}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "于{yú} chỉ thời gian, nơi chốn, đối tượng; thường sau động từ một âm tiết: 生{shēng}于{yú}, 位{wèi}于{yú}, 属于{shǔyú}, 用于{yòngyú}.",
+            "对{duì}…而{ér}言{yán} nêu góc nhìn của đối tượng, khác với 对{duì}…来{lái}说{shuō} chỉ ở khẩu ngữ hơn.",
+            "嫌{xián} mang nghĩa không hài lòng, chê: 嫌{xián}贵{guì}, 嫌{xián}麻烦{máfan}.",
+            "甲{jiǎ}乙{yǐ}丙{bǐng}丁{dīng} dùng đánh dấu thứ tự hoặc các bên trong hợp đồng."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "这{zhè}家{jiā}公司{gōngsī}位{wèi}于{yú}上{shàng}海{hǎi}的{de}中心{zhōngxīn}。",
+              "translation": "Công ty này nằm ở trung tâm Thượng Hải.",
+              "target": ""
+            },
+            {
+              "text": "对{duì}老年{lǎonián}人{rén}而{ér}言{yán}，健康{jiànkāng}比{bǐ}什么{shénme}都{dōu}重{zhòng}要{yào}。",
+              "translation": "Đối với người già, sức khỏe quan trọng hơn mọi thứ.",
+              "target": ""
+            },
+            {
+              "text": "他{tā}嫌{xián}这{zhè}件{jiàn}衣服{yīfu}太{tài}贵{guì}，没{méi}买{mǎi}。",
+              "translation": "Anh ấy chê cái áo này đắt nên không mua.",
+              "target": ""
+            },
+            {
+              "text": "这{zhè}份{fèn}合{hé}同{tóng}由{yóu}甲{jiǎ}方{fāng}和{hé}乙{yǐ}方{fāng}共同{gòngtóng}签订{qiāndìng}。",
+              "translation": "Bản hợp đồng này do bên A và bên B cùng ký.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h6gram4"
+    },
+    {
+      "id": "zh6-g-advice",
+      "title": "Đề nghị và dặn dò: 不妨, 务必, 不禁, 以免, 紧缩句, 宁愿",
+      "english": "Advice and short sentences",
+      "summary": "Cách khuyên nhủ, dặn dò và câu rút gọn: 不{bù}妨{fáng}, 务{wù}必{bì}, 不禁{bùjīn}, 否则{fǒuzé}, 紧{jǐn}缩{suō}句{jù} (越{yuè}…越{yuè}…, 不{bù}…不{bù}…, 一{yī}…就{jiù}…), 宁{nìng}可{kě}…也{yě}….",
+      "blocks": [
+        {
+          "type": "formula",
+          "title": "Mẫu câu",
+          "rows": [
+            {
+              "label": "不{bù}妨{fáng} + V",
+              "value": "cứ thử, chẳng ngại",
+              "example": "你{nǐ}不{bù}妨{fáng}试{shì}试{shì}这个{zhège}方法{fāngfǎ}。"
+            },
+            {
+              "label": "务{wù}必{bì} + V",
+              "value": "nhất thiết phải",
+              "example": "明天{míngtiān}务{wù}必{bì}准时{zhǔnshí}到{dào}。"
+            },
+            {
+              "label": "不禁{bùjīn} + V",
+              "value": "không kìm được",
+              "example": "他{tā}不禁{bùjīn}笑{xiào}了{le}起{qǐ}来{lái}。"
+            },
+            {
+              "label": "越{yuè} A 越{yuè} B",
+              "value": "càng A càng B (câu rút gọn)",
+              "example": "越{yuè}想{xiǎng}越{yuè}生{shēng}气{qì}。"
+            },
+            {
+              "label": "不{bù} A 不{bù} B",
+              "value": "không A thì không B",
+              "example": "不{bú}见{jiàn}不{bú}散{sàn}。"
+            },
+            {
+              "label": "一{yī} A 就{jiù} B",
+              "value": "hễ A là B",
+              "example": "一{yì}说{shuō}就{jiù}懂{dǒng}。"
+            },
+            {
+              "label": "宁{nìng}愿{yuàn} A，也{yě}不{bù} B",
+              "value": "thà A còn hơn B",
+              "example": "宁{nìng}愿{yuàn}多{duō}等{děng}一{yí}会{huì}儿{ér}，也{yě}不{bú}放弃{fàngqì}。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chú ý",
+          "items": [
+            "不{bù}妨{fáng} mang giọng đề nghị nhẹ nhàng, không dùng với người trên khi muốn nói thẳng.",
+            "务{wù}必{bì} mạnh hơn 一定{yídìng}, dùng trong thông báo, dặn dò.",
+            "紧{jǐn}缩{suō}句{jù} là câu đơn có nghĩa như câu phức, bỏ liên từ để ngắn gọn.",
+            "不禁{bùjīn} diễn tả phản ứng tự nhiên, không chủ ý: 不禁{bùjīn}笑{xiào}, 不禁{bùjīn}想起{xiǎngqǐ}."
+          ]
+        },
+        {
+          "type": "examples",
+          "title": "Ví dụ",
+          "items": [
+            {
+              "text": "遇{yù}到{dào}困难{kùnnán}时{shí}，不{bù}妨{fáng}向{xiàng}朋友{péngyou}求助{qiúzhù}。",
+              "translation": "Khi gặp khó khăn, bạn cứ thử nhờ bạn bè giúp.",
+              "target": ""
+            },
+            {
+              "text": "出发{chūfā}前{qián}务{wù}必{bì}检查{jiǎnchá}好{hǎo}行李{xíngli}。",
+              "translation": "Trước khi xuất phát nhất thiết phải kiểm tra hành lý.",
+              "target": ""
+            },
+            {
+              "text": "看{kàn}到{dào}老{lǎo}照片{zhàopiàn}，她{tā}不禁{bùjīn}红{hóng}了{le}眼睛{yǎnjing}。",
+              "translation": "Nhìn ảnh cũ, cô ấy không kìm được mà đỏ mắt.",
+              "target": ""
+            },
+            {
+              "text": "你{nǐ}不{bù}说{shuō}我{wǒ}不{bù}知道{zhīdào}，一{yì}说{shuō}我{wǒ}就{jiù}明{míng}白{bái}了{le}。",
+              "translation": "Bạn không nói thì tôi không biết, nói một cái là tôi hiểu ngay.",
+              "target": ""
+            }
+          ]
+        }
+      ],
+      "topicId": "zt:topic:h6gram4"
     }
   ],
   "questions": {
@@ -4063,6 +6955,147 @@
     "zq:h3gram3-04": "zh3-g-prep",
     "zq:h3gram3-05": "zh3-g-prep",
     "zq:h3gram3-06": "zh3-g-prep",
+    "zq:h4gram1-01": "zh4-g-cond",
+    "zq:h4gram1-02": "zh4-g-cond",
+    "zq:h4gram1-03": "zh4-g-cond",
+    "zq:h4gram1-04": "zh4-g-cond",
+    "zq:h4gram1-05": "zh4-g-cond",
+    "zq:h4gram1-06": "zh4-g-cond",
+    "zq:h4gram1-07": "zh4-g-cond",
+    "zq:h4gram1-08": "zh4-g-cond",
+    "zq:h4gram1-09": "zh4-g-cond",
+    "zq:h4gram1-10": "zh4-g-cond",
+    "zq:h4gram1-11": "zh4-g-cond",
+    "zq:h4gram1-12": "zh4-g-cond",
+    "zq:h4gram1-13": "zh4-g-cond",
+    "zq:h4gram1-14": "zh4-g-cond",
+    "zq:h4gram2-01": "zh4-g-degree",
+    "zq:h4gram2-02": "zh4-g-degree",
+    "zq:h4gram2-03": "zh4-g-degree",
+    "zq:h4gram2-04": "zh4-g-degree",
+    "zq:h4gram2-05": "zh4-g-degree",
+    "zq:h4gram2-06": "zh4-g-degree",
+    "zq:h4gram2-07": "zh4-g-degree",
+    "zq:h4gram2-08": "zh4-g-degree",
+    "zq:h4gram2-09": "zh4-g-degree",
+    "zq:h4gram2-10": "zh4-g-degree",
+    "zq:h4gram2-11": "zh4-g-degree",
+    "zq:h4gram2-12": "zh4-g-degree",
+    "zq:h4gram2-13": "zh4-g-degree",
+    "zq:h4gram2-14": "zh4-g-degree",
+    "zq:h4gram3-01": "zh4-g-frame",
+    "zq:h4gram3-02": "zh4-g-frame",
+    "zq:h4gram3-03": "zh4-g-frame",
+    "zq:h4gram3-04": "zh4-g-frame",
+    "zq:h4gram3-05": "zh4-g-frame",
+    "zq:h4gram3-06": "zh4-g-frame",
+    "zq:h4gram3-07": "zh4-g-frame",
+    "zq:h4gram3-08": "zh4-g-frame",
+    "zq:h4gram3-09": "zh4-g-frame",
+    "zq:h4gram3-10": "zh4-g-frame",
+    "zq:h4gram3-11": "zh4-g-frame",
+    "zq:h4gram3-12": "zh4-g-frame",
+    "zq:h4gram3-13": "zh4-g-frame",
+    "zq:h4gram3-14": "zh4-g-frame",
+    "zq:h4gram4-01": "zh4-g-redup",
+    "zq:h4gram4-02": "zh4-g-redup",
+    "zq:h4gram4-03": "zh4-g-redup",
+    "zq:h4gram4-04": "zh4-g-redup",
+    "zq:h4gram4-05": "zh4-g-redup",
+    "zq:h4gram4-06": "zh4-g-redup",
+    "zq:h4gram4-07": "zh4-g-redup",
+    "zq:h4gram4-08": "zh4-g-redup",
+    "zq:h4gram4-09": "zh4-g-redup",
+    "zq:h4gram4-10": "zh4-g-redup",
+    "zq:h4gram4-11": "zh4-g-redup",
+    "zq:h4gram4-12": "zh4-g-redup",
+    "zq:h5gram1-01": "zh5-g-degree",
+    "zq:h5gram1-02": "zh5-g-degree",
+    "zq:h5gram1-03": "zh5-g-degree",
+    "zq:h5gram1-04": "zh5-g-degree",
+    "zq:h5gram1-05": "zh5-g-degree",
+    "zq:h5gram1-06": "zh5-g-degree",
+    "zq:h5gram1-07": "zh5-g-degree",
+    "zq:h5gram1-08": "zh5-g-degree",
+    "zq:h5gram1-09": "zh5-g-degree",
+    "zq:h5gram1-10": "zh5-g-degree",
+    "zq:h5gram1-11": "zh5-g-degree",
+    "zq:h5gram1-12": "zh5-g-degree",
+    "zq:h5gram1-13": "zh5-g-degree",
+    "zq:h5gram2-01": "zh5-g-refer",
+    "zq:h5gram2-02": "zh5-g-refer",
+    "zq:h5gram2-03": "zh5-g-refer",
+    "zq:h5gram2-04": "zh5-g-refer",
+    "zq:h5gram2-05": "zh5-g-refer",
+    "zq:h5gram2-06": "zh5-g-refer",
+    "zq:h5gram2-07": "zh5-g-refer",
+    "zq:h5gram2-08": "zh5-g-refer",
+    "zq:h5gram2-09": "zh5-g-refer",
+    "zq:h5gram2-10": "zh5-g-refer",
+    "zq:h5gram2-11": "zh5-g-refer",
+    "zq:h5gram2-12": "zh5-g-refer",
+    "zq:h5gram3-01": "zh5-g-pot",
+    "zq:h5gram3-02": "zh5-g-pot",
+    "zq:h5gram3-03": "zh5-g-pot",
+    "zq:h5gram3-04": "zh5-g-pot",
+    "zq:h5gram3-05": "zh5-g-pot",
+    "zq:h5gram3-06": "zh5-g-pot",
+    "zq:h5gram3-07": "zh5-g-pot",
+    "zq:h5gram3-08": "zh5-g-pot",
+    "zq:h5gram3-09": "zh5-g-pot",
+    "zq:h5gram3-10": "zh5-g-pot",
+    "zq:h5gram3-11": "zh5-g-pot",
+    "zq:h5gram3-12": "zh5-g-pot",
+    "zq:h5gram4-01": "zh5-g-mw",
+    "zq:h5gram4-02": "zh5-g-mw",
+    "zq:h5gram4-03": "zh5-g-mw",
+    "zq:h5gram4-04": "zh5-g-mw",
+    "zq:h5gram4-05": "zh5-g-mw",
+    "zq:h5gram4-06": "zh5-g-mw",
+    "zq:h5gram4-07": "zh5-g-mw",
+    "zq:h5gram4-08": "zh5-g-mw",
+    "zq:h5gram4-09": "zh5-g-mw",
+    "zq:h5gram4-10": "zh5-g-mw",
+    "zq:h6gram1-01": "zh6-g-repeat",
+    "zq:h6gram1-02": "zh6-g-repeat",
+    "zq:h6gram1-03": "zh6-g-repeat",
+    "zq:h6gram1-04": "zh6-g-repeat",
+    "zq:h6gram1-05": "zh6-g-repeat",
+    "zq:h6gram1-06": "zh6-g-repeat",
+    "zq:h6gram1-07": "zh6-g-repeat",
+    "zq:h6gram1-08": "zh6-g-repeat",
+    "zq:h6gram1-09": "zh6-g-repeat",
+    "zq:h6gram1-10": "zh6-g-repeat",
+    "zq:h6gram2-01": "zh6-g-attitude",
+    "zq:h6gram2-02": "zh6-g-attitude",
+    "zq:h6gram2-03": "zh6-g-attitude",
+    "zq:h6gram2-04": "zh6-g-attitude",
+    "zq:h6gram2-05": "zh6-g-attitude",
+    "zq:h6gram2-06": "zh6-g-attitude",
+    "zq:h6gram2-07": "zh6-g-attitude",
+    "zq:h6gram2-08": "zh6-g-attitude",
+    "zq:h6gram2-09": "zh6-g-attitude",
+    "zq:h6gram2-10": "zh6-g-attitude",
+    "zq:h6gram3-01": "zh6-g-conj",
+    "zq:h6gram3-02": "zh6-g-conj",
+    "zq:h6gram3-03": "zh6-g-conj",
+    "zq:h6gram3-04": "zh6-g-conj",
+    "zq:h6gram3-05": "zh6-g-conj",
+    "zq:h6gram3-06": "zh6-g-conj",
+    "zq:h6gram3-07": "zh6-g-conj",
+    "zq:h6gram3-08": "zh6-g-conj",
+    "zq:h6gram3-09": "zh6-g-conj",
+    "zq:h6gram3-10": "zh6-g-conj",
+    "zq:h6gram4-01": "zh6-g-advice",
+    "zq:h6gram4-02": "zh6-g-advice",
+    "zq:h6gram4-03": "zh6-g-advice",
+    "zq:h6gram4-04": "zh6-g-advice",
+    "zq:h6gram4-05": "zh6-g-advice",
+    "zq:h6gram4-06": "zh6-g-advice",
+    "zq:h6gram4-07": "zh6-g-advice",
+    "zq:h6gram4-08": "zh6-g-advice",
+    "zq:h6gram4-09": "zh6-g-advice",
+    "zq:h6gram4-10": "zh6-g-advice",
     "zb:pinyin-01": "zh-pinyin",
     "zb:pinyin-02": "zh-pinyin",
     "zb:pinyin-03": "zh-pinyin",
@@ -4245,6 +7278,126 @@
     "zb:zh3-g-prep-03": "zh3-g-prep",
     "zb:g-extra-01": "zh-g-extra",
     "zb:g-extra-02": "zh-g-extra",
-    "zb:g-extra-03": "zh-g-extra"
+    "zb:g-extra-03": "zh-g-extra",
+    "zb:zh4-g-turn-01": "zh4-g-turn",
+    "zb:zh4-g-turn-02": "zh4-g-turn",
+    "zb:zh4-g-turn-03": "zh4-g-turn",
+    "zb:zh4-g-turn-04": "zh4-g-turn",
+    "zb:zh4-g-add-01": "zh4-g-add",
+    "zb:zh4-g-add-02": "zh4-g-add",
+    "zb:zh4-g-add-03": "zh4-g-add",
+    "zb:zh4-g-add-04": "zh4-g-add",
+    "zb:zh4-g-cond-01": "zh4-g-cond",
+    "zb:zh4-g-cond-02": "zh4-g-cond",
+    "zb:zh4-g-cond-03": "zh4-g-cond",
+    "zb:zh4-g-cond-04": "zh4-g-cond",
+    "zb:zh4-g-cause-01": "zh4-g-cause",
+    "zb:zh4-g-cause-02": "zh4-g-cause",
+    "zb:zh4-g-cause-03": "zh4-g-cause",
+    "zb:zh4-g-cause-04": "zh4-g-cause",
+    "zb:zh4-g-time-01": "zh4-g-time",
+    "zb:zh4-g-time-02": "zh4-g-time",
+    "zb:zh4-g-time-03": "zh4-g-time",
+    "zb:zh4-g-time-04": "zh4-g-time",
+    "zb:zh4-g-degree-01": "zh4-g-degree",
+    "zb:zh4-g-degree-02": "zh4-g-degree",
+    "zb:zh4-g-degree-03": "zh4-g-degree",
+    "zb:zh4-g-degree-04": "zh4-g-degree",
+    "zb:zh4-g-mood-01": "zh4-g-mood",
+    "zb:zh4-g-mood-02": "zh4-g-mood",
+    "zb:zh4-g-mood-03": "zh4-g-mood",
+    "zb:zh4-g-mood-04": "zh4-g-mood",
+    "zb:zh4-g-prep-01": "zh4-g-prep",
+    "zb:zh4-g-prep-02": "zh4-g-prep",
+    "zb:zh4-g-prep-03": "zh4-g-prep",
+    "zb:zh4-g-prep-04": "zh4-g-prep",
+    "zb:zh4-g-frame-01": "zh4-g-frame",
+    "zb:zh4-g-frame-02": "zh4-g-frame",
+    "zb:zh4-g-frame-03": "zh4-g-frame",
+    "zb:zh4-g-frame-04": "zh4-g-frame",
+    "zb:zh4-g-comp-01": "zh4-g-comp",
+    "zb:zh4-g-comp-02": "zh4-g-comp",
+    "zb:zh4-g-comp-03": "zh4-g-comp",
+    "zb:zh4-g-comp-04": "zh4-g-comp",
+    "zb:zh4-g-redup-01": "zh4-g-redup",
+    "zb:zh4-g-redup-02": "zh4-g-redup",
+    "zb:zh4-g-redup-03": "zh4-g-redup",
+    "zb:zh4-g-redup-04": "zh4-g-redup",
+    "zb:zh5-g-time-01": "zh5-g-time",
+    "zb:zh5-g-time-02": "zh5-g-time",
+    "zb:zh5-g-time-03": "zh5-g-time",
+    "zb:zh5-g-time-04": "zh5-g-time",
+    "zb:zh5-g-attitude-01": "zh5-g-attitude",
+    "zb:zh5-g-attitude-02": "zh5-g-attitude",
+    "zb:zh5-g-attitude-03": "zh5-g-attitude",
+    "zb:zh5-g-attitude-04": "zh5-g-attitude",
+    "zb:zh5-g-degree-01": "zh5-g-degree",
+    "zb:zh5-g-degree-02": "zh5-g-degree",
+    "zb:zh5-g-degree-03": "zh5-g-degree",
+    "zb:zh5-g-degree-04": "zh5-g-degree",
+    "zb:zh5-g-conj-01": "zh5-g-conj",
+    "zb:zh5-g-conj-02": "zh5-g-conj",
+    "zb:zh5-g-conj-03": "zh5-g-conj",
+    "zb:zh5-g-conj-04": "zh5-g-conj",
+    "zb:zh5-g-prep-01": "zh5-g-prep",
+    "zb:zh5-g-prep-02": "zh5-g-prep",
+    "zb:zh5-g-prep-03": "zh5-g-prep",
+    "zb:zh5-g-prep-04": "zh5-g-prep",
+    "zb:zh5-g-refer-01": "zh5-g-refer",
+    "zb:zh5-g-refer-02": "zh5-g-refer",
+    "zb:zh5-g-refer-03": "zh5-g-refer",
+    "zb:zh5-g-refer-04": "zh5-g-refer",
+    "zb:zh5-g-written-01": "zh5-g-written",
+    "zb:zh5-g-written-02": "zh5-g-written",
+    "zb:zh5-g-written-03": "zh5-g-written",
+    "zb:zh5-g-written-04": "zh5-g-written",
+    "zb:zh5-g-dir-01": "zh5-g-dir",
+    "zb:zh5-g-dir-02": "zh5-g-dir",
+    "zb:zh5-g-dir-03": "zh5-g-dir",
+    "zb:zh5-g-dir-04": "zh5-g-dir",
+    "zb:zh5-g-pot-01": "zh5-g-pot",
+    "zb:zh5-g-pot-02": "zh5-g-pot",
+    "zb:zh5-g-pot-03": "zh5-g-pot",
+    "zb:zh5-g-pot-04": "zh5-g-pot",
+    "zb:zh5-g-mw-01": "zh5-g-mw",
+    "zb:zh5-g-mw-02": "zh5-g-mw",
+    "zb:zh5-g-mw-03": "zh5-g-mw",
+    "zb:zh5-g-mw-04": "zh5-g-mw",
+    "zb:zh6-g-spoken-01": "zh6-g-spoken",
+    "zb:zh6-g-spoken-02": "zh6-g-spoken",
+    "zb:zh6-g-spoken-03": "zh6-g-spoken",
+    "zb:zh6-g-spoken-04": "zh6-g-spoken",
+    "zb:zh6-g-repeat-01": "zh6-g-repeat",
+    "zb:zh6-g-repeat-02": "zh6-g-repeat",
+    "zb:zh6-g-repeat-03": "zh6-g-repeat",
+    "zb:zh6-g-repeat-04": "zh6-g-repeat",
+    "zb:zh6-g-degree-01": "zh6-g-degree",
+    "zb:zh6-g-degree-02": "zh6-g-degree",
+    "zb:zh6-g-degree-03": "zh6-g-degree",
+    "zb:zh6-g-degree-04": "zh6-g-degree",
+    "zb:zh6-g-attitude-01": "zh6-g-attitude",
+    "zb:zh6-g-attitude-02": "zh6-g-attitude",
+    "zb:zh6-g-attitude-03": "zh6-g-attitude",
+    "zb:zh6-g-attitude-04": "zh6-g-attitude",
+    "zb:zh6-g-time-01": "zh6-g-time",
+    "zb:zh6-g-time-02": "zh6-g-time",
+    "zb:zh6-g-time-03": "zh6-g-time",
+    "zb:zh6-g-time-04": "zh6-g-time",
+    "zb:zh6-g-conj-01": "zh6-g-conj",
+    "zb:zh6-g-conj-02": "zh6-g-conj",
+    "zb:zh6-g-conj-03": "zh6-g-conj",
+    "zb:zh6-g-conj-04": "zh6-g-conj",
+    "zb:zh6-g-cause-01": "zh6-g-cause",
+    "zb:zh6-g-cause-02": "zh6-g-cause",
+    "zb:zh6-g-cause-03": "zh6-g-cause",
+    "zb:zh6-g-cause-04": "zh6-g-cause",
+    "zb:zh6-g-prep-01": "zh6-g-prep",
+    "zb:zh6-g-prep-02": "zh6-g-prep",
+    "zb:zh6-g-prep-03": "zh6-g-prep",
+    "zb:zh6-g-prep-04": "zh6-g-prep",
+    "zb:zh6-g-advice-01": "zh6-g-advice",
+    "zb:zh6-g-advice-02": "zh6-g-advice",
+    "zb:zh6-g-advice-03": "zh6-g-advice",
+    "zb:zh6-g-advice-04": "zh6-g-advice"
   }
 }
