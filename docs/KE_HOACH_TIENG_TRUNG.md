@@ -31,3 +31,10 @@ Khu mới `Area.ZH` cho người mới hoàn toàn. Mô hình giống khu Logist
 - Từ vựng: 149 → 283 từ (words-007..009), thêm các từ trong sách còn thiếu và từ chức năng. Câu ví dụ tự soạn.
 - Ngữ pháp: thêm nhóm "Ngữ pháp theo giáo trình" 9 bài (số và tiền, câu vị ngữ danh từ, liên động, 吧/别/比, phó từ, phương vị, chính phản, 可以/一下/hai tân ngữ, 了/太…了), kèm 27 câu quiz và 24 câu luyện.
 - Còn thiếu so với sách: khoảng 160 từ trong tệp tổng hợp (440 từ), chưa có hội thoại theo từng bài của sách, chưa có bài tập kiểu workbook (nghe điền thanh mẫu, vận mẫu).
+
+## Việc còn lại (ghi ngày 2026-12-06)
+- HSK 2 (cấp 2): chưa bắt đầu. Cần chốt dùng chuẩn HSK 2.0 (150 từ cấp 2) hay HSK 3.0 (cấp 2 của giáo trình tiếp theo) trước khi soạn.
+- Cấp 1 còn thiếu: khoảng 160 từ trong `tong-hop-tu-vung.md`, hội thoại theo bài của sách, bài tập kiểu workbook, ngữ pháp tách động từ.
+- Chưa có theme riêng, khối `sounds`/`tones` trong sổ tay.
+- Nội dung do Claude soạn, chưa thẩm định lần hai sau các đợt bổ sung (words-007..009, 9 bài ngữ pháp mới).
+- Bản đã cài trên máy: 2.10 (cấp 1, 283 từ, 36 bài).
