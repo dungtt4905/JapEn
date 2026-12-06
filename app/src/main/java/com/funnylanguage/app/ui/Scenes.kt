@@ -59,6 +59,9 @@ enum class Scene(val mascot: BirdKind) {
 
     /** Cảng biển vẽ kiểu pixel: cẩu giàn, tàu và container. Khu Logistics. */
     PORT(BirdKind.GULL),
+
+    /** Núi sương, chùa, trúc và đèn lồng đỏ: khu tiếng Trung. */
+    CHINA(BirdKind.PANDA),
 }
 
 /** Chủ đề tự import dùng chung phong cảnh (và màu) với khu tiếng Anh. */
@@ -66,6 +69,7 @@ val Area.scene: Scene
     @Composable get() = when {
         this == Area.BJT -> Scene.JAPAN
         this == Area.LOGI -> Scene.PORT
+        this == Area.ZH -> Scene.CHINA
         this != Area.JA -> Scene.EUROPE
         LocalJlptLevel.current == JlptLevel.N1 -> Scene.MOMIJI
         else -> Scene.JAPAN
@@ -97,10 +101,15 @@ fun SceneBackground(
                     // Rừng và tuyết Giáng sinh vẽ mờ hơn cảnh đêm thường để nội dung nổi lên.
                     else -> if (scenery.festive) 0.62f else if (scenery.night) 0.75f else 0.45f
                 }
+                val chinaNight = scene == Scene.CHINA && scenery.night && !scenery.festive
+                if (chinaNight) chinaNightSky(scenery, quiet)
                 if (scenery.festive) winterSky(scenery, stars = !quiet)
                 val tall = if (quiet) 84.dp else if (scenery.festive) WINTER_HEIGHT else 150.dp
                 backdrop(scene, scenery, tall.toPx(), alpha)
                 if (quiet) garland(scene, scenery, statusBar.toFloat(), alpha + 0.25f)
+            }
+            if (scene == Scene.CHINA && scenery.night && !scenery.festive) {
+                Canvas(Modifier.matchParentSize().graphicsLayer()) { chinaNightLanterns(scenery, time.value, quiet) }
             }
             if (!quiet && motion && (scenery.festive || !scenery.night)) {
                 Canvas(Modifier.matchParentSize().graphicsLayer()) { falling(scene, scenery, time.value) }
@@ -191,6 +200,8 @@ private fun DrawScope.backdrop(scene: Scene, scenery: Scenery, tall: Float, alph
 
         Scene.PORT -> Unit
 
+        Scene.CHINA -> chinaBackdrop(scenery, tall, alpha)
+
         Scene.FOREST, Scene.GROVE -> {
             hill(scenery.farHill, h - tall * 0.38f, h - tall * 0.66f, alpha = alpha)
             listOf(0.04f to 0.55f, 0.15f to 0.36f, 0.8f to 0.42f, 0.93f to 0.68f).forEach { (x, tallness) ->
@@ -218,6 +229,8 @@ private fun DrawScope.garland(scene: Scene, scenery: Scenery, top: Float, alpha:
             if (index == 0) portGarland(scenery, from, to, alpha)
         } else if (scenery.festive) {
             if (index % 2 == 0) holly(scenery, at, 7.dp.toPx(), alpha)
+        } else if (scene == Scene.CHINA) {
+            if (index % 2 == 0) lantern(at + Offset(0f, 8.dp.toPx()), 6.dp.toPx(), alpha)
         } else if (scene == Scene.JAPAN || scene == Scene.MOMIJI) {
             flora(scene, scenery, at + Offset(0f, side * 6.dp.toPx()), 7.dp.toPx(), alpha, index)
         } else {
@@ -245,6 +258,7 @@ private fun DrawScope.falling(scene: Scene, scenery: Scenery, t: Float) {
         rotate(progress * 360f * (1 + index % 2), pivot = at) {
             when (scene) {
                 Scene.JAPAN -> leaf(scenery.sakura, at, 9.dp.toPx(), 5.dp.toPx(), 0.9f)
+                Scene.CHINA -> chinaPetal(scenery.sakura, at, 6.dp.toPx())
                 Scene.MOMIJI -> maple(scenery.mapleColor(index), at, 9.dp.toPx(), 0.9f)
                 Scene.EUROPE -> leaf(
                     if (index % 2 == 0) Color(0xFFD98E3A) else scenery.leaf,
@@ -268,6 +282,10 @@ fun AreaBanner(area: Area) {
     val scenery = LocalExtraColors.current.scenery
     val japanese = area.japanese
     val scene = area.scene
+    if (scene == Scene.CHINA) {
+        ChinaBanner(scenery)
+        return
+    }
     if (scene == Scene.PORT) {
         PortBanner(scenery)
         return
@@ -311,6 +329,31 @@ fun AreaBanner(area: Area) {
 }
 
 private val BANNER = 128.dp
+
+/** Banner khu tiếng Trung: chùa trong núi sương, đèn lồng treo, lời cổ vũ 加油. */
+@Composable
+private fun ChinaBanner(scenery: Scenery) {
+    BoxWithConstraints(Modifier.fillMaxWidth().height(BANNER).clip(MaterialTheme.shapes.extraLarge)) {
+        val width = maxWidth
+        Canvas(Modifier.matchParentSize()) { chinaBanner(scenery) }
+        NightLayer(Modifier.matchParentSize()) { t ->
+            val w = size.width
+            stringLights(Offset(0f, 0f), Offset(w * 0.5f, 1.dp.toPx()), 7.dp.toPx(), 8, t, bulbs = scenery.bulbs())
+            stringLights(Offset(w * 0.5f, 1.dp.toPx()), Offset(w, 0f), 7.dp.toPx(), 8, t + 0.4f, bulbs = scenery.bulbs())
+            if (scenery.festive) {
+                twinkles(t, 0.8f)
+                snowfall(scenery.snow, t, count = 20, strength = 0.7f)
+            }
+        }
+        Text(
+            "加油！",
+            Modifier.padding(start = 20.dp, top = 16.dp),
+            style = MaterialTheme.typography.titleLarge.merge(TextStyle(localeList = LocaleList("zh-CN"))),
+            color = scenery.text,
+        )
+        Perched(BirdKind.PANDA, 46.dp, x = width - 76.dp, y = BANNER - 40.dp, mirrored = true)
+    }
+}
 
 /** Banner cảng biển pixel: tàu chạy ngang, hải âu đậu trên cần cẩu, lời cổ vũ kiểu logistics. */
 @Composable
@@ -430,6 +473,8 @@ fun Sprig(modifier: Modifier = Modifier) {
     Canvas(modifier.size(18.dp)) {
         if (scene == Scene.PORT) {
             portSprig()
+        } else if (scene == Scene.CHINA && !scenery.festive) {
+            chinaSprig()
         } else if (scenery.festive) {
             // Sao vàng nổi trên cả thẻ đỏ lẫn thẻ xanh.
             star(Xmas.Gold, center, size.minDimension * 0.45f)

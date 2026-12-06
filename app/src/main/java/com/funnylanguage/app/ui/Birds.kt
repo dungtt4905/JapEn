@@ -42,7 +42,7 @@ import kotlinx.coroutines.delay
  * Các loài chim của app. Kotori là nhân vật chính; chim vành khuyên (mejiro) hay đậu cành anh đào
  * dùng cho khu Nhật; chim cổ đỏ châu Âu (robin) cho khu Anh; cú mèo cho các màn cài đặt.
  */
-enum class BirdKind { KOTORI, MEJIRO, ROBIN, OWL, GULL }
+enum class BirdKind { KOTORI, MEJIRO, ROBIN, OWL, GULL, PANDA }
 
 enum class Pose { PERCH, SLEEP, HAPPY, TILT, FLY }
 
@@ -156,7 +156,11 @@ fun Bird(
             translate(if (mirrored) -85f else -23f, -20f + bob) {
                 rotate(if (shown == Pose.TILT) -16f else 0f, pivot = Offset(52f, 66f)) {
                     val closed = shown == Pose.SLEEP || blink
-                    if (kind == BirdKind.OWL) owl(shown, closed, t) else songbird(kind, shown, closed, t)
+                    when (kind) {
+                        BirdKind.OWL -> owl(shown, closed, t)
+                        BirdKind.PANDA -> panda(shown, closed, t)
+                        else -> songbird(kind, shown, closed, t)
+                    }
                     if (scenery.festive) {
                         scarf(kind)
                         santaHat(kind)
@@ -188,6 +192,7 @@ private fun BirdKind.plumage() = when (this) {
     BirdKind.OWL -> Plumage(Color(0xFF8D6B47), Color(0xFF6B4E31), Color(0xFF6B4E31), Color(0xFFE39A2D))
     // Hải âu: thân trắng, cánh xám, mỏ vàng.
     BirdKind.GULL -> Plumage(Color(0xFFF7F9FA), Color(0xFF5F6B75), Color(0xFF9AA7B3), Color(0xFFF2B705))
+    BirdKind.PANDA -> Plumage(Color.White, Color.White, Color(0xFF22252B), Color(0xFF22252B))
 }
 
 private fun DrawScope.songbird(kind: BirdKind, pose: Pose, eyesClosed: Boolean, t: Float) {
@@ -313,4 +318,42 @@ private fun DrawScope.snore(t: Float, mirrored: Boolean) {
         }
         drawPath(path, color, style = Stroke(1.6f, cap = StrokeCap.Round))
     }
+}
+
+/** Gấu trúc ngồi kiểu hoạt hình: đầu to bầu bĩnh, mắt tròn long lanh, má hồng; tay giơ lên khi vui. */
+private fun DrawScope.panda(pose: Pose, eyesClosed: Boolean, t: Float) {
+    if (CHINA_PIXEL) return pandaPixel(eyesClosed || pose == Pose.HAPPY)
+    val black = Color(0xFF2B2D33)
+    val white = Color(0xFFFFFFFC)
+    val lift = if (pose == Pose.HAPPY) wave(t, 9) * 10f - 14f else 0f
+    // Chân, thân, tay.
+    drawOval(black, Offset(33f, 73f), Size(17f, 11f))
+    drawOval(black, Offset(56f, 73f), Size(17f, 11f))
+    drawOval(white, Offset(37f, 55f), Size(32f, 28f))
+    rotate(-lift, pivot = Offset(38f, 60f)) { drawOval(black, Offset(31f, 58f), Size(11f, 18f)) }
+    rotate(lift, pivot = Offset(68f, 60f)) { drawOval(black, Offset(64f, 58f), Size(11f, 18f)) }
+    // Tai tròn, đầu rộng và thấp.
+    drawCircle(black, 7.5f, Offset(36f, 30f))
+    drawCircle(black, 7.5f, Offset(70f, 30f))
+    drawOval(white, Offset(30f, 28f), Size(46f, 36f))
+    // Quầng mắt tròn, hơi nghiêng.
+    rotate(-18f, pivot = Offset(43f, 46f)) { drawOval(black, Offset(37f, 39f), Size(12f, 14f)) }
+    rotate(18f, pivot = Offset(63f, 46f)) { drawOval(black, Offset(57f, 39f), Size(12f, 14f)) }
+    listOf(Offset(43f, 46f), Offset(63f, 46f)).forEach { c ->
+        if (eyesClosed || pose == Pose.HAPPY) {
+            eye(c, 3.2f, pose, eyesClosed, Color.White)
+        } else {
+            drawCircle(Color.White, 3.6f, c)
+            drawCircle(black, 2.5f, c + Offset(0.3f, 0.3f))
+            drawCircle(Color.White, 0.9f, c + Offset(-0.4f, -0.6f))
+        }
+    }
+    // Má hồng, mũi nhỏ, miệng cười nhẹ.
+    drawCircle(Color(0xFFFF9FB5), 3.4f, Offset(35f, 58f), alpha = 0.55f)
+    drawCircle(Color(0xFFFF9FB5), 3.4f, Offset(71f, 58f), alpha = 0.55f)
+    drawOval(black, Offset(50.5f, 53f), Size(5f, 3.4f))
+    drawPath(
+        Path().apply { moveTo(53f, 56.4f); lineTo(53f, 57.6f); moveTo(49.8f, 57.4f); quadraticTo(53f, 60.6f, 56.2f, 57.4f) },
+        black, style = Stroke(1f, cap = StrokeCap.Round),
+    )
 }

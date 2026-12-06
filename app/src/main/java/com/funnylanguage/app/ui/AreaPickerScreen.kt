@@ -2,6 +2,7 @@ package com.funnylanguage.app.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
@@ -38,7 +39,14 @@ val Area.summary: String
 
 /** Một khu học có công tắc bật/tắt, mang theme của khu. Cả thẻ bấm được. */
 @Composable
-fun AreaToggleCard(area: Area, checked: Boolean, enabled: Boolean = true, onToggle: (Boolean) -> Unit) {
+fun AreaToggleCard(
+    area: Area,
+    checked: Boolean,
+    enabled: Boolean = true,
+    /** Phần thêm dưới dòng công tắc (ví dụ chọn cấp độ), chỉ hiện khi khu đang bật. */
+    extra: (@Composable ColumnScope.() -> Unit)? = null,
+    onToggle: (Boolean) -> Unit,
+) {
     val scene = area.scene
     SeasonTheme(scene) {
         CompositionLocalProvider(LocalScene provides scene, LocalContentColor provides MaterialTheme.colorScheme.onSurface) {
@@ -52,6 +60,7 @@ fun AreaToggleCard(area: Area, checked: Boolean, enabled: Boolean = true, onTogg
                     // Cả thẻ đã nhận chạm nên công tắc chỉ để hiển thị.
                     Switch(checked, onCheckedChange = null, enabled = enabled)
                 }
+                if (checked && extra != null) extra()
             }
         }
     }

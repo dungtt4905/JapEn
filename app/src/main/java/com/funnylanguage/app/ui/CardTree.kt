@@ -29,6 +29,10 @@ fun DrawScope.cardTree(scene: Scene, scenery: Scenery, variant: Int = 0) {
         portStack(scenery, variant)
         return
     }
+    if (scene == Scene.CHINA) {
+        if (!scenery.festive) chinaCard(scenery, variant)
+        return
+    }
     if (scenery.festive) return
     if (!japanese && scene != Scene.EUROPE) return
     val design = Math.floorMod(variant, DESIGNS)

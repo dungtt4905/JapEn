@@ -172,13 +172,12 @@ fun HomeScreen(
         contentColor = MaterialTheme.colorScheme.onBackground,
         // Ghim Thói quen và Cài đặt ở đáy để luôn thấy, không phải cuộn xuống mới tìm ra.
         bottomBar = {
-            val fade = MaterialTheme.colorScheme.background
+            // Không tô nền: chỉ hai tấm biển nổi, phần còn lại để lộ nền cảnh.
             Row(
                 Modifier
                     .fillMaxWidth()
-                    .background(Brush.verticalGradient(listOf(fade.copy(alpha = 0f), fade.copy(alpha = 0.92f), fade)))
                     .navigationBarsPadding()
-                    .padding(start = 16.dp, end = 16.dp, top = 20.dp, bottom = 10.dp),
+                    .padding(start = 16.dp, end = 16.dp, top = 6.dp, bottom = 10.dp),
                 horizontalArrangement = Arrangement.spacedBy(14.dp),
             ) {
                 WoodSign("Thói quen", BirdKind.KOTORI, onHabits, Modifier.weight(1f)) { SmallNest(Modifier.size(34.dp)) }

@@ -127,6 +127,7 @@ val Area.accent: Accent
         return when {
             this == Area.BJT -> colors.business
             this == Area.LOGI -> colors.logistics
+            this == Area.ZH -> if (colors.scenery.festive) colors.english else if (colors.scenery.night) ChinaDarkAccent else ChinaLightAccent
             this != Area.JA -> colors.english
             colors.scenery.festive || LocalJlptLevel.current != JlptLevel.N1 -> colors.japanese
             colors.scenery.night -> MomijiDarkAccent

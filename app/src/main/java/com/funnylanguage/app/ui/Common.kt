@@ -47,7 +47,9 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.style.TextAlign
@@ -199,17 +201,26 @@ fun AppCard(
     tree: Int = 0,
     content: @Composable ColumnScope.() -> Unit,
 ) {
+    val scene = LocalScene.current
+    val scenery = LocalExtraColors.current.scenery
+    val bamboo = scene == Scene.CHINA
+    val corner = with(LocalDensity.current) { 22.dp.toPx() }
     Card(
         modifier.fillMaxWidth(),
         shape = MaterialTheme.shapes.large,
         colors = CardDefaults.cardColors(containerColor = color),
         elevation = CardDefaults.cardElevation(defaultElevation = 1.dp),
-        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+        // Khu tiếng Trung: viền là thân trúc có đốt, vẽ đè lên mép khối.
+        border = if (bamboo) null else BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
     ) {
-        val scene = LocalScene.current
-        val scenery = LocalExtraColors.current.scenery
         Column(
-            Modifier.fillMaxWidth().drawBehind { cardTree(scene, scenery, tree) }.padding(18.dp),
+            Modifier.fillMaxWidth()
+                .drawBehind { cardTree(scene, scenery, tree) }
+                .drawWithContent {
+                    drawContent()
+                    if (bamboo) bambooBorder(scenery.leaf, scenery.nearTree, corner)
+                }
+                .padding(18.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp),
             content = content,
         )
@@ -260,6 +271,7 @@ fun sceneAccent(): Accent? = when (LocalScene.current) {
     Scene.JAPAN, Scene.MOMIJI -> Area.JA.accent
     Scene.EUROPE -> Area.EN.accent
     Scene.PORT -> Area.LOGI.accent
+    Scene.CHINA -> Area.ZH.accent
     else -> null
 }
 

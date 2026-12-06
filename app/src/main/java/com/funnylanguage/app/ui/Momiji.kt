@@ -90,19 +90,25 @@ fun SeasonTheme(scene: Scene, content: @Composable () -> Unit) {
     val colors = MaterialTheme.colorScheme
     val autumn = scene == Scene.MOMIJI && !extra.scenery.festive
     val harbor = scene == Scene.PORT
+    val china = scene == Scene.CHINA && !extra.scenery.festive
     val night = extra.scenery.night
     val type = MaterialTheme.typography
     // Cấu trúc giữ nguyên ở mọi cảnh để đổi cấp độ không làm mất trạng thái màn hình.
     CompositionLocalProvider(
-        LocalExtraColors provides if (autumn) extra.copy(scenery = momijiScenery(night)) else extra,
+        LocalExtraColors provides when {
+            autumn -> extra.copy(scenery = momijiScenery(night))
+            china -> extra.copy(scenery = chinaScenery(night))
+            else -> extra
+        },
     ) {
         MaterialTheme(
             colorScheme = when {
                 autumn -> colors.autumn(night)
                 harbor -> colors.harbor(night)
+                china -> colors.china(night)
                 else -> colors
             },
-            typography = if (harbor) type.manifest() else type,
+            typography = if (harbor || (china && CHINA_PIXEL)) type.manifest() else type,
             content = content,
         )
     }
