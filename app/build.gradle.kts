@@ -26,8 +26,8 @@ android {
         applicationId = "com.funnylanguage.app"
         minSdk = 26
         targetSdk = 37
-        versionCode = 41
-        versionName = "2.17"
+        versionCode = 43
+        versionName = "2.19"
     }
 
     signingConfigs {

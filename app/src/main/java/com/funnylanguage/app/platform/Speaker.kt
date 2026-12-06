@@ -1,6 +1,10 @@
 package com.funnylanguage.app.platform
 
 import android.content.Context
+import android.media.AudioAttributes
+import android.media.AudioManager
+import android.media.audiofx.LoudnessEnhancer
+import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
 import android.speech.tts.TextToSpeech
@@ -19,6 +23,8 @@ class Speaker(context: Context) {
     private var starting = false
     private var current: SpeechLanguage? = null
     private var pending: Request? = null
+    private val sessionId = (this.context.getSystemService(Context.AUDIO_SERVICE) as AudioManager).generateAudioSessionId()
+    private var booster: LoudnessEnhancer? = null
 
     private class Request(val text: String, val language: SpeechLanguage, val rate: Float, val onResult: (Boolean) -> Unit)
 
@@ -43,12 +49,28 @@ class Speaker(context: Context) {
         tts = TextToSpeech(context) { status ->
             main.post {
                 starting = false
+                if (status == TextToSpeech.SUCCESS) prepareAudio()
                 // Khởi động hỏng thì lần bấm sau thử lại: có thể người dùng vừa cài bộ đọc.
                 ready = status == TextToSpeech.SUCCESS
                 val queued = pending ?: return@post
                 pending = null
                 if (ready) say(queued) else queued.onResult(false)
             }
+        }
+    }
+
+    /** Giọng mới tải về hay thu nhỏ tiếng: đọc qua kênh media và tăng thêm một ít âm lượng. */
+    private fun prepareAudio() {
+        tts?.setAudioAttributes(
+            AudioAttributes.Builder()
+                .setUsage(AudioAttributes.USAGE_MEDIA)
+                .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
+                .build()
+        )
+        if (booster == null) {
+            booster = runCatching {
+                LoudnessEnhancer(sessionId).apply { setTargetGain(BOOST_MILLIBELS); enabled = true }
+            }.getOrNull()
         }
     }
 
@@ -59,12 +81,17 @@ class Speaker(context: Context) {
             current = request.language
         }
         engine.setSpeechRate(request.rate)
-        request.onResult(engine.speak(request.text, TextToSpeech.QUEUE_FLUSH, null, "say") == TextToSpeech.SUCCESS)
+        val params = Bundle().apply {
+            putFloat(TextToSpeech.Engine.KEY_PARAM_VOLUME, 1f)
+            putInt(TextToSpeech.Engine.KEY_PARAM_SESSION_ID, sessionId)
+        }
+        request.onResult(engine.speak(request.text, TextToSpeech.QUEUE_FLUSH, params, "say") == TextToSpeech.SUCCESS)
     }
 
     companion object {
         const val NORMAL_RATE = 0.9f
         const val SLOW_RATE = 0.6f
+        private const val BOOST_MILLIBELS = 800
     }
 
     private val SpeechLanguage.locale: Locale
