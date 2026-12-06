@@ -1,6 +1,6 @@
 # Từ vựng HSK1, nhóm 4: động từ thường dùng.
 有|yǒu|v|HỮU|có|to have|他【有】很多朋友。|Anh ấy có rất nhiều bạn.|你【有】杯子吗？|Bạn có cốc không?
-没有|méiyǒu|v|MỘT HỮU|không có, chưa|not to have|我【没有】钱。|Tôi không có tiền.|我今天【没有】工作。|Hôm nay tôi không phải đi làm.
+没有|méiyǒu|v|MỘT HỮU|không có, chưa|not to have|我【没有】钱。|Tôi không có tiền.|我今天【没有】工作。|Hôm nay tôi không có việc.
 在|zài|v|TẠI|ở, tại; đang|to be at; (progressive)|我【在】家。|Tôi ở nhà.|他【在】看电视。|Anh ấy đang xem ti vi.
 去|qù|v|KHỨ|đi|to go|我想【去】商店。|Tôi muốn đi cửa hàng.|你【去】哪儿？|Bạn đi đâu?
 来|lái|v|LAI|đến, tới|to come|你什么时候【来】？|Khi nào bạn đến?|请【来】我家。|Mời đến nhà tôi.

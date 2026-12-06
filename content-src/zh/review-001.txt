@@ -75,7 +75,7 @@
 
 @topic|zh-g-have|-|-
 1|"Trên bàn có một quyển sách" là câu nào?|桌子上有一本书。;书有桌子上。;桌子上在一本书。;有桌子上一本书。|Nơi chốn + 有 + vật: ở đó có gì.|Khác 书在桌子上.|Nơi chốn + 有 + vật
-2|"Anh ấy ở trường" là câu nào?|他在学校。;他有学校。;他是在学校。;他学校在。|Người + 在 + nơi chốn: ở đâu.|Không cần thêm 是.|Người + 在 + nơi chốn
+2|"Anh ấy ở trường" là câu nào?|他在学校。;他有学校。;他有在学校。;他学校在。|Người + 在 + nơi chốn: ở đâu.|Không cần thêm 是.|Người + 在 + nơi chốn
 3|Phủ định của 有 là gì?|没有;不有;不是;没在|有 phủ định bằng 没有.|Đừng nói 不有.|没有
 
 @topic|zh-g-modal|-|-
@@ -110,12 +110,12 @@
 
 @topic|zh-d-shop|-|-
 1|"Cái này bao nhiêu tiền?" nói thế nào?|这个多少钱？;这个几钱？;这个钱多少？;这个有钱？|多少钱 dùng để hỏi giá.|Trả lời: 十块.|多少钱
-2|块 là gì?|Đồng (tiền);Cái;Quyển;Tuổi|块 là cách nói miệng của đồng.|Văn viết dùng 元.|块 = đồng
+2|块 là gì?|Tệ (nhân dân tệ);Cái;Quyển;Tuổi|块 là cách nói miệng của 元 (nhân dân tệ).|Văn viết dùng 元.|块 = tệ
 3|"Tôi muốn mua hai quả táo" là câu nào?|我想买两个苹果。;我想买二个苹果。;我买想两苹果。;我想两买个苹果。|Số + lượng từ + danh từ, trước lượng từ dùng 两.|两 dùng trước lượng từ.|想买 + số + 个 + danh
 
 @topic|zh-d-time|-|-
 1|"Ngày mai gặp nhé" nói thế nào?|明天见！;昨天见！;今天不见！;明天来！|明天 là ngày mai, 见 là gặp.|昨天 là hôm qua.|明天见
-2|"Mấy giờ bạn đến?" dùng từ nào?|什么时候;多少;哪儿;怎么|Hỏi thời điểm dùng 什么时候 (hoặc 几点 khi hỏi giờ).|哪儿 hỏi nơi chốn.|什么时候 = khi nào
+2|"Khi nào bạn đến?" dùng từ nào?|什么时候;多少;哪儿;怎么|Hỏi thời điểm dùng 什么时候 (hoặc 几点 khi hỏi giờ).|哪儿 hỏi nơi chốn.|什么时候 = khi nào
 3|3 giờ chiều đọc thế nào?|下午三点;三点下午;下午点三;三下午点|Buổi trong ngày đứng trước giờ.|Thứ tự: buổi, giờ.|Buổi + số + 点
 
 @topic|zh-d-food|-|-

@@ -6,7 +6,7 @@
 # Chữ Hán viết thường, pinyin do công cụ tự gắn. Đáp án chỉ pinyin để ASCII-safe.
 
 @topic|amthanh|Phát âm: pinyin và thanh điệu|Bốn thanh: 1 cao bằng, 2 đi lên, 3 xuống rồi lên, 4 rơi nhanh. Biến điệu: 3+3 → 2+3, 不 + thanh 4 → bú, 一 + thanh 4 → yí.
-1|Chữ 妈 trong 妈妈 có thanh điệu nào?|Thanh 1;Thanh 2;Thanh 3;Thanh 4|妈 mā là thanh 1: cao và đều.|Thanh 1 gần thanh ngang tiếng Việt.|妈 = mā (thanh 1)
+1|Chữ 妈 đầu tiên trong 妈妈 có thanh điệu nào?|Thanh 1;Thanh 2;Thanh 3;Thanh 4|妈 mā là thanh 1: cao và đều.|Thanh 1 gần thanh ngang tiếng Việt.|妈 = mā (thanh 1)
 2|Chữ 马 (con ngựa) có thanh điệu nào?|Thanh 3;Thanh 1;Thanh 2;Thanh 4|马 mǎ là thanh 3: xuống thấp rồi lên.|Đừng đọc thành thanh hỏi tiếng Việt.|马 = mǎ (thanh 3)
 3|Chữ 骂 (mắng) có thanh điệu nào?|Thanh 4;Thanh 1;Thanh 2;Thanh 3|骂 mà là thanh 4: rơi nhanh từ cao xuống.|Thanh 4 dứt khoát.|骂 = mà (thanh 4)
 4|Chữ 学 trong 学生 đọc là gì?|xué;xuě;xuè;xuē|学 đọc xué, thanh 2.|Hán Việt: HỌC.|学 = xué
@@ -33,7 +33,7 @@
 7|Chữ 明 gồm hai phần 日 và 月. Viết phần nào trước?|Phần trái 日;Phần phải 月;Cả hai cùng lúc;Tùy người viết|Trái trước phải.|Hai phần đứng cạnh nhau.|Trái trước phải
 8|Bộ 口 có trong chữ nào?|吃;好;桌;杯|吃 chī có bộ 口 (miệng). 好 bộ 女, 桌 bộ 木, 杯 bộ 木.|口 là miệng.|口 = miệng
 9|Bộ 讠 có trong chữ nào?|说;吃;好;喝|说 shuō có bộ 讠 (lời nói). 吃, 喝 bộ 口, 好 bộ 女.|讠 gợi lời nói.|讠 = lời nói
-10|Chữ 桌 (bàn) có bộ nào?|Bộ 木;Bộ 口;Bộ 女;Bộ 讠|桌 zhuō có bộ 木 (gỗ), vì bàn làm bằng gỗ.|Cũng thấy trong 椅 và 杯.|木 = gỗ
+10|Chữ 桌 (bàn) có bộ nào?|Bộ 木;Bộ 口;Bộ 女;Bộ 讠|桌 zhuō có bộ 木 (gỗ), gợi liên hệ với đồ vật bằng gỗ.|Cũng thấy trong 椅 và 杯.|木 = gỗ
 11|Chữ 妈 có bộ nào gợi nghĩa?|Bộ 女;Bộ 口;Bộ 木;Bộ 讠|妈 có bộ 女, gợi phụ nữ, mẹ.|Phần còn lại 马 gợi âm mǎ.|女 = phụ nữ
 12|Chữ 饭 (cơm) có bộ nào?|Bộ 饣;Bộ 氵;Bộ 木;Bộ 女|饭 fàn có bộ 饣 liên quan đến thức ăn.|Bộ thủ chỉ gợi nghĩa.|饣 = thức ăn
 13|Chữ 电脑 nghĩa là gì?|Máy tính;Điện thoại;Ti vi;Ánh sáng|电脑 diànnǎo là máy tính, khác nghĩa Hán Việt "điện não".|Từ giả bạn.|电脑 = máy tính
@@ -53,7 +53,7 @@
 9|Chọn từ thích hợp: 今天（　）热。|很;是;有;在|Tính từ làm vị ngữ thường dùng 很.|Không dùng 是.|很 + tính từ
 10|Chọn câu đúng: "Chúng tôi đều là học sinh."|我们都是学生。;我们是都学生。;都我们是学生。;我们是学生都。|都 đứng trước động từ.|都 đứng sau chủ ngữ.|Chủ + 都 + vị ngữ
 11|Chọn câu đúng: "Tôi không có tiền."|我没有钱。;我不有钱。;我不是钱。;我没钱有。|有 phủ định bằng 没有.|Đừng dùng 不有.|有 → 没有
-12|Chọn từ thích hợp: 我（　）去北京。(không muốn, ý muốn)|不;没;非;未|Ý muốn, thói quen dùng 不.|没 dùng cho việc đã xảy ra.|不 cho ý muốn
+12|Chọn từ thích hợp: 我（　）去北京。(tôi không đi, nói về ý định)|不;没;非;未|Ý muốn, thói quen dùng 不.|没 dùng cho việc đã xảy ra.|不 cho ý muốn
 13|Chọn từ thích hợp: 我昨天（　）去学校。|没;不;未;很|Việc trong quá khứ dùng 没.|昨天 là hôm qua.|没 + động từ
 14|Chọn lượng từ: 一（　）书|本;个;杯;件|本 dùng cho sách.|个 là lượng từ chung.|本 cho sách
 15|Chọn lượng từ: 三（　）苹果|个;本;杯;口|个 dùng cho quả táo và nhiều vật khác.|本 chỉ dùng cho sách.|个 chung
@@ -65,7 +65,7 @@
 3|Chọn từ thích hợp: 书在桌子（　）。|上;里;前;后|书在桌子上: sách ở trên bàn.|上 là trên.|在 + nơi + 上
 4|Chọn từ thích hợp: 桌子上（　）一本书。|有;在;是;很|Nơi chốn + 有 + vật: có.|Trên bàn có sách.|Nơi + 有 + vật
 5|Chọn từ thích hợp: 他（　）学校。(anh ấy ở trường)|在;有;是;很|Người + 在 + nơi chốn.|在 = ở.|Người + 在 + nơi
-6|Chọn từ thích hợp: 我（　）说汉语。(biết nói)|会;想;能;是|会 chỉ kỹ năng đã học.|想 là muốn.|会 = biết
+6|Chọn từ thích hợp: 我（　）说汉语。(biết nói, nhờ đã học)|会;想;能;是|会 chỉ kỹ năng đã học.|想 là muốn.|会 = biết
 7|Chọn từ thích hợp: 我今天不（　）去。(không thể đi vì bận)|能;会;是;很|能 chỉ khả năng, điều kiện.|不能 = không thể.|能 = có thể
 8|Chọn từ thích hợp: 我（　）喝水。(muốn)|想;会;有;在|想 là muốn.|想 + động từ.|想 = muốn
 9|Chọn câu đúng: "Tôi đã ăn cơm rồi."|我吃了饭。;我吃饭了了。;我了吃饭。;吃我饭了。|了 sau động từ báo hoàn thành.|Trật tự: chủ + động từ + 了 + tân ngữ.|Động từ + 了
@@ -95,7 +95,7 @@
 5|Nghe hội thoại: Nhà B có mấy người?|Bốn người;Ba người;Hai người;Năm người|B nói 四口人: bốn người.|口 là lượng từ của người trong nhà.|四口人 = bốn người
 ~A：这个苹果多少钱？
 ~B：三块。
-6|Nghe hội thoại: Một quả táo giá bao nhiêu?|Ba đồng;Ba mươi đồng;Hai đồng;Năm đồng|三块 là ba đồng.|块 là đồng.|三块 = ba đồng
+6|Nghe hội thoại: Quả táo này giá bao nhiêu?|Ba tệ;Ba mươi tệ;Hai tệ;Năm tệ|三块 là ba tệ.|块 là tệ (nhân dân tệ).|三块 = ba tệ
 ~A：现在几点？
 ~B：现在三点。
 7|Nghe hội thoại: Bây giờ mấy giờ?|Ba giờ;Hai giờ;Năm giờ;Tám giờ|三点 là ba giờ.|点 là giờ.|三点 = 3 giờ
@@ -135,15 +135,15 @@
 5|Chọn từ thích hợp: 我（　）三个朋友。|有;在;是;很|有 là có.|Số lượng đi sau 有.|有 + số + 个
 6|Chọn từ thích hợp: 他八点（　）学校。|去;在;有;很|去 là đi.|Thời gian trước động từ.|Thời gian + 去
 7|Chọn từ thích hợp: 这是（　）水。(một cốc)|一杯;一个;一本;一件|杯 là lượng từ của cốc.|一杯水.|杯 cho cốc
-8|Chọn từ thích hợp: 今天（　）下雨。(không mưa)|不;没;很;是|Nói về hiện tại dùng 不.|没 dùng cho việc đã xảy ra.|不 + 下雨
+8|Chọn từ thích hợp: 今天（　）下雨。(dự báo: trời không mưa)|不;没;很;是|不 dùng cho dự báo, ý định, thói quen.|没 dùng cho việc đã xảy ra.|不 + 下雨
 9|Chọn: "Anh ấy là bố tôi" là câu nào?|他是我爸爸。;他有我爸爸。;他在我爸爸。;他是爸爸我。|是 nối hai danh từ.|Không cần 的.|是 + người thân
-10|Chọn câu đúng: "Tôi đi taxi đến trường."|我坐出租车去学校。;我去学校坐出租车。;我出租车坐去学校。;我坐去出租车学校。|Phương tiện đứng trước động từ chính.|坐 là đi (bằng phương tiện).|坐 + phương tiện + 去
+10|Chọn câu đúng: "Tôi đi taxi đến trường."|我坐出租车去学校。;我学校去坐出租车。;我出租车坐去学校。;我坐去出租车学校。|Phương tiện đứng trước động từ chính.|坐 là đi (bằng phương tiện).|坐 + phương tiện + 去
 ~A：你几点去学校？
 ~B：我七点去。
-11|Nghe hội thoại: Mấy giờ họ đến trường?|Bảy giờ;Sáu giờ;Tám giờ;Chín giờ|七点 là bảy giờ.|去 là đi.|七点去 = đi lúc bảy giờ
+11|Nghe hội thoại: B đi đến trường lúc mấy giờ?|Bảy giờ;Sáu giờ;Tám giờ;Chín giờ|七点 là bảy giờ.|去 là đi.|七点去 = đi lúc bảy giờ
 ~A：你想买什么？
 ~B：我想买一本书。
-12|Nghe hội thoại: Họ mua gì?|Một quyển sách;Một cái cốc;Một bộ quần áo;Một quả táo|一本书 là một quyển sách.|本 là lượng từ của sách.|一本书
+12|Nghe hội thoại: B muốn mua gì?|Một quyển sách;Một cái cốc;Một bộ quần áo;Một quả táo|一本书 là một quyển sách.|本 là lượng từ của sách.|一本书
 ~A：你家有几口人？
 ~B：我家有三口人。
 13|Nghe hội thoại: Nhà B có mấy người?|Ba người;Hai người;Bốn người;Năm người|三口人 là ba người.|口 là lượng từ cho người trong nhà.|三口人
@@ -155,4 +155,4 @@
 15|Nghe hội thoại: Họ ăn gì?|Cơm và rau;Cơm và trà;Táo và nước;Trà và rau|米饭和菜 là cơm và món ăn.|和 là và.|米饭和菜
 ~A：你在学什么？
 ~B：我在学汉语。
-16|Nghe hội thoại: Học sinh học gì?|Tiếng Trung;Tiếng Anh;Toán;Âm nhạc|学汉语 là học tiếng Trung.|在学 là đang học.|学汉语
+16|Nghe hội thoại: B đang học gì?|Tiếng Trung;Tiếng Anh;Toán;Âm nhạc|学汉语 là học tiếng Trung.|在学 là đang học.|学汉语

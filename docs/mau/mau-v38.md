@@ -2835,15 +2835,6 @@ Công ty gom hàng của 6 chủ hàng nhỏ vào một container, mua chỗ c�
 - 他们{tāmen}都{dōu}喜欢{xǐhuan}吃{chī}苹果{píngguǒ}。
   - Họ đều thích ăn táo.
 
-### 后面（hòumiàn） — n
-- Hán Việt: HẬU DIỆN
-- Nghĩa: phía sau
-- English: back, behind
-- 商店{shāngdiàn}在{zài}医院{yīyuàn}后面{hòumiàn}。
-  - Cửa hàng ở phía sau bệnh viện.
-- 我{wǒ}在{zài}你{nǐ}后面{hòumiàn}。
-  - Tôi ở phía sau bạn.
-
 ### 上午（shàngwǔ） — n
 - Hán Việt: THƯỢNG NGỌ
 - Nghĩa: buổi sáng
@@ -2852,6 +2843,15 @@ Công ty gom hàng của 6 chủ hàng nhỏ vào một container, mua chỗ c�
   - Buổi sáng tôi đến trường.
 - 上午{shàngwǔ}我{wǒ}不{bù}工作{gōngzuò}。
   - Buổi sáng tôi không làm việc.
+
+### 睡觉（shuìjiào） — v
+- Hán Việt: THỤY GIÁC
+- Nghĩa: ngủ
+- English: to sleep
+- 我{wǒ}十{shí}点{diǎn}睡觉{shuìjiào}。
+  - Mười giờ tôi đi ngủ.
+- 他{tā}在{zài}家{jiā}睡觉{shuìjiào}。
+  - Anh ấy đang ngủ ở nhà.
 
 ## Câu tiếng Trung
 

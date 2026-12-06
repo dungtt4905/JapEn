@@ -15,8 +15,8 @@
 上|shàng|n|THƯỢNG|trên; lên|on, above|杯子在椅子【上】。|Cái cốc ở trên ghế.|书在桌子【上】。|Sách ở trên bàn.
 下|xià|n|HẠ|dưới; xuống|under, below|书在椅子【下】。|Sách ở dưới ghế.|桌子【下】有我的狗。|Dưới bàn có con chó của tôi.
 里|lǐ|n|LÝ|trong, bên trong|inside|我的书在家【里】。|Sách của tôi ở trong nhà.|学校【里】有一个商店。|Trong trường có một cửa hàng.
-前面|qiánmiàn|n|TIỀN DIỆN|phía trước|front|你在我【前面】。|Bạn ở phía trước tôi.|商店在学校【前面】。|Cửa hàng ở phía trước trường.
-后面|hòumiàn|n|HẬU DIỆN|phía sau|back, behind|商店在医院【后面】。|Cửa hàng ở phía sau bệnh viện.|我在你【后面】。|Tôi ở phía sau bạn.
+前面|qiánmian|n|TIỀN DIỆN|phía trước|front|你在我【前面】。|Bạn ở phía trước tôi.|商店在学校【前面】。|Cửa hàng ở phía trước trường.
+后面|hòumian|n|HẬU DIỆN|phía sau|back, behind|商店在医院【后面】。|Cửa hàng ở phía sau bệnh viện.|我在你【后面】。|Tôi ở phía sau bạn.
 哪儿|nǎr|pron|NÃ NHI|ở đâu|where|你在【哪儿】工作？|Bạn làm việc ở đâu?|他的家在【哪儿】？|Nhà anh ấy ở đâu?
 怎么|zěnme|pron|CHẨM MA|thế nào, sao (hỏi cách thức)|how|你【怎么】去学校？|Bạn đến trường bằng cách nào?|这个【怎么】写？|Cái này viết thế nào?
 怎么样|zěnmeyàng|pron|CHẨM MA DẠNG|thế nào, ra sao|how about|你的工作【怎么样】？|Công việc của bạn thế nào?|这个菜【怎么样】？|Món này thế nào?

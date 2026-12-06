@@ -102,7 +102,7 @@
           "type": "list",
           "title": "Điểm khác tiếng Việt cần nhớ",
           "items": [
-            "q đọc gần \"tch\" bật hơi (không phải \"q\" tiếng Việt), x đọc gần \"xi\" nhẹ, j gần \"chi\" không bật hơi.",
+            "j gần \"ch\" nhẹ, lưỡi áp sát lợi dưới, không bật hơi; q đọc như j nhưng bật mạnh luồng hơi (không phải \"q\" tiếng Việt); x gần \"xi\" nhẹ.",
             "z, c, s khác zh, ch, sh: nhóm sau cuộn lưỡi lên.",
             "ü là \"u\" môi tròn như đọc \"i\" nhưng chu môi.",
             "Mỗi âm tiết thường ứng với một chữ Hán."
@@ -172,7 +172,7 @@
         {
           "type": "text",
           "title": "So với tiếng Việt",
-          "body": "Thanh 1 gần thanh ngang (ma). Thanh 2 gần thanh sắc (má). Thanh 4 gần thanh nặng kéo xuống dứt khoát, mạnh hơn thanh huyền. Thanh 3 là thanh khó nhất: khi đứng cuối câu hoặc đứng riêng thì xuống thấp rồi lên, còn đứng trước thanh khác thì chỉ cần xuống thấp (gọi là thanh 3 nửa)."
+          "body": "Thanh 1 gần thanh ngang (ma) nhưng giữ ở tông cao hơn giọng nói thường và kéo đều. Thanh 2 gần thanh sắc (má). Thanh 4 bắt đầu từ tông cao rồi rơi dứt khoát (khác thanh huyền, vốn bắt đầu từ tông thấp). Thanh 3 là thanh khó nhất: khi đứng cuối câu hoặc đứng riêng thì xuống thấp rồi lên, còn đứng trước thanh khác thì chỉ cần xuống thấp (gọi là thanh 3 nửa)."
         },
         {
           "type": "tip",
@@ -321,7 +321,7 @@
           "items": [
             "-n và -ng khác nhau hoàn toàn: shān (núi) khác shāng (thương).",
             "Dấu cách ' dùng để tách âm tiết khi dễ đọc nhầm: nǚ'ér.",
-            "j, q, x đi với ü nhưng viết u: qù đọc là qü."
+            "j, q, x, y đi với ü đều viết u (bỏ hai chấm): qù đọc là qü, yuè đọc là yüè."
           ]
         }
       ]
@@ -362,7 +362,7 @@
         {
           "type": "text",
           "title": "Khi nào 一 giữ nguyên yī",
-          "body": "Khi đứng một mình, đếm số, đọc số điện thoại hoặc ở cuối từ thì 一{yī} giữ thanh 1: 一{yī}, 十{shí}一{yī}, 第{dì}一{yī}. Ghi chú: quy tắc này đã được app tự áp dụng khi hiển thị pinyin, bạn chỉ cần nghe và đọc theo."
+          "body": "Khi đứng một mình, đếm số, đọc số điện thoại hoặc ở cuối từ thì 一{yī} giữ thanh 1: 一{yī}, 十{shí}一{yī}, 第{dì}一{yī}, 一{yī}月{yuè}, 星期{xīngqī}一{yī}. Ghi chú: quy tắc này đã được app tự áp dụng khi hiển thị pinyin, bạn chỉ cần nghe và đọc theo."
         },
         {
           "type": "examples",
@@ -468,6 +468,11 @@
               "example": "明{míng} míng"
             },
             {
+              "label": "Giữa trước hai bên",
+              "value": "Nét giữa rồi hai bên",
+              "example": "小{xiǎo} xiǎo"
+            },
+            {
               "label": "Ngoài trước trong",
               "value": "Khung ngoài rồi bên trong",
               "example": "月{yuè} yuè"
@@ -483,7 +488,7 @@
           "type": "list",
           "title": "Nét cơ bản",
           "items": [
-            "Ngang, sổ, phẩy, mác (chấm), hất lên.",
+            "Ngang, sổ, phẩy, mác, chấm, hất.",
             "Móc, gập: nét có góc rẽ, như trong 口{kǒu} và 马{mǎ}.",
             "Mỗi chữ có số nét cố định: 人{rén} hai nét, 大{dà} ba nét, 学{xué} tám nét."
           ]
@@ -811,7 +816,7 @@
       "blocks": [
         {
           "type": "formula",
-          "title": "Lượng từ HSK1",
+          "title": "Lượng từ thường gặp",
           "rows": [
             {
               "label": "个{gè} gè",
@@ -843,7 +848,7 @@
         {
           "type": "text",
           "title": "Cấu trúc",
-          "body": "Số từ + lượng từ + danh từ. Với \"hai\": nói 两{liǎng} liǎng trước lượng từ (两{liǎng}个{gè}人{rén}), còn 二{èr} èr dùng khi đếm, đọc số. Giá tiền: 块{kuài} kuài là đồng, 一{yí}块{kuài} là một đồng."
+          "body": "Số từ + lượng từ + danh từ. Với \"hai\": nói 两{liǎng} liǎng trước lượng từ (两{liǎng}个{gè}人{rén}), còn 二{èr} èr dùng khi đếm, đọc số. Giá tiền: 块{kuài} kuài là tệ (nhân dân tệ), 一{yí}块{kuài} là một tệ."
         },
         {
           "type": "examples",
@@ -873,7 +878,7 @@
       "topicId": "zt:topic:nguphap2",
       "title": "Thời gian đứng trước động từ",
       "english": "Time words",
-      "summary": "Từ chỉ thời gian đứng sau chủ ngữ (hoặc đầu câu), trước động từ. Giờ nói bằng 点{diǎn}, phút bằng 分钟{fēnzhōng}.",
+      "summary": "Từ chỉ thời gian đứng sau chủ ngữ (hoặc đầu câu), trước động từ. Giờ nói bằng 点{diǎn}, số phút trong giờ bằng 分{fēn} (八{bā}点{diǎn}十{shí}五{wǔ}分{fēn}), khoảng thời gian bằng 分钟{fēnzhōng} (十{shí}五{wǔ}分钟{fēnzhōng}).",
       "blocks": [
         {
           "type": "formula",
@@ -954,14 +959,14 @@
         {
           "type": "text",
           "title": "Phân biệt",
-          "body": "Hỏi \"có gì\" thì nơi chốn đứng đầu rồi mới đến 有{yǒu}. Hỏi \"ở đâu\" thì vật hoặc người đứng đầu rồi mới đến 在{zài}. So sánh: 桌子{zhuōzi}上{shàng}有{yǒu}书{shū} (trên bàn có sách) và 书{shū}在{zài}桌子{zhuōzi}上{shàng} (sách ở trên bàn)."
+          "body": "Hỏi \"có gì\" thì nơi chốn đứng đầu rồi mới đến 有{yǒu}. Hỏi \"ở đâu\" thì vật hoặc người đứng đầu rồi mới đến 在{zài}. So sánh: 桌子{zhuōzi}上{shàng}有{yǒu}书{shū} (trên bàn có sách) và 书{shū}在{zài}桌子{zhuōzi}上{shàng} (sách ở trên bàn). Lưu ý: từ chỉ vị trí (上{shàng}, 下{xià}, 里{lǐ}, 前面{qiánmian}, 后面{hòumian}) đặt sau danh từ, ngược với tiếng Việt: 学校{xuéxiào}前面{qiánmian} là \"phía trước trường\"."
         },
         {
           "type": "examples",
           "title": "Ví dụ",
           "items": [
             {
-              "text": "商店{shāngdiàn}在{zài}医院{yīyuàn}前面{qiánmiàn}。",
+              "text": "商店{shāngdiàn}在{zài}医院{yīyuàn}前面{qiánmian}。",
               "translation": "Cửa hàng ở phía trước bệnh viện.",
               "target": ""
             },
@@ -1272,7 +1277,7 @@
       "topicId": "zt:topic:hoithoai",
       "title": "Mua sắm và giá tiền",
       "english": "Shopping",
-      "summary": "Hỏi giá bằng 多少{duōshao}钱{qián}, đếm đồ bằng lượng từ. Đồng tiền nói miệng là 块{kuài}.",
+      "summary": "Hỏi giá bằng 多少{duōshao}钱{qián}, đếm đồ bằng lượng từ. Nhân dân tệ nói miệng là 块{kuài}.",
       "blocks": [
         {
           "type": "formula",
@@ -1289,9 +1294,9 @@
               "example": "我{wǒ}想{xiǎng}买{mǎi}五{wǔ}个{gè}苹果{píngguǒ}。"
             },
             {
-              "label": "太{tài}贵{guì}了{le}！",
-              "value": "Đắt quá!",
-              "example": "Dùng để trả giá."
+              "label": "太{tài}多{duō}了{le}！",
+              "value": "Nhiều quá!",
+              "example": "Dùng khi thấy số lượng quá nhiều."
             }
           ]
         },
@@ -1301,7 +1306,7 @@
           "items": [
             {
               "text": "A：苹果{píngguǒ}多少{duōshao}钱{qián}？B：一{yí}个{gè}三{sān}块{kuài}。A：我{wǒ}想{xiǎng}买{mǎi}两{liǎng}个{gè}。",
-              "translation": "A: Táo bao nhiêu tiền? B: Một quả ba đồng. A: Tôi muốn mua hai quả.",
+              "translation": "A: Táo bao nhiêu tiền? B: Một quả ba tệ. A: Tôi muốn mua hai quả.",
               "target": ""
             }
           ]
@@ -1395,7 +1400,7 @@
       "topicId": "zt:topic:hoithoai",
       "title": "Thời tiết và nơi chốn",
       "english": "Weather and places",
-      "summary": "Nói về thời tiết, hỏi đường đơn giản và dùng từ phương vị: 上{shàng}, 下{xià}, 里{lǐ}, 前面{qiánmiàn}, 后面{hòumiàn}.",
+      "summary": "Nói về thời tiết, hỏi đường đơn giản và dùng từ phương vị: 上{shàng}, 下{xià}, 里{lǐ}, 前面{qiánmian}, 后面{hòumian}.",
       "blocks": [
         {
           "type": "formula",
@@ -1412,9 +1417,9 @@
               "example": "医院{yīyuàn}在{zài}哪儿{nǎr}？"
             },
             {
-              "label": "...在{zài}...前面{qiánmiàn}",
+              "label": "...在{zài}...前面{qiánmian}",
               "value": "... ở phía trước ...",
-              "example": "商店{shāngdiàn}在{zài}学校{xuéxiào}前面{qiánmiàn}。"
+              "example": "商店{shāngdiàn}在{zài}学校{xuéxiào}前面{qiánmian}。"
             }
           ]
         },
@@ -1423,12 +1428,12 @@
           "title": "Hội thoại",
           "items": [
             {
-              "text": "A：今天{jīntiān}天气{tiānqì}怎么样{zěnmeyàng}？B：很{hěn}冷{lěng}，还{hái}下雨{xiàyǔ}。",
-              "translation": "A: Hôm nay thời tiết thế nào? B: Rất lạnh, còn mưa nữa.",
+              "text": "A：今天{jīntiān}天气{tiānqì}怎么样{zěnmeyàng}？B：很{hěn}冷{lěng}，下雨{xiàyǔ}了{le}。",
+              "translation": "A: Hôm nay thời tiết thế nào? B: Rất lạnh, trời mưa rồi.",
               "target": ""
             },
             {
-              "text": "A：请问{qǐngwèn}，医院{yīyuàn}在{zài}哪儿{nǎr}？B：医院{yīyuàn}在{zài}商店{shāngdiàn}后面{hòumiàn}。",
+              "text": "A：请问{qǐngwèn}，医院{yīyuàn}在{zài}哪儿{nǎr}？B：医院{yīyuàn}在{zài}商店{shāngdiàn}后面{hòumian}。",
               "translation": "A: Xin hỏi, bệnh viện ở đâu? B: Bệnh viện ở phía sau cửa hàng.",
               "target": ""
             }

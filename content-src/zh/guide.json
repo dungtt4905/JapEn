@@ -28,7 +28,7 @@
           { "label": "Thanh điệu", "value": "Cao độ của cả âm tiết", "example": "mā, má, mǎ, mà" }
         ] },
         { "type": "list", "title": "Điểm khác tiếng Việt cần nhớ", "items": [
-          "q đọc gần \"tch\" bật hơi (không phải \"q\" tiếng Việt), x đọc gần \"xi\" nhẹ, j gần \"chi\" không bật hơi.",
+          "j gần \"ch\" nhẹ, lưỡi áp sát lợi dưới, không bật hơi; q đọc như j nhưng bật mạnh luồng hơi (không phải \"q\" tiếng Việt); x gần \"xi\" nhẹ.",
           "z, c, s khác zh, ch, sh: nhóm sau cuộn lưỡi lên.",
           "ü là \"u\" môi tròn như đọc \"i\" nhưng chu môi.",
           "Mỗi âm tiết thường ứng với một chữ Hán."
@@ -52,7 +52,7 @@
           { "label": "Thanh 4 (ˋ)", "value": "Rơi nhanh từ cao xuống", "example": "骂 mà: mắng" },
           { "label": "Thanh nhẹ", "value": "Ngắn, nhẹ, không dấu", "example": "吗 ma: trợ từ hỏi" }
         ] },
-        { "type": "text", "title": "So với tiếng Việt", "body": "Thanh 1 gần thanh ngang (ma). Thanh 2 gần thanh sắc (má). Thanh 4 gần thanh nặng kéo xuống dứt khoát, mạnh hơn thanh huyền. Thanh 3 là thanh khó nhất: khi đứng cuối câu hoặc đứng riêng thì xuống thấp rồi lên, còn đứng trước thanh khác thì chỉ cần xuống thấp (gọi là thanh 3 nửa)." },
+        { "type": "text", "title": "So với tiếng Việt", "body": "Thanh 1 gần thanh ngang (ma) nhưng giữ ở tông cao hơn giọng nói thường và kéo đều. Thanh 2 gần thanh sắc (má). Thanh 4 bắt đầu từ tông cao rồi rơi dứt khoát (khác thanh huyền, vốn bắt đầu từ tông thấp). Thanh 3 là thanh khó nhất: khi đứng cuối câu hoặc đứng riêng thì xuống thấp rồi lên, còn đứng trước thanh khác thì chỉ cần xuống thấp (gọi là thanh 3 nửa)." },
         { "type": "tip", "title": "Lỗi hay gặp", "items": [
           "Đọc thanh 3 như thanh hỏi tiếng Việt (lên cao ngay): phải xuống thấp trước.",
           "Quên thanh nhẹ ở âm tiết thứ hai (như 妈妈, 谢谢): đọc ngắn và nhẹ, không nhấn.",
@@ -105,7 +105,7 @@
         { "type": "tip", "title": "Chỗ dễ nhầm", "items": [
           "-n và -ng khác nhau hoàn toàn: shān (núi) khác shāng (thương).",
           "Dấu cách ' dùng để tách âm tiết khi dễ đọc nhầm: nǚ'ér.",
-          "j, q, x đi với ü nhưng viết u: qù đọc là qü."
+          "j, q, x, y đi với ü đều viết u (bỏ hai chấm): qù đọc là qü, yuè đọc là yüè."
         ] }
       ]
     },
@@ -120,7 +120,7 @@
           { "label": "一 trước thanh 4", "value": "yī thành yí", "example": "一个 yí gè" },
           { "label": "一 trước thanh 1, 2, 3", "value": "yī thành yì", "example": "一天 yì tiān, 一年 yì nián, 一点 yì diǎn" }
         ] },
-        { "type": "text", "title": "Khi nào 一 giữ nguyên yī", "body": "Khi đứng một mình, đếm số, đọc số điện thoại hoặc ở cuối từ thì 一 giữ thanh 1: 一, 十一, 第一. Ghi chú: quy tắc này đã được app tự áp dụng khi hiển thị pinyin, bạn chỉ cần nghe và đọc theo." },
+        { "type": "text", "title": "Khi nào 一 giữ nguyên yī", "body": "Khi đứng một mình, đếm số, đọc số điện thoại hoặc ở cuối từ thì 一 giữ thanh 1: 一, 十一, 第一, 一月, 星期一. Ghi chú: quy tắc này đã được app tự áp dụng khi hiển thị pinyin, bạn chỉ cần nghe và đọc theo." },
         { "type": "examples", "title": "Ví dụ", "items": [
           { "text": "你好吗？", "translation": "Bạn khỏe không?", "target": "" },
           { "text": "他不是老师。", "translation": "Anh ấy không phải thầy giáo.", "target": "" },
@@ -157,11 +157,12 @@
           { "label": "Phẩy trước mác", "value": "Nét phẩy viết trước nét mác", "example": "人: phẩy rồi mác" },
           { "label": "Trên trước dưới", "value": "Phần trên rồi phần dưới", "example": "三 sān" },
           { "label": "Trái trước phải", "value": "Phần trái rồi phần phải", "example": "明 míng" },
+          { "label": "Giữa trước hai bên", "value": "Nét giữa rồi hai bên", "example": "小 xiǎo" },
           { "label": "Ngoài trước trong", "value": "Khung ngoài rồi bên trong", "example": "月 yuè" },
           { "label": "Vào nhà rồi đóng cửa", "value": "Viết nét trong rồi đóng nét đáy", "example": "国 guó" }
         ] },
         { "type": "list", "title": "Nét cơ bản", "items": [
-          "Ngang, sổ, phẩy, mác (chấm), hất lên.",
+          "Ngang, sổ, phẩy, mác, chấm, hất.",
           "Móc, gập: nét có góc rẽ, như trong 口 và 马.",
           "Mỗi chữ có số nét cố định: 人 hai nét, 大 ba nét, 学 tám nét."
         ] },
@@ -282,14 +283,14 @@
       "title": "Số từ và lượng từ", "english": "Numbers and measure words",
       "summary": "Giữa số từ và danh từ phải có lượng từ. 个 dùng được cho rất nhiều danh từ, nhưng sách và đồ vật có lượng từ riêng.",
       "blocks": [
-        { "type": "formula", "title": "Lượng từ HSK1", "rows": [
+        { "type": "formula", "title": "Lượng từ thường gặp", "rows": [
           { "label": "个 gè", "value": "Lượng từ chung", "example": "一个人, 三个苹果" },
           { "label": "本 běn", "value": "Sách, vở", "example": "一本书" },
           { "label": "件 jiàn", "value": "Quần áo, sự việc", "example": "一件衣服" },
           { "label": "杯 bēi", "value": "Cốc (đơn vị đựng)", "example": "一杯茶" },
           { "label": "口 kǒu", "value": "Số người trong nhà", "example": "我家有四口人。" }
         ] },
-        { "type": "text", "title": "Cấu trúc", "body": "Số từ + lượng từ + danh từ. Với \"hai\": nói 两 liǎng trước lượng từ (两个人), còn 二 èr dùng khi đếm, đọc số. Giá tiền: 块 kuài là đồng, 一块 là một đồng." },
+        { "type": "text", "title": "Cấu trúc", "body": "Số từ + lượng từ + danh từ. Với \"hai\": nói 两 liǎng trước lượng từ (两个人), còn 二 èr dùng khi đếm, đọc số. Giá tiền: 块 kuài là tệ (nhân dân tệ), 一块 là một tệ." },
         { "type": "examples", "title": "Ví dụ", "items": [
           { "text": "我想买三个苹果。", "translation": "Tôi muốn mua ba quả táo.", "target": "" },
           { "text": "他有两本汉语书。", "translation": "Anh ấy có hai quyển sách tiếng Trung.", "target": "" },
@@ -300,7 +301,7 @@
     {
       "id": "zh-g-time", "topicId": "zt:topic:nguphap2",
       "title": "Thời gian đứng trước động từ", "english": "Time words",
-      "summary": "Từ chỉ thời gian đứng sau chủ ngữ (hoặc đầu câu), trước động từ. Giờ nói bằng 点, phút bằng 分钟.",
+      "summary": "Từ chỉ thời gian đứng sau chủ ngữ (hoặc đầu câu), trước động từ. Giờ nói bằng 点, số phút trong giờ bằng 分 (八点十五分), khoảng thời gian bằng 分钟 (十五分钟).",
       "blocks": [
         { "type": "formula", "title": "Mẫu câu", "rows": [
           { "label": "Chủ + thời gian + động từ", "value": "Làm gì vào lúc nào", "example": "我七点去学校。" },
@@ -328,7 +329,7 @@
           { "label": "Nơi chốn + 有 + vật", "value": "Ở đó có", "example": "桌子上有一本书。" },
           { "label": "Vật / người + 在 + nơi chốn", "value": "Ở đâu", "example": "他在学校。" }
         ] },
-        { "type": "text", "title": "Phân biệt", "body": "Hỏi \"có gì\" thì nơi chốn đứng đầu rồi mới đến 有. Hỏi \"ở đâu\" thì vật hoặc người đứng đầu rồi mới đến 在. So sánh: 桌子上有书 (trên bàn có sách) và 书在桌子上 (sách ở trên bàn)." },
+        { "type": "text", "title": "Phân biệt", "body": "Hỏi \"có gì\" thì nơi chốn đứng đầu rồi mới đến 有. Hỏi \"ở đâu\" thì vật hoặc người đứng đầu rồi mới đến 在. So sánh: 桌子上有书 (trên bàn có sách) và 书在桌子上 (sách ở trên bàn). Lưu ý: từ chỉ vị trí (上, 下, 里, 前面, 后面) đặt sau danh từ, ngược với tiếng Việt: 学校前面 là \"phía trước trường\"." },
         { "type": "examples", "title": "Ví dụ", "items": [
           { "text": "商店在医院前面。", "translation": "Cửa hàng ở phía trước bệnh viện.", "target": "" },
           { "text": "学校里有一个商店。", "translation": "Trong trường có một cửa hàng.", "target": "" }
@@ -443,15 +444,15 @@
     {
       "id": "zh-d-shop", "topicId": "zt:topic:hoithoai",
       "title": "Mua sắm và giá tiền", "english": "Shopping",
-      "summary": "Hỏi giá bằng 多少钱, đếm đồ bằng lượng từ. Đồng tiền nói miệng là 块.",
+      "summary": "Hỏi giá bằng 多少钱, đếm đồ bằng lượng từ. Nhân dân tệ nói miệng là 块.",
       "blocks": [
         { "type": "formula", "title": "Mẫu câu", "rows": [
           { "label": "这个多少钱？", "value": "Cái này bao nhiêu tiền?", "example": "三块五。" },
           { "label": "我想买...", "value": "Tôi muốn mua...", "example": "我想买五个苹果。" },
-          { "label": "太贵了！", "value": "Đắt quá!", "example": "Dùng để trả giá." }
+          { "label": "太多了！", "value": "Nhiều quá!", "example": "Dùng khi thấy số lượng quá nhiều." }
         ] },
         { "type": "examples", "title": "Hội thoại", "items": [
-          { "text": "A：苹果多少钱？B：一个三块。A：我想买两个。", "translation": "A: Táo bao nhiêu tiền? B: Một quả ba đồng. A: Tôi muốn mua hai quả.", "target": "" }
+          { "text": "A：苹果多少钱？B：一个三块。A：我想买两个。", "translation": "A: Táo bao nhiêu tiền? B: Một quả ba tệ. A: Tôi muốn mua hai quả.", "target": "" }
         ] }
       ]
     },
@@ -496,7 +497,7 @@
           { "label": "...在...前面", "value": "... ở phía trước ...", "example": "商店在学校前面。" }
         ] },
         { "type": "examples", "title": "Hội thoại", "items": [
-          { "text": "A：今天天气怎么样？B：很冷，还下雨。", "translation": "A: Hôm nay thời tiết thế nào? B: Rất lạnh, còn mưa nữa.", "target": "" },
+          { "text": "A：今天天气怎么样？B：很冷，下雨了。", "translation": "A: Hôm nay thời tiết thế nào? B: Rất lạnh, trời mưa rồi.", "target": "" },
           { "text": "A：请问，医院在哪儿？B：医院在商店后面。", "translation": "A: Xin hỏi, bệnh viện ở đâu? B: Bệnh viện ở phía sau cửa hàng.", "target": "" }
         ] }
       ]

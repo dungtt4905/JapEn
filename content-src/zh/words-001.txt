@@ -3,7 +3,7 @@
 # chữ Hán|pinyin|từ loại|Hán Việt|nghĩa Việt|nghĩa Anh|ví dụ 1|dịch 1|ví dụ 2|dịch 2   (【】 đánh dấu đoạn chứa từ)
 # Ví dụ viết chữ Hán thuần: pinyin được gắn khi đóng gói từ bảng từ (content-src/zh/lexicon.tsv và chính các file words).
 # Từ loại: n v adj adv pron num mw part prep conj intj. Biến điệu 不 và 一 tự xử lý khi gắn pinyin.
-你|nǐ|pron|NỈ|bạn, anh, chị (ngôi thứ hai)|you|【你】是老师吗？|Bạn là giáo viên à?|【你】叫什么名字？|Bạn tên là gì?
+你|nǐ|pron|NHĨ|bạn, anh, chị (ngôi thứ hai)|you|【你】是老师吗？|Bạn là giáo viên à?|【你】叫什么名字？|Bạn tên là gì?
 我|wǒ|pron|NGÃ|tôi, tớ|I, me|【我】是学生。|Tôi là học sinh.|【我】想喝茶。|Tôi muốn uống trà.
 他|tā|pron|THA|anh ấy, ông ấy, cậu ấy|he, him|【他】是我的朋友。|Anh ấy là bạn của tôi.|【他】在学校。|Cậu ấy ở trường.
 她|tā|pron|THA|cô ấy, chị ấy, bà ấy|she, her|【她】是我的老师。|Cô ấy là giáo viên của tôi.|【她】很漂亮。|Cô ấy rất xinh.
