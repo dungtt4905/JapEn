@@ -194,3 +194,10 @@ Bổ sung cho `spec.md`. Chỗ nào khác đặc tả thì theo file này.
   cột mốc, lời nhắc và nhắc cuối ngày; tiến độ vẫn giữ. Thêm/bớt trong Cài đặt → "Chủ đề đang học". Lịch thói quen
   tính lại theo các khu đang chọn, kể cả những ngày đã qua. Cấp độ JLPT chỉ hỏi khi có chọn tiếng Nhật. Lưu ở khóa
   `areas` của DataStore và trong bản sao lưu (bản sao lưu cũ không có thì giữ lựa chọn hiện tại).
+
+## Khu tiếng Trung (HSK1)
+- Dùng lại bảng `ja_word` (kana = pinyin, hanViet = âm Hán Việt) và cú pháp `漢字{cách đọc}` cho pinyin; không đổi schema.
+- Pinyin gắn tự động và kiểm tra bằng công cụ, không gõ tay; ghi theo cách đọc thực tế (biến điệu).
+- Đọc chữ bằng giọng zh-CN đọc thẳng chữ Hán, không đọc pinyin.
+- Từ chức năng (trợ từ, giới từ, liên từ, thán từ) gộp một nhóm khi chọn đáp án nhiễu vì mỗi loại quá ít từ.
+- Nội dung do Claude soạn, chưa có người thẩm định: xem docs/KE_HOACH_TIENG_TRUNG.md.

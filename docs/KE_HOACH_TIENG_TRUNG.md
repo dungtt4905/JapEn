@@ -1,0 +1,27 @@
+# Kế hoạch khu tiếng Trung (HSK1)
+
+Khu mới `Area.ZH` cho người mới hoàn toàn. Mô hình giống khu Logistics: sổ tay có lịch đọc, quiz cuối bài, câu luyện mở dần theo bài đã đọc.
+
+## Lộ trình (27 bài, 6 nhóm)
+1. Phát âm: pinyin, bốn thanh, thanh mẫu, vận mẫu, biến điệu.
+2. Chữ Hán: giản thể và Hán Việt, nét, bộ thủ.
+3. Ngữ pháp: 10 bài (是, 吗/呢, 很, 不/没, lượng từ, thời gian, 有/在, 想/会/能, 了, 的).
+4. Hội thoại: 7 bài (chào, giới thiệu, gia đình, mua sắm, giờ giấc, ăn uống, thời tiết).
+5. Ôn và thi thử.
+
+## Nội dung hiện có
+- 149 từ HSK1 (`content-src/zh/words-001..006.txt`), 2 ví dụ mỗi từ.
+- 81 câu quiz cuối bài (`review-001.txt`), 96 câu luyện (`questions-001.txt`, 22 câu nghe).
+- Sổ tay `guide.json`. Mục `unlock` ánh xạ chủ điểm → bài cần đọc xong.
+
+## Cách làm
+- Chỉ viết chữ Hán thường; `tools/content/zh.mjs` gắn pinyin từ bảng từ (các file words + `lexicon.tsv`), kiểm tra dấu thanh, số âm tiết, biến điệu 不/一/3+3.
+- Chữ chưa có trong bảng sẽ báo lỗi khi build: thêm vào `lexicon.tsv`.
+- Dữ liệu dùng lại bảng `ja_word`, `toeic_*`, không đổi schema.
+
+## Chưa làm / cần người xem
+- Âm Hán Việt và nghĩa do Claude soạn, chưa được người bản ngữ hoặc giáo viên thẩm định. Một số chữ hiếm (喂, 她, 爸, 很, 吃, 喝, 这, 呢, 没) cần kiểm tra.
+- Chưa có khối `sounds` và `tones` (vẽ đường thanh điệu, bấm nghe) trong sổ tay: hiện dùng bảng `formula`.
+- Chưa có theme riêng (Scene.CHINA, cờ, màu); khu dùng giao diện chung.
+- Cấu trúc đề HSK1 ghi theo hiểu biết chung, cần đối chiếu thông báo chính thức mới nhất.
+- Nội dung HSK2 trở lên chưa có.
