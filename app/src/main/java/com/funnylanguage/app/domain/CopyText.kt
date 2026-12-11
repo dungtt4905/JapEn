@@ -37,6 +37,22 @@ object CopyText {
         }
     }.trimEnd()
 
+    /**
+     * Hỏi AI về một chữ trên flashcard chiết tự. Chưa lật thẻ thì chỉ gửi chữ. Mẹo ghi nhớ của tài liệu
+     * không gửi đi, để người học còn tự đối chiếu.
+     */
+    fun kanji(kanji: Kanji, revealed: Boolean): String = buildString {
+        appendLine("Hãy giải thích bằng tiếng Việt chữ Hán tiếng Nhật dưới đây (đề JLPT ${kanji.level}).")
+        appendLine("Nêu âm Hán Việt, nghĩa, âm on/kun, các bộ phận cấu thành, chữ dễ nhầm và 3 từ ví dụ.")
+        appendLine()
+        appendLine("Chữ: ${kanji.char}")
+        if (revealed) {
+            appendLine("Âm Hán Việt: ${kanji.hanViet}")
+            appendLine("Nghĩa trong app: ${kanji.meaning}")
+            if (kanji.on.isNotEmpty()) appendLine("Âm On: ${kanji.on}")
+        }
+    }.trimEnd()
+
     /** [selected] là vị trí (từ 0) người dùng đã chọn, null nếu chưa trả lời. */
     fun build(question: Question, selected: Int? = null): String = buildString {
         val language = when (question.area) {

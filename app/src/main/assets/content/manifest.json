@@ -1,5 +1,5 @@
 {
-  "version": 47,
+  "version": 48,
   "files": [
     {
       "type": "ja_word",
@@ -20,6 +20,10 @@
     {
       "type": "n2_pattern",
       "path": "ja/grammar-n1.json"
+    },
+    {
+      "type": "kanji",
+      "path": "ja/kanji.json"
     },
     {
       "type": "toeic_topic",

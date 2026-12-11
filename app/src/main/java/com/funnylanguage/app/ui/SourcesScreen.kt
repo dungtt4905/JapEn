@@ -40,8 +40,14 @@ private val SOURCES = listOf(
             "bằng kuromoji (Apache License 2.0, từ điển IPADIC) rồi rà lại, có thể còn sai.",
     ),
     Source(
+        "Chiết tự Hán tự",
+        "Chữ Hán, âm Hán Việt, nghĩa, âm On và mẹo ghi nhớ chép từ tài liệu \"Hán tự Tanoshii\" của Hinxu Tanoshii " +
+            "do người dùng cung cấp, giữ nguyên nội dung. Chỉ dùng cho việc học cá nhân, không thuộc giấy phép " +
+            "Creative Commons. Tài liệu là bản scan nên chữ gõ lại có thể còn sai.",
+    ),
+    Source(
         "Nội dung soạn riêng",
-        "Trừ phần N1: nghĩa tiếng Việt, âm Hán Việt, ví dụ, ngữ pháp và câu hỏi do Claude (Anthropic) soạn, " +
+        "Trừ phần N1 và chiết tự: nghĩa tiếng Việt, âm Hán Việt, ví dụ, ngữ pháp và câu hỏi do Claude (Anthropic) soạn, " +
             "chưa được người thứ hai rà soát, có thể còn sai sót. Hãy dùng \"Báo nghi sai\" khi thấy lỗi. " +
             "Không chép từ sách hay đề thi có bản quyền.",
     ),

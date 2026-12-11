@@ -7,6 +7,7 @@ import { createInterface } from 'node:readline';
 import { pathToFileURL } from 'node:url';
 import { checkN1Pattern, checkN1Word } from './n1-check.mjs';
 import { buildZh } from './zh-build.mjs';
+import { buildKanji } from './kanji.mjs';
 import {
   buildPattern, checkBjtQuestion, checkEnWord, checkJaWord, checkLogiQuestion, checkLogiWord, checkPattern,
   checkToeicQuestion, furiganaPairs, parseBjtText, parseEnLine, parseJaLine, parseLogiLine, parseToeicText, validId,
@@ -466,6 +467,9 @@ for (const [name, quiz] of [
   }
 }
 
+// Chiết tự: chép từ tài liệu scan, giữ nguyên nội dung nên chỉ kiểm tra định dạng và số lượng.
+const kanji = buildKanji(errors);
+
 console.log(`Lỗi: ${errors.length} · Cảnh báo: ${warnings.length}`);
 [...errors.map((e) => `LỖI ${e}`), ...warnings.map((w) => `CẢNH BÁO ${w}`)].forEach((m) => console.log(m));
 if (errors.length) process.exit(1);
@@ -480,6 +484,7 @@ const itemsJson = (items) => `{"items":[\n${items.map((i) => JSON.stringify(i)).
 // Thứ tự trong file là thứ tự học; theo danh sách ứng viên để đợt sau nối tiếp được.
 ja.sort((a, b) => candidateIds.get(a.id) - candidateIds.get(b.id));
 write('ja/words.json', itemsJson(ja));
+write('ja/kanji.json', itemsJson(kanji));
 write('ja/words-n1.json', itemsJson(n1Words));
 write('ja/grammar-n1.json', itemsJson(n1Patterns));
 write('en/words.json', itemsJson(en));
@@ -506,6 +511,7 @@ write('manifest.json', `${JSON.stringify({
     { type: 'en_word', path: 'en/words.json' },
     { type: 'n2_pattern', path: 'ja/grammar.json' },
     { type: 'n2_pattern', path: 'ja/grammar-n1.json' },
+    { type: 'kanji', path: 'ja/kanji.json' },
     { type: 'toeic_topic', path: 'en/topics.json' },
     { type: 'toeic_question', path: 'en/questions.json' },
     { type: 'ja_word', path: 'bjt/words.json' },

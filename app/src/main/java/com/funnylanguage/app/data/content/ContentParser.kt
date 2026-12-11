@@ -4,6 +4,7 @@ import com.funnylanguage.app.data.db.EnWordEntity
 import com.funnylanguage.app.data.db.Example
 import com.funnylanguage.app.data.db.GrammarPatternEntity
 import com.funnylanguage.app.data.db.GrammarQuestionEntity
+import com.funnylanguage.app.data.db.JaKanjiEntity
 import com.funnylanguage.app.data.db.JaWordEntity
 import com.funnylanguage.app.data.db.ToeicQuestionEntity
 import com.funnylanguage.app.data.db.ToeicTopicEntity
@@ -28,6 +29,7 @@ data class ContentBundle(
     val grammarQuestions: List<GrammarQuestionEntity>,
     val toeicTopics: List<ToeicTopicEntity>,
     val toeicQuestions: List<ToeicQuestionEntity>,
+    val kanji: List<JaKanjiEntity> = emptyList(),
 )
 
 /**
@@ -45,6 +47,7 @@ class ContentParser(private val source: ContentSource) {
         val patterns = items<PatternJson>(manifest, FileType.N2_PATTERN)
         val topics = items<ToeicTopicJson>(manifest, FileType.TOEIC_TOPIC)
         val toeic = items<ToeicQuestionJson>(manifest, FileType.TOEIC_QUESTION)
+        val kanji = items<KanjiJson>(manifest, FileType.KANJI)
 
         val seen = HashSet<String>()
         fun unique(id: String) = require(seen.add(id)) { "ID trùng: $id" }
@@ -65,6 +68,11 @@ class ContentParser(private val source: ContentSource) {
             filled(it.id, it.word, it.kana, it.pos, it.meaningVi, it.meaningEn)
             // Ví dụ N1 chuyển từ file Excel có câu không chứa nguyên từ nên đoạn đích được để trống.
             examples(it.id, it.examples, targetOptional = it.level == JlptLevel.N1)
+        }
+        kanji.forEach {
+            itemId(it.id, ContentType.KANJI)
+            filled(it.id, it.kanji, it.hanViet, it.meaning)
+            require(it.kanji.codePointCount(0, it.kanji.length) == 1) { "${it.id}: mỗi mục là một chữ" }
         }
         en.forEach {
             oneOf(it.id, ContentType.EN_WORD, ContentType.LOGI_WORD)
@@ -128,6 +136,9 @@ class ContentParser(private val source: ContentSource) {
                 p.questions.map {
                     GrammarQuestionEntity(it.id, p.id, it.context, it.prompt, it.options, it.answerIndex, it.explanation)
                 }
+            },
+            kanji = kanji.mapIndexed { i, k ->
+                JaKanjiEntity(k.id, k.kanji, k.hanViet, k.meaning, k.on, k.mnemonics, i, level = k.level)
             },
             toeicTopics = topics.mapIndexed { i, t -> ToeicTopicEntity(t.id, t.name, t.structure, i) },
             toeicQuestions = toeic.mapIndexed { i, q ->

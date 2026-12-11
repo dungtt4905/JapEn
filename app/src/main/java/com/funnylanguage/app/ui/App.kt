@@ -34,6 +34,7 @@ import com.funnylanguage.app.ui.game.RainRoute
 import com.funnylanguage.app.ui.game.ScrambleRoute
 import com.funnylanguage.app.ui.session.CustomQuizRoute
 import com.funnylanguage.app.ui.session.GrammarRoute
+import com.funnylanguage.app.ui.session.KanjiRoute
 import com.funnylanguage.app.ui.session.SessionRoute
 import com.funnylanguage.app.ui.session.TopicSessionRoute
 import kotlinx.coroutines.launch
@@ -98,6 +99,8 @@ private object Routes {
     const val SOURCES = "sources"
     const val TOPICS = "topics"
     const val GUIDE = "guide"
+    const val KANJI_TABLE = "kanjitable"
+    fun kanji(extra: Boolean) = "kanji/$extra"
     fun guide(area: Area) = "guide/${area.name}"
     fun topic(id: String) = "topic/$id"
     fun topicVocab(id: String, extra: Boolean) = "topic/$id/vocab/$extra"
@@ -188,6 +191,8 @@ private fun Navigation(container: AppContainer) {
                 onRain = { entry.go(nav, Routes.rain(area)) },
                 onAdventure = { entry.go(nav, Routes.adventure(area)) },
                 onTown = { entry.go(nav, Routes.town(area)) },
+                onKanji = { entry.go(nav, Routes.kanji(it)) },
+                onKanjiTable = { entry.go(nav, Routes.KANJI_TABLE) },
             )
         }
         composable("area/{area}/starred") { entry ->
@@ -205,6 +210,10 @@ private fun Navigation(container: AppContainer) {
         composable("vocab/{area}/{extra}") { entry ->
             SessionRoute(container, entry.area(), entry.extra()) { entry.back(nav) }
         }
+        composable("kanji/{extra}") { entry ->
+            KanjiRoute(container, entry.extra()) { entry.back(nav) }
+        }
+        composable(Routes.KANJI_TABLE) { entry -> KanjiTableScreen(container) { entry.back(nav) } }
         composable("grammar/{area}/{extra}") { entry ->
             GrammarRoute(container, entry.area(), entry.extra()) { entry.back(nav) }
         }

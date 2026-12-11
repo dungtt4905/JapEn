@@ -94,6 +94,8 @@ fun AreaScreen(
     onRain: () -> Unit = {},
     onAdventure: () -> Unit = {},
     onTown: () -> Unit = {},
+    onKanji: (extra: Boolean) -> Unit = {},
+    onKanjiTable: () -> Unit = {},
 ) {
     val settings by container.settings.settings.collectAsState(Settings())
     val chosen = settings.area(area)
@@ -108,6 +110,9 @@ fun AreaScreen(
         QuestionBank.of(area)?.let { container.grammar.toeicOverview(it) }
     }
     val starred = rememberOnResume(reload.intValue) { container.study.starred(area) }
+    val kanji = rememberOnResume(chosen, settings.jaLevel) {
+        if (area == Area.JA) container.kanji.overview() else null
+    }
     val scope = rememberCoroutineScope()
     val guide = if (QuestionBank.of(area) != null) rememberGrammarGuide(container, area) else null
     var guideLesson by rememberSaveable { mutableStateOf<String?>(null) }
@@ -137,6 +142,7 @@ fun AreaScreen(
         }
 
         VocabCard(area, overview, onVocab)
+        if (kanji != null) KanjiCard(kanji, onKanji, onKanjiTable)
         val best by container.settings.bestScramble(area).collectAsState(0)
         val bestRain by container.settings.bestRain(area).collectAsState(0)
         val journey by container.settings.adventure(area).collectAsState(AdventureProgress())

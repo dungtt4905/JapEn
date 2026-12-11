@@ -17,6 +17,7 @@ interface ContentDao {
     @Upsert suspend fun upsertGrammarQuestions(items: List<GrammarQuestionEntity>)
     @Upsert suspend fun upsertToeicTopics(items: List<ToeicTopicEntity>)
     @Upsert suspend fun upsertToeicQuestions(items: List<ToeicQuestionEntity>)
+    @Upsert suspend fun upsertKanji(items: List<JaKanjiEntity>)
 
     @Query("UPDATE ja_word SET retired = 1") suspend fun retireJaWords()
     @Query("UPDATE en_word SET retired = 1") suspend fun retireEnWords()
@@ -24,6 +25,10 @@ interface ContentDao {
     @Query("UPDATE grammar_question SET retired = 1") suspend fun retireGrammarQuestions()
     @Query("UPDATE toeic_topic SET retired = 1") suspend fun retireToeicTopics()
     @Query("UPDATE toeic_question SET retired = 1") suspend fun retireToeicQuestions()
+    @Query("UPDATE ja_kanji SET retired = 1") suspend fun retireKanji()
+
+    @Query("SELECT * FROM ja_kanji WHERE retired = 0 ORDER BY sortOrder")
+    suspend fun kanji(): List<JaKanjiEntity>
 
     @Query("SELECT * FROM ja_word WHERE id = :id")
     suspend fun jaWord(id: String): JaWordEntity?

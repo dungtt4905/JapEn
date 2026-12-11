@@ -56,7 +56,10 @@ enum class ContentType(val prefix: String, val area: Area) {
      */
     ZH_WORD("z:", Area.ZH),
     ZH_QUESTION("zq:", Area.ZH),
-    ZH_REVIEW("zb:", Area.ZH);
+    ZH_REVIEW("zb:", Area.ZH),
+
+    /** Chữ Hán của phần Chiết tự khu tiếng Nhật (bảng ja_kanji); lịch ôn tách khỏi từ vựng. */
+    KANJI("k:", Area.JA);
 
     companion object {
         /** Loại câu quiz cuối bài của khu học theo lộ trình sổ tay; null với khu khác. */

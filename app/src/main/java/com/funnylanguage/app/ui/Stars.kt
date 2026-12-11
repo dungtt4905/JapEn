@@ -119,6 +119,7 @@ private val ContentType.group: String
         ContentType.JA_WORD, ContentType.EN_WORD, ContentType.CUSTOM_WORD, ContentType.BJT_WORD, ContentType.LOGI_WORD,
         ContentType.ZH_WORD -> "Từ"
         ContentType.N2_PATTERN -> "Ngữ pháp"
+        ContentType.KANJI -> "Chữ Hán"
         ContentType.TOEIC_QUESTION, ContentType.CUSTOM_QUESTION, ContentType.BJT_QUESTION, ContentType.LOGI_QUESTION,
         ContentType.BJT_REVIEW, ContentType.LOGI_REVIEW, ContentType.ZH_QUESTION, ContentType.ZH_REVIEW -> "Câu hỏi"
     }

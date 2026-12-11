@@ -21,7 +21,7 @@ Giấy phép dưới đây áp dụng cho **dữ liệu** trong `app/src/main/as
 
 ## Nội dung soạn riêng
 
-Trừ phần N1: nghĩa tiếng Việt, âm Hán Việt, ví dụ, ngữ pháp và câu hỏi do Claude (Anthropic) soạn, chưa được
+Trừ phần N1 và Chiết tự: nghĩa tiếng Việt, âm Hán Việt, ví dụ, ngữ pháp và câu hỏi do Claude (Anthropic) soạn, chưa được
 người thứ hai rà soát, có thể còn sai sót. Không chép từ sách hay đề thi có bản quyền.
 
 ## Dữ liệu N1
@@ -29,6 +29,12 @@ người thứ hai rà soát, có thể còn sai sót. Không chép từ sách h
 Từ vựng và ngữ pháp N1 (`content-src/ja/n1-*`, `assets/content/ja/*-n1.json`) lấy từ file Excel do chủ dự án cung cấp.
 Giấy phép Creative Commons ở dưới không áp dụng cho phần này.
 Furigana còn thiếu được gắn tự động bằng kuromoji (Apache License 2.0, từ điển IPADIC) rồi rà lại.
+
+## Dữ liệu chiết tự
+
+Phần Chiết tự (`content-src/ja/kanji/`, `assets/content/ja/kanji.json`) chép từ tài liệu chiết tự N3, N2, N1 của
+Hinxu Tanoshii do chủ dự án cung cấp. Mẹo ghi nhớ giữ nguyên văn. Giấy phép Creative Commons ở dưới không áp dụng
+cho phần này; muốn chia sẻ app ra ngoài thì cần được tác giả tài liệu đồng ý.
 
 ## Giấy phép dữ liệu
 

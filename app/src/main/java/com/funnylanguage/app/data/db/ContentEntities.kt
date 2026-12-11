@@ -104,5 +104,19 @@ data class ToeicQuestionEntity(
     @ColumnInfo(defaultValue = "0") val listening: Boolean = false,
 )
 
+/** Chữ Hán của phần Chiết tự; [mnemonics] là mẹo ghi nhớ nguyên văn tài liệu. */
+@Entity(tableName = "ja_kanji")
+data class JaKanjiEntity(
+    @PrimaryKey val id: String,
+    val kanji: String,
+    val hanViet: String,
+    val meaning: String,
+    val onReading: String,
+    val mnemonics: List<String>,
+    val sortOrder: Int,
+    val retired: Boolean = false,
+    val level: JlptLevel,
+)
+
 @Entity(tableName = "content_meta")
 data class ContentMetaEntity(@PrimaryKey val id: Int = 0, val version: Int)

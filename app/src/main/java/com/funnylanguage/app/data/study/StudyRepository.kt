@@ -262,8 +262,11 @@ class StudyRepository(
         val titles = HashMap<String, String>()
         words(area).forEach { titles[it.id] = "${it.headword} — ${it.meaningVi}" }
         when (area) {
-            Area.JA -> content.patterns().forEach {
-                titles[it.id] = "${Furigana.plain(it.pattern)} — ${Furigana.plain(it.meaningVi)}"
+            Area.JA -> {
+                content.patterns().forEach {
+                    titles[it.id] = "${Furigana.plain(it.pattern)} — ${Furigana.plain(it.meaningVi)}"
+                }
+                content.kanji().forEach { titles[it.id] = "${it.kanji} — ${it.hanViet} · ${it.meaning}" }
             }
             Area.BJT -> (content.bjtQuestions() + content.bjtReviewQuestions()).forEach { titles[it.id] = Furigana.plain(it.prompt) }
             Area.LOGI -> (content.logiQuestions() + content.logiReviewQuestions()).forEach { titles[it.id] = it.prompt }
@@ -284,6 +287,7 @@ class StudyRepository(
                 content.grammarQuestions().forEach {
                     titles[it.id] = "Câu hỏi ngữ pháp: ${Furigana.plain(it.prompt)}"
                 }
+                content.kanji().forEach { titles[it.id] = "Chữ Hán ${it.kanji} — ${it.hanViet}" }
             }
             Area.BJT -> {
                 content.bjtQuestions().forEach { titles[it.id] = "Câu BJT: ${Furigana.plain(it.prompt)}" }
@@ -324,6 +328,7 @@ class StudyRepository(
             ContentType.LOGI_QUESTION, ContentType.LOGI_REVIEW -> error("Câu Logistics không có nghĩa để sửa")
             ContentType.ZH_WORD -> content.zhWords().first { it.id == itemId }.let { it.meaningVi to it.meaningEn }
             ContentType.ZH_QUESTION, ContentType.ZH_REVIEW -> error("Câu tiếng Trung không có nghĩa để sửa")
+            ContentType.KANJI -> error("Chữ Hán giữ nguyên theo tài liệu, không sửa nghĩa")
         }
         val vi = meaningVi.trim().takeIf { it.isNotEmpty() && it != original.first }
         val en = meaningEn.trim().takeIf { it.isNotEmpty() && it != original.second }

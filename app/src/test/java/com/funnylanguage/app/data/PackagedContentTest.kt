@@ -7,6 +7,8 @@ import com.funnylanguage.app.data.content.ContentParser
 import com.funnylanguage.app.domain.CopyText
 import com.funnylanguage.app.domain.Furigana
 import com.funnylanguage.app.domain.JlptLevel
+import com.funnylanguage.app.domain.Kanji
+import com.funnylanguage.app.domain.KanjiQuiz
 import com.funnylanguage.app.domain.Question
 import com.funnylanguage.app.domain.QuestionKind
 import com.funnylanguage.app.domain.QuizGenerator
@@ -116,6 +118,23 @@ class PackagedContentTest {
                 else -> "tiếng Anh"
             }
             assertTrue(q.itemId, language in text.lineSequence().first())
+        }
+    }
+
+    @Test
+    fun everyKanjiHasMnemonicAndQuestion() {
+        val all = bundle().kanji.map {
+            Kanji(it.id, it.kanji, it.hanViet, it.meaning, it.onReading, it.mnemonics, it.level)
+        }
+        assertEquals(995, all.count { it.level == JlptLevel.N2 })
+        assertEquals(530, all.count { it.level == JlptLevel.N1 })
+        val random = Random(5)
+        all.groupBy { it.level }.values.forEach { level ->
+            level.forEach { kanji ->
+                assertTrue(kanji.id, kanji.mnemonics.isNotEmpty() && kanji.mnemonics.none { it.isBlank() })
+                val question = KanjiQuiz.generate(kanji, level, random)!!
+                assertEquals(kanji.id, 4, question.options.toSet().size)
+            }
         }
     }
 

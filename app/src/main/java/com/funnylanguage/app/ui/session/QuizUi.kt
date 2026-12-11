@@ -233,6 +233,12 @@ fun Primary(label: String, onClick: () -> Unit) {
     BigButton(label, onClick)
 }
 
+/** Nút chính trong cặp nút đáy. */
+@Composable
+internal fun Primary(label: String, onClick: () -> Unit, modifier: Modifier) {
+    BigButton(label, onClick, modifier, contentPadding = pairPadding)
+}
+
 @Composable
 fun CopyButton(onClick: () -> Unit) {
     OutlinedButton(onClick, Modifier.fillMaxWidth().heightIn(min = 48.dp), shape = MaterialTheme.shapes.medium) {
@@ -323,13 +329,21 @@ fun QuestionBody(
         QuestionKind.SYNONYM -> "Chọn từ đồng nghĩa"
         QuestionKind.JA_GRAMMAR, QuestionKind.TOEIC_GRAMMAR, QuestionKind.BJT, QuestionKind.LOGI, QuestionKind.ZH,
         QuestionKind.CUSTOM -> "Chọn đáp án đúng"
+        QuestionKind.KANJI_MEANING -> "Chọn âm Hán Việt và nghĩa của chữ"
+        QuestionKind.KANJI_CHAR -> "Chọn chữ Hán đúng"
     }
     val sentence = question.kind == QuestionKind.TOEIC_GRAMMAR || question.kind == QuestionKind.BJT ||
         question.kind == QuestionKind.LOGI || question.kind == QuestionKind.ZH || question.kind == QuestionKind.CUSTOM
-    val promptStyle = if (sentence) {
-        MaterialTheme.typography.titleLarge
+    val promptStyle = when {
+        sentence -> MaterialTheme.typography.titleLarge
+        // Hỏi bằng một chữ Hán thì để thật to, đủ nhìn rõ từng nét.
+        question.kind == QuestionKind.KANJI_MEANING -> MaterialTheme.typography.displayLarge
+        else -> MaterialTheme.typography.headlineSmall
+    }
+    val optionStyle = if (question.kind == QuestionKind.KANJI_CHAR) {
+        MaterialTheme.typography.headlineMedium
     } else {
-        MaterialTheme.typography.headlineSmall
+        MaterialTheme.typography.bodyLarge
     }
     AppCard(tree = question.itemId.hashCode()) {
         Text(
@@ -419,7 +433,7 @@ fun QuestionBody(
                             )
                         }
                     }
-                    RubyText(option, ruby, Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
+                    RubyText(option, ruby, Modifier.weight(1f), style = optionStyle)
                 }
                 }
                 }

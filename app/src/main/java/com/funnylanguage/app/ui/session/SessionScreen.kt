@@ -274,11 +274,11 @@ private fun bottomActions(state: SessionScreenState, model: SessionViewModel): (
     }
 
 /** Lề trong hẹp cho cặp nút đáy: mỗi nút chỉ được một phần hàng. */
-private val pairPadding = PaddingValues(horizontal = 8.dp)
+internal val pairPadding = PaddingValues(horizontal = 8.dp)
 
 /** Một nút phụ bên trái và nút chính bên phải. */
 @Composable
-private fun TwoButtons(secondary: String, onSecondary: () -> Unit, primary: @Composable (Modifier) -> Unit) {
+internal fun TwoButtons(secondary: String, onSecondary: () -> Unit, primary: @Composable (Modifier) -> Unit) {
     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         OutlinedButton(
             onSecondary,

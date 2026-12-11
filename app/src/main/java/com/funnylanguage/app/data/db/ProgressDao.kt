@@ -27,6 +27,7 @@ interface ProgressDao {
             UNION ALL SELECT id FROM en_word WHERE retired = 0
             UNION ALL SELECT id FROM grammar_pattern WHERE retired = 0
             UNION ALL SELECT id FROM toeic_question WHERE retired = 0
+            UNION ALL SELECT id FROM ja_kanji WHERE retired = 0
         )
         """
     )

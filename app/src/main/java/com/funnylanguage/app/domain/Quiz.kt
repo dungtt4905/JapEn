@@ -28,6 +28,15 @@ enum class QuestionKind(val label: String, val explainRequest: String) {
         "Dịch câu kèm pinyin, giải thích vì sao đáp án đúng, vì sao từng đáp án sai, nêu điểm ngữ pháp HSK1 liên quan.",
     ),
 
+    KANJI_MEANING(
+        "Chữ Hán: chọn âm và nghĩa",
+        "Nêu âm Hán Việt, nghĩa, âm on/kun của chữ đúng, cách nhớ chữ và phân biệt với các chữ dễ nhầm.",
+    ),
+    KANJI_CHAR(
+        "Chữ Hán: chọn chữ",
+        "Nêu âm Hán Việt và nghĩa của từng chữ, chỉ ra bộ phận khác nhau giữa các chữ để phân biệt.",
+    ),
+
     /** Câu hỏi người dùng tự import. */
     CUSTOM("Trắc nghiệm", "Dịch câu, giải thích vì sao từng lựa chọn đúng hoặc sai."),
 }
@@ -130,7 +139,7 @@ object QuizGenerator {
                 question(word, kind, word.headword, correct, distractors, random)
             }
             QuestionKind.JA_GRAMMAR, QuestionKind.TOEIC_GRAMMAR, QuestionKind.BJT, QuestionKind.LOGI, QuestionKind.ZH,
-            QuestionKind.CUSTOM -> null
+            QuestionKind.CUSTOM, QuestionKind.KANJI_MEANING, QuestionKind.KANJI_CHAR -> null
         }
     }
 

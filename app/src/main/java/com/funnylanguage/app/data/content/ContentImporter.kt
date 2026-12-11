@@ -23,12 +23,14 @@ class ContentImporter(private val db: AppDatabase, source: ContentSource) {
             dao.retireGrammarQuestions()
             dao.retireToeicTopics()
             dao.retireToeicQuestions()
+            dao.retireKanji()
             dao.upsertJaWords(bundle.jaWords)
             dao.upsertEnWords(bundle.enWords)
             dao.upsertPatterns(bundle.patterns)
             dao.upsertGrammarQuestions(bundle.grammarQuestions)
             dao.upsertToeicTopics(bundle.toeicTopics)
             dao.upsertToeicQuestions(bundle.toeicQuestions)
+            dao.upsertKanji(bundle.kanji)
             dao.setMeta(ContentMetaEntity(version = bundle.version))
         }
         return ImportResult.IMPORTED

@@ -21,6 +21,7 @@ import androidx.sqlite.driver.AndroidSQLiteDriver
         ToeicTopicEntity::class,
         ToeicQuestionEntity::class,
         ContentMetaEntity::class,
+        JaKanjiEntity::class,
         ItemProgressEntity::class,
         ReviewLogEntity::class,
         MeaningOverrideEntity::class,
@@ -35,13 +36,14 @@ import androidx.sqlite.driver.AndroidSQLiteDriver
         CustomQuestionEntity::class,
         ItemMarkEntity::class,
     ],
-    version = 6,
+    version = 7,
     exportSchema = true,
     // Bản 2 thêm bảng chủ đề tự import; bản 3 thêm cột cho từ và mẫu tiếng Nhật; bản 4 thêm bảng đánh dấu sao;
-    // bản 5 thêm cột phiên âm cho từ tiếng Anh; bản 6 thêm cột nghe hiểu cho câu hỏi (khu BJT).
+    // bản 5 thêm cột phiên âm cho từ tiếng Anh; bản 6 thêm cột nghe hiểu cho câu hỏi (khu BJT);
+    // bản 7 thêm bảng chữ Hán (phần Chiết tự).
     autoMigrations = [
         AutoMigration(from = 1, to = 2), AutoMigration(from = 2, to = 3), AutoMigration(from = 3, to = 4),
-        AutoMigration(from = 4, to = 5), AutoMigration(from = 5, to = 6),
+        AutoMigration(from = 4, to = 5), AutoMigration(from = 5, to = 6), AutoMigration(from = 6, to = 7),
     ],
 )
 @ColumnTypeConverters(Converters::class)

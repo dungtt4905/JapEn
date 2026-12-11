@@ -15,3 +15,6 @@ local.properties
 
 # Giáo trình PDF quá nặng, chỉ giữ trên máy
 docs/hsk*/*.pdf
+
+# PDF chiết tự (bản scan nặng, không thuộc giấy phép của dự án)
+docs/chiet_tu_tieng_nhat/*.pdf

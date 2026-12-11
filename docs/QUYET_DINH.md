@@ -212,3 +212,14 @@ Bổ sung cho `spec.md`. Chỗ nào khác đặc tả thì theo file này.
 - Đọc chữ bằng giọng zh-CN đọc thẳng chữ Hán, không đọc pinyin.
 - Từ chức năng (trợ từ, giới từ, liên từ, thán từ) gộp một nhóm khi chọn đáp án nhiễu vì mỗi loại quá ít từ.
 - Nội dung do Claude soạn, chưa có người thẩm định: xem docs/KE_HOACH_TIENG_TRUNG.md.
+
+## Chiết tự tiếng Nhật (bản 2.20, ngày 11/12/2026)
+- Nguồn: 3 file PDF chiết tự (bản scan) trong `docs/chiet_tu_tieng_nhat/`, không đưa vào git. File N3 và N2 vào cấp N2
+  (995 chữ), file N1 vào cấp N1 (530 chữ). Chép tay vào `content-src/ja/kanji/`, đóng gói bằng `tools/content/kanji.mjs`.
+- **Mẹo ghi nhớ giữ nguyên văn**, kể cả lỗi chính tả, dấu và ngoặc trống. Không sửa, không rút gọn, không gom chỗ nghi
+  sai. Chữ lặp trong cùng một cấp gộp làm một và hiện cả hai mẹo. Dữ liệu khác cũng theo tài liệu; On ghi `0` hiện là
+  "không có". Ba ô nghĩa bị cắt trong bản scan được viết đủ: 軒, 曽, 適.
+- Học bằng thẻ lật và quiz hai chiều; mẹo hiện sau khi trả lời, không dùng làm đề vì nhiều mẹo chứa đáp án. Lịch ôn
+  1, 3, 7, 14, 30, 60 ngày như từ vựng, có đánh dấu sao. Chữ mới mỗi ngày 3/6/10 (Bận/Thường/Rảnh).
+- Không tính vào thói quen và chuỗi ngày.
+- Bản chép đã soát lại cột mẹo bằng mắt một lượt, nhưng chưa có người thứ hai đối chiếu.

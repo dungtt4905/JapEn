@@ -21,6 +21,7 @@ enum class FileType {
     @SerialName("n2_pattern") N2_PATTERN,
     @SerialName("toeic_topic") TOEIC_TOPIC,
     @SerialName("toeic_question") TOEIC_QUESTION,
+    @SerialName("kanji") KANJI,
 }
 
 @Serializable
@@ -39,6 +40,17 @@ data class JaWordJson(
     val level: JlptLevel = JlptLevel.DEFAULT,
     val synonyms: List<String> = emptyList(),
     val collocations: List<String> = emptyList(),
+)
+
+@Serializable
+data class KanjiJson(
+    val id: String,
+    val kanji: String,
+    val hanViet: String,
+    val meaning: String,
+    val on: String = "",
+    val mnemonics: List<String>,
+    val level: JlptLevel,
 )
 
 @Serializable
