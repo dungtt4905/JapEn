@@ -124,10 +124,13 @@ object TownRules {
     const val REWARD = 10
     const val LISTEN_MULTIPLIER = 2
     const val PERFECT_BONUS = 20
-    const val MAX_LEVEL = 3
+    const val MAX_LEVEL = 4
     const val SHIFTS_PER_LEVEL = 2
 
-    fun level(shifts: Int): Int = (1 + shifts / SHIFTS_PER_LEVEL).coerceAtMost(MAX_LEVEL)
+    /** Cấp 4 (câu dài, phải suy ra đáp án) có ở phố tiếng Nhật và tiếng Anh; BJT dừng ở cấp 3. */
+    fun maxLevel(area: Area): Int = if (area == Area.BJT) MAX_LEVEL - 1 else MAX_LEVEL
+
+    fun level(shifts: Int, area: Area): Int = (1 + shifts / SHIFTS_PER_LEVEL).coerceAtMost(maxLevel(area))
 
     fun earned(correct: Int, total: Int, listenOnly: Boolean): Int =
         correct * REWARD * (if (listenOnly) LISTEN_MULTIPLIER else 1) + if (correct == total) PERFECT_BONUS else 0
@@ -139,16 +142,31 @@ data class TownState(
     val unlocked: Set<TownPlace> = emptySet(),
     val shifts: Map<TownPlace, Int> = emptyMap(),
     val listenOnly: Boolean = false,
+    /** Số câu đúng nhiều nhất của từng bài nghe Part 3–4. */
+    val heard: Map<String, Int> = emptyMap(),
 ) {
     fun isOpen(place: TownPlace) = place.cost == 0 || place in unlocked
     fun shiftsAt(place: TownPlace) = shifts[place] ?: 0
-    fun level(place: TownPlace) = TownRules.level(shiftsAt(place))
+    fun level(place: TownPlace, area: Area) = TownRules.level(shiftsAt(place), area)
 
     /** Mở [place] bằng xu; null nếu đã mở hoặc không đủ xu. */
     fun unlock(place: TownPlace): TownState? {
         if (isOpen(place) || coins < place.cost) return null
         return copy(coins = coins - place.cost, unlocked = unlocked + place)
     }
+
+    /** Xu chỉ tính cho số câu đúng vượt thành tích cũ, để không làm lại bài đã thuộc mà kiếm xu. */
+    fun listeningReward(id: String, correct: Int, total: Int): Int {
+        val best = heard[id] ?: 0
+        if (correct <= best) return 0
+        val bonus = if (correct == total) TownRules.PERFECT_BONUS else 0
+        return (correct - best) * TownRules.REWARD * TownRules.LISTEN_MULTIPLIER + bonus
+    }
+
+    fun finishListening(id: String, correct: Int, total: Int): TownState = copy(
+        coins = coins + listeningReward(id, correct, total),
+        heard = heard + (id to maxOf(correct, heard[id] ?: 0)),
+    )
 
     fun finishShift(place: TownPlace, correct: Int, total: Int): TownState = copy(
         coins = coins + TownRules.earned(correct, total, listenOnly),

@@ -13,7 +13,7 @@ class TownTest {
 
     @Test
     fun everyPlaceAndLevelBuildsAFullShiftWithSolvableTasks() {
-        for (area in areas) for (place in TownPlace.entries) for (level in 1..TownRules.MAX_LEVEL) {
+        for (area in areas) for (place in TownPlace.entries) for (level in 1..TownRules.maxLevel(area)) {
             repeat(20) { seed ->
                 val tasks = TownContent.shift(place, area, level, Random(seed))
                 assertEquals("$area $place $level", TownRules.SHIFT, tasks.size)
@@ -61,11 +61,45 @@ class TownTest {
     @Test
     fun japaneseSpeechHasNoBrokenFurigana() {
         repeat(30) { seed ->
-            for (area in listOf(Area.JA, Area.BJT)) for (place in TownPlace.entries) for (level in 1..3) {
+            for (area in listOf(Area.JA, Area.BJT)) for (place in TownPlace.entries) for (level in 1..TownRules.maxLevel(area)) {
                 val task = TownContent.task(place, area, level, Random(seed))
                 val plain = Furigana.plain(task.speech)
                 assertFalse(task.speech, plain.contains('{') || plain.contains('}'))
             }
+        }
+    }
+
+    @Test
+    fun everyKanjiInJapaneseTownHasFurigana() {
+        val annotated = Regex("""[\x{3400}-\x{9fff}\x{3005}]+\{[^{}]*\}""")
+        val missing = sortedSetOf<String>()
+        fun check(text: String) {
+            if (Furigana.hasKanji(annotated.replace(text, ""))) missing += text
+        }
+        for (area in listOf(Area.JA, Area.BJT)) for (place in TownPlace.entries) for (level in 1..TownRules.maxLevel(area)) {
+            repeat(200) { seed ->
+                val task = TownContent.task(place, area, level, Random(seed))
+                check(task.speech)
+                (task as? FormTask)?.fields?.forEach { field ->
+                    when (field) {
+                        is ChoiceField -> field.options.forEach(::check)
+                        is ItemsField -> field.items.forEach { check(it.name) }
+                        is CountField -> Unit
+                    }
+                }
+            }
+        }
+        assertTrue(missing.joinToString("\n"), missing.isEmpty())
+    }
+
+    @Test
+    fun placesHaveManyDifferentLines() {
+        // Mỗi nơi, mỗi cấp phải đủ đa dạng để chơi lại không lặp khuôn.
+        for (area in listOf(Area.JA, Area.EN)) for (place in TownPlace.entries) for (level in 1..TownRules.maxLevel(area)) {
+            val shapes = (0 until 300).map { seed ->
+                Furigana.plain(TownContent.task(place, area, level, Random(seed)).speech)
+            }.toSet()
+            assertTrue("$area $place $level: ${shapes.size}", shapes.size >= 6)
         }
     }
 
@@ -78,18 +112,20 @@ class TownTest {
             assertEquals(2f, target.x, 0.31f)
             val last = task.route.last()
             assertEquals(last.y + 0.5f, target.y, 0.01f)
-            val right = task.speech.endsWith("right.")
+            val right = task.meaning.endsWith("phải.")
             assertEquals(right, target.x > 2f)
         }
     }
 
     @Test
     fun levelsGrowWithShiftsAndStopAtMax() {
-        assertEquals(1, TownRules.level(0))
-        assertEquals(1, TownRules.level(1))
-        assertEquals(2, TownRules.level(2))
-        assertEquals(3, TownRules.level(4))
-        assertEquals(3, TownRules.level(40))
+        assertEquals(1, TownRules.level(0, Area.JA))
+        assertEquals(1, TownRules.level(1, Area.JA))
+        assertEquals(2, TownRules.level(2, Area.JA))
+        assertEquals(3, TownRules.level(4, Area.JA))
+        assertEquals(4, TownRules.level(40, Area.JA))
+        assertEquals(4, TownRules.level(40, Area.EN))
+        assertEquals(3, TownRules.level(40, Area.BJT))
     }
 
     @Test
@@ -111,6 +147,40 @@ class TownTest {
         assertEquals(20, rich.coins)
         assertTrue(rich.isOpen(TownPlace.TRAVEL))
         assertNull(rich.unlock(TownPlace.TRAVEL))
+    }
+
+    @Test
+    fun listeningSetsAreComplete() {
+        val sets = ToeicListening.sets
+        assertEquals(sets.size, sets.map { it.id }.toSet().size)
+        assertEquals(6, sets.count { it.part == 3 })
+        assertEquals(6, sets.count { it.part == 4 })
+        for (set in sets) {
+            assertEquals(set.id, 3, set.questions.size)
+            assertEquals(set.id, 1, set.questions.count { it.graphic })
+            assertTrue(set.id, set.graphic.rows.all { it.size == set.graphic.header.size })
+            // Bài đủ dài để luyện nghe như đề thật.
+            assertTrue(set.id, set.lines.sumOf { it.text.split(' ').size } >= 90)
+            set.questions.forEach { q ->
+                assertEquals(set.id, 4, q.options.toSet().size)
+                assertTrue(set.id, q.answer in 0..3)
+            }
+            val shuffled = set.shuffled(Random(7))
+            set.questions.zip(shuffled.questions).forEach { (a, b) ->
+                assertEquals(a.options[a.answer], b.options[b.answer])
+                if (a.graphic) assertEquals(a.options, b.options)
+            }
+        }
+    }
+
+    @Test
+    fun listeningPaysOnlyForImprovement() {
+        val first = TownState().finishListening("a", 2, 3)
+        assertEquals(40, first.coins)
+        assertEquals(0, first.listeningReward("a", 2, 3))
+        val better = first.finishListening("a", 3, 3)
+        assertEquals(40 + 20 + TownRules.PERFECT_BONUS, better.coins)
+        assertEquals(3, better.finishListening("a", 1, 3).heard["a"])
     }
 
     @Test

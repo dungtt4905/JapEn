@@ -11,6 +11,9 @@ import android.speech.tts.TextToSpeech
 import com.funnylanguage.app.domain.SpeechLanguage
 import java.util.Locale
 
+/** Một câu cần đọc; [pitch] khác 1 để phân biệt người nói. */
+data class SpeechLine(val text: String, val pitch: Float = 1f)
+
 /**
  * Đọc từ và câu bằng bộ đọc văn bản có sẵn trên máy (tiếng Anh giọng Mỹ, tiếng Nhật).
  * Chỉ khởi động bộ đọc ở lần bấm loa đầu tiên; câu bấm trong lúc chờ được đọc khi xong.
@@ -26,14 +29,27 @@ class Speaker(context: Context) {
     private val sessionId = (this.context.getSystemService(Context.AUDIO_SERVICE) as AudioManager).generateAudioSessionId()
     private var booster: LoudnessEnhancer? = null
 
-    private class Request(val text: String, val language: SpeechLanguage, val rate: Float, val onResult: (Boolean) -> Unit)
+    private class Request(val lines: List<SpeechLine>, val language: SpeechLanguage, val rate: Float, val onResult: (Boolean) -> Unit)
 
     /**
      * [rate] 1 là tốc độ thường; mặc định chậm hơn một chút cho người học nghe rõ. [onResult] nhận false khi máy
      * không có bộ đọc hoặc giọng của [language]. Gọi trên luồng chính.
      */
     fun speak(text: String, language: SpeechLanguage, rate: Float = NORMAL_RATE, onResult: (Boolean) -> Unit = {}) {
-        val request = Request(text, language, rate, onResult)
+        submit(Request(listOf(SpeechLine(text)), language, rate, onResult))
+    }
+
+    /** Đọc lần lượt nhiều câu, nghỉ một chút giữa các câu; dùng cho bài hội thoại và bài nói dài. */
+    fun speakScript(lines: List<SpeechLine>, language: SpeechLanguage, rate: Float = NORMAL_RATE, onResult: (Boolean) -> Unit = {}) {
+        submit(Request(lines, language, rate, onResult))
+    }
+
+    fun stop() {
+        pending = null
+        tts?.stop()
+    }
+
+    private fun submit(request: Request) {
         when {
             ready -> say(request)
             starting -> pending = request
@@ -85,13 +101,21 @@ class Speaker(context: Context) {
             putFloat(TextToSpeech.Engine.KEY_PARAM_VOLUME, 1f)
             putInt(TextToSpeech.Engine.KEY_PARAM_SESSION_ID, sessionId)
         }
-        request.onResult(engine.speak(request.text, TextToSpeech.QUEUE_FLUSH, params, "say") == TextToSpeech.SUCCESS)
+        var ok = true
+        request.lines.forEachIndexed { i, line ->
+            if (i > 0) engine.playSilentUtterance(PAUSE_MILLIS, TextToSpeech.QUEUE_ADD, "pause$i")
+            engine.setPitch(line.pitch)
+            val mode = if (i == 0) TextToSpeech.QUEUE_FLUSH else TextToSpeech.QUEUE_ADD
+            ok = engine.speak(line.text, mode, params, "say$i") == TextToSpeech.SUCCESS && ok
+        }
+        request.onResult(ok)
     }
 
     companion object {
         const val NORMAL_RATE = 0.9f
         const val SLOW_RATE = 0.6f
         private const val BOOST_MILLIBELS = 800
+        private const val PAUSE_MILLIS = 350L
     }
 
     private val SpeechLanguage.locale: Locale

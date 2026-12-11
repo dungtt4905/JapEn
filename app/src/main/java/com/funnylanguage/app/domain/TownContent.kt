@@ -3,7 +3,7 @@ package com.funnylanguage.app.domain
 import kotlin.random.Random
 
 /**
- * Nội dung trò "Phố của chim": sinh câu khách nói theo mẫu cho từng nơi, từng cấp (1–3), tiếng Nhật và tiếng Anh,
+ * Nội dung trò "Phố của chim": sinh câu khách nói theo mẫu cho từng nơi, từng cấp, tiếng Nhật ([JaTown]) và tiếng Anh ([EnTown]),
  * kèm nghĩa tiếng Việt và đáp án. Cấp cao: câu dài hơn, nhiều chi tiết hơn, có lúc khách đổi ý giữa chừng.
  */
 object TownContent {
@@ -40,214 +40,18 @@ object TownContent {
     }
 }
 
-/** Món trong thực đơn: tên (furigana với tiếng Nhật) và tên tiếng Việt. */
-private data class Dish(val item: TownItem, val vi: String)
-
 /** Số món cho cấp: cấp 1 một món, cấp 2 hai món, cấp 3 hai hoặc ba món. */
-private fun dishCount(level: Int, random: Random) = when (level) {
+internal fun dishCount(level: Int, random: Random) = when (level) {
     1 -> 1
     2 -> 2
     else -> 2 + random.nextInt(2)
 }
 
-private fun <T> List<T>.pick(random: Random): T = this[random.nextInt(size)]
+internal fun <T> List<T>.pick(random: Random): T = this[random.nextInt(size)]
 
 /** Đáp án số lượng theo thứ tự thực đơn. */
-private fun counts(menuSize: Int, picks: List<Int>, amounts: List<Int>) =
+internal fun counts(menuSize: Int, picks: List<Int>, amounts: List<Int>) =
     List(menuSize) { idx -> picks.indexOf(idx).let { if (it < 0) 0 else amounts[it] } }
-
-private object JaTown {
-    private val TSU = listOf("", "一{ひと}つ", "二{ふた}つ", "三{みっ}つ", "四{よっ}つ", "五{いつ}つ")
-    private val MAI = listOf("", "一枚{いちまい}", "二枚{にまい}", "三枚{さんまい}", "四枚{よんまい}")
-
-    private val MENU = listOf(
-        Dish(TownItem("☕", "コーヒー"), "cà phê"),
-        Dish(TownItem("🍵", "紅茶{こうちゃ}"), "trà"),
-        Dish(TownItem("🧃", "ジュース"), "nước ép"),
-        Dish(TownItem("🍰", "ケーキ"), "bánh ngọt"),
-        Dish(TownItem("🥪", "サンドイッチ"), "bánh mì kẹp"),
-        Dish(TownItem("🍛", "カレー"), "cơm cà ri"),
-    )
-
-    fun food(level: Int, random: Random): FormTask {
-        val picks = MENU.indices.shuffled(random).take(dishCount(level, random))
-        val amounts = picks.map { 1 + random.nextInt(if (level == 1) 3 else 4) }.toMutableList()
-        val opening = listOf("", "すみません、", "えっと、").pick(random)
-        var speech = opening + picks.indices.joinToString("と、") { "${MENU[picks[it]].item.name}を${TSU[amounts[it]]}" } + "ください。"
-        var meaning = "Cho tôi " + picks.indices.joinToString(" và ") { "${amounts[it]} ${MENU[picks[it]].vi}" } + "."
-        if (level >= 3) {
-            val k = random.nextInt(picks.size)
-            val changed = (1..5).filter { it != amounts[k] }.pick(random)
-            speech += "あ、やっぱり${MENU[picks[k]].item.name}は${TSU[changed]}にしてください。"
-            meaning += " À, ${MENU[picks[k]].vi} đổi thành $changed nhé."
-            amounts[k] = changed
-        }
-        val field = ItemsField("Món", MENU.map { it.item }, counts(MENU.size, picks, amounts), max = 5)
-        return FormTask(speech, meaning, listOf(field))
-    }
-
-    private val MONEY = listOf(
-        TownMoney(1, "1円", false), TownMoney(5, "5円", false), TownMoney(10, "10円", false),
-        TownMoney(50, "50円", false), TownMoney(100, "100円", false), TownMoney(500, "500円", false),
-        TownMoney(1000, "1000円", true), TownMoney(5000, "5000円", true),
-    )
-
-    private val GOODS = listOf(
-        Triple("お茶{ちゃ}", 150, "trà"), Triple("おにぎり", 130, "cơm nắm"), Triple("パン", 220, "bánh mì"),
-        Triple("お弁当{べんとう}", 480, "cơm hộp"), Triple("牛乳{ぎゅうにゅう}", 198, "sữa"), Triple("アイス", 165, "kem"),
-        Triple("雑誌{ざっし}", 580, "tạp chí"), Triple("電池{でんち}", 398, "pin"),
-    )
-
-    fun pay(level: Int, random: Random): PayTask {
-        if (level == 1) {
-            val amount = (10 + random.nextInt(90)) * 10
-            return PayTask(
-                "全部{ぜんぶ}で${amount}円{えん}です。", "Tổng cộng $amount yên.", amount, MONEY, TownCurrency.YEN,
-                "Trả đúng số tiền nhân viên nói.",
-            )
-        }
-        val goods = GOODS.shuffled(random).take(level)
-        val total = goods.sumOf { it.second }
-        val speech = goods.joinToString("、") { "${it.first}が${it.second}円{えん}" } + "です。"
-        val meaning = goods.joinToString(", ") { "${it.third} ${it.second} yên" } + ". (Tổng $total yên)"
-        return PayTask(speech, meaning, total, MONEY, TownCurrency.YEN, "Cộng giá các món rồi trả đúng tổng.")
-    }
-
-    private val STATIONS = listOf(
-        "東京{とうきょう}" to "Tokyo", "京都{きょうと}" to "Kyoto", "大阪{おおさか}" to "Osaka",
-        "名古屋{なごや}" to "Nagoya", "横浜{よこはま}" to "Yokohama", "神戸{こうべ}" to "Kobe",
-    )
-
-    fun station(level: Int, random: Random): FormTask {
-        val dest = random.nextInt(STATIONS.size)
-        val adults = 1 + random.nextInt(3)
-        val children = when (level) {
-            1 -> 0
-            2 -> 1 + random.nextInt(2)
-            else -> random.nextInt(3)
-        }
-        val roundTrip = random.nextBoolean()
-        val (station, stationVi) = STATIONS[dest]
-        val trip = if (level >= 3) (if (roundTrip) "往復{おうふく}で、" else "片道{かたみち}で、") else ""
-        val kids = if (children > 0) "と子供{こども}${MAI[children]}" else ""
-        val speech = "${station}まで、${trip}大人{おとな}${MAI[adults]}${kids}お願{ねが}いします。"
-        val meaning = buildString {
-            append("Cho tôi vé đi $stationVi")
-            if (level >= 3) append(if (roundTrip) ", khứ hồi" else ", một chiều")
-            append(": $adults người lớn")
-            if (children > 0) append(" và $children trẻ em")
-            append(".")
-        }
-        val fields = buildList {
-            add(ChoiceField("Ga đến", STATIONS.map { it.first }, dest))
-            add(CountField("Người lớn", adults, max = 4))
-            if (level >= 2) add(CountField("Trẻ em", children, max = 4))
-            if (level >= 3) add(ChoiceField("Loại vé", listOf("片道{かたみち}", "往復{おうふく}"), if (roundTrip) 1 else 0))
-        }
-        return FormTask(speech, meaning, fields)
-    }
-
-    private val CLOTHES = listOf(
-        "シャツ" to "áo sơ mi", "Tシャツ" to "áo phông", "セーター" to "áo len",
-        "ジャケット" to "áo khoác", "スカート" to "váy", "ズボン" to "quần dài",
-    )
-
-    /** Màu: tên trên phiếu, dạng đứng trước danh từ, tên tiếng Việt. */
-    private val COLORS = listOf(
-        Triple("赤{あか}", "赤{あか}い", "đỏ"), Triple("青{あお}", "青{あお}い", "xanh dương"),
-        Triple("白{しろ}", "白{しろ}い", "trắng"), Triple("黒{くろ}", "黒{くろ}い", "đen"),
-        Triple("緑{みどり}", "緑{みどり}の", "xanh lá"), Triple("黄色{きいろ}", "黄色{きいろ}い", "vàng"),
-    )
-    private val SIZES = listOf("S", "M", "L", "XL")
-
-    fun clothes(level: Int, random: Random): FormTask {
-        val item = random.nextInt(CLOTHES.size)
-        var color = random.nextInt(COLORS.size)
-        val size = random.nextInt(SIZES.size)
-        val sizePart = if (level >= 2) "の${SIZES[size]}サイズ" else ""
-        var speech = "${COLORS[color].second}${CLOTHES[item].first}${sizePart}はありますか。"
-        var meaning = "Có ${CLOTHES[item].second} màu ${COLORS[color].third}" + (if (level >= 2) " cỡ ${SIZES[size]}" else "") + " không?"
-        if (level >= 3) {
-            val changed = COLORS.indices.filter { it != color }.pick(random)
-            speech += "あ、やっぱり${COLORS[changed].first}にします。"
-            meaning += " À, thôi lấy màu ${COLORS[changed].third}."
-            color = changed
-        }
-        val fields = buildList {
-            add(ChoiceField("Món", CLOTHES.map { it.first }, item))
-            add(ChoiceField("Màu", COLORS.map { it.first }, color))
-            if (level >= 2) add(ChoiceField("Cỡ", SIZES, size))
-        }
-        return FormTask(speech, meaning, fields)
-    }
-
-    private val MEDICINES = listOf(
-        "頭痛薬{ずつうやく}", "風邪薬{かぜぐすり}", "胃腸薬{いちょうやく}", "目薬{めぐすり}", "湿布{しっぷ}", "かゆみ止{ど}め",
-    )
-
-    /** Triệu chứng (hai cách nói mỗi loại) và nghĩa tiếng Việt, theo thứ tự [MEDICINES]. */
-    private val SYMPTOMS = listOf(
-        listOf("頭{あたま}が痛{いた}いんです。" to "Tôi bị đau đầu.", "朝{あさ}から頭{あたま}がずきずきします。" to "Từ sáng đầu tôi cứ đau nhói."),
-        listOf(
-            "熱{ねつ}があって、のどが痛{いた}いです。" to "Tôi bị sốt và đau họng.",
-            "風邪{かぜ}をひいたみたいで、鼻水{はなみず}が止{と}まりません。" to "Hình như tôi bị cảm, sổ mũi không ngừng.",
-        ),
-        listOf(
-            "お腹{なか}が痛{いた}いんです。" to "Tôi bị đau bụng.",
-            "食{た}べ過{す}ぎて、胃{い}の調子{ちょうし}が悪{わる}いです。" to "Tôi ăn quá nhiều, dạ dày khó chịu.",
-        ),
-        listOf(
-            "目{め}がかゆくて、赤{あか}くなっています。" to "Mắt tôi ngứa và bị đỏ.",
-            "パソコンの見{み}過{す}ぎで、目{め}が疲{つか}れました。" to "Nhìn máy tính nhiều quá nên mắt tôi mỏi.",
-        ),
-        listOf(
-            "肩{かた}がこって、痛{いた}いです。" to "Vai tôi mỏi cứng và đau.",
-            "重{おも}い荷物{にもつ}を持{も}って、腰{こし}が痛{いた}くなりました。" to "Tôi mang đồ nặng nên bị đau lưng.",
-        ),
-        listOf(
-            "虫{むし}に刺{さ}されて、かゆいです。" to "Tôi bị côn trùng đốt, ngứa lắm.",
-            "腕{うで}がかゆくて、たまりません。" to "Cánh tay tôi ngứa không chịu nổi.",
-        ),
-    )
-
-    fun pharmacy(level: Int, random: Random): FormTask {
-        val medicine = random.nextInt(MEDICINES.size)
-        val (symptom, symptomVi) = SYMPTOMS[medicine].pick(random)
-        val boxes = 1 + random.nextInt(3)
-        val speech = symptom + if (level >= 2) "薬{くすり}を${TSU[boxes]}ください。" else ""
-        val meaning = symptomVi + if (level >= 2) " Cho tôi $boxes hộp thuốc." else ""
-        val fields = buildList {
-            add(ChoiceField("Thuốc", MEDICINES, medicine))
-            if (level >= 2) add(CountField("Số hộp", boxes, max = 3))
-        }
-        return FormTask(speech, meaning, fields)
-    }
-
-    private val ROOMS = listOf("シングル" to "phòng đơn", "ダブル" to "phòng đôi (một giường lớn)", "ツイン" to "phòng hai giường")
-    private val NIGHTS = listOf("一泊{いっぱく}", "二泊{にはく}", "三泊{さんぱく}", "四泊{よんはく}", "五泊{ごはく}")
-
-    fun hotel(level: Int, random: Random): FormTask {
-        val room = random.nextInt(ROOMS.size)
-        val nights = random.nextInt(NIGHTS.size)
-        val smoking = random.nextInt(4) == 0
-        val breakfast = random.nextBoolean()
-        val smokePart = if (level >= 2) (if (smoking) "喫煙{きつえん}の" else "禁煙{きんえん}の") else ""
-        var speech = "${smokePart}${ROOMS[room].first}の部屋{へや}を${NIGHTS[nights]}お願{ねが}いします。"
-        var meaning = "Cho tôi ${ROOMS[room].second}" + (if (level >= 2) (if (smoking) " được hút thuốc" else " không hút thuốc") else "") +
-            ", ${nights + 1} đêm."
-        if (level >= 3) {
-            speech += if (breakfast) "朝食{ちょうしょく}も付{つ}けてください。" else "朝食{ちょうしょく}はいりません。"
-            meaning += if (breakfast) " Kèm bữa sáng nhé." else " Không cần bữa sáng."
-        }
-        val fields = buildList {
-            add(ChoiceField("Loại phòng", ROOMS.map { it.first }, room))
-            add(ChoiceField("Số đêm", NIGHTS, nights))
-            if (level >= 2) add(ChoiceField("Hút thuốc", listOf("禁煙{きんえん}", "喫煙{きつえん}"), if (smoking) 1 else 0))
-            if (level >= 3) add(ChoiceField("Bữa sáng", listOf("朝食{ちょうしょく}付{つ}き", "朝食{ちょうしょく}なし"), if (breakfast) 0 else 1))
-        }
-        return FormTask(speech, meaning, fields)
-    }
-}
 
 /** Khu BJT: các nơi trong văn phòng. Hỏi đường, vé tàu và khách sạn dùng chung với khu Tiếng Nhật. */
 private object BjtTown {
@@ -396,180 +200,6 @@ private object BjtTown {
     }
 }
 
-private object EnTown {
-    private val NUM = listOf("zero", "one", "two", "three", "four", "five")
-
-    /** Món tiếng Anh: số ít (kèm mạo từ) và số nhiều. */
-    private data class Thing(val icon: String, val one: String, val many: String, val vi: String)
-
-    private fun Thing.phrase(count: Int) = if (count == 1) one else "${NUM[count]} $many"
-
-    private fun joinEnglish(parts: List<String>) = when (parts.size) {
-        1 -> parts[0]
-        2 -> "${parts[0]} and ${parts[1]}"
-        else -> parts.dropLast(1).joinToString(", ") + ", and " + parts.last()
-    }
-
-    private fun order(menu: List<Thing>, openings: List<String>, level: Int, random: Random, label: String): FormTask {
-        val picks = menu.indices.shuffled(random).take(dishCount(level, random))
-        val amounts = picks.map { 1 + random.nextInt(if (level == 1) 3 else 4) }.toMutableList()
-        var speech = openings.pick(random) + joinEnglish(picks.indices.map { menu[picks[it]].phrase(amounts[it]) }) + ", please."
-        var meaning = "Cho tôi " + picks.indices.joinToString(" và ") { "${amounts[it]} ${menu[picks[it]].vi}" } + "."
-        if (level >= 3) {
-            val k = random.nextInt(picks.size)
-            val changed = (1..5).filter { it != amounts[k] }.pick(random)
-            speech += " Actually, make that ${menu[picks[k]].phrase(changed)}."
-            meaning += " À, ${menu[picks[k]].vi} đổi thành $changed nhé."
-            amounts[k] = changed
-        }
-        val field = ItemsField(label, menu.map { TownItem(it.icon, it.one.removePrefix("a ").removePrefix("an ").replaceFirstChar(Char::uppercase)) }, counts(menu.size, picks, amounts), max = 5)
-        return FormTask(speech, meaning, listOf(field))
-    }
-
-    private val CAFE = listOf(
-        Thing("☕", "a coffee", "coffees", "cà phê"),
-        Thing("🍵", "a tea", "teas", "trà"),
-        Thing("🧃", "an orange juice", "orange juices", "nước cam"),
-        Thing("🧁", "a muffin", "muffins", "bánh muffin"),
-        Thing("🥪", "a sandwich", "sandwiches", "bánh mì kẹp"),
-        Thing("🥗", "a salad", "salads", "sa lát"),
-    )
-
-    fun food(level: Int, random: Random) =
-        order(CAFE, listOf("Can I get ", "I'd like ", "Could I have "), level, random, "Món")
-
-    private val SUPPLIES = listOf(
-        Thing("🖊️", "a pen", "pens", "bút"),
-        Thing("📓", "a notebook", "notebooks", "sổ"),
-        Thing("📁", "a folder", "folders", "bìa hồ sơ"),
-        Thing("✉️", "an envelope", "envelopes", "phong bì"),
-        Thing("📦", "a box of printer paper", "boxes of printer paper", "hộp giấy in"),
-        Thing("🗒️", "a pack of sticky notes", "packs of sticky notes", "xấp giấy nhớ"),
-    )
-
-    fun office(level: Int, random: Random) =
-        order(SUPPLIES, listOf("We need ", "Could you order ", "Please order "), level, random, "Đồ cần đặt")
-
-    private val MONEY = listOf(
-        TownMoney(1, "1¢", false), TownMoney(5, "5¢", false), TownMoney(10, "10¢", false), TownMoney(25, "25¢", false),
-        TownMoney(100, "$1", true), TownMoney(500, "$5", true), TownMoney(1000, "$10", true), TownMoney(2000, "$20", true),
-    )
-
-    private val GOODS = listOf(
-        Triple("coffee", 350, "cà phê"), Triple("muffin", 225, "bánh muffin"), Triple("notebook", 480, "quyển sổ"),
-        Triple("sandwich", 625, "bánh mì kẹp"), Triple("bottle of water", 150, "chai nước"), Triple("pack of gum", 99, "gói kẹo cao su"),
-        Triple("magazine", 595, "tạp chí"), Triple("pack of batteries", 799, "vỉ pin"),
-    )
-
-    private fun dollars(cents: Int) = TownCurrency.USD.format(cents)
-    private fun viDollars(cents: Int) = "${cents / 100},${(cents % 100).toString().padStart(2, '0')} đô"
-
-    fun pay(level: Int, random: Random): PayTask {
-        if (level == 1) {
-            val amount = (1 + random.nextInt(19)) * 100 + random.nextInt(20) * 5
-            return PayTask(
-                "That'll be ${dollars(amount)}, please.", "Tổng cộng ${viDollars(amount)}.", amount, MONEY, TownCurrency.USD,
-                "Trả đúng số tiền nhân viên nói.",
-            )
-        }
-        val goods = GOODS.shuffled(random).take(level)
-        val total = goods.sumOf { it.second }
-        val parts = goods.map { "the ${it.first} is ${dollars(it.second)}" }
-        val speech = joinEnglish(parts).replaceFirstChar(Char::uppercase) + "."
-        val meaning = goods.joinToString(", ") { "${it.third} ${viDollars(it.second)}" } + ". (Tổng ${viDollars(total)})"
-        return PayTask(speech, meaning, total, MONEY, TownCurrency.USD, "Cộng giá các món rồi trả đúng tổng.")
-    }
-
-    private val CITIES = listOf("Chicago", "Boston", "Seattle", "Denver", "Toronto", "Vancouver")
-
-    fun airport(level: Int, random: Random): FormTask {
-        val city = random.nextInt(CITIES.size)
-        var aisle = random.nextBoolean()
-        val bags = random.nextInt(4)
-        var speech = "I'm flying to ${CITIES[city]}. Could I have ${if (aisle) "an aisle" else "a window"} seat?"
-        var meaning = "Tôi bay đi ${CITIES[city]}. Cho tôi ghế ${if (aisle) "cạnh lối đi" else "cạnh cửa sổ"} nhé?"
-        if (level >= 2) {
-            speech += if (bags == 0) " I don't have any bags to check." else " I have ${NUM[bags]} ${if (bags == 1) "bag" else "bags"} to check."
-            meaning += if (bags == 0) " Tôi không ký gửi hành lý." else " Tôi ký gửi $bags kiện hành lý."
-        }
-        if (level >= 3) {
-            aisle = !aisle
-            speech += " Actually, ${if (aisle) "an aisle" else "a window"} seat would be better."
-            meaning += " À, ghế ${if (aisle) "cạnh lối đi" else "cạnh cửa sổ"} thì hơn."
-        }
-        val fields = buildList {
-            add(ChoiceField("Thành phố", CITIES, city))
-            add(ChoiceField("Ghế", listOf("Window", "Aisle"), if (aisle) 1 else 0))
-            if (level >= 2) add(CountField("Hành lý ký gửi", bags, max = 3))
-        }
-        return FormTask(speech, meaning, fields)
-    }
-
-    private val DAYS = listOf(
-        "Monday" to "thứ Hai", "Tuesday" to "thứ Ba", "Wednesday" to "thứ Tư", "Thursday" to "thứ Năm", "Friday" to "thứ Sáu",
-    )
-    private val TIMES = listOf("9 AM", "10 AM", "11 AM", "1 PM", "2 PM", "3 PM", "4 PM")
-    private val TIMES_VI = listOf("9 giờ sáng", "10 giờ sáng", "11 giờ sáng", "1 giờ chiều", "2 giờ chiều", "3 giờ chiều", "4 giờ chiều")
-    private val ROOMS = listOf("Room A", "Room B", "Room C")
-
-    fun meeting(level: Int, random: Random): FormTask {
-        var day = random.nextInt(DAYS.size)
-        val time = random.nextInt(TIMES.size)
-        val room = random.nextInt(ROOMS.size)
-        var speech = "Could we schedule the meeting for ${DAYS[day].first} at ${TIMES[time]}"
-        var meaning = "Mình xếp cuộc họp vào ${DAYS[day].second} lúc ${TIMES_VI[time]}"
-        speech += if (level >= 2) " in ${ROOMS[room]}?" else "?"
-        meaning += if (level >= 2) " ở ${ROOMS[room]} nhé?" else " nhé?"
-        if (level >= 3) {
-            val changed = DAYS.indices.filter { it != day }.pick(random)
-            speech += " Actually, ${DAYS[changed].first} works better for me."
-            meaning += " À, ${DAYS[changed].second} thì tiện cho tôi hơn."
-            day = changed
-        }
-        val fields = buildList {
-            add(ChoiceField("Ngày", DAYS.map { it.first }, day))
-            add(ChoiceField("Giờ", TIMES, time))
-            if (level >= 2) add(ChoiceField("Phòng", ROOMS, room))
-        }
-        return FormTask(speech, meaning, fields)
-    }
-
-    private val HOTEL_ROOMS = listOf(
-        Triple("Single", "a single room", "phòng đơn"),
-        Triple("Double", "a double room", "phòng đôi (một giường lớn)"),
-        Triple("Twin", "a twin room", "phòng hai giường"),
-    )
-    private val NIGHTS = listOf("1 night", "2 nights", "3 nights", "4 nights", "5 nights")
-
-    fun hotel(level: Int, random: Random): FormTask {
-        val room = random.nextInt(HOTEL_ROOMS.size)
-        val nights = random.nextInt(NIGHTS.size)
-        val smoking = random.nextInt(4) == 0
-        val breakfast = random.nextBoolean()
-        val nightWord = if (nights == 0) "one night" else "${NUM[nights + 1]} nights"
-        var speech = "I'd like ${HOTEL_ROOMS[room].second} for $nightWord"
-        var meaning = "Cho tôi ${HOTEL_ROOMS[room].third}, ${nights + 1} đêm"
-        if (level >= 2) {
-            speech += if (smoking) ", smoking, please." else ", non-smoking, please."
-            meaning += if (smoking) ", được hút thuốc." else ", không hút thuốc."
-        } else {
-            speech += ", please."
-            meaning += "."
-        }
-        if (level >= 3) {
-            speech += if (breakfast) " And I'd like breakfast included." else " I won't need breakfast."
-            meaning += if (breakfast) " Kèm bữa sáng nhé." else " Không cần bữa sáng."
-        }
-        val fields = buildList {
-            add(ChoiceField("Loại phòng", HOTEL_ROOMS.map { it.first }, room))
-            add(ChoiceField("Số đêm", NIGHTS, nights))
-            if (level >= 2) add(ChoiceField("Hút thuốc", listOf("Non-smoking", "Smoking"), if (smoking) 1 else 0))
-            if (level >= 3) add(ChoiceField("Bữa sáng", listOf("Breakfast", "No breakfast"), if (breakfast) 0 else 1))
-        }
-        return FormTask(speech, meaning, fields)
-    }
-}
-
 /**
  * Hỏi đường trên lưới phố [COLUMNS]×[ROWS] ngã tư. Chim đứng dưới ngã tư (2, 0), mặt hướng lên. Cấp 1 đi thẳng,
  * cấp 2 rẽ một lần, cấp 3 rẽ hai lần. Đích nằm một bên đoạn phố cuối; ba điểm nhiễu là các đoạn phố gần đó.
@@ -640,7 +270,7 @@ object TownWay {
         }
         val answer = random.nextInt(4)
         val spots = others.toMutableList().apply { add(answer, target) }
-        val (speech, meaning) = if (ja) japanese(level, corner, turns, onRight) else english(level, corner, turns, onRight)
+        val (speech, meaning) = if (ja) japaneseSpeech(level, corner, turns, onRight, random) else englishSpeech(level, corner, turns, onRight, random)
         return WayTask(speech, meaning, COLUMNS, ROWS, START, route, spots, answer)
     }
 
@@ -657,6 +287,96 @@ object TownWay {
             "Đi thẳng, đến ngã tư ${VI_ORD[corner]} thì rẽ ${viSide(turns[0])}. Ngay bên ${viSide(onRight)}."
         else -> "まっすぐ行{い}って、${JA_ORD[corner]}の角{かど}を${jaSide(turns[0])}に曲{ま}がって、次{つぎ}の角{かど}を${jaSide(turns[1])}に曲{ま}がると、${jaSide(onRight)}側{がわ}にあります。" to
             "Đi thẳng, đến ngã tư ${VI_ORD[corner]} rẽ ${viSide(turns[0])}, tới ngã tư kế tiếp rẽ ${viSide(turns[1])}, ở bên ${viSide(onRight)}."
+    }
+
+    /** Các cách chỉ đường khác của cùng một tuyến, mỗi cấp thêm hai cách; cấp 4 dùng kính ngữ. */
+    private fun japaneseVariants(level: Int, corner: Int, turns: List<Boolean>, onRight: Boolean): List<Pair<String, String>> {
+        val nth = JA_ORD[corner]
+        val nthVi = VI_ORD[corner]
+        val side = jaSide(onRight)
+        val sideVi = viSide(onRight)
+        val first = turns.getOrNull(0)?.let(::jaSide).orEmpty()
+        val firstVi = turns.getOrNull(0)?.let(::viSide).orEmpty()
+        val second = turns.getOrNull(1)?.let(::jaSide).orEmpty()
+        val secondVi = turns.getOrNull(1)?.let(::viSide).orEmpty()
+        return when (level) {
+            1 -> listOf(
+                "まっすぐ進{すす}むと、${nth}の角{かど}の先{さき}、${side}手{て}にあります。" to
+                    "Đi thẳng, qua ngã tư $nthVi một đoạn, ở phía tay $sideVi.",
+                "このまま歩{ある}いて、${nth}の角{かど}を過{す}ぎたら、${side}側{がわ}を見{み}てください。" to
+                    "Cứ đi tiếp, qua ngã tư $nthVi thì nhìn sang bên $sideVi.",
+            )
+            2 -> listOf(
+                "${nth}の角{かど}を${first}に曲{ま}がると、すぐ${side}手{て}に見{み}えますよ。" to
+                    "Rẽ $firstVi ở ngã tư $nthVi là thấy ngay bên tay $sideVi.",
+                "この道{みち}をしばらく行{い}くと${nth}の角{かど}がありますから、そこを${first}へ。曲{ま}がってすぐの${side}側{がわ}です。" to
+                    "Đi một đoạn tới ngã tư $nthVi thì rẽ $firstVi. Rẽ xong là ngay bên $sideVi.",
+            )
+            3 -> listOf(
+                "${nth}の角{かど}を${first}に曲{ま}がったら、一{ひと}つ先{さき}の角{かど}でまた${second}に曲{ま}がってください。すぐ${side}側{がわ}です。" to
+                    "Rẽ $firstVi ở ngã tư $nthVi, đến ngã tư tiếp theo lại rẽ $secondVi. Ngay bên $sideVi.",
+                "${nth}の角{かど}まで行{い}って、そこを${first}へ。それから最初{さいしょ}の角{かど}を${second}に曲{ま}がれば、${side}手{て}にあります。" to
+                    "Đi đến ngã tư $nthVi rồi rẽ $firstVi. Sau đó rẽ $secondVi ở ngã tư đầu tiên, nó ở bên tay $sideVi.",
+            )
+            else -> listOf(
+                "そちらでしたら、この通{とお}りをお進{すす}みいただいて、${nth}の角{かど}を${first}にお曲{ま}がりください。次{つぎ}の角{かど}をさらに${second}へ曲{ま}がりますと、${side}手{て}にございます。" to
+                    "Chỗ đó thì mời quý khách đi theo phố này, rẽ $firstVi ở ngã tư $nthVi. Đến ngã tư kế rẽ tiếp $secondVi, nó ở bên tay $sideVi.",
+                "少{すこ}し分{わ}かりにくいのですが、${first}に曲{ま}がるのは${nth}の角{かど}でございます。曲{ま}がりましたら、次{つぎ}の角{かど}を${second}へお入{はい}りください。${side}側{がわ}に見{み}えてまいります。" to
+                    "Hơi khó tìm một chút: chỗ rẽ $firstVi là ngã tư $nthVi. Rẽ xong, đến ngã tư kế thì rẽ $secondVi. Sẽ thấy ở bên $sideVi.",
+            )
+        }
+    }
+
+    /** Các cách chỉ đường khác bằng tiếng Anh; cấp 4 dài, có chi tiết gây nhiễu. */
+    private fun englishVariants(level: Int, corner: Int, turns: List<Boolean>, onRight: Boolean): List<Pair<String, String>> {
+        val nth = EN_ORD[corner]
+        val nthVi = VI_ORD[corner]
+        fun side(r: Boolean) = if (r) "right" else "left"
+        val end = side(onRight)
+        val endVi = viSide(onRight)
+        val first = turns.getOrNull(0)?.let(::side).orEmpty()
+        val firstVi = turns.getOrNull(0)?.let(::viSide).orEmpty()
+        val second = turns.getOrNull(1)?.let(::side).orEmpty()
+        val secondVi = turns.getOrNull(1)?.let(::viSide).orEmpty()
+        return when (level) {
+            1 -> listOf(
+                "Just keep walking. Once you've passed the $nth corner, you'll see it on your $end." to
+                    "Cứ đi tiếp. Qua ngã tư $nthVi là thấy nó ở bên $endVi.",
+                "It's straight ahead, just beyond the $nth corner, on the $end-hand side." to
+                    "Nó ở thẳng phía trước, qua ngã tư $nthVi một chút, bên $endVi.",
+            )
+            2 -> listOf(
+                "Walk up to the $nth corner and make a $first. It's right there, on your $end-hand side." to
+                    "Đi đến ngã tư $nthVi rồi rẽ $firstVi. Nó ở ngay bên $endVi.",
+                "Follow this road until the $nth corner, take a $first there, and you'll find it on your $end." to
+                    "Theo đường này đến ngã tư $nthVi, rẽ $firstVi ở đó, sẽ thấy nó bên $endVi.",
+            )
+            3 -> listOf(
+                "Turn $first at the $nth corner, then take the very next $second. You'll see it on your $end." to
+                    "Rẽ $firstVi ở ngã tư $nthVi, rồi rẽ $secondVi ngay ngã tư kế. Nó ở bên $endVi.",
+                "Head to the $nth corner and make a $first. Then, at the following corner, go $second. It'll be on your $end-hand side." to
+                    "Đi đến ngã tư $nthVi rồi rẽ $firstVi. Đến ngã tư tiếp theo rẽ $secondVi. Nó ở bên $endVi.",
+            )
+            else -> listOf(
+                "Sure, though it's a bit tricky to find. Don't turn until you reach the $nth corner. Once you're there, make a $first, and at the very next corner, you'll want to go $second. The place you're looking for will be on your $end." to
+                    "Hơi khó tìm. Đừng rẽ cho tới ngã tư $nthVi. Tới đó rẽ $firstVi, ngã tư kế ngay sau thì rẽ $secondVi. Chỗ bạn tìm ở bên $endVi.",
+                "No problem. Walk straight ahead and ignore any small entrances along the way. At the $nth corner, hang a $first. Carry on to the next corner, turn $second, and you can't miss it, because it'll be right there on the $end." to
+                    "Được. Đi thẳng, đừng để ý các lối nhỏ dọc đường. Ở ngã tư $nthVi rẽ $firstVi, đi tiếp tới ngã tư kế rẽ $secondVi là thấy ngay bên $endVi.",
+            )
+        }
+    }
+
+    private fun englishSpeech(level: Int, corner: Int, turns: List<Boolean>, onRight: Boolean, random: Random): Pair<String, String> {
+        val variants = englishVariants(level, corner, turns, onRight)
+        val all = if (level <= 3) variants + english(level, corner, turns, onRight) else variants
+        return all.pick(random)
+    }
+
+    private fun japaneseSpeech(level: Int, corner: Int, turns: List<Boolean>, onRight: Boolean, random: Random): Pair<String, String> {
+        val variants = japaneseVariants(level, corner, turns, onRight)
+        // Cấp 1–3 giữ thêm câu gốc.
+        val all = if (level <= 3) variants + japanese(level, corner, turns, onRight) else variants
+        return all.pick(random)
     }
 
     private fun english(level: Int, corner: Int, turns: List<Boolean>, onRight: Boolean): Pair<String, String> {

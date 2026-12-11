@@ -10,8 +10,11 @@ import java.time.LocalDate
 import kotlin.random.Random
 import kotlinx.coroutines.flow.first
 
-/** Từ cho các trò chơi: [ordered] là từ nên hỏi theo thứ tự ưu tiên, [pool] là nơi lấy từ nhiễu. */
-data class GameWordSet(val ordered: List<Word>, val pool: List<Word>)
+/**
+ * Từ cho các trò chơi: [ordered] là từ nên hỏi theo thứ tự ưu tiên ([learned] từ đầu là từ đã có tiến độ),
+ * [pool] là nơi lấy từ nhiễu.
+ */
+data class GameWordSet(val ordered: List<Word>, val pool: List<Word>, val learned: Int)
 
 /** Chọn từ cho trò chơi: từ đến hạn ôn trước, rồi từ đang học, thiếu thì thêm từ mới cùng cấp. */
 class GameWords(
@@ -40,10 +43,11 @@ class GameWords(
         val started = progress.allProgress(type).mapNotNull { byId[it.itemId] }
         val learning = (started - due.toSet()).shuffled(random)
         val ordered = (due + learning).toMutableList()
+        val known = ordered.size
         if (ordered.size < enough) {
             val seen = ordered.map { it.id }.toSet()
             ordered += current.filter { it.id !in seen }.shuffled(random).take(enough - ordered.size)
         }
-        return GameWordSet(ordered, current.ifEmpty { all })
+        return GameWordSet(ordered, current.ifEmpty { all }, known)
     }
 }

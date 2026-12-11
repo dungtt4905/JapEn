@@ -99,6 +99,7 @@ import kotlinx.coroutines.launch
 
 private sealed interface TownView {
     data object Street : TownView
+    data object Listening : TownView
     data class Work(val place: TownPlace, val tasks: List<TownTask>) : TownView
     data class Done(val place: TownPlace, val shift: TownShift, val earned: Int, val levelUp: Int?) : TownView
 }
@@ -131,19 +132,19 @@ fun TownRoute(container: AppContainer, area: Area, onClose: () -> Unit) {
     var view by remember { mutableStateOf<TownView>(TownView.Street) }
 
     fun start(place: TownPlace) {
-        view = TownView.Work(place, TownContent.shift(place, area, state.level(place)))
+        view = TownView.Work(place, TownContent.shift(place, area, state.level(place, area)))
     }
 
     fun finish(place: TownPlace, shift: TownShift) {
         chirp(Cue.DONE, voice)
         scope.launch {
-            val before = state.level(place)
+            val before = state.level(place, area)
             var earned = 0
             val after = container.settings.updateTown(area) {
                 earned = TownRules.earned(shift.correct, shift.tasks.size, it.listenOnly)
                 it.finishShift(place, shift.correct, shift.tasks.size)
             }
-            val level = after.level(place)
+            val level = after.level(place, area)
             view = TownView.Done(place, shift, earned, level.takeIf { it > before })
         }
     }
@@ -157,7 +158,9 @@ fun TownRoute(container: AppContainer, area: Area, onClose: () -> Unit) {
                 onListenOnly = { on -> scope.launch { container.settings.updateTown(area) { it.copy(listenOnly = on) } } },
                 onUnlock = { place -> scope.launch { container.settings.updateTown(area) { it.unlock(place) ?: it } } },
                 onStart = ::start,
+                onListening = { view = TownView.Listening },
             )
+            TownView.Listening -> ListeningRoute(container, area, state) { view = TownView.Street }
             is TownView.Work -> WorkView(
                 container = container,
                 area = area,
@@ -193,6 +196,7 @@ private fun StreetView(
     onListenOnly: (Boolean) -> Unit,
     onUnlock: (TownPlace) -> Unit,
     onStart: (TownPlace) -> Unit,
+    onListening: () -> Unit,
 ) {
     BackHandler(onBack = onClose)
     var asking by remember { mutableStateOf<TownPlace?>(null) }
@@ -208,6 +212,18 @@ private fun StreetView(
             CoinBadge(state.coins)
         }
         Box(Modifier.fillMaxWidth().aspectRatio(2.6f).pixelFrame()) { StreetBanner(Modifier.fillMaxSize()) }
+        if (area == Area.EN) {
+            Box(Modifier.clickable(onClick = onListening)) {
+                PixelCard {
+                    Text("🎧 Nghe Part 3 & 4", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+                    Text(
+                        "Hội thoại và bài nói dài, vừa nghe vừa tra bảng thông tin như đề TOEIC.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
+        }
         PixelCard {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
@@ -241,7 +257,12 @@ private fun StreetView(
         }
         Text(
             "Mỗi ca ${TownRules.SHIFT} khách. Đúng một khách được ${TownRules.REWARD} 🪙, đúng cả ca thêm ${TownRules.PERFECT_BONUS} 🪙. " +
-                "Cứ ${TownRules.SHIFTS_PER_LEVEL} ca ở một nơi thì lên cấp: câu dài hơn, nhiều chi tiết hơn.",
+                "Cứ ${TownRules.SHIFTS_PER_LEVEL} ca ở một nơi thì lên cấp: câu dài hơn, nhiều chi tiết hơn." +
+                when (area) {
+                    Area.JA -> " Cấp 4 khách nói kính ngữ, phải suy ra đáp án."
+                    Area.EN -> " Cấp 4 là đoạn dài, phải suy ra đáp án."
+                    else -> ""
+                },
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
@@ -312,9 +333,9 @@ private fun PlaceCard(area: Area, place: TownPlace, state: TownState, modifier: 
                     maxLines = 1,
                 )
                 if (open) {
-                    val level = state.level(place)
+                    val level = state.level(place, area)
                     Text(
-                        "Cấp $level" + if (level < TownRules.MAX_LEVEL) " · ${state.shiftsAt(place)} ca" else " · tối đa",
+                        "Cấp $level" + if (level < TownRules.maxLevel(area)) " · ${state.shiftsAt(place)} ca" else " · tối đa",
                         style = MaterialTheme.typography.labelMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )

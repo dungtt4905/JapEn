@@ -425,7 +425,8 @@ private fun GameCard(
         // Phố của chim là tình huống giao tiếp đời thường bằng tiếng Nhật hoặc tiếng Anh: không hợp với khu thuật ngữ
         // Logistics, chưa có nội dung tiếng Trung.
         if (area != Area.LOGI && area != Area.ZH) {
-            GameRow("Phố của chim", "Nghe khách nói rồi phục vụ: gọi món, trả tiền, chỉ đường.", town.coins.takeIf { it > 0 }?.let { "Đang có " + it + " 🪙" }, onTown)
+            val townText = if (area == Area.EN) "Nghe khách nói rồi phục vụ, và luyện nghe Part 3–4 có bảng." else "Nghe khách nói rồi phục vụ: gọi món, trả tiền, chỉ đường."
+            GameRow("Phố của chim", townText, town.coins.takeIf { it > 0 }?.let { "Đang có " + it + " 🪙" }, onTown)
         }
         GameRow("Xếp câu tốc độ", "Đua với đồng hồ, ghép mảnh thành câu ví dụ.", bestScramble.takeIf { it > 0 }?.let { "Kỷ lục: $it" }, onScramble)
         GameRow("Chữ rơi", "Nghĩa rơi xuống, chạm đúng từ trước khi chạm đất.", bestRain.takeIf { it > 0 }?.let { "Kỷ lục: $it" }, onRain)

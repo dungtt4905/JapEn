@@ -67,7 +67,11 @@ class AppContainer(private val context: Context) {
     }
     val scramble by lazy { ScrambleRepository(database, settings) }
     val gameWords by lazy { GameWords(database, study, settings, LocalClock) }
-    val rain by lazy { RainRepository(gameWords) }
+    val rain by lazy {
+        RainRepository(gameWords, database, settings) { path ->
+            context.assets.open("content/$path").bufferedReader().use { it.readText() }
+        }
+    }
     val adventure by lazy { AdventureRepository(gameWords) }
     val custom by lazy { CustomRepository(database, LocalClock) }
     val kanji by lazy { KanjiRepository(database, progress, settings, LocalClock) }

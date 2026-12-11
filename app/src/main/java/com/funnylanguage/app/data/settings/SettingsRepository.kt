@@ -8,8 +8,10 @@ import androidx.datastore.preferences.core.floatPreferencesKey
 import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.datastore.preferences.core.stringSetPreferencesKey
 import com.funnylanguage.app.domain.AdventureProgress
 import com.funnylanguage.app.domain.Area
+import com.funnylanguage.app.domain.Part5Progress
 import com.funnylanguage.app.domain.CustomAmount
 import com.funnylanguage.app.domain.GuidePlan
 import com.funnylanguage.app.domain.Habit
@@ -227,6 +229,33 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         return best
     }
 
+    /** Kết quả từng câu TOEIC Part 5 trong Chữ rơi. */
+    val part5: Flow<Part5Progress> = store.data.map { part5Of(it) }
+
+    suspend fun recordPart5(id: String, correct: Boolean) {
+        store.edit {
+            val next = part5Of(it).record(id, correct)
+            it[PART5_RIGHT] = next.right
+            it[PART5_WRONG] = next.wrong
+        }
+    }
+
+    private fun part5Of(prefs: Preferences) = Part5Progress(prefs[PART5_RIGHT].orEmpty(), prefs[PART5_WRONG].orEmpty())
+
+    /** Kỷ lục chế độ Part 5, tính riêng với chế độ mặc định. */
+    val bestPart5: Flow<Int> = store.data.map { it[PART5_BEST] ?: 0 }
+
+    suspend fun recordPart5Score(score: Int): Boolean {
+        var best = false
+        store.edit {
+            if (score > (it[PART5_BEST] ?: 0)) {
+                it[PART5_BEST] = score
+                best = true
+            }
+        }
+        return best
+    }
+
     /** Bài sổ tay đã đọc của từng khu, kèm ngày đọc (epoch day). */
     fun guideRead(area: Area): Flow<Map<String, Long>> = store.data.map { GuidePlan.decode(it[guideReadKey(area)]) }
 
@@ -399,6 +428,9 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
     private fun grammarKey(area: Area) = intPreferencesKey("custom_grammar_${area.name}")
 
     private companion object {
+        val PART5_RIGHT = stringSetPreferencesKey("part5_right")
+        val PART5_WRONG = stringSetPreferencesKey("part5_wrong")
+        val PART5_BEST = intPreferencesKey("part5_best")
         val FURIGANA = booleanPreferencesKey("show_furigana")
         val JA_LEVEL = stringPreferencesKey("jlpt_level")
         val ZH_LEVEL = stringPreferencesKey("hsk_level")

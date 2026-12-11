@@ -7,11 +7,13 @@ import kotlin.random.Random
  * Trò "Chữ rơi": nghĩa tiếng Việt rơi từ trên xuống với tốc độ không đổi, người chơi chạm vào từ đúng trong
  * bốn từ ở đáy trước khi nghĩa chạm đất. Chạm sai hoặc để rơi chạm đất thì mất một tim.
  * Từ tiếng Nhật có kanji: chọn đúng chữ thì nghĩa dừng lại và hỏi tiếp cách đọc (sai chỉ mất chuỗi, không mất tim).
+ * Ngữ pháp: câu có chỗ trống rơi xuống; mẫu tiếng Nhật chọn đúng thì hỏi tiếp cách nối.
  */
 
 /**
  * Một lượt rơi: [meaning] là nghĩa ngắn rơi xuống, [options] là bốn từ (cú pháp furigana) để chọn.
- * [readings] là bốn cách đọc (kana) cho bước hỏi cách đọc; null khi từ không có kanji.
+ * [readings] là bốn lựa chọn của bước hai: cách đọc (kana) của từ, hoặc cách nối của mẫu ngữ pháp; null là không có.
+ * [sentence] là câu ngữ pháp: [meaning] là câu có chỗ trống, [title] là tên mẫu (tiếng Anh không có).
  */
 data class RainQuestion(
     val itemId: String,
@@ -21,8 +23,22 @@ data class RainQuestion(
     val answer: Int,
     val readings: List<String>? = null,
     val readingAnswer: Int = 0,
+    val sentence: Boolean = false,
+    val title: String? = null,
+    val label: String? = null,
+    /** Có giải thích (TOEIC Part 5) thì trả lời xong đứng yên, chờ người chơi bấm sang câu. */
+    val explanation: Part5Explanation? = null,
 ) {
+    val held: Boolean get() = explanation != null
     val word: String get() = options[answer]
+    /** Câu đã điền đáp án. */
+    val filled: String get() = meaning.replace(RainGrammar.BLANK) { word }
+    val fallTime: Float
+        get() = when {
+            held -> RainRules.PART5_FALL_TIME
+            sentence -> RainRules.SENTENCE_FALL_TIME
+            else -> RainRules.FALL_TIME
+        }
     val plain: String get() = Furigana.plain(word)
     val reading: String? get() = readings?.get(readingAnswer)
 }
@@ -52,6 +68,10 @@ object RainRules {
     const val HEARTS = 3
     /** Thời gian một nghĩa rơi từ đỉnh tới đáy (giây); không đổi suốt trò. */
     const val FALL_TIME = 7f
+    /** Câu ngữ pháp rơi chậm hơn cho kịp đọc. */
+    const val SENTENCE_FALL_TIME = 12f
+    /** Câu Part 5: cỡ thời gian cho một câu khi thi thật. */
+    const val PART5_FALL_TIME = 20f
     const val BASE_POINTS = 10
     /** Điểm thưởng tối đa khi chọn ngay lúc vừa rơi; giảm dần theo độ rơi. */
     const val QUICK_BONUS = 10
@@ -116,14 +136,14 @@ class RainGame(private val questions: List<RainQuestion>, private val random: Ra
     fun update(dt: Float): List<RainEvent> {
         when (phase) {
             RainPhase.FALLING -> {
-                fall = (fall + dt / RainRules.FALL_TIME).coerceAtMost(1f)
+                fall = (fall + dt / question.fallTime).coerceAtMost(1f)
                 if (fall >= 1f) {
                     chosen = null
                     miss()
                     return listOf(RainEvent.Missed)
                 }
             }
-            RainPhase.REVEAL -> {
+            RainPhase.REVEAL -> if (!question.held) {
                 reveal -= dt
                 if (reveal <= 0f) return advance()
             }
@@ -131,6 +151,9 @@ class RainGame(private val questions: List<RainQuestion>, private val random: Ra
         }
         return emptyList()
     }
+
+    /** Sang câu sau khi đang đứng yên ở câu có giải thích. */
+    fun proceed(): RainEvent? = if (phase == RainPhase.REVEAL && question.held) advance().single() else null
 
     /** Chạm ô [option]: ô chữ khi nghĩa đang rơi, ô cách đọc khi đang hỏi cách đọc. */
     fun choose(option: Int): RainEvent? = when (phase) {
@@ -202,6 +225,178 @@ class RainGame(private val questions: List<RainQuestion>, private val random: Ra
     }
 
     private fun nextLane(): Float = 0.25f + random.nextFloat() * 0.5f
+}
+
+/**
+ * Thứ tự một ván: mục đã học (xáo trộn) trước, hết thì tới mục chưa học; cứ hai từ thì một câu ngữ pháp.
+ * Lượt chỉ được dựng khi rơi tới, vì số mục chưa học có thể lên hàng nghìn.
+ */
+class RainSource(
+    private val learned: List<(Random) -> RainQuestion> = emptyList(),
+    private val fresh: List<(Random) -> RainQuestion> = emptyList(),
+    private val later: List<(Random) -> RainQuestion> = emptyList(),
+) {
+    fun order(random: Random) = learned.shuffled(random) + fresh.shuffled(random) + later.shuffled(random)
+}
+
+class RainDeck(private val words: RainSource, private val grammar: RainSource = RainSource()) {
+    fun deal(random: Random = Random.Default): List<RainQuestion> {
+        val items = mix(words.order(random), grammar.order(random))
+        return object : AbstractList<RainQuestion>() {
+            private val built = HashMap<Int, RainQuestion>()
+            override val size = items.size
+            override fun get(index: Int) = built.getOrPut(index) { items[index](random) }
+        }
+    }
+
+    private fun <T> mix(words: List<T>, grammar: List<T>): List<T> = buildList {
+        var w = 0
+        var g = 0
+        while (w < words.size || g < grammar.size) {
+            repeat(WORDS_PER_GRAMMAR) { if (w < words.size) add(words[w++]) }
+            if (g < grammar.size) add(grammar[g++])
+        }
+    }
+
+    private companion object {
+        const val WORDS_PER_GRAMMAR = 2
+    }
+}
+
+/** Câu ngữ pháp rơi: câu điền chỗ trống có sẵn trong nội dung, bốn lựa chọn xáo lại. */
+object RainGrammar {
+    val BLANK = Regex("＿+|_{2,}")
+
+    fun question(
+        itemId: String,
+        prompt: String,
+        options: List<String>,
+        answer: Int,
+        explanation: String,
+        random: Random,
+        title: String? = null,
+        connection: String? = null,
+    ): RainQuestion {
+        val shuffled = options.shuffled(random)
+        val second = connection?.let { RainConnections.choices(it, random) }
+        return RainQuestion(
+            itemId = itemId,
+            meaning = prompt,
+            fullMeaning = explanation,
+            options = shuffled,
+            answer = shuffled.indexOf(options[answer]),
+            readings = second?.first,
+            readingAnswer = second?.second ?: 0,
+            sentence = true,
+            title = title,
+        )
+    }
+}
+
+/**
+ * Câu hỏi cách nối của mẫu tiếng Nhật: "trước mẫu này là dạng nào?". Phương án sai chỉ dùng những dạng mà
+ * quy tắc nối không nhắc tới ở đâu cả, để không có hai đáp án cùng đúng. Quy tắc quá phức tạp thì không hỏi.
+ */
+object RainConnections {
+    private enum class Kind { N, NA, RU, TA, TE, NAI, STEM, I, VOL, BA }
+
+    /** Thể thường gồm cả những dạng này. */
+    private val plain = setOf(Kind.RU, Kind.TA, Kind.NAI, Kind.I)
+
+    /** [kinds]: quy tắc nhắc tới một trong số này thì dạng không được làm phương án sai. */
+    private class Form(val label: String, val kinds: Set<Kind>, vararg val aliases: String)
+
+    private val forms = listOf(
+        Form("N", setOf(Kind.N), "N"),
+        Form("N + の", setOf(Kind.N), "N + の", "Nの"),
+        Form("V-る", setOf(Kind.RU), "V-る", "V辞書形"),
+        Form("V-た", setOf(Kind.TA), "V-た", "Vた形"),
+        Form("V-て", setOf(Kind.TE), "V-て", "Vて形"),
+        Form("V-ている", setOf(Kind.TE, Kind.RU), "V-ている", "Vている形"),
+        Form("V-ない", setOf(Kind.NAI), "V-ない", "Vない形"),
+        Form("V-ます (bỏ ます)", setOf(Kind.STEM), "V-ます", "Vます形"),
+        Form("Aい", setOf(Kind.I), "Aい"),
+        Form("Aな", setOf(Kind.NA), "Aな"),
+        Form("Aな + な", setOf(Kind.NA), "Aな + な", "Aなな"),
+        Form("Thể thường", plain + Kind.N + Kind.NA, "Thể thường", "Thể thông thường", "V thể thường", "V普通形"),
+        Form("V-(よ)う", setOf(Kind.VOL), "V-(よ)う", "V意向形"),
+        Form("V-ば", setOf(Kind.BA), "V-ば"),
+    )
+    private const val PLAIN = "Thể thường"
+    private const val NAI_STEM = "V-ない (bỏ ない)"
+    private const val MAX_FORMS = 3
+
+    /** Bốn phương án "dạng + ～" và vị trí đáp án đúng; null khi không hỏi được. */
+    fun choices(connection: String, random: Random): Pair<List<String>, Int>? {
+        val text = Furigana.plain(connection)
+        val correct = parse(text) ?: return null
+        val used = mentioned(text)
+        val free = forms.filter { form -> form.kinds.none { it in used } }
+        val wrong = combinations(free, correct.size).filter(::sensible).shuffled(random).take(RainQuestions.OPTIONS - 1)
+        if (wrong.size < RainQuestions.OPTIONS - 1) return null
+        val answer = random.nextInt(RainQuestions.OPTIONS)
+        val options = wrong.map { combo -> label(combo.map { it.label }) }.toMutableList()
+        options.add(answer, label(correct))
+        return options to answer
+    }
+
+    private fun label(parts: List<String>) = parts.joinToString(" / ") + " + ～"
+
+    /** Không ghép hai dạng trùng nhau, như "N / N + の" hay "Thể thường / V-る". */
+    private fun sensible(combo: List<Form>): Boolean {
+        if (combo.count { it.label == "N" || it.label == "N + の" } > 1) return false
+        if (combo.count { Kind.NA in it.kinds && it.label != PLAIN } > 1) return false
+        return combo.none { it.label == PLAIN } || combo.none { form -> form.label != PLAIN && form.kinds.any { it in plain } }
+    }
+
+    /** Các dạng đứng trước mẫu, xếp theo thứ tự của [forms]. */
+    private fun parse(text: String): List<String>? {
+        val segments = text.replace("V-(よ)う", "V意向形")
+            .replace(Regex("""\([^)]*\)|（[^）]*）"""), "")
+            .replace(Regex("""[ \t]+"""), " ")
+            .split(';', '｜').map { it.trim() }
+        val found = HashSet<Int>()
+        for (part in segments.first().split('/', '・').map { it.trim() }.filter { it.isNotEmpty() }) {
+            val match = forms.indices.flatMap { i -> forms[i].aliases.map { i to it } }
+                .filter { (_, alias) -> part == alias || part.startsWith("$alias + ") }
+                .maxByOrNull { it.second.length }
+            when {
+                match != null -> found += match.first
+                // Vế bắt đầu bằng kana là biến thể của chính mẫu ("に基づく + N"), không phải dạng đứng trước.
+                found.isNotEmpty() && part.first() in 'ぁ'..'ヿ' -> Unit
+                else -> return null
+            }
+        }
+        // Vế sau thường bổ sung riêng danh từ: "...; N + の + ついでに".
+        if (segments.drop(1).any { it.startsWith("N + の + ") }) found += forms.indexOfFirst { it.label == "N + の" }
+        if (found.isEmpty() || found.size > MAX_FORMS) return null
+        val naiStem = "bỏ ない" in text
+        return found.sorted().map { if (naiStem && forms[it].label == "V-ない") NAI_STEM else forms[it].label }
+    }
+
+    /** Mọi dạng quy tắc nhắc tới, kể cả ngoại lệ và vế sau. */
+    private fun mentioned(text: String): Set<Kind> = buildSet {
+        fun has(vararg marks: String) = marks.any { text.contains(it, ignoreCase = true) }
+        if (has("N")) add(Kind.N)
+        if (has("Aな")) add(Kind.NA)
+        if (has("V-る", "辞書")) add(Kind.RU)
+        if (has("V-た", "Vた")) add(Kind.TA)
+        if (has("V-て", "Vて")) add(Kind.TE)
+        if (has("V-ない", "Vない")) add(Kind.NAI)
+        if (has("V-ます", "Vます")) add(Kind.STEM)
+        if (has("Aい", "Aく", "Aけ")) add(Kind.I)
+        if (has("意向", "(よ)う")) add(Kind.VOL)
+        if (has("V-ば", "条件")) add(Kind.BA)
+        if (has("thể thường", "thông thường", "普通形")) addAll(plain + Kind.N + Kind.NA)
+        // "V" đứng một mình: mọi dạng động từ.
+        if (Regex("""V(?=\s|・|/|$)""").containsMatchIn(text)) {
+            addAll(listOf(Kind.RU, Kind.TA, Kind.TE, Kind.NAI, Kind.STEM, Kind.VOL, Kind.BA))
+        }
+    }
+
+    private fun <T> combinations(items: List<T>, size: Int): List<List<T>> =
+        if (size == 0) listOf(emptyList())
+        else items.indices.flatMap { i -> combinations(items.drop(i + 1), size - 1).map { listOf(items[i]) + it } }
 }
 
 /** Dựng lượt rơi: nghĩa ngắn của từ, ba từ nhiễu khác nghĩa, ưu tiên cùng từ loại. */
