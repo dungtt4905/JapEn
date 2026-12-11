@@ -89,9 +89,12 @@ class StreakAndHabitTest {
     @Test
     fun calendarStatus() {
         val all = setOf(
-            ActivityKind.JA_VOCAB, ActivityKind.N2_READING, ActivityKind.EN_VOCAB, ActivityKind.TOEIC_GRAMMAR,
+            ActivityKind.JA_VOCAB, ActivityKind.JA_KANJI, ActivityKind.N2_READING, ActivityKind.EN_VOCAB,
+            ActivityKind.TOEIC_GRAMMAR,
         )
         assertEquals(DayStatus.FULL, HabitRules.status(all, false))
+        // Chiết tự đang bật thì thiếu nó là ngày chưa đủ.
+        assertEquals(DayStatus.PARTIAL, HabitRules.status(all - ActivityKind.JA_KANJI, false))
         assertEquals(DayStatus.PARTIAL, HabitRules.status(setOf(ActivityKind.EN_VOCAB), true))
         assertEquals(DayStatus.FREEZE, HabitRules.status(emptySet(), true))
         assertEquals(DayStatus.EMPTY, HabitRules.status(emptySet(), false))

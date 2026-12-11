@@ -148,6 +148,18 @@ Các con số dưới đây là hành vi bắt buộc, phải có unit test.
 - Mục quá hạn lâu nhất ôn trước; phần vượt giới hạn để phiên sau.
 - Nhớ chắc = bậc từ 4 trở lên.
 
+### Bật tắt phần học
+
+- Mỗi khu có các phần bật tắt được: tiếng Nhật (từ vựng, chiết tự, ngữ pháp, đọc hiểu, nghe hiểu), TOEIC (từ vựng, ngữ pháp), BJT, Logistics và tiếng Trung (bài đọc, từ vựng, câu luyện). Mặc định bật hết.
+- Chỉnh ở Cài đặt, ở màn chọn khu lần đầu (có ba lựa chọn nhanh) và nút "Tùy chỉnh khu này" trong khu.
+- Phần đã tắt không hiện trong khu và việc hôm nay, không nhắc, không tính vào ngày hoàn thành. Tiến độ được giữ.
+- Mỗi khu giữ ít nhất một phần tính ngày (khác bài đọc, vì đọc bài không ghi nhật ký).
+- Chiết tự đang bật là bài bắt buộc trong ngày như từ vựng: có thói quen, giờ nhắc, mục tiêu tuần và thống kê riêng. Chỉ tính từ ngày cập nhật (hoặc ngày bật lại); hôm nào không còn chữ mới hay chữ đến hạn thì coi như xong.
+- Vòng kỹ năng N2 bỏ qua kỹ năng đã tắt; tắt cả ba thì không còn thói quen kỹ năng.
+- Tắt bài đọc thì từ và câu luyện không khóa theo bài.
+- Ngày cũ trong lịch thói quen được tính theo cài đặt đang dùng.
+- Trò chơi không bị ảnh hưởng.
+
 ### Lịch kỹ năng N2
 
 - Vòng cố định: Ngữ pháp → Đọc → Ngữ pháp → Nghe.

@@ -48,6 +48,7 @@ import com.funnylanguage.app.data.backup.BackupData
 import com.funnylanguage.app.data.backup.BackupException
 import com.funnylanguage.app.data.backup.ReportExport
 import com.funnylanguage.app.data.settings.Settings
+import com.funnylanguage.app.domain.HabitRules
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.Cue
 import com.funnylanguage.app.domain.Habit
@@ -160,7 +161,8 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
         val chosen = settings.chosenAreas
         SectionCard("Chủ đề đang học") {
             Text(
-                "Chủ đề đã bớt biến khỏi màn chính, thói quen và lời nhắc. Tiến độ vẫn được giữ, thêm lại là học tiếp.",
+                "Chủ đề đã bớt và phần đã tắt biến khỏi màn chính, thói quen và lời nhắc. Tiến độ vẫn được giữ, " +
+                    "bật lại là học tiếp.",
                 style = MaterialTheme.typography.bodySmall,
             )
         }
@@ -169,40 +171,45 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
             // Luôn giữ ít nhất một chủ đề.
             AreaToggleCard(
                 area, on, enabled = !on || chosen.size > 1,
-                extra = when (area) {
-                    Area.JA -> ({
-                        Text("Cấp độ tiếng Nhật", style = MaterialTheme.typography.titleSmall)
-                        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                            JlptLevel.japanese.forEach { level ->
-                                FilterChip(
-                                    selected = settings.jaLevel == level,
-                                    onClick = { scope.launch { container.settings.setJaLevel(level) } },
-                                    label = { Text(level.name) },
-                                )
+                extra = {
+                    when (area) {
+                        Area.JA -> {
+                            Text("Cấp độ tiếng Nhật", style = MaterialTheme.typography.titleSmall)
+                            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                                JlptLevel.japanese.forEach { level ->
+                                    FilterChip(
+                                        selected = settings.jaLevel == level,
+                                        onClick = { scope.launch { container.settings.setJaLevel(level) } },
+                                        label = { Text(level.name) },
+                                    )
+                                }
                             }
+                            Text(
+                                "Từ mới và mẫu ngữ pháp mới lấy theo cấp đã chọn. Mục đã học ở cấp khác vẫn ôn theo lịch.",
+                                style = MaterialTheme.typography.bodySmall,
+                            )
                         }
-                        Text(
-                            "Từ mới và mẫu ngữ pháp mới lấy theo cấp đã chọn. Mục đã học ở cấp khác vẫn ôn theo lịch.",
-                            style = MaterialTheme.typography.bodySmall,
-                        )
-                    })
-                    Area.ZH -> ({
-                        Text("Cấp độ tiếng Trung", style = MaterialTheme.typography.titleSmall)
-                        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                            HskLevel.entries.forEach { level ->
-                                FilterChip(
-                                    selected = settings.studyHskLevel == level,
-                                    onClick = { scope.launch { container.settings.setZhLevel(level) } },
-                                    label = { Text(level.label) },
-                                )
+                        Area.ZH -> {
+                            Text("Cấp độ tiếng Trung", style = MaterialTheme.typography.titleSmall)
+                            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                                HskLevel.entries.forEach { level ->
+                                    FilterChip(
+                                        selected = settings.studyHskLevel == level,
+                                        onClick = { scope.launch { container.settings.setZhLevel(level) } },
+                                        label = { Text(level.label) },
+                                    )
+                                }
                             }
+                            Text(
+                                "Từ mới, bài đọc theo lịch và câu luyện lấy theo cấp đã chọn. Mục đã học ở cấp khác vẫn ôn theo lịch.",
+                                style = MaterialTheme.typography.bodySmall,
+                            )
                         }
-                        Text(
-                            "Từ mới, bài đọc theo lịch và câu luyện lấy theo cấp đã chọn. Mục đã học ở cấp khác vẫn ôn theo lịch.",
-                            style = MaterialTheme.typography.bodySmall,
-                        )
-                    })
-                    else -> null
+                        else -> {}
+                    }
+                    StudyPartChips(area, settings.parts) { part, value ->
+                        scope.launch { container.settings.setPart(area, part, value) }
+                    }
                 },
             ) { add ->
                 scope.launch { container.settings.setAreas(if (add) chosen.toSet() + area else chosen.toSet() - area) }
@@ -210,7 +217,7 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
         }
 
         SectionCard("Nhắc học") {
-            Habit.entries.filter { it.area in chosen }.forEach { habit ->
+            HabitRules.forAreas(chosen.toSet(), settings.parts).forEach { habit ->
                 val reminder = settings.reminder(habit)
                 val name = habit.label
                 Row(verticalAlignment = Alignment.CenterVertically) {

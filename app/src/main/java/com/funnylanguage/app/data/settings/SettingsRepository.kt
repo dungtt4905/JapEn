@@ -19,6 +19,8 @@ import com.funnylanguage.app.domain.NightNagRules
 import com.funnylanguage.app.domain.QuotaRules
 import com.funnylanguage.app.domain.Reminder
 import com.funnylanguage.app.domain.ReminderRules
+import com.funnylanguage.app.domain.StudyPart
+import com.funnylanguage.app.domain.StudyParts
 import com.funnylanguage.app.domain.StudyLevel
 import com.funnylanguage.app.domain.TimerMinutes
 import com.funnylanguage.app.domain.TownState
@@ -68,7 +70,13 @@ data class Settings(
     val quickY: Float = 0.72f,
     /** Khu người dùng chọn học; null khi chưa chọn (hỏi ở lần mở app đầu tiên). */
     val areas: Set<Area>? = null,
+    /** Phần đã tắt trong từng khu; null là chưa bật tắt lần nào. */
+    val offParts: Map<Area, Set<StudyPart>>? = null,
+    /** Ngày (epoch day) bắt đầu đòi chiết tự trong ngày hoàn thành; null là chưa ghi. */
+    val kanjiSince: Long? = null,
 ) {
+    val parts: StudyParts get() = StudyParts(offParts.orEmpty())
+
     /** Khu đang học theo thứ tự hiển thị; chưa chọn thì là mọi khu. */
     val chosenAreas: List<Area> get() = areas?.let { chosen -> Area.builtIn.filter { it in chosen } } ?: Area.builtIn
 
@@ -124,12 +132,43 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
             areas = prefs[AREAS]?.let { text ->
                 text.split(',').mapNotNullTo(HashSet()) { name -> Area.builtIn.firstOrNull { it.name == name } }
             },
+            offParts = prefs[OFF_PARTS]?.let(::decodeParts),
+            kanjiSince = prefs[KANJI_SINCE],
         )
     }
 
     suspend fun setAreas(areas: Set<Area>) {
         store.edit { it[AREAS] = Area.builtIn.filter { area -> area in areas }.joinToString(",") { area -> area.name } }
     }
+
+    /** Bật hoặc tắt một phần học; phần tính ngày cuối cùng của khu không tắt được. */
+    suspend fun setPart(area: Area, part: StudyPart, on: Boolean) {
+        store.edit {
+            val current = StudyParts(it[OFF_PARTS]?.let(::decodeParts).orEmpty())
+            it[OFF_PARTS] = encodeParts(current.with(area, part, on).off)
+            // Bật lại chiết tự thì tính lại từ đầu, để những ngày đã tắt không thành ngày thiếu.
+            if (area == Area.JA && part == StudyPart.KANJI && on && !current.has(area, part)) it.remove(KANJI_SINCE)
+        }
+    }
+
+    suspend fun setOffParts(off: Map<Area, Set<StudyPart>>) {
+        store.edit { it[OFF_PARTS] = encodeParts(off) }
+    }
+
+    /** Ngày bắt đầu đòi chiết tự; lần hỏi đầu tiên thì ghi là [today]. */
+    suspend fun kanjiSince(today: Long): Long =
+        settings.first().kanjiSince ?: store.edit { if (KANJI_SINCE !in it) it[KANJI_SINCE] = today }[KANJI_SINCE]!!
+
+    /** Dạng lưu: "JA.KANJI,EN.PRACTICE". */
+    private fun encodeParts(off: Map<Area, Set<StudyPart>>): String =
+        off.flatMap { (area, parts) -> parts.map { "${area.name}.${it.name}" } }.joinToString(",")
+
+    private fun decodeParts(text: String): Map<Area, Set<StudyPart>> =
+        text.split(',').mapNotNull { entry ->
+            val area = Area.builtIn.firstOrNull { it.name == entry.substringBefore('.') }
+            val part = StudyPart.entries.firstOrNull { it.name == entry.substringAfter('.') }
+            if (area == null || part == null) null else area to part
+        }.groupBy({ it.first }, { it.second }).mapValues { it.value.toSet() }
 
     suspend fun setLevel(area: Area, level: StudyLevel) {
         store.edit { it[levelKey(area)] = level.name }
@@ -309,8 +348,11 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         val hsk = settings.zhLevel ?: this.settings.first().zhLevel
         // Bản sao lưu cũ chưa có khu đã chọn thì giữ khu đang chọn.
         val areas = settings.areas ?: this.settings.first().areas
+        val off = settings.offParts ?: this.settings.first().offParts
         store.edit { it.clear() }
         areas?.let { setAreas(it) }
+        off?.let { setOffParts(it) }
+        settings.kanjiSince?.let { since -> store.edit { it[KANJI_SINCE] = since } }
         level?.let { setJaLevel(it) }
         hsk?.let { setZhLevel(it) }
         Area.builtIn.forEach {
@@ -371,6 +413,8 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         val QUICK_X = floatPreferencesKey("quick_x")
         val QUICK_Y = floatPreferencesKey("quick_y")
         val AREAS = stringPreferencesKey("areas")
+        val OFF_PARTS = stringPreferencesKey("parts_off")
+        val KANJI_SINCE = longPreferencesKey("kanji_since")
         val TIMER_BUSY = intPreferencesKey("timer_busy")
         val TIMER_NORMAL = intPreferencesKey("timer_normal")
         val TIMER_FREE = intPreferencesKey("timer_free")

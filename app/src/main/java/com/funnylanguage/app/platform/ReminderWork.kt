@@ -91,6 +91,7 @@ class ReminderWorker(context: Context, params: WorkerParameters) : CoroutineWork
         )
         val text = when (habit) {
             Habit.JA_VOCAB -> "Chíp chíp! Vài phút cho từ vựng $level nhé."
+            Habit.JA_KANJI -> "Chíp chíp! Vài phút cho chiết tự $level nhé."
             Habit.N2_SKILL -> "Chíp chíp! Đến giờ cho kỹ năng $level hôm nay rồi."
             Habit.TOEIC -> "Chíp chíp! Vài phút cho TOEIC nhé."
             Habit.BJT -> "Chíp chíp! Vài phút cho tiếng Nhật thương mại nhé."

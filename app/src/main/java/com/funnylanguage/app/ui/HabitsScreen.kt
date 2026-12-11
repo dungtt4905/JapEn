@@ -46,6 +46,8 @@ import com.funnylanguage.app.AppContainer
 import com.funnylanguage.app.data.study.CalendarDay
 import com.funnylanguage.app.data.study.HabitOverview
 import com.funnylanguage.app.data.study.HabitPeriod
+import com.funnylanguage.app.domain.StudyPart
+import com.funnylanguage.app.domain.StudyParts
 import com.funnylanguage.app.domain.ActivityKind
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.DayStatus
@@ -60,6 +62,7 @@ import kotlinx.coroutines.launch
 /** Tên thói quen theo cấp độ tiếng Nhật đang học; dùng cả cho thông báo. */
 fun Habit.title(level: JlptLevel): String = when (this) {
     Habit.JA_VOCAB -> "Từ vựng $level"
+    Habit.JA_KANJI -> "Chiết tự $level"
     Habit.N2_SKILL -> "Kỹ năng $level"
     Habit.TOEIC -> "TOEIC"
     Habit.BJT -> "BJT"
@@ -73,6 +76,7 @@ val Habit.label: String
 private val ActivityKind.label: String
     get() = when (this) {
         ActivityKind.JA_VOCAB -> "Phiên từ vựng tiếng Nhật"
+        ActivityKind.JA_KANJI -> "Phiên chiết tự"
         ActivityKind.N2_GRAMMAR -> "Buổi ngữ pháp tiếng Nhật"
         ActivityKind.N2_READING -> "Đọc hiểu"
         ActivityKind.N2_LISTENING -> "Nghe hiểu"
@@ -222,7 +226,7 @@ fun HabitsScreen(container: AppContainer, onBack: () -> Unit, onStudy: (Habit) -
                 RoundedProgress(done.toFloat() / goal.coerceAtLeast(1), color = habit.area.accent.strong)
                 HorizontalDivider()
             }
-            Minutes(overview.week)
+            Minutes(overview.week, overview.parts)
         }
 
         SectionCard("Tháng ${overview.month.monthValue}/${overview.month.year}") {
@@ -231,7 +235,7 @@ fun HabitsScreen(container: AppContainer, onBack: () -> Unit, onStudy: (Habit) -
                 LabeledValue(habit.label, "${count.percent}% (${count.done}/${count.days})")
                 RoundedProgress(count.percent / 100f, color = habit.area.accent.strong)
             }
-            Minutes(overview.monthStats)
+            Minutes(overview.monthStats, overview.parts)
         }
     }
 }
@@ -260,10 +264,14 @@ private fun StreakBlock(area: Area, streak: Streak) {
 }
 
 @Composable
-private fun Minutes(period: HabitPeriod) {
+private fun Minutes(period: HabitPeriod, parts: StudyParts) {
+    // Kỹ năng đã tắt chỉ còn ô khi kỳ này đã có phút học.
+    val reading = parts.has(Area.JA, StudyPart.READING) || period.readingMinutes > 0
+    val listening = parts.has(Area.JA, StudyPart.LISTENING) || period.listeningMinutes > 0
+    if (!reading && !listening) return
     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        StatTile("Phút đọc", "${period.readingMinutes}", Modifier.weight(1f))
-        StatTile("Phút nghe", "${period.listeningMinutes}", Modifier.weight(1f))
+        if (reading) StatTile("Phút đọc", "${period.readingMinutes}", Modifier.weight(1f))
+        if (listening) StatTile("Phút nghe", "${period.listeningMinutes}", Modifier.weight(1f))
     }
 }
 

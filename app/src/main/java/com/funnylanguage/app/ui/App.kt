@@ -23,6 +23,8 @@ import androidx.navigation.compose.rememberNavController
 import com.funnylanguage.app.AppContainer
 import com.funnylanguage.app.data.content.ContentException
 import com.funnylanguage.app.data.settings.Settings
+import com.funnylanguage.app.domain.ActivityKind
+import com.funnylanguage.app.domain.StudyPart
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.GuideQuiz
 import com.funnylanguage.app.domain.Habit
@@ -37,6 +39,7 @@ import com.funnylanguage.app.ui.session.GrammarRoute
 import com.funnylanguage.app.ui.session.KanjiRoute
 import com.funnylanguage.app.ui.session.SessionRoute
 import com.funnylanguage.app.ui.session.TopicSessionRoute
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 
 private sealed interface ContentState {
@@ -79,7 +82,13 @@ private fun LevelGate(container: AppContainer) {
         // Người đang dùng app được chọn sẵn các khu đã từng học.
         val used by produceState<Set<Area>?>(null) { value = container.habits.usedAreas() }
         val initial = used ?: return
-        AreaPickerScreen(initial) { chosen -> scope.launch { container.settings.setAreas(chosen) } }
+        AreaPickerScreen(initial) { chosen, off ->
+            scope.launch {
+                // Ghi phần đã tắt trước: ghi khu xong là màn chọn đóng lại.
+                if (off.values.any { it.isNotEmpty() }) container.settings.setOffParts(off)
+                container.settings.setAreas(chosen)
+            }
+        }
     } else if (level == null && Area.JA in settings.chosenAreas) {
         LevelScreen { chosen -> scope.launch { container.settings.setJaLevel(chosen) } }
     } else if (settings.zhLevel == null && Area.ZH in settings.chosenAreas) {
@@ -261,6 +270,12 @@ private fun NavBackStackEntry.back(nav: NavHostController) {
 private suspend fun studyRoute(container: AppContainer, habit: Habit): String = when (habit) {
     Habit.JA_VOCAB ->
         if (container.study.vocabDoneToday(Area.JA)) Routes.area(Area.JA) else Routes.vocab(Area.JA, false)
+    Habit.JA_KANJI ->
+        if (container.habits.doneToday(ActivityKind.JA_KANJI) || container.kanji.plan(extra = false).isEmpty) {
+            Routes.area(Area.JA)
+        } else {
+            Routes.kanji(false)
+        }
     Habit.N2_SKILL -> {
         val day = container.skills.day()
         when {
@@ -275,8 +290,13 @@ private suspend fun studyRoute(container: AppContainer, habit: Habit): String = 
     Habit.ZH -> bankRoute(container, QuestionBank.ZH)
 }
 
-private suspend fun bankRoute(container: AppContainer, bank: QuestionBank): String = when {
-    !container.study.vocabDoneToday(bank.area) -> Routes.vocab(bank.area, false)
-    !container.grammar.toeicOverview(bank).doneToday -> Routes.grammar(bank.area, false)
-    else -> Routes.area(bank.area)
+private suspend fun bankRoute(container: AppContainer, bank: QuestionBank): String {
+    val parts = container.settings.settings.first().parts
+    return when {
+        parts.has(bank.area, StudyPart.VOCAB) && !container.study.vocabDoneToday(bank.area) ->
+            Routes.vocab(bank.area, false)
+        parts.has(bank.area, StudyPart.PRACTICE) && !container.grammar.toeicOverview(bank).doneToday ->
+            Routes.grammar(bank.area, false)
+        else -> Routes.area(bank.area)
+    }
 }

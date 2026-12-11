@@ -11,6 +11,8 @@ import com.funnylanguage.app.data.progress.ProgressRepository
 import com.funnylanguage.app.data.settings.SettingsRepository
 import com.funnylanguage.app.data.study.GrammarRepository
 import com.funnylanguage.app.data.study.HabitRepository
+import com.funnylanguage.app.data.study.KanjiHabit
+import com.funnylanguage.app.data.study.KanjiRepository
 import com.funnylanguage.app.data.study.Milestone
 import com.funnylanguage.app.data.study.SkillRepository
 import com.funnylanguage.app.data.study.StudyRepository
@@ -26,9 +28,12 @@ import com.funnylanguage.app.domain.Habit
 import com.funnylanguage.app.domain.JlptLevel
 import com.funnylanguage.app.domain.N2Skill
 import com.funnylanguage.app.domain.QuestionBank
+import com.funnylanguage.app.domain.StudyPart
 import com.funnylanguage.app.domain.StudyLevel
 import com.funnylanguage.app.ui.session.GrammarScreenState
 import com.funnylanguage.app.ui.session.GrammarSessionViewModel
+import com.funnylanguage.app.ui.session.KanjiScreenState
+import com.funnylanguage.app.ui.session.KanjiViewModel
 import java.io.File
 import java.time.Clock
 import java.time.Duration
@@ -44,10 +49,12 @@ import kotlinx.coroutines.Job
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.cancel
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.test.UnconfinedTestDispatcher
 import kotlinx.coroutines.test.resetMain
 import kotlinx.coroutines.test.setMain
+import kotlinx.coroutines.withTimeout
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
@@ -110,8 +117,10 @@ class SkillsAndHabitsTest {
         db = AppDatabase.open(context)
         progress = ProgressRepository(db, clock)
         study = StudyRepository(db, progress, settings, clock, guides)
-        habits = HabitRepository(db, clock)
-        skills = SkillRepository(db, habits, alarm, { skill, minutes -> notices += skill to minutes }, clock)
+        habits = HabitRepository(db, clock, { settings.settings.first().parts })
+        skills = SkillRepository(db, habits, alarm, { skill, minutes -> notices += skill to minutes }, clock) {
+            settings.settings.first().parts.n2Skills
+        }
         grammar = GrammarRepository(db, progress, settings, habits, study, clock)
     }
 
@@ -376,6 +385,170 @@ class SkillsAndHabitsTest {
         assertEquals(all.total - lesson.size, gated.toeicOverview(QuestionBank.LOGI).locked)
         // Bộ câu TOEIC không bị khóa theo sổ tay.
         assertEquals(grammar.toeicPlan(false).tasks.size, gated.toeicPlan(false).tasks.size)
+    }
+
+    @Test
+    fun turnedOffPartsAreSavedAndTheLastCountedPartStays() = runBlocking<Unit> {
+        assertEquals(null, settings.settings.first().offParts)
+        settings.setPart(Area.EN, StudyPart.PRACTICE, false)
+        settings.setPart(Area.EN, StudyPart.VOCAB, false)
+        assertEquals(listOf(StudyPart.VOCAB), settings.settings.first().parts.of(Area.EN))
+        // Đọc bài và chiết tự không tính ngày nên không đứng một mình được.
+        StudyPart.entries.forEach { settings.setPart(Area.BJT, it, false) }
+        val bjt = settings.settings.first().parts.of(Area.BJT)
+        assertEquals(listOf(StudyPart.PRACTICE), bjt)
+
+        settings.setPart(Area.EN, StudyPart.PRACTICE, true)
+        assertEquals(listOf(StudyPart.VOCAB, StudyPart.PRACTICE), settings.settings.first().parts.of(Area.EN))
+        // Khôi phục bản sao lưu cũ chưa có mục này thì giữ lựa chọn đang có.
+        settings.restore(settings.settings.first().copy(offParts = null))
+        assertEquals(listOf(StudyPart.PRACTICE), settings.settings.first().parts.of(Area.BJT))
+    }
+
+    @Test
+    fun habitOnlyAsksForThePartsThatAreOn() = runBlocking<Unit> {
+        settings.setPart(Area.EN, StudyPart.PRACTICE, false)
+        habits.logToday(ActivityKind.EN_VOCAB)
+        assertTrue(Habit.TOEIC in habits.overview().doneToday)
+        settings.setPart(Area.EN, StudyPart.PRACTICE, true)
+        assertTrue(Habit.TOEIC !in habits.overview().doneToday)
+    }
+
+    @Test
+    fun vocabOnlyJapaneseDayIsFullWithoutTheSkillHabit() = runBlocking<Unit> {
+        val chosen = HabitRepository(db, clock, { settings.settings.first().parts }) { setOf(Area.JA) }
+        listOf(StudyPart.KANJI, StudyPart.GRAMMAR, StudyPart.READING, StudyPart.LISTENING).forEach {
+            settings.setPart(Area.JA, it, false)
+        }
+        habits.logToday(ActivityKind.JA_VOCAB)
+        val overview = chosen.overview()
+        assertEquals(setOf(Habit.JA_VOCAB), overview.habits)
+        assertEquals(DayStatus.FULL, overview.calendar.first { it.date == day1 }.status)
+    }
+
+    private fun kanjiRepository() = KanjiRepository(db, progress, settings, clock)
+
+    private fun japaneseHabits(kanji: KanjiRepository) = HabitRepository(
+        db, clock, { settings.settings.first().parts },
+        KanjiHabit(
+            idle = { kanji.plan(extra = false).isEmpty },
+            since = { LocalDate.ofEpochDay(settings.kanjiSince(it.toEpochDay())) },
+        ),
+    ) { setOf(Area.JA) }
+
+    private suspend fun <T> awaitValue(value: () -> T, done: (T) -> Boolean): T = withTimeout(10_000) {
+        var current = value()
+        while (!done(current)) {
+            delay(10)
+            current = value()
+        }
+        current
+    }
+
+    @Test
+    fun finishingAKanjiSessionCompletesItsOwnHabit() = runBlocking<Unit> {
+        settings.setCustom(Area.JA, CustomAmount(newWords = 1))
+        settings.setLevel(Area.JA, StudyLevel.CUSTOM)
+        val kanji = kanjiRepository()
+        val tracked = japaneseHabits(kanji)
+        grammar.completeVocab(Area.JA)
+        assertTrue(Habit.JA_KANJI in tracked.overview().habits)
+        assertTrue(Habit.JA_KANJI !in tracked.overview().doneToday)
+
+        val model = KanjiViewModel(kanji, study, progress, extra = false, random = Random(1))
+        var state = awaitValue({ model.state }) { it != KanjiScreenState.Loading }
+        var steps = 0
+        while (state !is KanjiScreenState.Summary && steps++ < 20) {
+            val shown = state
+            when (shown) {
+                is KanjiScreenState.Card -> if (shown.review) {
+                    model.flip()
+                    model.rate(true)
+                } else {
+                    model.nextPreview()
+                }
+                is KanjiScreenState.Quiz -> if (shown.selected == null) model.choose(shown.question.answerIndex) else model.next()
+                else -> Unit
+            }
+            state = awaitValue({ model.state }) { it != shown }
+        }
+        assertTrue(state is KanjiScreenState.Summary)
+        assertTrue(Habit.JA_KANJI in tracked.overview().doneToday)
+    }
+
+    @Test
+    fun kanjiOnlyIsAllowedAndPastDaysDoNotAskForIt() = runBlocking<Unit> {
+        // Một ngày đủ từ trước khi có thói quen chiết tự.
+        grammar.completeVocab(Area.JA)
+        skills.completeGrammar()
+        clock.at(day1.plusDays(1))
+        val tracked = japaneseHabits(kanjiRepository())
+        val overview = tracked.overview()
+        assertEquals(DayStatus.FULL, overview.calendar.first { it.date == day1 }.status)
+        assertEquals(0, overview.week.counts.getValue(Habit.JA_KANJI).done)
+        assertEquals(1, overview.week.counts.getValue(Habit.JA_KANJI).days)
+
+        listOf(StudyPart.VOCAB, StudyPart.GRAMMAR, StudyPart.READING, StudyPart.LISTENING).forEach {
+            settings.setPart(Area.JA, it, false)
+        }
+        assertEquals(listOf(StudyPart.KANJI), settings.settings.first().parts.of(Area.JA))
+        assertEquals(setOf(Habit.JA_KANJI), tracked.overview().habits)
+        // Ngày chỉ đòi chiết tự mà chưa được tính thì không tự thành ngày đủ.
+        assertEquals(DayStatus.PARTIAL, tracked.overview().calendar.first { it.date == day1 }.status)
+    }
+
+    @Test
+    fun kanjiWithNothingLeftIsDoneWithoutStartingAStreak() = runBlocking<Unit> {
+        settings.setCustom(Area.JA, CustomAmount(newWords = 0))
+        settings.setLevel(Area.JA, StudyLevel.CUSTOM)
+        val tracked = japaneseHabits(kanjiRepository())
+        // Chưa học gì: không nhắc chiết tự nhưng cũng không ghi hộ.
+        assertTrue(Habit.JA_KANJI in tracked.overview().doneToday)
+        assertTrue(activities().isEmpty())
+
+        grammar.completeVocab(Area.JA)
+        tracked.overview()
+        assertEquals(1, activities().count { it.kind == ActivityKind.JA_KANJI })
+    }
+
+    @Test
+    fun turningKanjiBackOnRestartsItsStartDate() = runBlocking<Unit> {
+        assertEquals(100L, settings.kanjiSince(100))
+        assertEquals(100L, settings.kanjiSince(120))
+        settings.setPart(Area.JA, StudyPart.KANJI, false)
+        settings.setPart(Area.JA, StudyPart.KANJI, true)
+        assertEquals(130L, settings.kanjiSince(130))
+    }
+
+    @Test
+    fun turnedOffSkillsAreSkippedInTheCycle() = runBlocking<Unit> {
+        settings.setPart(Area.JA, StudyPart.READING, false)
+        skills.completeGrammar()
+        clock.at(day1.plusDays(1))
+        // Lượt đọc bị bỏ qua, đến thẳng lượt ngữ pháp tiếp theo.
+        assertEquals(N2Skill.GRAMMAR, skills.day().skill)
+        assertEquals(listOf(N2Skill.LISTENING, N2Skill.GRAMMAR, N2Skill.GRAMMAR), skills.day().upcoming)
+        skills.completeGrammar()
+        clock.at(day1.plusDays(2))
+        assertEquals(N2Skill.LISTENING, skills.day().skill)
+        // Bật lại thì lượt đang chờ vẫn đúng chỗ.
+        settings.setPart(Area.JA, StudyPart.READING, true)
+        assertEquals(N2Skill.LISTENING, skills.day().skill)
+    }
+
+    @Test
+    fun lessonsOffUnlocksPracticeAndBusinessWords() = runBlocking<Unit> {
+        val gatedStudy = StudyRepository(db, progress, settings, clock, guides)
+        val gated = GrammarRepository(db, progress, settings, habits, gatedStudy, clock, guides)
+        // Chưa đọc bài nào: cả từ BJT lẫn câu luyện đều khóa.
+        assertTrue(gatedStudy.plan(Area.BJT, false).newIds.isEmpty())
+        assertTrue(gated.toeicPlan(false, QuestionBank.BJT).isEmpty)
+
+        settings.setPart(Area.BJT, StudyPart.LESSON, false)
+        assertTrue(gatedStudy.plan(Area.BJT, false).newIds.isNotEmpty())
+        assertEquals(0, gatedStudy.overview(Area.BJT).locked)
+        assertTrue(!gated.toeicPlan(false, QuestionBank.BJT).isEmpty)
+        assertEquals(0, gated.toeicOverview(QuestionBank.BJT).locked)
     }
 
     @Test

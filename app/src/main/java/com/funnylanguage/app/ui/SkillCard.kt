@@ -46,6 +46,8 @@ val N2Skill.label: String
 /** Thẻ kỹ năng N2 của hôm nay và 3 lượt tiếp theo. */
 @Composable
 fun SkillCard(
+    /** Kỹ năng đang bật. */
+    enabled: Set<N2Skill>,
     day: SkillDay,
     running: RunningTimer?,
     minutes: TimerMinutes,
@@ -108,12 +110,15 @@ fun SkillCard(
                 )
             }
         }
-        Text(
-            "Tiếp theo: " + day.upcoming.joinToString(" → ") { it.label },
-            style = MaterialTheme.typography.bodyMedium,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
-        )
-        if (!day.done && running == null) {
+        // Chỉ học một kỹ năng thì không có lượt để xem hay đổi.
+        if (enabled.size > 1) {
+            Text(
+                "Tiếp theo: " + day.upcoming.joinToString(" → ") { it.label },
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+        if (!day.done && running == null && enabled.any { it != day.skill }) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Box(Modifier.weight(1f)) {
                     // Nút phụ có viền, thẳng hàng với nút chính phía trên.
@@ -123,7 +128,7 @@ fun SkillCard(
                         shape = MaterialTheme.shapes.medium,
                     ) { Text("Đổi kỹ năng hôm nay") }
                     DropdownMenu(menu, { menu = false }) {
-                        N2Skill.entries.filter { it != day.skill }.forEach { other ->
+                        N2Skill.entries.filter { it in enabled && it != day.skill }.forEach { other ->
                             DropdownMenuItem(
                                 text = { Text(other.label) },
                                 onClick = {

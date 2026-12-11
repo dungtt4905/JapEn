@@ -19,20 +19,39 @@ data class SkillDay(
 object SkillRules {
     val CYCLE = listOf(N2Skill.GRAMMAR, N2Skill.READING, N2Skill.GRAMMAR, N2Skill.LISTENING)
 
-    private fun turn(index: Int) = CYCLE[Math.floorMod(index, CYCLE.size)]
+    /** Lượt đầu tiên từ [index] trở đi rơi vào kỹ năng đang bật; kỹ năng đã tắt bị bỏ qua. */
+    private fun next(index: Int, enabled: Set<N2Skill>): Int {
+        val from = Math.floorMod(index, CYCLE.size)
+        val found = (from until from + CYCLE.size).firstOrNull { CYCLE[it % CYCLE.size] in enabled } ?: from
+        return found % CYCLE.size
+    }
 
-    private fun turns(from: Int) = (from until from + 3).map(::turn)
+    /** 3 lượt kể từ [from]. */
+    private fun turns(from: Int, enabled: Set<N2Skill>): List<N2Skill> {
+        var index = next(from, enabled)
+        return List(3) { CYCLE[index].also { index = next(index + 1, enabled) } }
+    }
 
-    /** [doneSkill] là kỹ năng đã hoàn thành trong [today], nếu có. */
-    fun day(state: SkillState, today: LocalDate, doneSkill: N2Skill?): SkillDay {
-        if (doneSkill != null) return SkillDay(doneSkill, true, turns(state.turnIndex))
-        val pending = turn(state.turnIndex)
-        val override = state.overrideSkill.takeIf { state.overrideDay == today }
+    /**
+     * [doneSkill] là kỹ năng đã hoàn thành trong [today], nếu có. [enabled] là các kỹ năng đang bật; rỗng thì
+     * coi như bật hết (khi đó không nơi nào hiện kỹ năng).
+     */
+    fun day(
+        state: SkillState,
+        today: LocalDate,
+        doneSkill: N2Skill?,
+        enabled: Set<N2Skill> = N2Skill.entries.toSet(),
+    ): SkillDay {
+        val on = enabled.ifEmpty { N2Skill.entries.toSet() }
+        val index = next(state.turnIndex, on)
+        if (doneSkill != null) return SkillDay(doneSkill, true, turns(index, on))
+        val pending = CYCLE[index]
+        val override = state.overrideSkill.takeIf { state.overrideDay == today && it in on }
         return if (override != null && override != pending) {
             // Lượt đang chờ vẫn còn nguyên.
-            SkillDay(override, false, turns(state.turnIndex))
+            SkillDay(override, false, turns(index, on))
         } else {
-            SkillDay(pending, false, turns(state.turnIndex + 1))
+            SkillDay(pending, false, turns(index + 1, on))
         }
     }
 
@@ -40,9 +59,15 @@ object SkillRules {
      * Chỉ sang lượt kế khi hoàn thành đúng kỹ năng đang chờ, và tối đa một lượt mỗi ngày
      * ([firstOfDay]). Bỏ ngày thì lịch đợi.
      */
-    fun complete(state: SkillState, skill: N2Skill, firstOfDay: Boolean): SkillState {
-        val advance = firstOfDay && skill == turn(state.turnIndex)
-        return SkillState(if (advance) (state.turnIndex + 1) % CYCLE.size else state.turnIndex)
+    fun complete(
+        state: SkillState,
+        skill: N2Skill,
+        firstOfDay: Boolean,
+        enabled: Set<N2Skill> = N2Skill.entries.toSet(),
+    ): SkillState {
+        val index = next(state.turnIndex, enabled)
+        val advance = firstOfDay && skill == CYCLE[index]
+        return SkillState(if (advance) (index + 1) % CYCLE.size else state.turnIndex)
     }
 
     fun override(state: SkillState, today: LocalDate, skill: N2Skill): SkillState =

@@ -21,6 +21,7 @@ import androidx.compose.material3.FilledTonalIconButton
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
@@ -60,6 +61,9 @@ import java.time.LocalDate
 import com.funnylanguage.app.domain.QuestionBank
 import com.funnylanguage.app.domain.TownState
 import com.funnylanguage.app.domain.CustomAmount
+import com.funnylanguage.app.domain.N2Skill
+import com.funnylanguage.app.domain.StudyPart
+import com.funnylanguage.app.domain.StudyParts
 import com.funnylanguage.app.domain.Furigana
 import com.funnylanguage.app.domain.QuotaRules
 import com.funnylanguage.app.domain.SkillDay
@@ -99,14 +103,20 @@ fun AreaScreen(
 ) {
     val settings by container.settings.settings.collectAsState(Settings())
     val chosen = settings.area(area)
+    // Phần đã tắt thì thẻ và thống kê của phần đó không hiện.
+    val parts = settings.parts
+    val vocabOn = parts.has(area, StudyPart.VOCAB)
+    val kanjiOn = parts.has(area, StudyPart.KANJI)
+    val practiceOn = parts.has(area, StudyPart.PRACTICE)
+    var customizing by rememberSaveable { mutableStateOf(false) }
     val reload = remember { mutableIntStateOf(0) }
-    val overview = rememberOnResume(chosen, settings.jaLevel, reload.intValue) { container.study.overview(area) }
-    val japanese = rememberOnResume(reload.intValue) {
+    val overview = rememberOnResume(chosen, settings.jaLevel, parts, reload.intValue) { container.study.overview(area) }
+    val japanese = rememberOnResume(parts, reload.intValue) {
         if (area != Area.JA) return@rememberOnResume null
         container.skills.finishIfDue()
         JapaneseData(container.skills.day(), container.skills.runningTimer(), container.grammar.weakPatterns())
     }
-    val toeic = rememberOnResume(chosen, reload.intValue) {
+    val toeic = rememberOnResume(chosen, parts, reload.intValue) {
         QuestionBank.of(area)?.let { container.grammar.toeicOverview(it) }
     }
     val starred = rememberOnResume(reload.intValue) { container.study.starred(area) }
@@ -117,10 +127,10 @@ fun AreaScreen(
     val guide = if (QuestionBank.of(area) != null) rememberGrammarGuide(container, area) else null
     var guideLesson by rememberSaveable { mutableStateOf<String?>(null) }
     // Lịch đọc sổ tay chỉ có ở khu học theo sổ tay (BJT, Logistics, tiếng Trung).
-    val plan = area.guided
+    val plan = area.guided && parts.has(area, StudyPart.LESSON)
     val guideRead by container.settings.guideRead(area).collectAsState(emptyMap())
     val today = LocalDate.now(container.clock).toEpochDay()
-    val review = rememberOnResume(reload.intValue) { if (plan) container.grammar.guideReview(area) else null }
+    val review = rememberOnResume(parts, reload.intValue) { if (plan) container.grammar.guideReview(area) else null }
     val markRead = { id: String, done: Boolean ->
         scope.launch { container.settings.markGuideRead(area, id, today, done) }
         Unit
@@ -141,16 +151,18 @@ fun AreaScreen(
             GuidePlanCard(area, guide, day, review, onOpen = { guideLesson = it }, onGuide = onGuide, onReview = onGuideReview)
         }
 
-        VocabCard(area, overview, onVocab)
-        if (kanji != null) KanjiCard(kanji, onKanji, onKanjiTable)
+        if (vocabOn) VocabCard(area, overview, onVocab)
+        if (kanji != null && kanjiOn) KanjiCard(kanji, onKanji, onKanjiTable)
         val best by container.settings.bestScramble(area).collectAsState(0)
         val bestRain by container.settings.bestRain(area).collectAsState(0)
         val journey by container.settings.adventure(area).collectAsState(AdventureProgress())
         val town by container.settings.town(area).collectAsState(TownState())
         GameCard(area, best, bestRain, journey, town, onGame, onRain, onAdventure, onTown)
 
-        if (japanese != null) {
+        // Đồng hồ đang chạy thì vẫn hiện thẻ dù mọi kỹ năng đã tắt.
+        if (japanese != null && (parts.n2Skills.isNotEmpty() || japanese.running != null)) {
             SkillCard(
+                enabled = parts.n2Skills,
                 day = japanese.day,
                 running = japanese.running,
                 minutes = settings.timer,
@@ -171,34 +183,42 @@ fun AreaScreen(
                 },
             )
         }
-        if (toeic != null) {
+        if (toeic != null && practiceOn) {
             ToeicCard(area, toeic, onGrammar)
-            if (!plan) GuideCard(area, onGuide)
+            if (!area.guided) GuideCard(area, onGuide)
         }
 
-        LevelCard(area, chosen, overview) { level, custom ->
+        OutlinedButton(
+            { customizing = true },
+            Modifier.fillMaxWidth().heightIn(min = 52.dp),
+            shape = MaterialTheme.shapes.medium,
+        ) { Text("Tùy chỉnh khu này") }
+
+        LevelCard(area, chosen, overview, parts) { level, custom ->
             scope.launch {
                 if (custom != null) container.settings.setCustom(area, custom)
                 container.settings.setLevel(area, level)
             }
         }
 
-        ProgressCard(area, overview)
+        if (vocabOn) ProgressCard(area, overview)
 
         if (starred != null) StarredSummaryCard(starred, onStarred)
 
-        SectionCard("Từ hay sai", tree = 5) {
-            if (overview.frequentWrong.isEmpty()) EmptyNote("Chưa có từ nào sai từ 2 lần.")
-            SelectionContainer {
-                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    overview.frequentWrong.forEach {
-                        LabeledValue("${it.word.headword} — ${it.word.meaningVi}", "${it.wrongCount} lần")
+        if (vocabOn) {
+            SectionCard("Từ hay sai", tree = 5) {
+                if (overview.frequentWrong.isEmpty()) EmptyNote("Chưa có từ nào sai từ 2 lần.")
+                SelectionContainer {
+                    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                        overview.frequentWrong.forEach {
+                            LabeledValue("${it.word.headword} — ${it.word.meaningVi}", "${it.wrongCount} lần")
+                        }
                     }
                 }
             }
         }
 
-        if (japanese != null) {
+        if (japanese != null && parts.has(area, StudyPart.GRAMMAR)) {
             SectionCard("Chủ điểm ngữ pháp yếu", tree = 6) {
                 if (japanese.weak.isEmpty()) EmptyNote("Chưa có mẫu nào sai từ 2 lần.")
                 japanese.weak.forEach { (pattern, wrong) ->
@@ -206,7 +226,7 @@ fun AreaScreen(
                 }
             }
         }
-        if (toeic != null) {
+        if (toeic != null && practiceOn) {
             SectionCard(if (area == Area.EN) "Chủ điểm ngữ pháp yếu" else "Chủ điểm còn yếu", tree = 6) {
                 if (toeic.weak.isEmpty()) EmptyNote("Chưa có chủ điểm nào trả lời sai.")
                 toeic.weak.forEach {
@@ -247,6 +267,21 @@ fun AreaScreen(
             onRead = if (plan) markRead else null,
             onQuiz = { guideLesson = null; onLessonQuiz(it) },
         ) { guideLesson = null }
+    }
+    if (customizing) {
+        AlertDialog(
+            onDismissRequest = { customizing = false },
+            title = { Text("Tùy chỉnh khu này") },
+            text = {
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    StudyPartChips(area, parts) { part, on ->
+                        scope.launch { container.settings.setPart(area, part, on) }
+                    }
+                    Muted("Phần đã tắt không hiện, không nhắc và không tính vào ngày hoàn thành. Tiến độ vẫn được giữ.")
+                }
+            },
+            confirmButton = { TextButton({ customizing = false }) { Text("Xong") } },
+        )
     }
 }
 
@@ -493,8 +528,13 @@ private fun LevelCard(
     area: Area,
     chosen: AreaSettings,
     overview: AreaOverview,
+    parts: StudyParts,
     onChange: (StudyLevel, CustomAmount?) -> Unit,
 ) {
+    val vocabOn = parts.has(area, StudyPart.VOCAB)
+    // Chiết tự dùng chung chỉ tiêu mục mới với từ vựng.
+    val kanjiOnly = !vocabOn && parts.has(area, StudyPart.KANJI)
+    val practiceOn = QuestionBank.of(area) != null && parts.has(area, StudyPart.PRACTICE)
     SectionCard("Lượng học mỗi ngày", tree = 2) {
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             StudyLevel.entries.forEach { level ->
@@ -506,24 +546,25 @@ private fun LevelCard(
             }
         }
         if (chosen.level == StudyLevel.CUSTOM) {
-            Stepper("Từ mới", chosen.custom.newWords) {
-                onChange(StudyLevel.CUSTOM, chosen.custom.copy(newWords = it))
+            if (vocabOn || kanjiOnly) {
+                Stepper(if (kanjiOnly) "Chữ mới" else "Từ mới", chosen.custom.newWords) {
+                    onChange(StudyLevel.CUSTOM, chosen.custom.copy(newWords = it))
+                }
             }
-            if (QuestionBank.of(area) != null) {
+            if (practiceOn) {
                 Stepper(if (area == Area.EN) "Câu ngữ pháp" else "Câu luyện", chosen.custom.grammarQuestions) {
                     onChange(StudyLevel.CUSTOM, chosen.custom.copy(grammarQuestions = it))
                 }
             }
         }
-        val grammar = when (area) {
-            Area.EN -> " · ${overview.quota.grammarQuestions} câu ngữ pháp"
-            Area.BJT, Area.LOGI, Area.ZH -> " · ${overview.quota.grammarQuestions} câu luyện"
-            else -> ""
-        }
-        Text(
-            "${overview.quota.newWords} từ mới mỗi ngày$grammar · ôn tối đa ${overview.quota.reviewLimit} mục mỗi phiên",
-            style = MaterialTheme.typography.bodyMedium,
+        val amounts = listOfNotNull(
+            "${overview.quota.newWords} từ mới mỗi ngày".takeIf { vocabOn },
+            "${overview.quota.newWords} chữ mới mỗi ngày".takeIf { kanjiOnly },
+            "${overview.quota.grammarQuestions} ${if (area == Area.EN) "câu ngữ pháp" else "câu luyện"}".takeIf { practiceOn },
+            "ôn tối đa ${overview.quota.reviewLimit} mục mỗi phiên",
         )
+        Text(amounts.joinToString(" · "), style = MaterialTheme.typography.bodyMedium)
+        if (!vocabOn) return@SectionCard
         val finish = overview.finishDate
         Muted(
             when {

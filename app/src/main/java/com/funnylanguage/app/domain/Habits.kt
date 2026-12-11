@@ -13,27 +13,49 @@ data class HabitCount(val done: Int, val days: Int) {
 object HabitRules {
     const val DEFAULT_WEEKLY_GOAL = 5
 
-    /** Thói quen được tính là xong từ nhật ký hoạt động của một ngày. */
-    fun completed(kinds: Set<ActivityKind>): Set<Habit> = buildSet {
+    /**
+     * Thói quen được tính là xong từ nhật ký hoạt động của một ngày. Khu cần cả từ vựng lẫn câu luyện chỉ đòi
+     * phần đang bật.
+     */
+    fun completed(kinds: Set<ActivityKind>, parts: StudyParts = StudyParts()): Set<Habit> = buildSet {
         if (ActivityKind.JA_VOCAB in kinds) add(Habit.JA_VOCAB)
+        if (ActivityKind.JA_KANJI in kinds) add(Habit.JA_KANJI)
         if (N2Skill.entries.any { it.kind in kinds }) add(Habit.N2_SKILL)
-        if (ActivityKind.EN_VOCAB in kinds && ActivityKind.TOEIC_GRAMMAR in kinds) add(Habit.TOEIC)
-        if (ActivityKind.BJT_VOCAB in kinds && ActivityKind.BJT_PRACTICE in kinds) add(Habit.BJT)
-        if (ActivityKind.LOGI_VOCAB in kinds && ActivityKind.LOGI_PRACTICE in kinds) add(Habit.LOGI)
-        if (ActivityKind.ZH_VOCAB in kinds && ActivityKind.ZH_PRACTICE in kinds) add(Habit.ZH)
+        QuestionBank.entries.forEach { bank ->
+            val needed = listOfNotNull(
+                bank.vocab.takeIf { parts.has(bank.area, StudyPart.VOCAB) },
+                bank.practice.takeIf { parts.has(bank.area, StudyPart.PRACTICE) },
+            )
+            if (kinds.containsAll(needed)) add(Habit.entries.first { it.area == bank.area })
+        }
     }
 
     /** Thói quen BJT, Logistics và tiếng Trung chỉ tính khi người dùng đã từng học khu đó. */
-    val CORE = setOf(Habit.JA_VOCAB, Habit.N2_SKILL, Habit.TOEIC)
+    val CORE = setOf(Habit.JA_VOCAB, Habit.JA_KANJI, Habit.N2_SKILL, Habit.TOEIC)
 
     /** Thói quen của các khu người dùng chọn học. */
-    fun forAreas(areas: Set<Area>): Set<Habit> = Habit.entries.filterTo(LinkedHashSet()) { it.area in areas }
+    fun forAreas(areas: Set<Area>, parts: StudyParts = StudyParts()): Set<Habit> =
+        Habit.entries.filterTo(LinkedHashSet()) { it.area in areas && active(it, parts) }
+
+    /** Khu tiếng Nhật có ba thói quen; phần của thói quen nào tắt hết thì thói quen đó không còn theo. */
+    fun active(habit: Habit, parts: StudyParts): Boolean = when (habit) {
+        Habit.JA_VOCAB -> parts.has(Area.JA, StudyPart.VOCAB)
+        Habit.JA_KANJI -> parts.has(Area.JA, StudyPart.KANJI)
+        Habit.N2_SKILL -> parts.n2Skills.isNotEmpty()
+        else -> true
+    }
 
     /**
      * "Nghỉ bù": không học gì nhưng có khu dùng ngày nghỉ bù. [habits] là các thói quen phải xong để được ngày đủ.
      */
-    fun status(kinds: Set<ActivityKind>, frozen: Boolean, habits: Set<Habit> = CORE): DayStatus = when {
-        completed(kinds).containsAll(habits) -> DayStatus.FULL
+    fun status(
+        kinds: Set<ActivityKind>,
+        frozen: Boolean,
+        habits: Set<Habit> = CORE,
+        parts: StudyParts = StudyParts(),
+    ): DayStatus = when {
+        // Ngày không đòi thói quen nào thì không thể tự thành ngày đủ.
+        habits.isNotEmpty() && completed(kinds, parts).containsAll(habits) -> DayStatus.FULL
         kinds.isNotEmpty() -> DayStatus.PARTIAL
         frozen -> DayStatus.FREEZE
         else -> DayStatus.EMPTY
@@ -50,6 +72,7 @@ object HabitRules {
         byDay: Map<LocalDate, Set<ActivityKind>>,
         periodStart: LocalDate,
         today: LocalDate,
+        parts: StudyParts = StudyParts(),
     ): HabitCount {
         val firstUse = byDay.keys.minOrNull() ?: return HabitCount(0, 0)
         var day = maxOf(periodStart, firstUse)
@@ -57,7 +80,7 @@ object HabitRules {
         var days = 0
         while (!day.isAfter(today)) {
             days++
-            if (habit in completed(byDay[day].orEmpty())) done++
+            if (habit in completed(byDay[day].orEmpty(), parts)) done++
             day = day.plusDays(1)
         }
         return HabitCount(done, days)

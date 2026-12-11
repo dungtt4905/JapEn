@@ -47,6 +47,8 @@ import com.funnylanguage.app.AppContainer
 import com.funnylanguage.app.data.study.AreaOverview
 import com.funnylanguage.app.data.study.Milestone
 import com.funnylanguage.app.data.study.TopicOverview
+import com.funnylanguage.app.domain.StudyPart
+import com.funnylanguage.app.domain.StudyParts
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.Cue
 import com.funnylanguage.app.domain.Habit
@@ -69,6 +71,7 @@ private data class HomeData(
     val tasks: Map<Area, List<Task>>,
     val missedYesterday: Boolean,
     val topics: List<TopicOverview>,
+    val parts: StudyParts,
 )
 
 private suspend fun load(container: AppContainer): HomeData {
@@ -77,6 +80,7 @@ private suspend fun load(container: AppContainer): HomeData {
     val areas = habits.areas.associateWith { container.study.overview(it) }
     val skill = container.skills.day()
     val toeic = container.grammar.toeicOverview()
+    val parts = habits.parts
     /** Việc của khu học theo sổ tay: đọc bài, từ vựng, ôn quiz bài đã đọc, câu luyện. */
     suspend fun guidedTasks(bank: QuestionBank, words: String, read: String): List<Task> {
         val area = bank.area
@@ -90,21 +94,22 @@ private suspend fun load(container: AppContainer): HomeData {
             habits.today.toEpochDay(),
             GuidePlan.perDay(container.settings.settings.first().area(area).level),
         )
+        val lessonOn = parts.has(area, StudyPart.LESSON)
         return listOfNotNull(
             Task(
                 day.done,
                 if (day.finished) "${area.guideTitle}: đã học hết"
                 else "$read: " + day.lessons.mapNotNull { guide.lesson(it)?.title }.joinToString(", "),
-            ),
-            Task(areas[area]?.doneToday == true, words),
-            review.takeIf { it.show }?.let {
+            ).takeIf { lessonOn },
+            Task(areas[area]?.doneToday == true, words).takeIf { parts.has(area, StudyPart.VOCAB) },
+            review.takeIf { lessonOn && it.show }?.let {
                 Task(it.done, if (it.done) "Ôn quiz bài đã học" else "Ôn quiz bài đã học: ${it.due} câu")
             },
             Task(
                 practice.doneToday,
                 if (!practice.doneToday && practice.remaining == 0 && practice.locked > 0) "Câu luyện: học bài để mở câu"
                 else "Câu luyện: ${practice.quota} câu",
-            ),
+            ).takeIf { parts.has(area, StudyPart.PRACTICE) },
         )
     }
     val todayActivities = habits.calendar.firstOrNull { it.date == habits.today }?.activities.orEmpty()
@@ -114,14 +119,15 @@ private suspend fun load(container: AppContainer): HomeData {
         streaks = habits.streaks,
         studied = todayActivities.mapTo(HashSet()) { it.area },
         tasks = mapOf(
-            Area.JA to listOf(
-                Task(Habit.JA_VOCAB in habits.doneToday, "Từ vựng"),
-                // Mỗi khu chỉ có mặt khi đã chọn học (lọc ở cuối).
-                Task(skill.done, "Kỹ năng: ${skill.skill.label}"),
+            // Mỗi khu chỉ có mặt khi đã chọn học (lọc ở cuối), mỗi việc chỉ có khi phần đó đang bật.
+            Area.JA to listOfNotNull(
+                Task(Habit.JA_VOCAB in habits.doneToday, "Từ vựng").takeIf { parts.has(Area.JA, StudyPart.VOCAB) },
+                Task(Habit.JA_KANJI in habits.doneToday, "Chiết tự").takeIf { parts.has(Area.JA, StudyPart.KANJI) },
+                Task(skill.done, "Kỹ năng: ${skill.skill.label}").takeIf { parts.n2Skills.isNotEmpty() },
             ),
-            Area.EN to listOf(
-                Task(areas[Area.EN]?.doneToday == true, "Từ vựng"),
-                Task(toeic.doneToday, "Ngữ pháp: ${toeic.quota} câu"),
+            Area.EN to listOfNotNull(
+                Task(areas[Area.EN]?.doneToday == true, "Từ vựng").takeIf { parts.has(Area.EN, StudyPart.VOCAB) },
+                Task(toeic.doneToday, "Ngữ pháp: ${toeic.quota} câu").takeIf { parts.has(Area.EN, StudyPart.PRACTICE) },
             ),
             Area.BJT to guidedTasks(QuestionBank.BJT, "Từ vựng", "Đọc"),
             Area.LOGI to guidedTasks(QuestionBank.LOGI, "Thuật ngữ", "Đọc"),
@@ -129,6 +135,7 @@ private suspend fun load(container: AppContainer): HomeData {
         ).filterKeys { it in areas },
         missedYesterday = habits.missedYesterday,
         topics = container.custom.overviews(),
+        parts = parts,
     )
 }
 
@@ -322,9 +329,12 @@ private fun AreaCardBody(area: Area, data: HomeData?, onClick: () -> Unit) {
                 ),
             verticalArrangement = Arrangement.spacedBy(if (scenery.festive) 10.dp else 8.dp),
         ) {
-            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                StatTile("Cần ôn", "${overview.dueNow}", Modifier.weight(1f))
-                StatTile("Từ mới hôm nay", "${overview.newToday}", Modifier.weight(1f))
+            // Hai số này đếm từ vựng.
+            if (data.parts.has(area, StudyPart.VOCAB)) {
+                Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    StatTile("Cần ôn", "${overview.dueNow}", Modifier.weight(1f))
+                    StatTile("Từ mới hôm nay", "${overview.newToday}", Modifier.weight(1f))
+                }
             }
             val tasks = data.tasks.getValue(area)
             Row(verticalAlignment = Alignment.CenterVertically) {

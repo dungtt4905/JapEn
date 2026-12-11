@@ -42,7 +42,7 @@ class NightNagRulesTest {
     @Test
     fun onlyUnfinishedHabitsInsideTheWindowWhenNotBusy() {
         val done = setOf(Habit.JA_VOCAB)
-        assertEquals(listOf(Habit.N2_SKILL, Habit.TOEIC), pending(at(10, 23), done, false))
+        assertEquals(listOf(Habit.JA_KANJI, Habit.N2_SKILL, Habit.TOEIC), pending(at(10, 23), done, false))
         assertEquals(emptyList<Habit>(), pending(at(10, 22, 59), done, false))
         assertEquals(emptyList<Habit>(), pending(at(11, 0, 1), done, false))
         assertEquals(emptyList<Habit>(), pending(at(10, 23), done, true))

@@ -34,6 +34,7 @@ class SkillRepository(
     private val alarm: TimerAlarm,
     private val notifier: TimerNotifier,
     private val clock: Clock,
+    private val enabledSkills: suspend () -> Set<N2Skill> = { N2Skill.entries.toSet() },
 ) {
     private val dao = db.habitDao()
 
@@ -54,7 +55,7 @@ class SkillRepository(
 
     suspend fun day(): SkillDay {
         val today = today()
-        return SkillRules.day(state(), today, skillDoneOn(today))
+        return SkillRules.day(state(), today, skillDoneOn(today), enabledSkills())
     }
 
     /** Đổi kỹ năng của riêng hôm nay; không đổi được khi đã học xong hoặc đồng hồ đang chạy. */
@@ -77,9 +78,10 @@ class SkillRepository(
 
     /** Gọi bên trong giao dịch ghi. */
     private suspend fun complete(skill: N2Skill, key: String, day: LocalDate, completedAt: Long, minutes: Int) {
+        val enabled = enabledSkills()
         val firstOfDay = skillDoneOn(day) == null
         if (habits.log(skill.kind, key, day, completedAt, minutes)) {
-            save(SkillRules.complete(state(), skill, firstOfDay))
+            save(SkillRules.complete(state(), skill, firstOfDay, enabled))
         }
     }
 

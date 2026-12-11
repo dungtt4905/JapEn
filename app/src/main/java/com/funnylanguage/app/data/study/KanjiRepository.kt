@@ -1,10 +1,12 @@
 package com.funnylanguage.app.data.study
 
+import com.funnylanguage.app.data.db.ActivityLogEntity
 import com.funnylanguage.app.data.db.AppDatabase
 import com.funnylanguage.app.data.db.ItemProgressEntity
 import com.funnylanguage.app.data.db.ItemStatus
 import com.funnylanguage.app.data.progress.ProgressRepository
 import com.funnylanguage.app.data.settings.SettingsRepository
+import com.funnylanguage.app.domain.ActivityKind
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.ContentType
 import com.funnylanguage.app.domain.DailyQuota
@@ -30,7 +32,7 @@ data class KanjiOverview(
 )
 
 /**
- * Phần Chiết tự của khu tiếng Nhật. Lịch ôn tách khỏi từ vựng và không tính vào thói quen hay chuỗi ngày.
+ * Phần Chiết tự của khu tiếng Nhật. Lịch ôn tách khỏi từ vựng; học xong phiên là xong thói quen chiết tự.
  * Như từ vựng: cấp độ quyết định chữ mới và tiến độ, còn chữ đã học ở cấp khác vẫn đến hạn ôn.
  */
 class KanjiRepository(
@@ -79,6 +81,24 @@ class KanjiRepository(
     /** Chữ thế chỗ khi người dùng bấm "Biết rồi"; bỏ qua các chữ đã nằm trong phiên. */
     suspend fun replacement(inSession: Collection<String>): String? =
         unstarted(all()).firstOrNull { it.id !in inSession }?.id
+
+    /** Hôm nay đã trả lời câu chiết tự nào chưa; quyết định phiên rỗng có tính là hoàn thành. */
+    suspend fun answeredToday(): Boolean = dao.answersOn(ContentType.KANJI, today()) > 0
+
+    /** Ghi nhận đã học xong phiên chiết tự của ngày. Gọi nhiều lần chỉ ghi một lần mỗi ngày. */
+    suspend fun completeSession() {
+        val day = today()
+        dao.logActivity(
+            ActivityLogEntity(
+                sessionKey = "${ActivityKind.JA_KANJI.name}:$day",
+                kind = ActivityKind.JA_KANJI,
+                area = Area.JA,
+                day = day,
+                completedAt = clock.millis(),
+                minutes = 0,
+            )
+        )
+    }
 
     /** Xem [StudyRepository.familiarity]. */
     suspend fun familiarity(): Map<String, Int> {

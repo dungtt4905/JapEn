@@ -3,6 +3,7 @@ package com.funnylanguage.app.ui
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
@@ -10,6 +11,7 @@ import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Switch
@@ -25,6 +27,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import com.funnylanguage.app.domain.Area
+import com.funnylanguage.app.domain.PartPreset
+import com.funnylanguage.app.domain.StudyPart
+import com.funnylanguage.app.domain.StudyParts
 
 /** Mô tả ngắn của khu học, để người dùng chọn học gì. */
 val Area.summary: String
@@ -35,6 +40,13 @@ val Area.summary: String
         Area.LOGI -> "Thuật ngữ tiếng Anh, sổ tay 27 bài và câu luyện về logistics, xuất nhập khẩu."
         Area.ZH -> "Cho người mới bắt đầu: pinyin, thanh điệu, chữ Hán, 150 từ và ngữ pháp HSK1, hội thoại, đề thi thử."
         Area.CUSTOM -> "Từ vựng và quiz bạn tự import."
+    }
+
+private val PartPreset.label: String
+    get() = when (this) {
+        PartPreset.VOCAB_ONLY -> "Chỉ từ vựng"
+        PartPreset.NO_READING_LISTENING -> "Không đọc, nghe"
+        PartPreset.ALL -> "Đầy đủ"
     }
 
 /** Một khu học có công tắc bật/tắt, mang theme của khu. Cả thẻ bấm được. */
@@ -71,8 +83,12 @@ fun AreaToggleCard(
  * chọn sẵn). Phải chọn ít nhất một khu.
  */
 @Composable
-fun AreaPickerScreen(initial: Set<Area>, onDone: (Set<Area>) -> Unit) = SceneBackground(Scene.FOREST) {
+fun AreaPickerScreen(
+    initial: Set<Area>,
+    onDone: (Set<Area>, Map<Area, Set<StudyPart>>) -> Unit,
+) = SceneBackground(Scene.FOREST) {
     var chosen by remember { mutableStateOf(initial) }
+    var parts by remember { mutableStateOf(StudyParts()) }
     Column(
         Modifier.fillMaxSize().safeDrawingPadding().verticalScroll(rememberScrollState()).padding(20.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp),
@@ -87,12 +103,24 @@ fun AreaPickerScreen(initial: Set<Area>, onDone: (Set<Area>) -> Unit) = SceneBac
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onBackground,
         )
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            PartPreset.entries.forEach { preset ->
+                FilterChip(
+                    selected = Area.builtIn.all { parts.of(it) == preset.parts.of(it) },
+                    onClick = { parts = preset.parts },
+                    label = { Text(preset.label) },
+                )
+            }
+        }
         Area.builtIn.forEach { area ->
-            AreaToggleCard(area, area in chosen) { on -> chosen = if (on) chosen + area else chosen - area }
+            AreaToggleCard(
+                area, area in chosen,
+                extra = { StudyPartChips(area, parts) { part, on -> parts = parts.with(area, part, on) } },
+            ) { on -> chosen = if (on) chosen + area else chosen - area }
         }
         BigButton(
             if (chosen.isEmpty()) "Chọn ít nhất một chủ đề" else "Bắt đầu học",
-            { if (chosen.isNotEmpty()) onDone(chosen) },
+            { if (chosen.isNotEmpty()) onDone(chosen, parts.off) },
             enabled = chosen.isNotEmpty(),
         )
         Text(

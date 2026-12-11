@@ -14,6 +14,7 @@ data class Reminder(val enabled: Boolean = false, val minuteOfDay: Int = 20 * 60
 object ReminderRules {
     val DEFAULTS = mapOf(
         Habit.JA_VOCAB to Reminder(minuteOfDay = 7 * 60 + 30),
+        Habit.JA_KANJI to Reminder(minuteOfDay = 8 * 60),
         Habit.N2_SKILL to Reminder(minuteOfDay = 20 * 60),
         Habit.TOEIC to Reminder(minuteOfDay = 12 * 60 + 30),
         Habit.BJT to Reminder(minuteOfDay = 18 * 60 + 30),

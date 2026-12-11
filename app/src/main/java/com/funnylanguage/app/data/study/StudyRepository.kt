@@ -1,5 +1,6 @@
 package com.funnylanguage.app.data.study
 
+import com.funnylanguage.app.domain.StudyPart
 import com.funnylanguage.app.domain.ActivityKind
 import com.funnylanguage.app.data.content.GrammarGuideRepository
 import com.funnylanguage.app.data.db.ActivityLogEntity
@@ -25,7 +26,9 @@ import java.time.Clock
 import java.time.LocalDate
 import kotlinx.coroutines.flow.first
 
-data class SessionPlan(val newIds: List<String>, val reviewIds: List<String>)
+data class SessionPlan(val newIds: List<String>, val reviewIds: List<String>) {
+    val isEmpty: Boolean get() = newIds.isEmpty() && reviewIds.isEmpty()
+}
 
 data class WrongWord(val word: Word, val wrongCount: Int)
 
@@ -146,7 +149,8 @@ class StudyRepository(
      * Khu khác trả nguyên danh sách.
      */
     private suspend fun opened(area: Area, words: List<Word>): List<Word> {
-        if (area != Area.BJT) return words
+        // Tắt đọc bài thì từ không còn khóa theo sổ tay.
+        if (area != Area.BJT || !settings.settings.first().parts.has(area, StudyPart.LESSON)) return words
         val guide = guides?.guide(area) ?: return words
         val readOn = settings.guideRead(area).first()
         val byId = words.associateBy { it.id }

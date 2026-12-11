@@ -142,7 +142,7 @@ class KanjiViewModel(
         live = next
     }
 
-    private fun showCurrent() {
+    private suspend fun showCurrent() {
         val next = when (val step = session.current()) {
             is SessionStep.Preview ->
                 KanjiScreenState.Card(all.getValue(step.itemId), false, step.position, step.total, false)
@@ -157,7 +157,11 @@ class KanjiViewModel(
                 }
             }
 
-            SessionStep.Done -> KanjiScreenState.Summary(session.correctCount, session.wrongCount, nothingToStudy)
+            SessionStep.Done -> {
+                // Phiên rỗng chỉ tính là hoàn thành nếu hôm nay đã thật sự trả lời, như phiên từ vựng.
+                if (!nothingToStudy || repository.answeredToday()) repository.completeSession()
+                KanjiScreenState.Summary(session.correctCount, session.wrongCount, nothingToStudy)
+            }
         }
         move(next)
     }

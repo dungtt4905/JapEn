@@ -7,6 +7,7 @@ import com.funnylanguage.app.data.db.MilestoneShownEntity
 import com.funnylanguage.app.data.db.WeeklyGoalEntity
 import com.funnylanguage.app.domain.ActivityKind
 import com.funnylanguage.app.domain.Area
+import com.funnylanguage.app.domain.ContentType
 import com.funnylanguage.app.domain.DayStatus
 import com.funnylanguage.app.domain.Habit
 import com.funnylanguage.app.domain.HabitCount
@@ -14,6 +15,8 @@ import com.funnylanguage.app.domain.HabitRules
 import com.funnylanguage.app.domain.Milestones
 import com.funnylanguage.app.domain.Streak
 import com.funnylanguage.app.domain.StreakRules
+import com.funnylanguage.app.domain.StudyPart
+import com.funnylanguage.app.domain.StudyParts
 import java.time.Clock
 import java.time.LocalDate
 import java.time.YearMonth
@@ -39,14 +42,26 @@ data class HabitOverview(
     val habits: Set<Habit> = HabitRules.CORE,
     /** Khu đã chọn học, theo thứ tự hiển thị. */
     val areas: List<Area> = Area.builtIn,
+    /** Phần học đang bật tắt của từng khu. */
+    val parts: StudyParts = StudyParts(),
 )
 
 data class Milestone(val area: Area, val days: Int)
+
+/** Những gì thói quen chiết tự cần biết thêm ngoài nhật ký học. */
+class KanjiHabit(
+    /** Hôm nay không còn chữ mới hay chữ đến hạn để học. */
+    val idle: suspend () -> Boolean = { false },
+    /** Ngày bắt đầu đòi chiết tự; trước đó phiên chiết tự không được ghi nên không tính là bỏ lỡ. */
+    val since: suspend (today: LocalDate) -> LocalDate = { LocalDate.MIN },
+)
 
 /** Mọi số liệu thói quen đều tính từ nhật ký hoạt động. */
 class HabitRepository(
     private val db: AppDatabase,
     private val clock: Clock,
+    private val studyParts: suspend () -> StudyParts = { StudyParts() },
+    private val kanji: KanjiHabit = KanjiHabit(),
     /** Khu người dùng chọn học; null khi chưa chọn (khi đó thói quen BJT, Logistics chỉ tính nếu đã từng học). */
     private val chosenAreas: suspend () -> Set<Area>? = { null },
 ) {
@@ -89,6 +104,12 @@ class HabitRepository(
     suspend fun overview(month: YearMonth? = null): HabitOverview {
         val today = today()
         val shown = month ?: YearMonth.from(today)
+        val parts = studyParts()
+        val chosen = chosenAreas()
+        val kanjiIdle = (chosen == null || Area.JA in chosen) && parts.has(Area.JA, StudyPart.KANJI) && kanji.idle()
+        // Hết chữ để học thì ghi hộ, nhưng chỉ khi hôm nay đã học tiếng Nhật: mở app không tự nối chuỗi ngày.
+        if (kanjiIdle && studiedJapanese(today)) logToday(ActivityKind.JA_KANJI)
+        val kanjiSince = kanji.since(today)
         val activities = dao.activities()
         val logs = activities.groupBy { LocalDate.ofEpochDay(it.day) }
         val kinds = logs.mapValues { entry -> entry.value.mapTo(HashSet()) { it.kind } as Set<ActivityKind> }
@@ -96,15 +117,15 @@ class HabitRepository(
         val first = logs.keys.minOrNull()
         // Ngày đủ khi xong thói quen của mọi khu đã chọn. Chưa chọn khu (dữ liệu cũ): thói quen BJT và Logistics
         // chỉ tính khi đã từng học khu đó.
-        val chosen = chosenAreas()
-        val required = chosen?.let(HabitRules::forAreas) ?: (
+        val required = chosen?.let { HabitRules.forAreas(it, parts) } ?: (
             HabitRules.CORE +
                 listOf(Habit.BJT, Habit.LOGI, Habit.ZH).filter { habit -> activities.any { it.area == habit.area } }
-            )
+            ).filterTo(LinkedHashSet()) { HabitRules.active(it, parts) }
         val calendar = (1..shown.lengthOfMonth()).map { number ->
             val date = shown.atDay(number)
             val status = if (first == null || date.isBefore(first) || date.isAfter(today)) null else {
-                HabitRules.status(kinds[date].orEmpty(), streaks.values.any { date in it.frozenDays }, required)
+                val needed = if (date.isBefore(kanjiSince)) required - Habit.JA_KANJI else required
+                HabitRules.status(kinds[date].orEmpty(), streaks.values.any { date in it.frozenDays }, needed, parts)
             }
             // Hôm nay chưa học gì thì chưa coi là bỏ trống.
             CalendarDay(date, status.takeUnless { date == today && it == DayStatus.EMPTY }, logs[date].orEmpty())
@@ -114,7 +135,10 @@ class HabitRepository(
             val inRange = activities.filter { it.day in from.toEpochDay()..to.toEpochDay() }
             fun minutes(kind: ActivityKind) = inRange.filter { it.kind == kind }.sumOf { it.minutes }
             val counts = Habit.entries.associateWith {
-                if (to.isBefore(from)) HabitCount(0, 0) else HabitRules.count(it, kinds, from, to)
+                if (to.isBefore(from)) HabitCount(0, 0) else {
+                    val start = if (it == Habit.JA_KANJI) maxOf(from, kanjiSince) else from
+                    HabitRules.count(it, kinds, start, to, parts)
+                }
             }
             return HabitPeriod(counts, minutes(ActivityKind.N2_READING), minutes(ActivityKind.N2_LISTENING))
         }
@@ -125,7 +149,9 @@ class HabitRepository(
         val allDays = activities.mapTo(HashSet()) { LocalDate.ofEpochDay(it.day) }
         return HabitOverview(
             today = today,
-            doneToday = HabitRules.completed(kinds[today].orEmpty()),
+            // Không còn gì để học thì coi như xong, để không bị nhắc.
+            doneToday = HabitRules.completed(kinds[today].orEmpty(), parts) +
+                listOfNotNull(Habit.JA_KANJI.takeIf { kanjiIdle }),
             streaks = streaks,
             month = shown,
             calendar = calendar,
@@ -137,8 +163,13 @@ class HabitRepository(
             missedYesterday = HabitRules.missedYesterday(allDays, today),
             habits = required,
             areas = areas(),
+            parts = parts,
         )
     }
+
+    private suspend fun studiedJapanese(day: LocalDate): Boolean =
+        dao.activities().any { it.area == Area.JA && it.day == day.toEpochDay() } ||
+            db.progressDao().answersOn(ContentType.KANJI, day.toEpochDay()) > 0
 
     suspend fun setWeeklyGoal(habit: Habit, daysPerWeek: Int) {
         dao.upsert(WeeklyGoalEntity(habit, daysPerWeek.coerceIn(1, 7)))

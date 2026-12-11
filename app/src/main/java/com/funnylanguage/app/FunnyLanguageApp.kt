@@ -16,6 +16,7 @@ import com.funnylanguage.app.data.study.CustomRepository
 import com.funnylanguage.app.data.study.GameWords
 import com.funnylanguage.app.data.study.GrammarRepository
 import com.funnylanguage.app.data.study.HabitRepository
+import com.funnylanguage.app.data.study.KanjiHabit
 import com.funnylanguage.app.data.study.KanjiRepository
 import com.funnylanguage.app.data.study.RainRepository
 import com.funnylanguage.app.data.study.ScrambleRepository
@@ -30,6 +31,7 @@ import com.funnylanguage.app.platform.MusicController
 import com.funnylanguage.app.platform.NightNag
 import com.funnylanguage.app.platform.ReminderScheduler
 import java.time.Clock
+import java.time.LocalDate
 import java.time.Instant
 import java.time.ZoneId
 import kotlinx.coroutines.CoroutineScope
@@ -54,7 +56,15 @@ class AppContainer(private val context: Context) {
     val settings by lazy { SettingsRepository(context.settingsStore) }
     val progress by lazy { ProgressRepository(database, LocalClock) }
     val study by lazy { StudyRepository(database, progress, settings, LocalClock, guide) }
-    val habits by lazy { HabitRepository(database, LocalClock) { settings.settings.first().areas } }
+    val habits: HabitRepository by lazy {
+        val kanjiHabit = KanjiHabit(
+            idle = { kanji.plan(extra = false).isEmpty },
+            since = { today -> LocalDate.ofEpochDay(settings.kanjiSince(today.toEpochDay())) },
+        )
+        HabitRepository(database, LocalClock, { settings.settings.first().parts }, kanjiHabit) {
+            settings.settings.first().areas
+        }
+    }
     val scramble by lazy { ScrambleRepository(database, settings) }
     val gameWords by lazy { GameWords(database, study, settings, LocalClock) }
     val rain by lazy { RainRepository(gameWords) }
@@ -63,7 +73,9 @@ class AppContainer(private val context: Context) {
     val kanji by lazy { KanjiRepository(database, progress, settings, LocalClock) }
     val grammar by lazy { GrammarRepository(database, progress, settings, habits, study, LocalClock, guide) }
     val skills by lazy {
-        SkillRepository(database, habits, AndroidTimerAlarm(context), AndroidTimerNotifier(context), LocalClock)
+        SkillRepository(database, habits, AndroidTimerAlarm(context), AndroidTimerNotifier(context), LocalClock) {
+            settings.settings.first().parts.n2Skills
+        }
     }
     val clock: Clock = LocalClock
     val backup by lazy { BackupRepository(database, settings, LocalClock) }

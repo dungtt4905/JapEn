@@ -9,6 +9,7 @@ import com.funnylanguage.app.data.db.ToeicQuestionEntity
 import com.funnylanguage.app.data.db.ToeicTopicEntity
 import com.funnylanguage.app.data.progress.ProgressRepository
 import com.funnylanguage.app.data.settings.SettingsRepository
+import com.funnylanguage.app.domain.StudyPart
 import com.funnylanguage.app.domain.ActivityKind
 import com.funnylanguage.app.domain.AnswerContext
 import com.funnylanguage.app.domain.Area
@@ -182,7 +183,7 @@ class GrammarRepository(
      * (TOEIC, hoặc không có sổ tay).
      */
     private suspend fun unlocked(bank: QuestionBank): Set<String>? {
-        if (!bank.area.guided) return null
+        if (!bank.area.guided || !settings.settings.first().parts.has(bank.area, StudyPart.LESSON)) return null
         val guide = guides?.guide(bank.area) ?: return null
         val read = settings.guideRead(bank.area).first().keys
         return guide.mappedQuestions().filter { (question, lesson) ->
@@ -228,6 +229,9 @@ class GrammarRepository(
      * để học hôm nay (chỉ tiêu 0 hoặc hết nội dung) thì ghi luôn phần kia.
      */
     suspend fun settle(bank: QuestionBank) {
+        // Một phần đã tắt thì thói quen chỉ đòi phần còn lại, không cần ghi hộ.
+        val parts = settings.settings.first().parts
+        if (!parts.has(bank.area, StudyPart.VOCAB) || !parts.has(bank.area, StudyPart.PRACTICE)) return
         val vocab = habits.doneToday(bank.vocab)
         val grammar = habits.doneToday(bank.practice)
         if (vocab && !grammar && toeicPlan(extra = false, bank).isEmpty) habits.logToday(bank.practice)
