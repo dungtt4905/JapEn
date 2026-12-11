@@ -50,7 +50,7 @@ data class ToeicOverview(
     val hasMore: Boolean,
     val total: Int,
     val stats: List<TopicStat>,
-    /** Câu chưa mở vì chưa đọc bài của câu (chỉ khu Logistics). */
+    /** Câu chưa mở vì chưa đọc bài của câu (khu học theo sổ tay). */
     val locked: Int = 0,
 ) {
     val weak: List<TopicStat> get() = stats.filter { it.wrong > 0 }.sortedBy { it.accuracy }.take(5)
@@ -63,7 +63,7 @@ class GrammarRepository(
     private val habits: HabitRepository,
     private val study: StudyRepository,
     private val clock: Clock,
-    /** Sổ tay: câu luyện Logistics chỉ mở khi đã đọc bài của câu. Null thì không khóa câu nào. */
+    /** Sổ tay: câu luyện của khu học theo sổ tay chỉ mở khi đã đọc bài của câu. Null thì không khóa câu nào. */
     private val guides: GrammarGuideRepository? = null,
 ) {
     private val content = db.contentDao()
@@ -95,14 +95,21 @@ class GrammarRepository(
         )
     }
 
-    private suspend fun reviewQuestions(area: Area) =
-        if (area == Area.ZH) content.zhReviewQuestions() else content.logiReviewQuestions()
+    private suspend fun reviewQuestions(area: Area) = when (area) {
+        Area.BJT -> content.bjtReviewQuestions()
+        Area.ZH -> content.zhReviewQuestions()
+        else -> content.logiReviewQuestions()
+    }
 
     private fun reviewType(area: Area) = requireNotNull(ContentType.review(area)) { "Khu $area không có quiz bài đọc" }
 
-    /** Câu quiz cuối bài của khu học theo sổ tay (Logistics, tiếng Trung), kèm chủ điểm để hiện tên. */
+    /** Câu quiz cuối bài của khu học theo sổ tay (BJT, Logistics, tiếng Trung), kèm chủ điểm để hiện tên. */
     suspend fun guideQuizContent(area: Area = Area.LOGI) = ToeicContent(
-        (if (area == Area.ZH) content.zhTopics() else content.logiTopics()).associateBy { it.id },
+        when (area) {
+            Area.BJT -> content.bjtTopics()
+            Area.ZH -> content.zhTopics()
+            else -> content.logiTopics()
+        }.associateBy { it.id },
         reviewQuestions(area).associateBy { it.id },
     )
 
@@ -172,7 +179,7 @@ class GrammarRepository(
 
     /**
      * Câu luyện đã mở theo bài đọc: câu gắn với một bài đã đánh dấu đọc. Null khi bộ câu không khóa theo bài
-     * (TOEIC, BJT, hoặc không có sổ tay).
+     * (TOEIC, hoặc không có sổ tay).
      */
     private suspend fun unlocked(bank: QuestionBank): Set<String>? {
         if (!bank.area.guided) return null

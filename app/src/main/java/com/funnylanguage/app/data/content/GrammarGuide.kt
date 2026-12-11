@@ -33,6 +33,8 @@ data class GuideLesson(
     val english: String,
     val summary: String,
     val blocks: List<GuideBlock>,
+    /** Khu BJT: ID các từ của bài; đọc bài rồi từ mới của bài mới vào flashcard. */
+    val words: List<String> = emptyList(),
 )
 
 @Serializable
@@ -171,9 +173,9 @@ class GrammarGuide(files: List<GuideFile>) {
 
     fun lesson(id: String): GuideLesson? = lessons[id]
 
-    /** Câu quiz cuối bài (khu Logistics, tiếng Trung), theo thứ tự. */
+    /** Câu quiz cuối bài (khu BJT, Logistics, tiếng Trung), theo thứ tự. */
     fun quizFor(lessonId: String): List<String> = questions.filter { (question, lesson) ->
-        lesson == lessonId && ContentType.fromIdOrNull(question).let { it == ContentType.LOGI_REVIEW || it == ContentType.ZH_REVIEW }
+        lesson == lessonId && ContentType.fromIdOrNull(question).let { it != null && it == ContentType.review(it.area) }
     }.keys.sorted()
 
     fun group(topicId: String): GuideGroup? = byTopic[topicId]

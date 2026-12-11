@@ -284,6 +284,7 @@ fun BigButton(
     icon: ImageVector? = null,
     enabled: Boolean = true,
     accent: Accent? = null,
+    contentPadding: PaddingValues = ButtonDefaults.ContentPadding,
 ) {
     val chirp = LocalChirp.current
     val voice = LocalScene.current.mascot.voice
@@ -302,6 +303,7 @@ fun BigButton(
         } else {
             ButtonDefaults.buttonColors(containerColor = accent.strong, contentColor = accent.onStrong)
         },
+        contentPadding = contentPadding,
     ) {
         if (icon != null) {
             Icon(icon, null, Modifier.size(20.dp))
@@ -371,11 +373,11 @@ fun RoundedProgress(
 }
 
 @Composable
-fun FuriganaToggle(checked: Boolean, onChange: (Boolean) -> Unit) {
+fun FuriganaToggle(checked: Boolean, label: String = "Furigana", onChange: (Boolean) -> Unit) {
     FilterChip(
         selected = checked,
         onClick = { onChange(!checked) },
-        label = { Text("Furigana") },
+        label = { Text(label) },
         leadingIcon = if (checked) {
             { Icon(AppIcons.Check, null, Modifier.size(16.dp)) }
         } else {

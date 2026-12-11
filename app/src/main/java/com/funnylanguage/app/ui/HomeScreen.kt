@@ -77,7 +77,6 @@ private suspend fun load(container: AppContainer): HomeData {
     val areas = habits.areas.associateWith { container.study.overview(it) }
     val skill = container.skills.day()
     val toeic = container.grammar.toeicOverview()
-    val bjt = container.grammar.toeicOverview(QuestionBank.BJT)
     /** Việc của khu học theo sổ tay: đọc bài, từ vựng, ôn quiz bài đã đọc, câu luyện. */
     suspend fun guidedTasks(bank: QuestionBank, words: String, read: String): List<Task> {
         val area = bank.area
@@ -124,10 +123,7 @@ private suspend fun load(container: AppContainer): HomeData {
                 Task(areas[Area.EN]?.doneToday == true, "Từ vựng"),
                 Task(toeic.doneToday, "Ngữ pháp: ${toeic.quota} câu"),
             ),
-            Area.BJT to listOf(
-                Task(areas[Area.BJT]?.doneToday == true, "Từ vựng"),
-                Task(bjt.doneToday, "Câu luyện: ${bjt.quota} câu"),
-            ),
+            Area.BJT to guidedTasks(QuestionBank.BJT, "Từ vựng", "Đọc"),
             Area.LOGI to guidedTasks(QuestionBank.LOGI, "Thuật ngữ", "Đọc"),
             Area.ZH to guidedTasks(QuestionBank.ZH, "Từ vựng HSK1", "Học"),
         ).filterKeys { it in areas },

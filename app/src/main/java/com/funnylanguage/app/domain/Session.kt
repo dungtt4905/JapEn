@@ -69,6 +69,14 @@ class VocabSession(newIds: List<String>, private val reviewIds: List<String>, pr
         return task
     }
 
+    /** Câu vừa trả lời đúng được người học nhận là đoán: tính như sai và hỏi lại một lượt. */
+    fun guessed(task: SessionTask) {
+        if (task.context != AnswerContext.SCHEDULED) return
+        correctCount--
+        wrongCount++
+        wrong += task.itemId
+    }
+
     private fun buildTasks(): MutableList<SessionTask> {
         // Mục ôn xen flashcard và trắc nghiệm; từ mới luôn là trắc nghiệm.
         val offset = random.nextInt(2)

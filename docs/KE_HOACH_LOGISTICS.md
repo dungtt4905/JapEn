@@ -61,7 +61,8 @@ Tổng: 187 thuật ngữ, 18 chủ điểm, 153 câu, 27 bài sổ tay.
 
 ## Quiz cuối bài (bản nội dung 36)
 
-- Mỗi bài sổ tay có 3 câu quiz hỏi đúng nội dung bài (81 câu), nguồn `content-src/logi/review-NNN.txt`:
+- Mỗi bài sổ tay có 6 câu quiz hỏi đúng nội dung bài (162 câu; bản 45 tăng từ 3 câu mỗi bài và viết lại cho
+  khó hơn: tình huống, tính nhiều bước, đáp án nhiễu theo bẫy hay gặp), nguồn `content-src/logi/review-NNN.txt`:
   `@topic|<mã bài>|-|-` rồi các dòng câu như câu luyện. ID `lb:<mã bài bỏ "logi-">-NN`, chủ điểm lấy theo bài,
   câu được gắn vào bài trong sổ tay để nút "xem bài" mở đúng bài.
 - Cuối bài: "Đọc xong · làm quiz N câu" đánh dấu đã đọc và mở quiz; "Chỉ đánh dấu đã đọc" để bỏ qua quiz.

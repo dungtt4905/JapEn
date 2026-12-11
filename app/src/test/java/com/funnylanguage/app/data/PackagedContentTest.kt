@@ -96,7 +96,7 @@ class PackagedContentTest {
             Question(it.id, QuestionKind.JA_GRAMMAR, it.prompt, it.options, it.answerIndex, context = it.context)
         } + bundle.toeicQuestions.map {
             val kind = when {
-                it.id.startsWith("bq:") -> QuestionKind.BJT
+                it.id.startsWith("bq:") || it.id.startsWith("bb:") -> QuestionKind.BJT
                 it.id.startsWith("lq:") || it.id.startsWith("lb:") -> QuestionKind.LOGI
                 it.id.startsWith("zq:") || it.id.startsWith("zb:") -> QuestionKind.ZH
                 else -> QuestionKind.TOEIC_GRAMMAR
@@ -110,7 +110,7 @@ class PackagedContentTest {
                 ?: bundle.toeicQuestions.first { it.id == q.itemId }.explanation
             assertTrue(q.itemId, Furigana.plain(explanation) !in text)
             val language = when {
-                q.itemId.startsWith("n:") || q.itemId.startsWith("bq:") -> "tiếng Nhật"
+                q.itemId.startsWith("n:") || q.itemId.startsWith("bq:") || q.itemId.startsWith("bb:") -> "tiếng Nhật"
                 q.itemId.startsWith("lq:") || q.itemId.startsWith("lb:") -> "logistics"
                 q.itemId.startsWith("zq:") || q.itemId.startsWith("zb:") -> "tiếng Trung"
                 else -> "tiếng Anh"

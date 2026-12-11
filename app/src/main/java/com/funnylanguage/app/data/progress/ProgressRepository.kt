@@ -22,11 +22,12 @@ class ProgressRepository(private val db: AppDatabase, private val clock: Clock) 
     /**
      * Ghi một câu trả lời (trắc nghiệm, hoặc tự chấm khi ôn). Không gọi khi chỉ xem flashcard:
      * mục mới chỉ được ghi nhận ở đây.
+     * Trả về trạng thái của mục trước câu trả lời này, để [recordGuess] dùng lại.
      */
-    suspend fun recordAnswer(itemId: String, correct: Boolean, context: AnswerContext) {
+    suspend fun recordAnswer(itemId: String, correct: Boolean, context: AnswerContext): ItemProgressEntity? {
         val type = ContentType.fromId(itemId)
         val today = LocalDate.now(clock)
-        db.withWriteTransaction {
+        return db.withWriteTransaction {
             val current = dao.progress(itemId)
             if (context.updatesSchedule && current?.status != ItemStatus.KNOWN) {
                 val state = current?.let {
@@ -64,6 +65,38 @@ class ProgressRepository(private val db: AppDatabase, private val clock: Clock) 
                     answeredAt = clock.millis(),
                 )
             )
+            current
+        }
+    }
+
+    /**
+     * "Mình đoán thôi": câu vừa trả lời đúng được tính lại như trả lời sai. [before] là trạng thái trước câu đó.
+     * Áp cho cả câu luyện thêm và Thử thách, vì người học đã nhận là chưa thuộc.
+     */
+    suspend fun recordGuess(itemId: String, before: ItemProgressEntity?) {
+        val type = ContentType.fromId(itemId)
+        val today = LocalDate.now(clock)
+        db.withWriteTransaction {
+            if (before?.status != ItemStatus.KNOWN) {
+                val state = before?.let { SrsState(it.level, LocalDate.ofEpochDay(it.dueDay), it.wrongCount) }
+                val mark = dao.mark(itemId)
+                val next = SrsRules.answer(state, false, today, starred = mark != null)
+                if (mark?.askUnstar == true) dao.upsert(mark.copy(askUnstar = false))
+                dao.upsert(
+                    ItemProgressEntity(
+                        itemId = itemId,
+                        area = type.area,
+                        type = type,
+                        status = ItemStatus.LEARNING,
+                        level = next.level,
+                        dueDay = next.dueDate.toEpochDay(),
+                        wrongCount = next.wrongCount,
+                        firstSeenDay = before?.firstSeenDay ?: today.toEpochDay(),
+                        lastAnsweredDay = today.toEpochDay(),
+                    )
+                )
+            }
+            dao.markLastAnswerWrong(itemId)
         }
     }
 

@@ -263,6 +263,13 @@ class CustomRepository(private val db: AppDatabase, private val clock: Clock) {
         return ids.filter { it !in rows }.take(count) to due(rows.values, limit, starred)
     }
 
+    /** Từ tự import đã gặp: 0 là học hoặc ôn trong 7 ngày qua, 1 là lâu hơn. */
+    suspend fun familiarity(): Map<String, Int> {
+        val since = today().toEpochDay() - 7
+        return progressDao.allProgress(ContentType.CUSTOM_WORD)
+            .associate { it.itemId to if (it.lastAnsweredDay >= since) 0 else 1 }
+    }
+
     suspend fun vocabPlan(topicId: String, extra: Boolean): SessionPlan {
         val topic = dao.topic(topicId) ?: return SessionPlan(emptyList(), emptyList())
         val (new, review) = picks(

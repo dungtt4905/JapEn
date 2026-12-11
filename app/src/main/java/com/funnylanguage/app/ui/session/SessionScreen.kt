@@ -1,6 +1,8 @@
 package com.funnylanguage.app.ui.session
 
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -19,6 +21,7 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -38,6 +41,7 @@ import com.funnylanguage.app.domain.AnswerContext
 import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.CopyText
 import com.funnylanguage.app.domain.SpeechLanguage
+import com.funnylanguage.app.domain.readingLabel
 import com.funnylanguage.app.domain.Word
 import com.funnylanguage.app.platform.Speaker
 import com.funnylanguage.app.ui.AutoSpeakToggle
@@ -45,6 +49,7 @@ import com.funnylanguage.app.ui.BigButton
 import com.funnylanguage.app.ui.Bird
 import com.funnylanguage.app.ui.FuriganaToggle
 import com.funnylanguage.app.ui.LoadingBird
+import com.funnylanguage.app.ui.LocalCardTap
 import com.funnylanguage.app.ui.LocalExtraColors
 import com.funnylanguage.app.ui.LocalScene
 import com.funnylanguage.app.ui.RubyText
@@ -119,12 +124,13 @@ private fun VocabSessionScreen(container: AppContainer, model: SessionViewModel,
     }
     SessionScaffold(
         step = step,
-        finished = state is SessionScreenState.Summary,
+        finished = model.finished,
         onClose = onClose,
         scene = area.scene,
+        onBack = model::back.takeIf { model.canGoBack },
         topEnd = {
             if (area.ruby || (area == Area.CUSTOM && model.hasFurigana)) {
-                FuriganaToggle(furigana) { scope.launch { container.settings.setShowFurigana(it) } }
+                FuriganaToggle(furigana, area.readingLabel) { scope.launch { container.settings.setShowFurigana(it) } }
                 Spacer(Modifier.width(8.dp))
             }
             TranslationToggle(settings.showTranslation) {
@@ -148,11 +154,7 @@ private fun VocabSessionScreen(container: AppContainer, model: SessionViewModel,
 
             is SessionScreenState.Preview -> {
                 Header("Từ mới", state.position, state.total)
-                if (state.revealed) {
-                    WordDetail(state.word, furigana, container.speaker)
-                } else {
-                    FlashcardFront(area, state.word, container.speaker)
-                }
+                Flashcard(area, state.word, state.revealed, furigana, container.speaker, model::flip)
                 WordActions(
                     state.word,
                     container.study,
@@ -166,11 +168,7 @@ private fun VocabSessionScreen(container: AppContainer, model: SessionViewModel,
             is SessionScreenState.Recall -> {
                 Header("Ôn bằng flashcard", state.position, state.total)
                 UnstarPrompt(state.word.id, container.progress)
-                if (state.revealed) {
-                    WordDetail(state.word, furigana, container.speaker)
-                } else {
-                    FlashcardFront(area, state.word, container.speaker)
-                }
+                Flashcard(area, state.word, state.revealed, furigana, container.speaker, model::flip)
                 WordActions(
                     state.word,
                     container.study,
@@ -202,7 +200,13 @@ private fun VocabSessionScreen(container: AppContainer, model: SessionViewModel,
                     }
                 }
                 QuestionBody(state.question, state.selected, furigana, settings.showTranslation, onChoose = model::choose)
-                if (state.selected != null) Verdict(state.selected == state.question.answerIndex)
+                if (state.selected != null) {
+                    Verdict(
+                        state.selected == state.question.answerIndex,
+                        state.guessed,
+                        model::guess.takeUnless { model.reviewing },
+                    )
+                }
                 UnstarPrompt(state.word.id, container.progress)
                 if (state.selected != null) WordDetail(state.word, furigana, container.speaker)
                 WordActions(
@@ -238,12 +242,14 @@ private fun VocabSessionScreen(container: AppContainer, model: SessionViewModel,
 
 /** Nút thao tác ở đáy màn hình theo từng bước; null khi bước đó không có nút. */
 private fun bottomActions(state: SessionScreenState, model: SessionViewModel): (@Composable () -> Unit)? =
-    when (state) {
+    if (model.reviewing) {
+        { Primary("Tiếp theo", model::forward) }
+    } else when (state) {
         is SessionScreenState.Preview -> {
             {
                 TwoButtons("Biết rồi", model::markKnown) {
-                    if (state.revealed) BigButton("Tiếp theo", model::nextPreview, it)
-                    else BigButton("Lật thẻ", model::reveal, it)
+                    if (state.revealed) BigButton("Tiếp theo", model::nextPreview, it, contentPadding = pairPadding)
+                    else BigButton("Lật thẻ", model::reveal, it, contentPadding = pairPadding)
                 }
             }
         }
@@ -251,7 +257,9 @@ private fun bottomActions(state: SessionScreenState, model: SessionViewModel): (
         is SessionScreenState.Recall -> {
             {
                 if (state.revealed) {
-                    TwoButtons("Chưa nhớ", { model.rate(false) }) { BigButton("Nhớ", { model.rate(true) }, it) }
+                    TwoButtons("Chưa nhớ", { model.rate(false) }) {
+                        BigButton("Nhớ", { model.rate(true) }, it, contentPadding = pairPadding)
+                    }
                 } else {
                     Primary("Lật thẻ", model::reveal)
                 }
@@ -265,16 +273,49 @@ private fun bottomActions(state: SessionScreenState, model: SessionViewModel): (
         SessionScreenState.Loading, is SessionScreenState.Summary -> null
     }
 
+/** Lề trong hẹp cho cặp nút đáy: mỗi nút chỉ được một phần hàng. */
+private val pairPadding = PaddingValues(horizontal = 8.dp)
+
 /** Một nút phụ bên trái và nút chính bên phải. */
 @Composable
 private fun TwoButtons(secondary: String, onSecondary: () -> Unit, primary: @Composable (Modifier) -> Unit) {
-    Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         OutlinedButton(
             onSecondary,
             Modifier.weight(1f).heightIn(min = 54.dp),
             shape = MaterialTheme.shapes.medium,
-        ) { Text(secondary) }
+            contentPadding = pairPadding,
+        ) { Text(secondary, maxLines = 1) }
         primary(Modifier.weight(1f))
+    }
+}
+
+/** Một flashcard: chạm vào thẻ để lật qua lại. Nút loa trên thẻ vẫn bấm riêng được. */
+@Composable
+internal fun Flashcard(
+    area: Area,
+    word: Word,
+    revealed: Boolean,
+    furigana: Boolean,
+    speaker: Speaker,
+    onFlip: () -> Unit,
+) {
+    Box(
+        // Không dùng hiệu ứng gợn: đổi cả mặt thẻ đã đủ thấy là vừa lật.
+        Modifier.fillMaxWidth().clickable(
+            interactionSource = null,
+            indication = null,
+            onClickLabel = "Lật thẻ",
+            onClick = onFlip,
+        )
+    ) {
+        CompositionLocalProvider(LocalCardTap provides onFlip) {
+            if (revealed) {
+                Column(verticalArrangement = Arrangement.spacedBy(14.dp)) { WordDetail(word, furigana, speaker) }
+            } else {
+                FlashcardFront(area, word, speaker)
+            }
+        }
     }
 }
 

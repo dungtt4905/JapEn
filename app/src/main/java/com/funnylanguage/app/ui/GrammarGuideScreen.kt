@@ -29,8 +29,8 @@ fun GrammarGuideScreen(
     val guide = rememberGrammarGuide(container, area)
     val furigana by container.settings.settings.collectAsState(Settings())
     var open by rememberSaveable { mutableStateOf<String?>(null) }
-    // Khu Logistics có lịch đọc: hiện dấu đã đọc và nút đánh dấu cuối bài.
-    val plan = area == Area.LOGI
+    // Khu học theo sổ tay có lịch đọc: hiện dấu đã đọc và nút đánh dấu cuối bài.
+    val plan = area.guided
     val read by container.settings.guideRead(area).collectAsState(emptyMap())
     val scope = rememberCoroutineScope()
     val markRead = { id: String, done: Boolean ->
@@ -47,8 +47,8 @@ fun GrammarGuideScreen(
         }
         Text(
             if (area == Area.BJT) {
-                "Kính ngữ và phép tắc nơi công sở cho kỳ thi BJT. Khi làm câu luyện, bấm vào tên chủ điểm " +
-                    "trong phần giải thích để mở đúng bài của câu đó."
+                "Kính ngữ và phép tắc nơi công sở cho kỳ thi BJT. Đọc xong mỗi bài, làm quiz ở cuối bài: từ của bài " +
+                    "sẽ vào flashcard và câu luyện của bài được mở."
             } else if (area == Area.ZH) {
                 "Lộ trình HSK1 cho người mới: học theo thứ tự từ pinyin đến đề thi thử. Bấm vào chữ Hán có loa để nghe; " +
                     "nút pinyin ở thanh trên bật hoặc tắt pinyin. Học xong mỗi bài, làm quiz ở cuối bài."
@@ -82,6 +82,7 @@ fun GrammarGuideScreen(
     if (lesson != null && guide != null) {
         GrammarGuideSheet(
             guide, lesson, container.speaker, area, furigana.showFurigana,
+            words = rememberLessonWords(container, area),
             read = read.keys,
             onRead = if (plan) markRead else null,
             onQuiz = { open = null; onQuiz(it) },

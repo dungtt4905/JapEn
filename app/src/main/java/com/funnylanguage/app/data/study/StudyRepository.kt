@@ -1,6 +1,7 @@
 package com.funnylanguage.app.data.study
 
 import com.funnylanguage.app.domain.ActivityKind
+import com.funnylanguage.app.data.content.GrammarGuideRepository
 import com.funnylanguage.app.data.db.ActivityLogEntity
 import com.funnylanguage.app.data.db.AppDatabase
 import com.funnylanguage.app.data.db.Example
@@ -49,6 +50,8 @@ data class AreaOverview(
     val level: JlptLevel? = null,
     /** Nhãn cấp để hiện trên màn hình: "N2", "HSK 1"... Null với khu không chia cấp. */
     val levelLabel: String? = null,
+    /** Từ chưa học còn khóa vì chưa đọc bài của từ (chỉ khu BJT). */
+    val locked: Int = 0,
 )
 
 class StudyRepository(
@@ -56,6 +59,8 @@ class StudyRepository(
     private val progress: ProgressRepository,
     private val settings: SettingsRepository,
     private val clock: Clock,
+    /** Sổ tay: từ mới khu BJT chỉ mở khi đã đọc bài của từ. Null thì không khóa từ nào. */
+    private val guides: GrammarGuideRepository? = null,
 ) {
     private val content = db.contentDao()
     private val dao = db.progressDao()
@@ -136,9 +141,25 @@ class StudyRepository(
         return QuotaRules.quota(area, chosen.level, chosen.custom)
     }
 
+    /**
+     * Flashcard khu BJT đi theo sổ tay: chỉ lấy từ của bài đã đọc, bài đọc gần nhất đứng trước.
+     * Khu khác trả nguyên danh sách.
+     */
+    private suspend fun opened(area: Area, words: List<Word>): List<Word> {
+        if (area != Area.BJT) return words
+        val guide = guides?.guide(area) ?: return words
+        val readOn = settings.guideRead(area).first()
+        val byId = words.associateBy { it.id }
+        // Sắp xếp ổn định: các bài đọc cùng ngày giữ thứ tự sổ tay.
+        return guide.order.filter { it in readOn }
+            .sortedByDescending { readOn.getValue(it) }
+            .flatMap { guide.lesson(it)?.words.orEmpty() }
+            .mapNotNull(byId::get)
+    }
+
     private suspend fun unstarted(area: Area, words: List<Word>): List<Word> {
         val started = dao.allProgress(type(area)).mapTo(HashSet()) { it.itemId }
-        return studying(area, words).filter { it.id !in started }
+        return opened(area, studying(area, words)).filter { it.id !in started }
     }
 
     /** [extra] là "Học thêm": lấy thêm một lượt từ mới đúng bằng chỉ tiêu. */
@@ -177,6 +198,12 @@ class StudyRepository(
 
     suspend fun answeredToday(area: Area): Boolean = dao.answersOn(type(area), today().toEpochDay()) > 0
 
+    /** Từ đã gặp, làm đáp án nhiễu được: 0 là học hoặc ôn trong 7 ngày qua, 1 là lâu hơn. */
+    suspend fun familiarity(area: Area): Map<String, Int> {
+        val since = today().toEpochDay() - 7
+        return dao.allProgress(type(area)).associate { it.itemId to if (it.lastAnsweredDay >= since) 0 else 1 }
+    }
+
     suspend fun challengeWords(area: Area): List<String> {
         val active = words(area).mapTo(HashSet()) { it.id }
         return Challenge.pick(
@@ -201,6 +228,7 @@ class StudyRepository(
         val quota = quota(area)
         val notStarted = current.size - rows.size
         val introduced = progress.introducedToday(type(area))
+        val available = unstarted(area, words).size
         return AreaOverview(
             quota = quota,
             total = current.size,
@@ -209,7 +237,8 @@ class StudyRepository(
             known = rows.size - learningRows.size,
             notStarted = notStarted,
             dueNow = allLearning.count { it.dueDay <= today.toEpochDay() },
-            newToday = minOf(QuotaRules.remainingNew(quota.newWords, introduced), notStarted),
+            newToday = minOf(QuotaRules.remainingNew(quota.newWords, introduced), available),
+            locked = notStarted - available,
             doneToday = vocabDoneToday(area),
             upcoming = (1L..7L).map { offset ->
                 val date = today.plusDays(offset)
@@ -236,7 +265,7 @@ class StudyRepository(
             Area.JA -> content.patterns().forEach {
                 titles[it.id] = "${Furigana.plain(it.pattern)} — ${Furigana.plain(it.meaningVi)}"
             }
-            Area.BJT -> content.bjtQuestions().forEach { titles[it.id] = Furigana.plain(it.prompt) }
+            Area.BJT -> (content.bjtQuestions() + content.bjtReviewQuestions()).forEach { titles[it.id] = Furigana.plain(it.prompt) }
             Area.LOGI -> (content.logiQuestions() + content.logiReviewQuestions()).forEach { titles[it.id] = it.prompt }
             Area.ZH -> (content.zhQuestions() + content.zhReviewQuestions()).forEach { titles[it.id] = Furigana.plain(it.prompt) }
             Area.EN, Area.CUSTOM -> content.toeicQuestions().forEach { titles[it.id] = it.prompt }
@@ -256,7 +285,10 @@ class StudyRepository(
                     titles[it.id] = "Câu hỏi ngữ pháp: ${Furigana.plain(it.prompt)}"
                 }
             }
-            Area.BJT -> content.bjtQuestions().forEach { titles[it.id] = "Câu BJT: ${Furigana.plain(it.prompt)}" }
+            Area.BJT -> {
+                content.bjtQuestions().forEach { titles[it.id] = "Câu BJT: ${Furigana.plain(it.prompt)}" }
+                content.bjtReviewQuestions().forEach { titles[it.id] = "Quiz bài đọc: ${Furigana.plain(it.prompt)}" }
+            }
             Area.LOGI -> {
                 content.logiQuestions().forEach { titles[it.id] = "Câu Logistics: ${it.prompt}" }
                 content.logiReviewQuestions().forEach { titles[it.id] = "Quiz bài đọc: ${it.prompt}" }
@@ -287,7 +319,7 @@ class StudyRepository(
             ContentType.CUSTOM_WORD -> db.customDao().word(itemId)!!.let { it.meaningVi to it.meaningEn }
             ContentType.CUSTOM_QUESTION -> error("Câu quiz không có nghĩa để sửa")
             ContentType.BJT_WORD -> content.bjtWords().first { it.id == itemId }.let { it.meaningVi to it.meaningEn }
-            ContentType.BJT_QUESTION -> error("Câu BJT không có nghĩa để sửa")
+            ContentType.BJT_QUESTION, ContentType.BJT_REVIEW -> error("Câu BJT không có nghĩa để sửa")
             ContentType.LOGI_WORD -> content.logiWords().first { it.id == itemId }.let { it.meaningVi to it.meaningEn }
             ContentType.LOGI_QUESTION, ContentType.LOGI_REVIEW -> error("Câu Logistics không có nghĩa để sửa")
             ContentType.ZH_WORD -> content.zhWords().first { it.id == itemId }.let { it.meaningVi to it.meaningEn }

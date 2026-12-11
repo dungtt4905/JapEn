@@ -52,6 +52,7 @@ object QuizGenerator {
     const val BLANK = "＿＿＿"
     const val DICTIONARY_FORM_NOTE = "Các đáp án ở dạng từ điển."
     private const val DISTRACTORS = 3
+    private const val UNSEEN = Int.MAX_VALUE
 
     private val vocabKinds = listOf(
         QuestionKind.MEANING, QuestionKind.WORD, QuestionKind.CLOZE, QuestionKind.READING, QuestionKind.SYNONYM,
@@ -63,16 +64,33 @@ object QuizGenerator {
     }
 
     /** Chọn dạng câu ít dùng nhất trong số dạng làm được cho từ này, để đổi dạng liên tục. */
-    fun generate(word: Word, pool: List<Word>, random: Random, used: Map<QuestionKind, Int> = emptyMap()): Question? =
+    /**
+     * [familiar] là độ quen của các từ đã gặp (số nhỏ được chọn trước). Đáp án nhiễu lấy từ đã gặp trước,
+     * để không đoán được đáp án chỉ vì nó là từ duy nhất trông quen.
+     */
+    fun generate(
+        word: Word,
+        pool: List<Word>,
+        random: Random,
+        used: Map<QuestionKind, Int> = emptyMap(),
+        familiar: Map<String, Int> = emptyMap(),
+    ): Question? =
         vocabKinds.shuffled(random)
             .sortedBy { used[it] ?: 0 }
-            .firstNotNullOfOrNull { build(word, pool, it, random) }
+            .firstNotNullOfOrNull { build(word, pool, it, random, familiar) }
 
-    fun build(word: Word, pool: List<Word>, kind: QuestionKind, random: Random): Question? {
+    fun build(
+        word: Word,
+        pool: List<Word>,
+        kind: QuestionKind,
+        random: Random,
+        familiar: Map<String, Int> = emptyMap(),
+    ): Question? {
         // Đáp án nhiễu luôn cùng từ loại và không trùng nghĩa với từ đang hỏi.
         // So nghĩa tốn thời gian nên chỉ so tới khi đủ đáp án, không so cả danh sách.
         val others = pool.filter { it.area == word.area && it.posGroup == word.posGroup }
             .shuffled(random)
+            .sortedBy { familiar[it.id] ?: UNSEEN }
             .asSequence()
             .filter { !sameMeaning(word, it) }
         return when (kind) {
@@ -100,7 +118,7 @@ object QuizGenerator {
                     Pinyin.toneVariants(kana, random).asSequence() +
                         pool.filter { it.area == Area.ZH && it.kana != null && it.kana != kana }
                             .shuffled(random).map { it.kana!! }
-                } else readingDistractors(word, pool, random)
+                } else readingDistractors(word, pool, random, familiar)
                 question(word, kind, word.headword, kana, distractors, random)
             }
             QuestionKind.SYNONYM -> {
@@ -140,13 +158,20 @@ object QuizGenerator {
      * Ưu tiên cách đọc có cùng đuôi kana với từ đang hỏi (nếu không, đuôi sẽ lộ đáp án),
      * thiếu thì ghép đuôi đó vào cách đọc của từ khác.
      */
-    private fun readingDistractors(word: Word, pool: List<Word>, random: Random): Sequence<String> {
+    private fun readingDistractors(
+        word: Word,
+        pool: List<Word>,
+        random: Random,
+        familiar: Map<String, Int>,
+    ): Sequence<String> {
         val kana = word.kana!!
         val suffix = word.headword.takeLastWhile { !Furigana.hasKanji(it.toString()) }
         val candidates = pool.filter {
             it.kana != null && it.kana != kana && it.headword != word.headword && Furigana.hasKanji(it.headword)
         }.shuffled(random)
-        val samePos = candidates.sortedBy { if (it.pos == word.pos) 0 else 1 }
+        val samePos = candidates.sortedWith(
+            compareBy<Word> { if (it.pos == word.pos) 0 else 1 }.thenBy { familiar[it.id] ?: UNSEEN }
+        )
         val matching = samePos.filter { it.kana!!.endsWith(suffix) }
             .sortedBy { kotlin.math.abs(it.kana!!.length - kana.length) }
             .map { it.kana!! }

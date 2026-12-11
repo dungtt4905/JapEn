@@ -183,6 +183,104 @@ class StudyTest {
     }
 
     @Test
+    fun goingBackOnlyShowsEarlierStepsWithoutAnsweringAgain() = runBlocking<Unit> {
+        val fixture = on(day1)
+        val model = SessionViewModel(fixture.study, fixture.progress, Area.JA, false, Random(5))
+        var state = model.await(SessionScreenState.Loading)
+        assertFalse(model.canGoBack)
+        val first = (state as SessionScreenState.Preview).word.id
+        while (state is SessionScreenState.Preview) {
+            model.nextPreview()
+            state = model.await(state)
+        }
+        val asked = state as SessionScreenState.Quiz
+        model.choose(asked.question.answerIndex)
+        state = model.await(state)
+        model.next()
+        val second = model.await(state)
+        val rows = db.progressDao().allProgress(com.funnylanguage.app.domain.ContentType.JA_WORD)
+
+        // Lùi một bước: thấy lại câu vừa trả lời, bấm gì cũng không chấm lại.
+        model.back()
+        assertTrue(model.reviewing)
+        assertEquals(state, model.state)
+        model.choose((asked.question.answerIndex + 1) % 4)
+        model.next()
+        model.markKnown()
+        Thread.sleep(50)
+        assertEquals(state, model.state)
+        assertEquals(rows, db.progressDao().allProgress(com.funnylanguage.app.domain.ContentType.JA_WORD))
+
+        // Lùi tiếp tới thẻ đầu, lật được, rồi tiến về đúng bước đang học.
+        while (model.canGoBack) model.back()
+        val card = model.state as SessionScreenState.Preview
+        assertEquals(first, card.word.id)
+        model.flip()
+        assertEquals(!card.revealed, (model.state as SessionScreenState.Preview).revealed)
+        while (model.reviewing) model.forward()
+        assertEquals(second, model.state)
+    }
+
+    @Test
+    fun admittingAGuessCountsTheAnswerAsWrong() = runBlocking<Unit> {
+        val fixture = on(day1)
+        val model = SessionViewModel(fixture.study, fixture.progress, Area.JA, false, Random(5))
+        var state = model.await(SessionScreenState.Loading)
+        while (state is SessionScreenState.Preview) {
+            model.nextPreview()
+            state = model.await(state)
+        }
+        var guessed: String? = null
+        var retried = false
+        var questions = 0
+        while (state is SessionScreenState.Quiz) {
+            val quiz = state
+            if (quiz.context == com.funnylanguage.app.domain.AnswerContext.RETRY) retried = quiz.word.id == guessed
+            model.choose(quiz.question.answerIndex)
+            state = model.await(state)
+            if (guessed == null) {
+                guessed = quiz.word.id
+                model.guess()
+                state = model.await(state)
+                assertTrue((state as SessionScreenState.Quiz).guessed)
+                // Bấm lần nữa không tính thêm.
+                model.guess()
+                Thread.sleep(50)
+            }
+            model.next()
+            state = model.await(state)
+            questions++
+        }
+        assertEquals(4, questions) // 3 câu và câu đoán được hỏi lại
+        assertTrue(retried)
+        val summary = state as SessionScreenState.Summary
+        assertEquals(2, summary.correct)
+        assertEquals(1, summary.wrong)
+        val row = db.progressDao().progress(guessed!!)!!
+        assertEquals(0, row.level)
+        assertEquals(1, row.wrongCount)
+        assertEquals(listOf(false, true), db.progressDao().logsFor(guessed!!).map { it.correct })
+    }
+
+    @Test
+    fun distractorsPreferWordsAlreadyMet() = runBlocking<Unit> {
+        val words = on(day1).study.words(Area.JA)
+        val word = words.first { it.pos == words[0].pos }
+        val peers = words.filter { it.id != word.id && it.posGroup == word.posGroup }
+            .filter { !com.funnylanguage.app.domain.QuizGenerator.sameMeaning(word, it) }
+        val familiar = peers.takeLast(3).associate { it.id to 0 }
+        repeat(5) { seed ->
+            val question = com.funnylanguage.app.domain.QuizGenerator.build(
+                word, words, com.funnylanguage.app.domain.QuestionKind.WORD, Random(seed), familiar,
+            )!!
+            assertEquals(
+                (peers.takeLast(3) + word).map { it.ruby }.toSet(),
+                question.options.toSet(),
+            )
+        }
+    }
+
+    @Test
     fun fullSessionRecordsAnswersThenRunsChallenge() = runBlocking<Unit> {
         val fixture = on(day1)
         val model = SessionViewModel(fixture.study, fixture.progress, Area.JA, false, Random(5))

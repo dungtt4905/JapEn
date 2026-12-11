@@ -303,7 +303,7 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit, onSources: () ->
         MusicCard(container.music)
 
         SectionCard("Hiển thị") {
-            FuriganaToggle(settings.showFurigana) { scope.launch { container.settings.setShowFurigana(it) } }
+            FuriganaToggle(settings.showFurigana, "Furigana / Pinyin") { scope.launch { container.settings.setShowFurigana(it) } }
             Text("Giao diện (chạm banner ở màn chính cũng đổi được)")
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 listOf("Theo máy" to null, "Sáng" to false, "Tối" to true).forEach { (label, dark) ->

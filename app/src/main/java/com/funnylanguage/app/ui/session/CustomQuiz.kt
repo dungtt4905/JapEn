@@ -20,6 +20,7 @@ import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
 import com.funnylanguage.app.AppContainer
 import com.funnylanguage.app.data.db.CustomQuestionEntity
+import com.funnylanguage.app.data.db.ItemProgressEntity
 import com.funnylanguage.app.data.progress.ProgressRepository
 import com.funnylanguage.app.data.settings.Settings
 import com.funnylanguage.app.data.study.CustomRepository
@@ -28,6 +29,7 @@ import com.funnylanguage.app.domain.Area
 import com.funnylanguage.app.domain.CopyText
 import com.funnylanguage.app.domain.GrammarSession
 import com.funnylanguage.app.domain.GrammarStep
+import com.funnylanguage.app.domain.GrammarTask
 import com.funnylanguage.app.domain.Question
 import com.funnylanguage.app.domain.QuestionKind
 import com.funnylanguage.app.ui.AppCard
@@ -51,6 +53,8 @@ sealed interface CustomQuizState {
         val position: Int,
         val total: Int,
         val context: AnswerContext,
+        /** Đã bấm "Mình đoán thôi". */
+        val guessed: Boolean = false,
     ) : CustomQuizState
 
     data class Summary(val correct: Int, val wrong: Int, val nothingToStudy: Boolean) : CustomQuizState
@@ -64,8 +68,20 @@ class CustomQuizViewModel(
     private val extra: Boolean,
     private val random: Random = Random.Default,
 ) : ViewModel() {
-    var state by mutableStateOf<CustomQuizState>(CustomQuizState.Loading)
-        private set
+    /** Câu hiện tại của buổi; [state] có thể đang là một câu cũ được lùi lại xem. */
+    private var live by mutableStateOf<CustomQuizState>(CustomQuizState.Loading)
+    private val trail = Trail<CustomQuizState>()
+
+    val state: CustomQuizState get() = trail.viewing ?: live
+
+    /** Đang xem lại một câu đã qua. */
+    val reviewing: Boolean get() = trail.viewing != null
+    val canGoBack: Boolean get() = trail.canGoBack
+    val finished: Boolean get() = live is CustomQuizState.Summary
+
+    fun back() = trail.back()
+
+    fun forward() = trail.forward()
 
     /** Chủ đề có câu dùng furigana thì mới hiện nút bật tắt. */
     var hasFurigana by mutableStateOf(false)
@@ -73,6 +89,7 @@ class CustomQuizViewModel(
 
     private lateinit var questions: Map<String, CustomQuestionEntity>
     private lateinit var session: GrammarSession
+    private var answered: Pair<GrammarTask, ItemProgressEntity?>? = null
     private var empty = false
     private var busy = false
 
@@ -102,7 +119,7 @@ class CustomQuizViewModel(
     }
 
     private fun showCurrent() {
-        state = when (val step = session.current()) {
+        val next = when (val step = session.current()) {
             is GrammarStep.Ask -> {
                 val source = questions.getValue(step.task.questionId)
                 // Đảo thứ tự đáp án để không nhớ theo vị trí trong file.
@@ -118,21 +135,39 @@ class CustomQuizViewModel(
             is GrammarStep.Lesson, GrammarStep.Done ->
                 CustomQuizState.Summary(session.correctCount, session.wrongCount, empty)
         }
+        val old = live
+        if (old is CustomQuizState.Ask) trail.add(old)
+        live = next
     }
 
     fun choose(index: Int) {
-        val s = state as? CustomQuizState.Ask ?: return
+        if (reviewing) return
+        val s = live as? CustomQuizState.Ask ?: return
         if (s.selected != null) return
         run {
             val correct = index == s.question.answerIndex
             val task = session.answer(correct)
-            progress.recordAnswer(task.itemId, correct, task.context)
-            state = s.copy(selected = index)
+            answered = task to progress.recordAnswer(task.itemId, correct, task.context)
+            live = s.copy(selected = index)
+        }
+    }
+
+    /** "Mình đoán thôi" sau khi trả lời đúng. */
+    fun guess() {
+        if (reviewing) return
+        val s = live as? CustomQuizState.Ask ?: return
+        val (task, before) = answered ?: return
+        if (s.selected != s.question.answerIndex || s.guessed) return
+        run {
+            session.guessed(task)
+            progress.recordGuess(task.itemId, before)
+            live = s.copy(guessed = true)
         }
     }
 
     fun next() {
-        val s = state as? CustomQuizState.Ask ?: return
+        if (reviewing) return
+        val s = live as? CustomQuizState.Ask ?: return
         if (s.selected == null) return
         run { showCurrent() }
     }
@@ -158,18 +193,25 @@ fun CustomQuizRoute(container: AppContainer, topicId: String, extra: Boolean, on
     StudyingEffect(container, active = state !is CustomQuizState.Summary)
     SessionScaffold(
         step = step,
-        finished = state is CustomQuizState.Summary,
+        finished = model.finished,
         onClose = onClose,
+        onBack = model::back.takeIf { model.canGoBack },
         scene = Area.CUSTOM.scene,
         topEnd = {
             if (model.hasFurigana) {
                 FuriganaToggle(furigana) { scope.launch { container.settings.setShowFurigana(it) } }
             }
         },
-        bottom = if (state is CustomQuizState.Ask && state.selected != null) {
-            { Primary("Tiếp theo", model::next) }
-        } else {
-            null
+        bottom = when {
+            model.reviewing -> {
+                { Primary("Tiếp theo", model::forward) }
+            }
+
+            state is CustomQuizState.Ask && state.selected != null -> {
+                { Primary("Tiếp theo", model::next) }
+            }
+
+            else -> null
         },
         star = (state as? CustomQuizState.Ask)?.question?.itemId?.let { id ->
             { alone -> StarButton(id, container.progress, alone) }
@@ -183,7 +225,9 @@ fun CustomQuizRoute(container: AppContainer, topicId: String, extra: Boolean, on
                 Header(title, state.position, state.total)
                 QuestionBody(state.question, state.selected, furigana, onChoose = model::choose)
                 val selected = state.selected
-                if (selected != null) Verdict(selected == state.question.answerIndex)
+                if (selected != null) {
+                    Verdict(selected == state.question.answerIndex, state.guessed, model::guess.takeUnless { model.reviewing })
+                }
                 UnstarPrompt(state.question.itemId, container.progress)
                 CopyButton { copy(CopyText.build(state.question, state.selected)) }
                 if (selected != null) {

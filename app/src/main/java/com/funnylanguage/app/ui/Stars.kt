@@ -120,7 +120,7 @@ private val ContentType.group: String
         ContentType.ZH_WORD -> "Từ"
         ContentType.N2_PATTERN -> "Ngữ pháp"
         ContentType.TOEIC_QUESTION, ContentType.CUSTOM_QUESTION, ContentType.BJT_QUESTION, ContentType.LOGI_QUESTION,
-        ContentType.LOGI_REVIEW, ContentType.ZH_QUESTION, ContentType.ZH_REVIEW -> "Câu hỏi"
+        ContentType.BJT_REVIEW, ContentType.LOGI_REVIEW, ContentType.ZH_QUESTION, ContentType.ZH_REVIEW -> "Câu hỏi"
     }
 
 private val dayMonth = DateTimeFormatter.ofPattern("dd/MM")

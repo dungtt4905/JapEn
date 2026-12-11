@@ -1,353 +1,2092 @@
 {
   "groups": [
-    { "topicId": "bt:topic:sonkeigo", "title": "Tôn kính ngữ", "lessons": ["bjt-sonkeigo-form", "bjt-sonkeigo-special"] },
-    { "topicId": "bt:topic:kenjougo", "title": "Khiêm nhường ngữ", "lessons": ["bjt-kenjougo-form", "bjt-kenjougo-special"] },
-    { "topicId": "bt:topic:teineigo", "title": "Thể lịch sự và mỹ hóa ngữ", "lessons": ["bjt-teineigo"] },
-    { "topicId": "bt:topic:nijuu", "title": "Kính ngữ sai", "lessons": ["bjt-nijuu", "bjt-baito"] },
-    { "topicId": "bt:topic:uchisoto", "title": "Trong và ngoài công ty", "lessons": ["bjt-uchisoto"] },
-    { "topicId": "bt:topic:denwa", "title": "Điện thoại", "lessons": ["bjt-denwa"] },
-    { "topicId": "bt:topic:houmon", "title": "Đến thăm và tiếp khách", "lessons": ["bjt-houmon"] },
-    { "topicId": "bt:topic:irai", "title": "Nhờ vả, từ chối, xin lỗi", "lessons": ["bjt-cushion"] },
-    { "topicId": "bt:topic:meeru", "title": "Email và thư", "lessons": ["bjt-meeru", "bjt-tegami"] },
-    { "topicId": "bt:topic:hourensou", "title": "Báo cáo, liên lạc, trao đổi", "lessons": ["bjt-hourensou"] },
-    { "topicId": "bt:topic:manaa", "title": "Phép tắc công sở", "lessons": ["bjt-seki"] }
+    {
+      "topicId": "bt:topic:sonkeigo",
+      "title": "Tôn kính ngữ",
+      "lessons": [
+        "bjt-sonkeigo-form",
+        "bjt-sonkeigo-special"
+      ]
+    },
+    {
+      "topicId": "bt:topic:kenjougo",
+      "title": "Khiêm nhường ngữ",
+      "lessons": [
+        "bjt-kenjougo-form",
+        "bjt-kenjougo-special"
+      ]
+    },
+    {
+      "topicId": "bt:topic:teineigo",
+      "title": "Thể lịch sự và mỹ hóa ngữ",
+      "lessons": [
+        "bjt-teineigo"
+      ]
+    },
+    {
+      "topicId": "bt:topic:nijuu",
+      "title": "Kính ngữ sai",
+      "lessons": [
+        "bjt-nijuu",
+        "bjt-baito"
+      ]
+    },
+    {
+      "topicId": "bt:topic:uchisoto",
+      "title": "Trong và ngoài công ty",
+      "lessons": [
+        "bjt-uchisoto"
+      ]
+    },
+    {
+      "topicId": "bt:topic:denwa",
+      "title": "Điện thoại",
+      "lessons": [
+        "bjt-denwa"
+      ]
+    },
+    {
+      "topicId": "bt:topic:houmon",
+      "title": "Đến thăm và tiếp khách",
+      "lessons": [
+        "bjt-houmon"
+      ]
+    },
+    {
+      "topicId": "bt:topic:irai",
+      "title": "Nhờ vả, từ chối, xin lỗi",
+      "lessons": [
+        "bjt-cushion"
+      ]
+    },
+    {
+      "topicId": "bt:topic:meeru",
+      "title": "Email và thư",
+      "lessons": [
+        "bjt-meeru",
+        "bjt-tegami"
+      ]
+    },
+    {
+      "topicId": "bt:topic:hourensou",
+      "title": "Báo cáo, liên lạc, trao đổi",
+      "lessons": [
+        "bjt-hourensou"
+      ]
+    },
+    {
+      "topicId": "bt:topic:manaa",
+      "title": "Phép tắc công sở",
+      "lessons": [
+        "bjt-seki"
+      ]
+    },
+    {
+      "topicId": "bt:topic:goi",
+      "title": "Từ vựng trong câu",
+      "lessons": [
+        "bjt-goi"
+      ]
+    },
+    {
+      "topicId": "bt:topic:dokkai",
+      "title": "Đọc hiểu văn bản",
+      "lessons": [
+        "bjt-dokkai"
+      ]
+    },
+    {
+      "topicId": "bt:topic:choukai",
+      "title": "Nghe hiểu hội thoại",
+      "lessons": [
+        "bjt-choukai"
+      ]
+    }
   ],
   "lessons": [
     {
-      "id": "bjt-sonkeigo-form", "topicId": "bt:topic:sonkeigo",
-      "title": "Công thức tôn kính ngữ", "english": "尊敬語{そんけいご}",
+      "id": "bjt-sonkeigo-form",
+      "topicId": "bt:topic:sonkeigo",
+      "title": "Công thức tôn kính ngữ",
+      "english": "尊敬語{そんけいご}",
       "summary": "Tôn kính ngữ nâng hành động, trạng thái của người trên hoặc khách hàng. Chủ ngữ luôn là đối phương (hoặc người được tôn trọng), không bao giờ là bản thân mình.",
       "blocks": [
-        { "type": "formula", "title": "Ba cách tạo tôn kính ngữ", "rows": [
-          { "label": "Động từ thuần Nhật", "value": "お + V(ます) + になる", "example": "お帰{かえ}りになる・お待{ま}ちになる" },
-          { "label": "Danh từ Hán + する", "value": "ご + danh từ + になる / なさる", "example": "ご出席{しゅっせき}になる・説明{せつめい}なさる" },
-          { "label": "Thể bị động", "value": "V + れる / られる", "example": "行{い}かれる・来{こ}られる (mức kính nhẹ)" },
-          { "label": "Nhờ, mời", "value": "お/ご 〜 ください", "example": "お待{ま}ちください・ご確認{かくにん}ください" }
-        ]},
-        { "type": "examples", "items": [
-          { "text": "部長{ぶちょう}はもうお帰{かえ}りになりました。", "translation": "Trưởng phòng đã về rồi ạ.", "target": "お帰{かえ}りになりました" },
-          { "text": "明日{あした}の会議{かいぎ}にはご出席{しゅっせき}になりますか。", "translation": "Ngày mai anh có dự họp không ạ?", "target": "ご出席{しゅっせき}になります" },
-          { "text": "こちらでお待{ま}ちください。", "translation": "Xin mời chờ ở đây.", "target": "お待{ま}ちください" }
-        ]},
-        { "type": "tip", "title": "Bẫy hay gặp", "items": [
-          "ご〜してください là SAI khi mời khách: ご確認してください → ご確認ください.",
-          "Động từ đã có dạng đặc biệt thì không dùng お〜になる: 行く → いらっしゃる, không nói お行きになる.",
-          "Thể 〜れる dễ nhầm với bị động, nên trong BJT ưu tiên dạng đặc biệt hoặc お〜になる."
-        ]}
+        {
+          "type": "formula",
+          "title": "Ba cách tạo tôn kính ngữ",
+          "rows": [
+            {
+              "label": "Động từ thuần Nhật",
+              "value": "お + V(ます) + になる",
+              "example": "お帰{かえ}りになる・お待{ま}ちになる"
+            },
+            {
+              "label": "Danh từ Hán + する",
+              "value": "ご + danh từ + になる / なさる",
+              "example": "ご出席{しゅっせき}になる・説明{せつめい}なさる"
+            },
+            {
+              "label": "Thể bị động",
+              "value": "V + れる / られる",
+              "example": "行{い}かれる・来{こ}られる (mức kính nhẹ)"
+            },
+            {
+              "label": "Nhờ, mời",
+              "value": "お/ご 〜 ください",
+              "example": "お待{ま}ちください・ご確認{かくにん}ください"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "部長{ぶちょう}はもうお帰{かえ}りになりました。",
+              "translation": "Trưởng phòng đã về rồi ạ.",
+              "target": "お帰{かえ}りになりました"
+            },
+            {
+              "text": "明日{あした}の会議{かいぎ}にはご出席{しゅっせき}になりますか。",
+              "translation": "Ngày mai anh có dự họp không ạ?",
+              "target": "ご出席{しゅっせき}になります"
+            },
+            {
+              "text": "こちらでお待{ま}ちください。",
+              "translation": "Xin mời chờ ở đây.",
+              "target": "お待{ま}ちください"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Bẫy hay gặp",
+          "items": [
+            "ご〜してください là SAI khi mời khách: ご確認してください → ご確認ください.",
+            "Động từ đã có dạng đặc biệt thì không dùng お〜になる: 行く → いらっしゃる, không nói お行きになる.",
+            "Thể 〜れる dễ nhầm với bị động, nên trong BJT ưu tiên dạng đặc biệt hoặc お〜になる."
+          ]
+        }
+      ],
+      "words": [
+        "b:尊敬語:そんけいご",
+        "b:役員:やくいん",
+        "b:取締役:とりしまりやく",
+        "b:専務:せんむ",
+        "b:顧問:こもん",
+        "b:経営陣:けいえいじん",
+        "b:出席者:しゅっせきしゃ",
+        "b:欠席:けっせき",
+        "b:発言:はつげん",
+        "b:承認:しょうにん",
+        "b:決裁:けっさい",
+        "b:辞令:じれい",
+        "b:昇進:しょうしん",
+        "b:栄転:えいてん",
+        "b:赴任:ふにん",
+        "b:着任:ちゃくにん",
+        "b:定年:ていねん",
+        "b:着手:ちゃくしゅ",
+        "b:遂行:すいこう",
+        "b:手掛ける:てがける",
+        "b:携わる:たずさわる",
+        "b:担う:になう",
+        "b:統括:とうかつ",
+        "b:検討:けんとう",
+        "b:執り行う:とりおこなう",
+        "b:講じる:こうじる"
       ]
     },
     {
-      "id": "bjt-sonkeigo-special", "topicId": "bt:topic:sonkeigo",
-      "title": "Động từ tôn kính đặc biệt", "english": "特別{とくべつ}な尊敬語{そんけいご}",
+      "id": "bjt-sonkeigo-special",
+      "topicId": "bt:topic:sonkeigo",
+      "title": "Động từ tôn kính đặc biệt",
+      "english": "特別{とくべつ}な尊敬語{そんけいご}",
       "summary": "Một số động từ rất hay dùng có dạng tôn kính riêng. Phải thuộc lòng vì đề BJT gần như luôn hỏi.",
       "blocks": [
-        { "type": "formula", "title": "Bảng cần thuộc", "rows": [
-          { "label": "行{い}く・来{く}る・いる", "value": "いらっしゃる / おいでになる", "example": "来る còn có: お見{み}えになる・お越{こ}しになる" },
-          { "label": "言{い}う", "value": "おっしゃる" },
-          { "label": "する", "value": "なさる" },
-          { "label": "食{た}べる・飲{の}む", "value": "召{め}し上{あ}がる" },
-          { "label": "見{み}る", "value": "ご覧{らん}になる" },
-          { "label": "知{し}っている", "value": "ご存{ぞん}じだ" },
-          { "label": "くれる", "value": "くださる" },
-          { "label": "寝{ね}る", "value": "お休{やす}みになる" },
-          { "label": "着{き}る", "value": "お召{め}しになる" }
-        ]},
-        { "type": "examples", "items": [
-          { "text": "社長{しゃちょう}は何時{なんじ}ごろいらっしゃいますか。", "translation": "Giám đốc khoảng mấy giờ đến ạ?", "target": "いらっしゃいます" },
-          { "text": "この資料{しりょう}はもうご覧{らん}になりましたか。", "translation": "Anh đã xem tài liệu này chưa ạ?", "target": "ご覧{らん}になりました" },
-          { "text": "どうぞ召{め}し上{あ}がってください。", "translation": "Xin mời dùng.", "target": "召{め}し上{あ}がって" }
-        ]},
-        { "type": "tip", "title": "Phân biệt", "items": [
-          "お見えになる nghĩa là ĐẾN (= 来る), không phải XEM.",
-          "ご覧になる là xem (tôn kính); 拝見する là xem (khiêm nhường)."
-        ]}
+        {
+          "type": "formula",
+          "title": "Bảng cần thuộc",
+          "rows": [
+            {
+              "label": "行{い}く・来{く}る・いる",
+              "value": "いらっしゃる / おいでになる",
+              "example": "来る còn có: お見{み}えになる・お越{こ}しになる"
+            },
+            {
+              "label": "言{い}う",
+              "value": "おっしゃる"
+            },
+            {
+              "label": "する",
+              "value": "なさる"
+            },
+            {
+              "label": "食{た}べる・飲{の}む",
+              "value": "召{め}し上{あ}がる"
+            },
+            {
+              "label": "見{み}る",
+              "value": "ご覧{らん}になる"
+            },
+            {
+              "label": "知{し}っている",
+              "value": "ご存{ぞん}じだ"
+            },
+            {
+              "label": "くれる",
+              "value": "くださる"
+            },
+            {
+              "label": "寝{ね}る",
+              "value": "お休{やす}みになる"
+            },
+            {
+              "label": "着{き}る",
+              "value": "お召{め}しになる"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "社長{しゃちょう}は何時{なんじ}ごろいらっしゃいますか。",
+              "translation": "Giám đốc khoảng mấy giờ đến ạ?",
+              "target": "いらっしゃいます"
+            },
+            {
+              "text": "この資料{しりょう}はもうご覧{らん}になりましたか。",
+              "translation": "Anh đã xem tài liệu này chưa ạ?",
+              "target": "ご覧{らん}になりました"
+            },
+            {
+              "text": "どうぞ召{め}し上{あ}がってください。",
+              "translation": "Xin mời dùng.",
+              "target": "召{め}し上{あ}がって"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Phân biệt",
+          "items": [
+            "お見えになる nghĩa là ĐẾN (= 来る), không phải XEM.",
+            "ご覧になる là xem (tôn kính); 拝見する là xem (khiêm nhường)."
+          ]
+        }
+      ],
+      "words": [
+        "b:召し上がる:めしあがる",
+        "b:おっしゃる:おっしゃる",
+        "b:いらっしゃる:いらっしゃる",
+        "b:くださる:くださる",
+        "b:賜る:たまわる",
+        "b:理念:りねん",
+        "b:見解:けんかい",
+        "b:意向:いこう",
+        "b:高配:こうはい",
+        "b:愛顧:あいこ",
+        "b:会食:かいしょく",
+        "b:接待:せったい",
+        "b:一読:いちどく",
+        "b:経営:けいえい",
+        "b:創業:そうぎょう",
+        "b:設立:せつりつ"
       ]
     },
     {
-      "id": "bjt-kenjougo-form", "topicId": "bt:topic:kenjougo",
-      "title": "Công thức khiêm nhường ngữ", "english": "謙譲語{けんじょうご}",
+      "id": "bjt-kenjougo-form",
+      "topicId": "bt:topic:kenjougo",
+      "title": "Công thức khiêm nhường ngữ",
+      "english": "謙譲語{けんじょうご}",
       "summary": "Khiêm nhường ngữ hạ thấp hành động của mình (hoặc người phía mình) để tỏ lòng kính trọng với người nhận hành động. Chủ ngữ là mình.",
       "blocks": [
-        { "type": "formula", "title": "Cách tạo", "rows": [
-          { "label": "Động từ thuần Nhật", "value": "お + V(ます) + する / いたす", "example": "お持{も}ちします・お送{おく}りいたします" },
-          { "label": "Danh từ Hán + する", "value": "ご + danh từ + する / いたす", "example": "ご案内{あんない}します・ご連絡{れんらく}いたします" },
-          { "label": "Xin phép làm", "value": "〜させていただく", "example": "本日{ほんじつ}は早退{そうたい}させていただきます" }
-        ]},
-        { "type": "examples", "items": [
-          { "text": "お荷物{にもつ}、お持{も}ちします。", "translation": "Để tôi xách hành lý giúp.", "target": "お持{も}ちします" },
-          { "text": "会議室{かいぎしつ}までご案内{あんない}いたします。", "translation": "Tôi xin dẫn quý khách đến phòng họp.", "target": "ご案内{あんない}いたします" }
-        ]},
-        { "type": "tip", "title": "Lưu ý", "items": [
-          "お〜する chỉ dùng khi hành động hướng tới người khác (mang giúp, liên lạc cho…). Việc chỉ của riêng mình như đọc sách ở nhà thì không dùng.",
-          "〜させていただく chỉ dùng khi thật sự xin phép hoặc được ơn; dùng quá nhiều nghe rườm rà."
-        ]}
+        {
+          "type": "formula",
+          "title": "Cách tạo",
+          "rows": [
+            {
+              "label": "Động từ thuần Nhật",
+              "value": "お + V(ます) + する / いたす",
+              "example": "お持{も}ちします・お送{おく}りいたします"
+            },
+            {
+              "label": "Danh từ Hán + する",
+              "value": "ご + danh từ + する / いたす",
+              "example": "ご案内{あんない}します・ご連絡{れんらく}いたします"
+            },
+            {
+              "label": "Xin phép làm",
+              "value": "〜させていただく",
+              "example": "本日{ほんじつ}は早退{そうたい}させていただきます"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "お荷物{にもつ}、お持{も}ちします。",
+              "translation": "Để tôi xách hành lý giúp.",
+              "target": "お持{も}ちします"
+            },
+            {
+              "text": "会議室{かいぎしつ}までご案内{あんない}いたします。",
+              "translation": "Tôi xin dẫn quý khách đến phòng họp.",
+              "target": "ご案内{あんない}いたします"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Lưu ý",
+          "items": [
+            "お〜する chỉ dùng khi hành động hướng tới người khác (mang giúp, liên lạc cho…). Việc chỉ của riêng mình như đọc sách ở nhà thì không dùng.",
+            "〜させていただく chỉ dùng khi thật sự xin phép hoặc được ơn; dùng quá nhiều nghe rườm rà."
+          ]
+        }
+      ],
+      "words": [
+        "b:依頼:いらい",
+        "b:手配:てはい",
+        "b:対応:たいおう",
+        "b:引き受ける:ひきうける",
+        "b:請け負う:うけおう",
+        "b:取り計らう:とりはからう",
+        "b:取りまとめる:とりまとめる",
+        "b:取り扱う:とりあつかう",
+        "b:持ち帰る:もちかえる",
+        "b:申し出る:もうしでる",
+        "b:尽力:じんりょく",
+        "b:善処:ぜんしょ",
+        "b:委ねる:ゆだねる",
+        "b:図る:はかる",
+        "b:取り組む:とりくむ",
+        "b:割り当てる:わりあてる",
+        "b:育成:いくせい",
+        "b:徹底:てってい",
+        "b:万全:ばんぜん"
       ]
     },
     {
-      "id": "bjt-kenjougo-special", "topicId": "bt:topic:kenjougo",
-      "title": "Động từ khiêm nhường đặc biệt", "english": "特別{とくべつ}な謙譲語{けんじょうご}",
+      "id": "bjt-kenjougo-special",
+      "topicId": "bt:topic:kenjougo",
+      "title": "Động từ khiêm nhường đặc biệt",
+      "english": "特別{とくべつ}な謙譲語{けんじょうご}",
       "summary": "Bảng động từ khiêm nhường hay gặp nhất. Đặt cạnh bảng tôn kính để thấy từng cặp.",
       "blocks": [
-        { "type": "formula", "title": "Bảng cần thuộc", "rows": [
-          { "label": "行{い}く・来{く}る", "value": "参{まい}る / 伺{うかが}う", "example": "伺う: đến chỗ đối phương" },
-          { "label": "いる", "value": "おる" },
-          { "label": "言{い}う", "value": "申{もう}す / 申{もう}し上{あ}げる" },
-          { "label": "する", "value": "いたす" },
-          { "label": "食{た}べる・もらう", "value": "いただく" },
-          { "label": "見{み}る", "value": "拝見{はいけん}する" },
-          { "label": "聞{き}く・尋{たず}ねる", "value": "伺{うかが}う / 承{うけたまわ}る" },
-          { "label": "知{し}る・思{おも}う", "value": "存{ぞん}じる (biết người: 存じ上げる)" },
-          { "label": "会{あ}う", "value": "お目{め}にかかる" },
-          { "label": "あげる", "value": "差{さ}し上{あ}げる" },
-          { "label": "借{か}りる", "value": "拝借{はいしゃく}する" }
-        ]},
-        { "type": "examples", "items": [
-          { "text": "明日{あした}の午後{ごご}、そちらに伺{うかが}います。", "translation": "Chiều mai tôi xin đến chỗ quý vị.", "target": "伺{うかが}います" },
-          { "text": "資料{しりょう}を拝見{はいけん}しました。", "translation": "Tôi đã xem tài liệu.", "target": "拝見{はいけん}しました" },
-          { "text": "一度{いちど}お目{め}にかかりたいと存{ぞん}じます。", "translation": "Tôi mong được gặp quý vị một lần.", "target": "お目{め}にかかりたい" }
-        ]},
-        { "type": "tip", "title": "Bẫy hay gặp", "items": [
-          "Không gắn đuôi tôn kính vào khiêm nhường ngữ: 参られる, 申される, 伺われる đều SAI.",
-          "Không dùng khiêm nhường ngữ cho hành động của khách: 受付で伺ってください → お尋ねください."
-        ]}
+        {
+          "type": "formula",
+          "title": "Bảng cần thuộc",
+          "rows": [
+            {
+              "label": "行{い}く・来{く}る",
+              "value": "参{まい}る / 伺{うかが}う",
+              "example": "伺う: đến chỗ đối phương"
+            },
+            {
+              "label": "いる",
+              "value": "おる"
+            },
+            {
+              "label": "言{い}う",
+              "value": "申{もう}す / 申{もう}し上{あ}げる"
+            },
+            {
+              "label": "する",
+              "value": "いたす"
+            },
+            {
+              "label": "食{た}べる・もらう",
+              "value": "いただく"
+            },
+            {
+              "label": "見{み}る",
+              "value": "拝見{はいけん}する"
+            },
+            {
+              "label": "聞{き}く・尋{たず}ねる",
+              "value": "伺{うかが}う / 承{うけたまわ}る"
+            },
+            {
+              "label": "知{し}る・思{おも}う",
+              "value": "存{ぞん}じる (biết người: 存じ上げる)"
+            },
+            {
+              "label": "会{あ}う",
+              "value": "お目{め}にかかる"
+            },
+            {
+              "label": "あげる",
+              "value": "差{さ}し上{あ}げる"
+            },
+            {
+              "label": "借{か}りる",
+              "value": "拝借{はいしゃく}する"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "明日{あした}の午後{ごご}、そちらに伺{うかが}います。",
+              "translation": "Chiều mai tôi xin đến chỗ quý vị.",
+              "target": "伺{うかが}います"
+            },
+            {
+              "text": "資料{しりょう}を拝見{はいけん}しました。",
+              "translation": "Tôi đã xem tài liệu.",
+              "target": "拝見{はいけん}しました"
+            },
+            {
+              "text": "一度{いちど}お目{め}にかかりたいと存{ぞん}じます。",
+              "translation": "Tôi mong được gặp quý vị một lần.",
+              "target": "お目{め}にかかりたい"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Bẫy hay gặp",
+          "items": [
+            "Không gắn đuôi tôn kính vào khiêm nhường ngữ: 参られる, 申される, 伺われる đều SAI.",
+            "Không dùng khiêm nhường ngữ cho hành động của khách: 受付で伺ってください → お尋ねください."
+          ]
+        }
+      ],
+      "words": [
+        "b:謙譲語:けんじょうご",
+        "b:伺う:うかがう",
+        "b:申す:もうす",
+        "b:参る:まいる",
+        "b:存じる:ぞんじる",
+        "b:存じ上げる:ぞんじあげる",
+        "b:いたす:いたす",
+        "b:おる:おる",
+        "b:申し上げる:もうしあげる",
+        "b:差し上げる:さしあげる",
+        "b:いただく:いただく",
+        "b:お目にかかる:おめにかかる",
+        "b:拝借:はいしゃく",
+        "b:拝読:はいどく",
+        "b:拝受:はいじゅ",
+        "b:頂戴:ちょうだい",
+        "b:恐れ入る:おそれいる",
+        "b:申し付ける:もうしつける",
+        "b:申し伝える:もうしつたえる",
+        "b:承知:しょうち"
       ]
     },
     {
-      "id": "bjt-teineigo", "topicId": "bt:topic:teineigo",
-      "title": "Thể lịch sự, mỹ hóa ngữ và từ trang trọng", "english": "丁寧語{ていねいご}・美化語{びかご}",
+      "id": "bjt-teineigo",
+      "topicId": "bt:topic:teineigo",
+      "title": "Thể lịch sự, mỹ hóa ngữ và từ trang trọng",
+      "english": "丁寧語{ていねいご}・美化語{びかご}",
       "summary": "Thể lịch sự làm câu nói nhã nhặn (です・ます・ございます). Mỹ hóa ngữ thêm お/ご vào danh từ. Trong công việc còn có cả bộ từ trang trọng thay cho từ thường ngày.",
       "blocks": [
-        { "type": "formula", "title": "Đổi sang cách nói trang trọng", "rows": [
-          { "label": "ある", "value": "ございます" },
-          { "label": "です", "value": "でございます" },
-          { "label": "いい", "value": "よろしい" },
-          { "label": "どう", "value": "いかが" },
-          { "label": "ちょっと", "value": "少々{しょうしょう}" },
-          { "label": "わかりました", "value": "かしこまりました / 承知{しょうち}いたしました" },
-          { "label": "できません", "value": "いたしかねます" },
-          { "label": "すみません", "value": "申{もう}し訳{わけ}ございません" },
-          { "label": "今日{きょう}・あした・きのう", "value": "本日{ほんじつ}・明日{みょうにち}・昨日{さくじつ}" },
-          { "label": "この前{まえ}・あとで", "value": "先日{せんじつ}・後{のち}ほど" },
-          { "label": "誰{だれ}", "value": "どちら様{さま}" }
-        ]},
-        { "type": "list", "title": "お hay ご?", "items": [
-          "Từ thuần Nhật thường đi với お: お名前, お手紙, お考え.",
-          "Từ Hán thường đi với ご: ご住所, ご連絡, ご確認.",
-          "Ngoại lệ quen dùng お: お電話, お時間, お食事, お約束, お礼."
-        ]},
-        { "type": "tip", "title": "Chào cấp trên", "items": [
-          "お疲れ様です dùng cho mọi người, kể cả cấp trên.",
-          "ご苦労様です là người trên nói với người dưới, không dùng với cấp trên hay khách."
-        ]}
+        {
+          "type": "formula",
+          "title": "Đổi sang cách nói trang trọng",
+          "rows": [
+            {
+              "label": "ある",
+              "value": "ございます"
+            },
+            {
+              "label": "です",
+              "value": "でございます"
+            },
+            {
+              "label": "いい",
+              "value": "よろしい"
+            },
+            {
+              "label": "どう",
+              "value": "いかが"
+            },
+            {
+              "label": "ちょっと",
+              "value": "少々{しょうしょう}"
+            },
+            {
+              "label": "わかりました",
+              "value": "かしこまりました / 承知{しょうち}いたしました"
+            },
+            {
+              "label": "できません",
+              "value": "いたしかねます"
+            },
+            {
+              "label": "すみません",
+              "value": "申{もう}し訳{わけ}ございません"
+            },
+            {
+              "label": "今日{きょう}・あした・きのう",
+              "value": "本日{ほんじつ}・明日{みょうにち}・昨日{さくじつ}"
+            },
+            {
+              "label": "この前{まえ}・あとで",
+              "value": "先日{せんじつ}・後{のち}ほど"
+            },
+            {
+              "label": "誰{だれ}",
+              "value": "どちら様{さま}"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "お hay ご?",
+          "items": [
+            "Từ thuần Nhật thường đi với お: お名前, お手紙, お考え.",
+            "Từ Hán thường đi với ご: ご住所, ご連絡, ご確認.",
+            "Ngoại lệ quen dùng お: お電話, お時間, お食事, お約束, お礼."
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chào cấp trên",
+          "items": [
+            "お疲れ様です dùng cho mọi người, kể cả cấp trên.",
+            "ご苦労様です là người trên nói với người dưới, không dùng với cấp trên hay khách."
+          ]
+        }
+      ],
+      "words": [
+        "b:丁寧語:ていねいご",
+        "b:本日:ほんじつ",
+        "b:明日:みょうにち",
+        "b:昨日:さくじつ",
+        "b:先日:せんじつ",
+        "b:後日:ごじつ",
+        "b:早急:そうきゅう",
+        "b:直ちに:ただちに",
+        "b:随時:ずいじ",
+        "b:適宜:てきぎ",
+        "b:逐一:ちくいち",
+        "b:順次:じゅんじ",
+        "b:一律:いちりつ",
+        "b:前もって:まえもって",
+        "b:あらかじめ:あらかじめ",
+        "b:何なりと:なんなりと",
+        "b:重ねて:かさねて",
+        "b:謹んで:つつしんで",
+        "b:丁重:ていちょう",
+        "b:追って:おって",
+        "b:念のため:ねんのため",
+        "b:引き続き:ひきつづき"
       ]
     },
     {
-      "id": "bjt-nijuu", "topicId": "bt:topic:nijuu",
-      "title": "Kính ngữ kép", "english": "二重敬語{にじゅうけいご}",
+      "id": "bjt-nijuu",
+      "topicId": "bt:topic:nijuu",
+      "title": "Kính ngữ kép",
+      "english": "二重敬語{にじゅうけいご}",
       "summary": "Kính ngữ kép là chồng hai lớp kính ngữ lên một từ. Nghe tưởng lịch sự hơn nhưng bị coi là sai. Một lớp là đủ.",
       "blocks": [
-        { "type": "formula", "title": "Sai → Đúng", "rows": [
-          { "label": "おっしゃられる", "value": "おっしゃる" },
-          { "label": "お見{み}えになられる", "value": "お見{み}えになる" },
-          { "label": "お越{こ}しになられる", "value": "お越{こ}しになる" },
-          { "label": "お召{め}し上{あ}がりになる", "value": "召{め}し上{あ}がる" },
-          { "label": "ご覧{らん}になられる", "value": "ご覧{らん}になる" },
-          { "label": "お帰{かえ}りになられる", "value": "お帰{かえ}りになる" }
-        ]},
-        { "type": "tip", "title": "Trộn khiêm nhường với tôn kính", "items": [
-          "参られる, 申される: gắn tôn kính vào khiêm nhường ngữ, SAI.",
-          "拝見なさる, 拝見される: dùng khiêm nhường cho người trên, SAI → ご覧になる.",
-          "お帰りされる: お〜する là khiêm nhường, không dùng cho người trên → お帰りになる."
-        ]},
-        { "type": "text", "title": "Trường hợp được chấp nhận", "body": "Một số dạng chồng lớp đã thành quen dùng và được chấp nhận, ví dụ お伺いする, お召し上がりください. Trong đề BJT, lựa chọn chỉ một lớp kính ngữ luôn an toàn hơn." }
+        {
+          "type": "formula",
+          "title": "Sai → Đúng",
+          "rows": [
+            {
+              "label": "おっしゃられる",
+              "value": "おっしゃる"
+            },
+            {
+              "label": "お見{み}えになられる",
+              "value": "お見{み}えになる"
+            },
+            {
+              "label": "お越{こ}しになられる",
+              "value": "お越{こ}しになる"
+            },
+            {
+              "label": "お召{め}し上{あ}がりになる",
+              "value": "召{め}し上{あ}がる"
+            },
+            {
+              "label": "ご覧{らん}になられる",
+              "value": "ご覧{らん}になる"
+            },
+            {
+              "label": "お帰{かえ}りになられる",
+              "value": "お帰{かえ}りになる"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Trộn khiêm nhường với tôn kính",
+          "items": [
+            "参られる, 申される: gắn tôn kính vào khiêm nhường ngữ, SAI.",
+            "拝見なさる, 拝見される: dùng khiêm nhường cho người trên, SAI → ご覧になる.",
+            "お帰りされる: お〜する là khiêm nhường, không dùng cho người trên → お帰りになる."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Trường hợp được chấp nhận",
+          "body": "Một số dạng chồng lớp đã thành quen dùng và được chấp nhận, ví dụ お伺いする, お召し上がりください. Trong đề BJT, lựa chọn chỉ một lớp kính ngữ luôn an toàn hơn."
+        }
+      ],
+      "words": [
+        "b:認識:にんしき",
+        "b:食い違い:くいちがい",
+        "b:訂正:ていせい",
+        "b:不備:ふび",
+        "b:手違い:てちがい",
+        "b:不手際:ふてぎわ",
+        "b:是正:ぜせい",
+        "b:適切:てきせつ",
+        "b:明確:めいかく",
+        "b:簡潔:かんけつ",
+        "b:煩雑:はんざつ",
+        "b:規定:きてい",
+        "b:遵守:じゅんしゅ",
+        "b:該当:がいとう",
+        "b:当該:とうがい"
       ]
     },
     {
-      "id": "bjt-baito", "topicId": "bt:topic:nijuu",
-      "title": "Kính ngữ kiểu làm thêm", "english": "バイト敬語{けいご}",
+      "id": "bjt-baito",
+      "topicId": "bt:topic:nijuu",
+      "title": "Kính ngữ kiểu làm thêm",
+      "english": "バイト敬語{けいご}",
       "summary": "Những cách nói nghe thấy nhiều ở cửa hàng, quán ăn nhưng không đúng chuẩn. Trong công việc và trong đề thi cần tránh.",
       "blocks": [
-        { "type": "formula", "title": "Sai → Đúng", "rows": [
-          { "label": "コーヒーになります", "value": "コーヒーでございます" },
-          { "label": "こちらのほうがメニューです", "value": "こちらがメニューでございます" },
-          { "label": "一万円{いちまんえん}からお預{あず}かりします", "value": "一万円{いちまんえん}お預{あず}かりします" },
-          { "label": "以上{いじょう}でよろしかったでしょうか", "value": "以上{いじょう}でよろしいでしょうか" },
-          { "label": "了解{りょうかい}です", "value": "かしこまりました / 承知{しょうち}いたしました" }
-        ]}
+        {
+          "type": "formula",
+          "title": "Sai → Đúng",
+          "rows": [
+            {
+              "label": "コーヒーになります",
+              "value": "コーヒーでございます"
+            },
+            {
+              "label": "こちらのほうがメニューです",
+              "value": "こちらがメニューでございます"
+            },
+            {
+              "label": "一万円{いちまんえん}からお預{あず}かりします",
+              "value": "一万円{いちまんえん}お預{あず}かりします"
+            },
+            {
+              "label": "以上{いじょう}でよろしかったでしょうか",
+              "value": "以上{いじょう}でよろしいでしょうか"
+            },
+            {
+              "label": "了解{りょうかい}です",
+              "value": "かしこまりました / 承知{しょうち}いたしました"
+            }
+          ]
+        }
+      ],
+      "words": [
+        "b:小売:こうり",
+        "b:卸売:おろしうり",
+        "b:販売:はんばい",
+        "b:販促:はんそく",
+        "b:広告:こうこく",
+        "b:消費者:しょうひしゃ",
+        "b:購入:こうにゅう",
+        "b:集客:しゅうきゃく",
+        "b:売れ行き:うれゆき",
+        "b:売れ筋:うれすじ",
+        "b:品揃え:しなぞろえ",
+        "b:主力商品:しゅりょくしょうひん",
+        "b:新商品:しんしょうひん",
+        "b:返品:へんぴん",
+        "b:保証:ほしょう",
+        "b:値引き:ねびき",
+        "b:値上げ:ねあげ",
+        "b:税込:ぜいこみ",
+        "b:割高:わりだか",
+        "b:割安:わりやす",
+        "b:老舗:しにせ",
+        "b:繁忙期:はんぼうき",
+        "b:閑散期:かんさんき",
+        "b:年末年始:ねんまつねんし",
+        "b:支払い:しはらい",
+        "b:一括:いっかつ",
+        "b:領収書:りょうしゅうしょ"
       ]
     },
     {
-      "id": "bjt-uchisoto", "topicId": "bt:topic:uchisoto",
-      "title": "Trong và ngoài công ty", "english": "ウチ・ソト",
+      "id": "bjt-uchisoto",
+      "topicId": "bt:topic:uchisoto",
+      "title": "Trong và ngoài công ty",
+      "english": "ウチ・ソト",
       "summary": "Khi nói với người ngoài công ty, tất cả người trong công ty mình, kể cả giám đốc, đều là ウチ. Vì vậy gọi họ bằng họ trơn và dùng khiêm nhường ngữ cho hành động của họ.",
       "blocks": [
-        { "type": "formula", "title": "Cách gọi", "rows": [
-          { "label": "Trong nội bộ", "value": "田中{たなか}部長{ぶちょう}・田中{たなか}さん", "example": "田中{たなか}部長{ぶちょう}はお戻{もど}りになりましたか。" },
-          { "label": "Với người ngoài", "value": "田中{たなか}・部長{ぶちょう}の田中{たなか}", "example": "部長{ぶちょう}の田中{たなか}は外出{がいしゅつ}しております。" },
-          { "label": "Công ty mình", "value": "弊社{へいしゃ}・当社{とうしゃ}" },
-          { "label": "Công ty đối phương", "value": "御社{おんしゃ} (nói)・貴社{きしゃ} (viết)" }
-        ]},
-        { "type": "examples", "items": [
-          { "text": "申{もう}し訳{わけ}ございません。田中{たなか}はただいま席{せき}を外{はず}しております。", "translation": "Xin lỗi, anh Tanaka hiện không có ở chỗ.", "target": "田中{たなか}" },
-          { "text": "社長{しゃちょう}がよろしくと申{もう}しておりました。", "translation": "Giám đốc chúng tôi gửi lời hỏi thăm.", "target": "申{もう}しておりました" }
-        ]},
-        { "type": "tip", "title": "Gửi thư", "items": [
-          "Gửi công ty, phòng ban: 御中 (株式会社ABC 営業部 御中).",
-          "Gửi cá nhân: 様. Không dùng 御中 và 様 cùng lúc.",
-          "Gửi nhiều người: 各位 (社員各位, 関係者各位)."
-        ]}
+        {
+          "type": "formula",
+          "title": "Cách gọi",
+          "rows": [
+            {
+              "label": "Trong nội bộ",
+              "value": "田中{たなか}部長{ぶちょう}・田中{たなか}さん",
+              "example": "田中{たなか}部長{ぶちょう}はお戻{もど}りになりましたか。"
+            },
+            {
+              "label": "Với người ngoài",
+              "value": "田中{たなか}・部長{ぶちょう}の田中{たなか}",
+              "example": "部長{ぶちょう}の田中{たなか}は外出{がいしゅつ}しております。"
+            },
+            {
+              "label": "Công ty mình",
+              "value": "弊社{へいしゃ}・当社{とうしゃ}"
+            },
+            {
+              "label": "Công ty đối phương",
+              "value": "御社{おんしゃ} (nói)・貴社{きしゃ} (viết)"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "申{もう}し訳{わけ}ございません。田中{たなか}はただいま席{せき}を外{はず}しております。",
+              "translation": "Xin lỗi, anh Tanaka hiện không có ở chỗ.",
+              "target": "田中{たなか}"
+            },
+            {
+              "text": "社長{しゃちょう}がよろしくと申{もう}しておりました。",
+              "translation": "Giám đốc chúng tôi gửi lời hỏi thăm.",
+              "target": "申{もう}しておりました"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Gửi thư",
+          "items": [
+            "Gửi công ty, phòng ban: 御中 (株式会社ABC 営業部 御中).",
+            "Gửi cá nhân: 様. Không dùng 御中 và 様 cùng lúc.",
+            "Gửi nhiều người: 各位 (社員各位, 関係者各位)."
+          ]
+        }
+      ],
+      "words": [
+        "b:弊社:へいしゃ",
+        "b:当社:とうしゃ",
+        "b:御社:おんしゃ",
+        "b:貴社:きしゃ",
+        "b:本社:ほんしゃ",
+        "b:支社:ししゃ",
+        "b:支店:してん",
+        "b:営業所:えいぎょうしょ",
+        "b:子会社:こがいしゃ",
+        "b:親会社:おやがいしゃ",
+        "b:取引先:とりひきさき",
+        "b:得意先:とくいさき",
+        "b:顧客:こきゃく",
+        "b:先方:せんぽう",
+        "b:部署:ぶしょ",
+        "b:人事部:じんじぶ",
+        "b:経理部:けいりぶ",
+        "b:総務部:そうむぶ",
+        "b:営業部:えいぎょうぶ",
+        "b:広報:こうほう",
+        "b:部門:ぶもん",
+        "b:係長:かかりちょう",
+        "b:主任:しゅにん",
+        "b:秘書:ひしょ",
+        "b:同期:どうき",
+        "b:新入社員:しんにゅうしゃいん",
+        "b:後任:こうにん",
+        "b:前任:ぜんにん",
+        "b:社風:しゃふう",
+        "b:代理店:だいりてん",
+        "b:下請け:したうけ",
+        "b:同業者:どうぎょうしゃ"
       ]
     },
     {
-      "id": "bjt-denwa", "topicId": "bt:topic:denwa",
-      "title": "Mẫu câu điện thoại", "english": "電話{でんわ}応対{おうたい}",
+      "id": "bjt-denwa",
+      "topicId": "bt:topic:denwa",
+      "title": "Mẫu câu điện thoại",
+      "english": "電話{でんわ}応対{おうたい}",
       "summary": "Điện thoại là phần gần như chắc chắn có trong BJT. Thuộc các câu cố định dưới đây là trả lời được phần lớn câu hỏi.",
       "blocks": [
-        { "type": "formula", "title": "Câu cố định", "rows": [
-          { "label": "Nghe máy", "value": "はい、ABC商事{しょうじ}でございます。" },
-          { "label": "Gọi đi", "value": "いつもお世話{せわ}になっております。〇〇の林{はやし}と申{もう}します。" },
-          { "label": "Hỏi tên", "value": "失礼{しつれい}ですが、どちら様{さま}でしょうか。" },
-          { "label": "Người cần gặp vắng", "value": "あいにく田中{たなか}は席{せき}を外{はず}しております。" },
-          { "label": "Nhận lời nhắn", "value": "よろしければ、ご伝言{でんごん}を承{うけたまわ}りましょうか。" },
-          { "label": "Hẹn gọi lại", "value": "戻{もど}りましたら、折{お}り返{かえ}しお電話{でんわ}いたします。" },
-          { "label": "Khó nghe", "value": "恐{おそ}れ入{い}りますが、お電話{でんわ}が少々{しょうしょう}遠{とお}いようです。" },
-          { "label": "Xác nhận", "value": "念{ねん}のため、復唱{ふくしょう}いたします。" }
-        ]},
-        { "type": "list", "title": "Thứ tự nhận lời nhắn", "items": [
-          "Tên công ty và tên người gọi.",
-          "Nội dung lời nhắn.",
-          "Có cần gọi lại không, số điện thoại.",
-          "Nhắc lại để xác nhận, rồi xưng tên mình: 私、林が承りました."
-        ]}
+        {
+          "type": "formula",
+          "title": "Câu cố định",
+          "rows": [
+            {
+              "label": "Nghe máy",
+              "value": "はい、ABC商事{しょうじ}でございます。"
+            },
+            {
+              "label": "Gọi đi",
+              "value": "いつもお世話{せわ}になっております。〇〇の林{はやし}と申{もう}します。"
+            },
+            {
+              "label": "Hỏi tên",
+              "value": "失礼{しつれい}ですが、どちら様{さま}でしょうか。"
+            },
+            {
+              "label": "Người cần gặp vắng",
+              "value": "あいにく田中{たなか}は席{せき}を外{はず}しております。"
+            },
+            {
+              "label": "Nhận lời nhắn",
+              "value": "よろしければ、ご伝言{でんごん}を承{うけたまわ}りましょうか。"
+            },
+            {
+              "label": "Hẹn gọi lại",
+              "value": "戻{もど}りましたら、折{お}り返{かえ}しお電話{でんわ}いたします。"
+            },
+            {
+              "label": "Khó nghe",
+              "value": "恐{おそ}れ入{い}りますが、お電話{でんわ}が少々{しょうしょう}遠{とお}いようです。"
+            },
+            {
+              "label": "Xác nhận",
+              "value": "念{ねん}のため、復唱{ふくしょう}いたします。"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Thứ tự nhận lời nhắn",
+          "items": [
+            "Tên công ty và tên người gọi.",
+            "Nội dung lời nhắn.",
+            "Có cần gọi lại không, số điện thoại.",
+            "Nhắc lại để xác nhận, rồi xưng tên mình: 私、林が承りました."
+          ]
+        }
+      ],
+      "words": [
+        "b:外線:がいせん",
+        "b:電話口:でんわぐち",
+        "b:留守番電話:るすばんでんわ",
+        "b:名乗る:なのる",
+        "b:復唱:ふくしょう",
+        "b:伝言:でんごん",
+        "b:折り返し:おりかえし",
+        "b:保留:ほりゅう",
+        "b:用件:ようけん",
+        "b:要件:ようけん",
+        "b:所用:しょよう",
+        "b:不在:ふざい",
+        "b:在席:ざいせき",
+        "b:外出:がいしゅつ",
+        "b:直行:ちょっこう",
+        "b:直帰:ちょっき",
+        "b:担当者:たんとうしゃ",
+        "b:責任者:せきにんしゃ"
       ]
     },
     {
-      "id": "bjt-houmon", "topicId": "bt:topic:houmon",
-      "title": "Đến thăm và tiếp khách", "english": "訪問{ほうもん}・来客{らいきゃく}応対{おうたい}",
+      "id": "bjt-houmon",
+      "topicId": "bt:topic:houmon",
+      "title": "Đến thăm và tiếp khách",
+      "english": "訪問{ほうもん}・来客{らいきゃく}応対{おうたい}",
       "summary": "Từ khi đến quầy lễ tân đến khi tiễn khách đều có trình tự và câu nói chuẩn.",
       "blocks": [
-        { "type": "list", "title": "Khi đi thăm", "items": [
-          "Đến quầy lễ tân trước giờ hẹn khoảng 5 phút.",
-          "Cởi áo khoác trước khi vào tòa nhà.",
-          "Ở quầy: xưng công ty, tên, người hẹn gặp và giờ hẹn.",
-          "Được mời ngồi thì ngồi ghế dành cho khách; chờ người tiếp đến thì đứng dậy chào."
-        ]},
-        { "type": "formula", "title": "Câu khi tiếp khách", "rows": [
-          { "label": "Đón", "value": "お待{ま}ちしておりました。" },
-          { "label": "Dẫn đường", "value": "ご案内{あんない}いたします。こちらへどうぞ。" },
-          { "label": "Mời chờ", "value": "担当{たんとう}の者{もの}がすぐに参{まい}りますので、お掛{か}けになってお待{ま}ちください。" },
-          { "label": "Tiễn", "value": "本日{ほんじつ}はお越{こ}しいただき、ありがとうございました。" }
-        ]},
-        { "type": "tip", "title": "Danh thiếp", "items": [
-          "Đứng dậy, đưa bằng hai tay, hướng chữ về phía đối phương, xưng tên.",
-          "Người dưới hoặc người đến thăm đưa trước.",
-          "Để danh thiếp đã nhận trên bàn trong lúc nói chuyện."
-        ]}
+        {
+          "type": "list",
+          "title": "Khi đi thăm",
+          "items": [
+            "Đến quầy lễ tân trước giờ hẹn khoảng 5 phút.",
+            "Cởi áo khoác trước khi vào tòa nhà.",
+            "Ở quầy: xưng công ty, tên, người hẹn gặp và giờ hẹn.",
+            "Được mời ngồi thì ngồi ghế dành cho khách; chờ người tiếp đến thì đứng dậy chào."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Câu khi tiếp khách",
+          "rows": [
+            {
+              "label": "Đón",
+              "value": "お待{ま}ちしておりました。"
+            },
+            {
+              "label": "Dẫn đường",
+              "value": "ご案内{あんない}いたします。こちらへどうぞ。"
+            },
+            {
+              "label": "Mời chờ",
+              "value": "担当{たんとう}の者{もの}がすぐに参{まい}りますので、お掛{か}けになってお待{ま}ちください。"
+            },
+            {
+              "label": "Tiễn",
+              "value": "本日{ほんじつ}はお越{こ}しいただき、ありがとうございました。"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Danh thiếp",
+          "items": [
+            "Đứng dậy, đưa bằng hai tay, hướng chữ về phía đối phương, xưng tên.",
+            "Người dưới hoặc người đến thăm đưa trước.",
+            "Để danh thiếp đã nhận trên bàn trong lúc nói chuyện."
+          ]
+        }
+      ],
+      "words": [
+        "b:来客:らいきゃく",
+        "b:来社:らいしゃ",
+        "b:来訪:らいほう",
+        "b:面会:めんかい",
+        "b:応接室:おうせつしつ",
+        "b:名刺交換:めいしこうかん",
+        "b:肩書:かたがき",
+        "b:手土産:てみやげ",
+        "b:粗品:そしな",
+        "b:足労:そくろう",
+        "b:招待状:しょうたいじょう",
+        "b:身だしなみ:みだしなみ",
+        "b:社会人:しゃかいじん",
+        "b:先約:せんやく",
+        "b:仮押さえ:かりおさえ",
+        "b:商談:しょうだん",
+        "b:展示会:てんじかい",
+        "b:説明会:せつめいかい"
       ]
     },
     {
-      "id": "bjt-cushion", "topicId": "bt:topic:irai",
-      "title": "Từ đệm khi nhờ, từ chối, xin lỗi", "english": "クッション言葉{ことば}",
+      "id": "bjt-cushion",
+      "topicId": "bt:topic:irai",
+      "title": "Từ đệm khi nhờ, từ chối, xin lỗi",
+      "english": "クッション言葉{ことば}",
       "summary": "Người Nhật hiếm khi nhờ hay từ chối thẳng. Họ đặt một cụm từ đệm ở đầu câu để câu nói mềm đi.",
       "blocks": [
-        { "type": "formula", "title": "Từ đệm theo tình huống", "rows": [
-          { "label": "Nhờ làm việc", "value": "お手数{てすう}ですが・恐{おそ}れ入{い}りますが", "example": "お手数{てすう}ですが、ご返送{へんそう}ください。" },
-          { "label": "Nhờ khi đối phương bận", "value": "お忙{いそが}しいところ恐縮{きょうしゅく}ですが" },
-          { "label": "Xin ngoại lệ", "value": "誠{まこと}に勝手{かって}なお願{ねが}いですが" },
-          { "label": "Từ chối lời mời", "value": "せっかくですが・あいにく", "example": "あいにくその日{ひ}は先約{せんやく}がございまして。" },
-          { "label": "Đề xuất nhẹ nhàng", "value": "よろしければ・差{さ}し支{つか}えなければ" }
-        ]},
-        { "type": "list", "title": "Đuôi câu mềm", "items": [
-          "Nhờ: 〜ていただけないでしょうか (mềm hơn 〜てください).",
-          "Từ chối: 〜いたしかねます・今回は見送らせていただきます.",
-          "Xin lỗi: 〜により、ご迷惑をおかけし申し訳ございません。今後〜いたします。"
-        ]}
+        {
+          "type": "formula",
+          "title": "Từ đệm theo tình huống",
+          "rows": [
+            {
+              "label": "Nhờ làm việc",
+              "value": "お手数{てすう}ですが・恐{おそ}れ入{い}りますが",
+              "example": "お手数{てすう}ですが、ご返送{へんそう}ください。"
+            },
+            {
+              "label": "Nhờ khi đối phương bận",
+              "value": "お忙{いそが}しいところ恐縮{きょうしゅく}ですが"
+            },
+            {
+              "label": "Xin ngoại lệ",
+              "value": "誠{まこと}に勝手{かって}なお願{ねが}いですが"
+            },
+            {
+              "label": "Từ chối lời mời",
+              "value": "せっかくですが・あいにく",
+              "example": "あいにくその日{ひ}は先約{せんやく}がございまして。"
+            },
+            {
+              "label": "Đề xuất nhẹ nhàng",
+              "value": "よろしければ・差{さ}し支{つか}えなければ"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Đuôi câu mềm",
+          "items": [
+            "Nhờ: 〜ていただけないでしょうか (mềm hơn 〜てください).",
+            "Từ chối: 〜いたしかねます・今回は見送らせていただきます.",
+            "Xin lỗi: 〜により、ご迷惑をおかけし申し訳ございません。今後〜いたします。"
+          ]
+        }
+      ],
+      "words": [
+        "b:あいにく:あいにく",
+        "b:何卒:なにとぞ",
+        "b:手数:てすう",
+        "b:辞退:じたい",
+        "b:見送り:みおくり",
+        "b:承諾:しょうだく",
+        "b:了承:りょうしょう",
+        "b:要望:ようぼう",
+        "b:要請:ようせい",
+        "b:打診:だしん",
+        "b:即答:そくとう",
+        "b:返答:へんとう",
+        "b:謝罪:しゃざい",
+        "b:不徳:ふとく",
+        "b:遅延:ちえん",
+        "b:失念:しつねん",
+        "b:微力:びりょく",
+        "b:光栄:こうえい",
+        "b:痛み入る:いたみいる",
+        "b:負担:ふたん",
+        "b:見合わせる:みあわせる",
+        "b:差し控える:さしひかえる",
+        "b:応じる:おうじる",
+        "b:沿う:そう",
+        "b:柔軟:じゅうなん",
+        "b:慎重:しんちょう",
+        "b:多忙:たぼう",
+        "b:立て込む:たてこむ",
+        "b:後回し:あとまわし"
       ]
     },
     {
-      "id": "bjt-meeru", "topicId": "bt:topic:meeru",
-      "title": "Cấu trúc email công việc", "english": "ビジネスメール",
+      "id": "bjt-meeru",
+      "topicId": "bt:topic:meeru",
+      "title": "Cấu trúc email công việc",
+      "english": "ビジネスメール",
       "summary": "Email công việc có khung cố định. Phần lớn câu hỏi về email trong BJT là chọn câu mở đầu, câu kết và các cụm cố định.",
       "blocks": [
-        { "type": "list", "title": "Khung email", "items": [
-          "Tiêu đề: cho biết ngay nội dung, ví dụ 【ご確認のお願い】見積書の件.",
-          "Người nhận: 株式会社ABC 営業部 山田様.",
-          "Chào: いつもお世話になっております (ngoài) / お疲れ様です (trong).",
-          "Xưng tên: XYZ社の林でございます.",
-          "Nội dung chính, đưa kết luận lên trước.",
-          "Kết: 引き続きよろしくお願いいたします / ご検討のほどよろしくお願いいたします."
-        ]},
-        { "type": "formula", "title": "Cụm cố định", "rows": [
-          { "label": "Gửi kèm tài liệu", "value": "ご査収{さしゅう}ください" },
-          { "label": "Báo nhanh", "value": "取{と}り急{いそ}ぎご報告{ほうこく}まで" },
-          { "label": "Trả lời muộn", "value": "ご返信{へんしん}が遅{おそ}くなり申{もう}し訳{わけ}ございません" },
-          { "label": "Thư lệch nhau", "value": "行{い}き違{ちが}いの場合{ばあい}はご容赦{ようしゃ}ください" },
-          { "label": "Chào thay gặp mặt", "value": "略儀{りゃくぎ}ながらメールにてご挨拶{あいさつ}申{もう}し上{あ}げます" }
-        ]},
-        { "type": "tip", "title": "To, CC, BCC", "items": [
-          "To: người cần xử lý.",
-          "CC: người cần biết (cấp trên, đồng nghiệp).",
-          "BCC: gửi nhiều khách cùng lúc mà không lộ địa chỉ của nhau."
-        ]}
+        {
+          "type": "list",
+          "title": "Khung email",
+          "items": [
+            "Tiêu đề: cho biết ngay nội dung, ví dụ 【ご確認のお願い】見積書の件.",
+            "Người nhận: 株式会社ABC 営業部 山田様.",
+            "Chào: いつもお世話になっております (ngoài) / お疲れ様です (trong).",
+            "Xưng tên: XYZ社の林でございます.",
+            "Nội dung chính, đưa kết luận lên trước.",
+            "Kết: 引き続きよろしくお願いいたします / ご検討のほどよろしくお願いいたします."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Cụm cố định",
+          "rows": [
+            {
+              "label": "Gửi kèm tài liệu",
+              "value": "ご査収{さしゅう}ください"
+            },
+            {
+              "label": "Báo nhanh",
+              "value": "取{と}り急{いそ}ぎご報告{ほうこく}まで"
+            },
+            {
+              "label": "Trả lời muộn",
+              "value": "ご返信{へんしん}が遅{おそ}くなり申{もう}し訳{わけ}ございません"
+            },
+            {
+              "label": "Thư lệch nhau",
+              "value": "行{い}き違{ちが}いの場合{ばあい}はご容赦{ようしゃ}ください"
+            },
+            {
+              "label": "Chào thay gặp mặt",
+              "value": "略儀{りゃくぎ}ながらメールにてご挨拶{あいさつ}申{もう}し上{あ}げます"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "To, CC, BCC",
+          "items": [
+            "To: người cần xử lý.",
+            "CC: người cần biết (cấp trên, đồng nghiệp).",
+            "BCC: gửi nhiều khách cùng lúc mà không lộ địa chỉ của nhau."
+          ]
+        }
+      ],
+      "words": [
+        "b:件名:けんめい",
+        "b:添付:てんぷ",
+        "b:送付:そうふ",
+        "b:同封:どうふう",
+        "b:査収:さしゅう",
+        "b:取り急ぎ:とりいそぎ",
+        "b:行き違い:いきちがい",
+        "b:照会:しょうかい",
+        "b:記載:きさい",
+        "b:明記:めいき",
+        "b:箇所:かしょ",
+        "b:修正:しゅうせい",
+        "b:差し替え:さしかえ",
+        "b:上記:じょうき",
+        "b:下記:かき",
+        "b:別紙:べっし",
+        "b:別途:べっと",
+        "b:備考:びこう",
+        "b:旨:むね",
+        "b:次第:しだい",
+        "b:周知:しゅうち",
+        "b:共有:きょうゆう",
+        "b:配布:はいふ",
+        "b:見積書:みつもりしょ",
+        "b:請求書:せいきゅうしょ",
+        "b:納品書:のうひんしょ",
+        "b:契約書:けいやくしょ"
       ]
     },
     {
-      "id": "bjt-tegami", "topicId": "bt:topic:meeru",
-      "title": "Thư trang trọng", "english": "頭語{とうご}・結語{けつご}",
+      "id": "bjt-tegami",
+      "topicId": "bt:topic:meeru",
+      "title": "Thư trang trọng",
+      "english": "頭語{とうご}・結語{けつご}",
       "summary": "Thư giấy trang trọng mở bằng 頭語, tiếp theo là lời chào theo mùa, và kết bằng 結語 tương ứng.",
       "blocks": [
-        { "type": "formula", "title": "Cặp mở và kết", "rows": [
-          { "label": "Thông thường", "value": "拝啓{はいけい} … 敬具{けいぐ}" },
-          { "label": "Rất trang trọng", "value": "謹啓{きんけい} … 謹白{きんぱく}" },
-          { "label": "Bỏ lời chào đầu", "value": "前略{ぜんりゃく} … 草々{そうそう}" }
-        ]},
-        { "type": "examples", "items": [
-          { "text": "時下{じか}ますますご清栄{せいえい}のこととお慶{よろこ}び申{もう}し上{あ}げます。", "translation": "Kính mừng quý vị dạo này ngày càng thịnh vượng.", "target": "時下{じか}" },
-          { "text": "末筆{まっぴつ}ながら、貴社{きしゃ}のますますのご発展{はってん}をお祈{いの}り申{もう}し上{あ}げます。", "translation": "Cuối thư, kính chúc quý công ty ngày càng phát triển.", "target": "末筆{まっぴつ}ながら" }
-        ]},
-        { "type": "tip", "title": "Lưu ý", "items": [
-          "時下 dùng được ở mọi mùa.",
-          "Không dùng 前略 khi viết cho khách hàng hay cấp trên."
-        ]}
+        {
+          "type": "formula",
+          "title": "Cặp mở và kết",
+          "rows": [
+            {
+              "label": "Thông thường",
+              "value": "拝啓{はいけい} … 敬具{けいぐ}"
+            },
+            {
+              "label": "Rất trang trọng",
+              "value": "謹啓{きんけい} … 謹白{きんぱく}"
+            },
+            {
+              "label": "Bỏ lời chào đầu",
+              "value": "前略{ぜんりゃく} … 草々{そうそう}"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "時下{じか}ますますご清栄{せいえい}のこととお慶{よろこ}び申{もう}し上{あ}げます。",
+              "translation": "Kính mừng quý vị dạo này ngày càng thịnh vượng.",
+              "target": "時下{じか}"
+            },
+            {
+              "text": "末筆{まっぴつ}ながら、貴社{きしゃ}のますますのご発展{はってん}をお祈{いの}り申{もう}し上{あ}げます。",
+              "translation": "Cuối thư, kính chúc quý công ty ngày càng phát triển.",
+              "target": "末筆{まっぴつ}ながら"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Lưu ý",
+          "items": [
+            "時下 dùng được ở mọi mùa.",
+            "Không dùng 前略 khi viết cho khách hàng hay cấp trên."
+          ]
+        }
+      ],
+      "words": [
+        "b:拝啓:はいけい",
+        "b:敬具:けいぐ",
+        "b:時下:じか",
+        "b:清栄:せいえい",
+        "b:平素:へいそ",
+        "b:末筆:まっぴつ",
+        "b:略儀:りゃくぎ",
+        "b:幸甚:こうじん",
+        "b:各位:かくい",
+        "b:関係者:かんけいしゃ",
+        "b:所存:しょぞん",
+        "b:有意義:ゆういぎ",
+        "b:多大:ただい",
+        "b:甚大:じんだい",
+        "b:緊密:きんみつ"
       ]
     },
     {
-      "id": "bjt-hourensou", "topicId": "bt:topic:hourensou",
-      "title": "Báo cáo, liên lạc, trao đổi", "english": "報連相{ほうれんそう}",
+      "id": "bjt-hourensou",
+      "topicId": "bt:topic:hourensou",
+      "title": "Báo cáo, liên lạc, trao đổi",
+      "english": "報連相{ほうれんそう}",
       "summary": "報告 (báo cáo kết quả), 連絡 (thông báo sự việc), 相談 (hỏi ý kiến khi phân vân). Câu hỏi tình huống trong BJT thường kiểm tra nguyên tắc này.",
       "blocks": [
-        { "type": "list", "title": "Nguyên tắc", "items": [
-          "Báo cáo kết luận trước, diễn biến sau, ý kiến riêng để cuối.",
-          "Tin xấu càng phải báo sớm: sai sót, trễ hạn, khiếu nại.",
-          "Việc dài ngày thì báo cáo giữa chừng (中間報告).",
-          "Phân vân thì trao đổi, mang theo phương án của mình.",
-          "Nhận chỉ thị: ghi chép, hỏi điều chưa rõ, nhắc lại ý chính.",
-          "Được hai cấp trên giao việc chồng nhau: báo người giao trước và xin thứ tự ưu tiên."
-        ]},
-        { "type": "tip", "title": "Lựa chọn sai thường gặp", "items": [
-          "Tự xử lý một mình rồi không báo ai.",
-          "Chờ đến khi bị hỏi mới báo cáo.",
-          "Hứa với khách điều vượt quyền hạn của mình."
-        ]}
+        {
+          "type": "list",
+          "title": "Nguyên tắc",
+          "items": [
+            "Báo cáo kết luận trước, diễn biến sau, ý kiến riêng để cuối.",
+            "Tin xấu càng phải báo sớm: sai sót, trễ hạn, khiếu nại.",
+            "Việc dài ngày thì báo cáo giữa chừng (中間報告).",
+            "Phân vân thì trao đổi, mang theo phương án của mình.",
+            "Nhận chỉ thị: ghi chép, hỏi điều chưa rõ, nhắc lại ý chính.",
+            "Được hai cấp trên giao việc chồng nhau: báo người giao trước và xin thứ tự ưu tiên."
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Lựa chọn sai thường gặp",
+          "items": [
+            "Tự xử lý một mình rồi không báo ai.",
+            "Chờ đến khi bị hỏi mới báo cáo.",
+            "Hứa với khách điều vượt quyền hạn của mình."
+          ]
+        }
+      ],
+      "words": [
+        "b:報連相:ほうれんそう",
+        "b:進捗:しんちょく",
+        "b:締め切り:しめきり",
+        "b:期日:きじつ",
+        "b:延期:えんき",
+        "b:前倒し:まえだおし",
+        "b:繰り上げる:くりあげる",
+        "b:繰り越す:くりこす",
+        "b:引き継ぎ:ひきつぎ",
+        "b:報告書:ほうこくしょ",
+        "b:日報:にっぽう",
+        "b:稟議:りんぎ",
+        "b:根回し:ねまわし",
+        "b:合意:ごうい",
+        "b:懸念:けねん",
+        "b:課題:かだい",
+        "b:支障:ししょう",
+        "b:不具合:ふぐあい",
+        "b:措置:そち",
+        "b:現状:げんじょう",
+        "b:優先:ゆうせん",
+        "b:未定:みてい",
+        "b:確定:かくてい",
+        "b:留意:りゅうい",
+        "b:打ち切る:うちきる",
+        "b:立ち上げる:たちあげる",
+        "b:詰める:つめる",
+        "b:練る:ねる",
+        "b:段取り:だんどり",
+        "b:調整:ちょうせい",
+        "b:権限:けんげん",
+        "b:完了:かんりょう",
+        "b:迅速:じんそく",
+        "b:円滑:えんかつ"
       ]
     },
     {
-      "id": "bjt-seki", "topicId": "bt:topic:manaa",
-      "title": "Chỗ ngồi và thứ tự", "english": "上座{かみざ}・下座{しもざ}",
+      "id": "bjt-seki",
+      "topicId": "bt:topic:manaa",
+      "title": "Chỗ ngồi và thứ tự",
+      "english": "上座{かみざ}・下座{しもざ}",
       "summary": "Chỗ dành cho người được tôn trọng nhất là 上座, thường xa cửa ra vào nhất. Chỗ gần cửa là 下座, dành cho người thấp nhất hoặc người tiếp khách.",
       "blocks": [
-        { "type": "list", "title": "Ở đâu là 上座", "items": [
-          "Phòng họp, phòng khách: ghế xa cửa nhất.",
-          "Taxi: ghế sau lưng tài xế; ghế cạnh tài xế là thấp nhất.",
-          "Thang máy: góc sâu bên trong, phía sau người điều khiển; người dưới đứng cạnh bảng nút.",
-          "Bàn có sofa và ghế đơn: sofa dành cho khách."
-        ]},
-        { "type": "list", "title": "Thứ tự khác", "items": [
-          "Mời trà: khách trước, bắt đầu từ người ngồi 上座.",
-          "Trao danh thiếp khi đi cùng cấp trên: cấp trên trước, mình sau.",
-          "Về trước đồng nghiệp: お先に失礼いたします."
-        ]}
+        {
+          "type": "list",
+          "title": "Ở đâu là 上座",
+          "items": [
+            "Phòng họp, phòng khách: ghế xa cửa nhất.",
+            "Taxi: ghế sau lưng tài xế; ghế cạnh tài xế là thấp nhất.",
+            "Thang máy: góc sâu bên trong, phía sau người điều khiển; người dưới đứng cạnh bảng nút.",
+            "Bàn có sofa và ghế đơn: sofa dành cho khách."
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Thứ tự khác",
+          "items": [
+            "Mời trà: khách trước, bắt đầu từ người ngồi 上座.",
+            "Trao danh thiếp khi đi cùng cấp trên: cấp trên trước, mình sau.",
+            "Về trước đồng nghiệp: お先に失礼いたします."
+          ]
+        }
+      ],
+      "words": [
+        "b:上座:かみざ",
+        "b:下座:しもざ",
+        "b:席次:せきじ",
+        "b:会議室:かいぎしつ",
+        "b:歓迎会:かんげいかい",
+        "b:送別会:そうべつかい",
+        "b:懇親会:こんしんかい",
+        "b:幹事:かんじ",
+        "b:出欠:しゅっけつ",
+        "b:定例:ていれい",
+        "b:議長:ぎちょう",
+        "b:打ち合わせ:うちあわせ",
+        "b:議題:ぎだい",
+        "b:議事録:ぎじろく",
+        "b:異議:いぎ",
+        "b:決議:けつぎ",
+        "b:結論:けつろん",
+        "b:提案:ていあん",
+        "b:企画:きかく",
+        "b:企画書:きかくしょ",
+        "b:提案書:ていあんしょ",
+        "b:立案:りつあん",
+        "b:代替案:だいたいあん"
+      ]
+    },
+    {
+      "id": "bjt-goi",
+      "topicId": "bt:topic:goi",
+      "title": "Chọn từ trong câu thương mại",
+      "english": "語彙{ごい}問題{もんだい}",
+      "summary": "Câu từ vựng cho một câu có chỗ trống và bốn từ gần giống nhau. Đừng chọn theo nghĩa tiếng Việt chung chung: nhìn từ đứng trước, đứng sau và xem ai làm việc gì.",
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Cách làm",
+          "items": [
+            "Đọc cả câu, xác định ai làm: bên mua hay bên bán, mình hay đối phương.",
+            "Nhìn động từ đi kèm danh từ ở chỗ trống: mỗi danh từ thương mại thường đi với một vài động từ quen.",
+            "Loại từ đúng nghĩa nhưng sai chiều, ví dụ nhận đơn và đặt đơn.",
+            "Với từ cùng chữ Hán, phân biệt bằng chữ còn lại."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Cặp từ hay nhầm",
+          "rows": [
+            {
+              "label": "発注{はっちゅう} / 受注{じゅちゅう}",
+              "value": "đặt hàng (bên mua) / nhận đơn (bên bán)"
+            },
+            {
+              "label": "出荷{しゅっか} / 入荷{にゅうか}",
+              "value": "xuất hàng đi / hàng về"
+            },
+            {
+              "label": "請求書{せいきゅうしょ} / 領収書{りょうしゅうしょ}",
+              "value": "đòi tiền (chưa trả) / xác nhận đã nhận tiền"
+            },
+            {
+              "label": "見積{みつ}もり / 見送{みおく}り",
+              "value": "báo giá, ước tính / gác lại, không làm; tiễn"
+            },
+            {
+              "label": "延期{えんき} / 前倒{まえだお}し",
+              "value": "lùi lịch / đẩy lịch sớm lên"
+            },
+            {
+              "label": "承認{しょうにん} / 承知{しょうち}",
+              "value": "cấp trên phê duyệt / mình đã hiểu, nhận lời"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Cụm đi liền",
+          "rows": [
+            {
+              "label": "契約{けいやく}を",
+              "value": "締結{ていけつ}する・更新{こうしん}する・解約{かいやく}する"
+            },
+            {
+              "label": "対策{たいさく}を",
+              "value": "講{こう}じる"
+            },
+            {
+              "label": "目標{もくひょう}を",
+              "value": "達成{たっせい}する・上回{うわまわ}る・下回{したまわ}る"
+            },
+            {
+              "label": "納期{のうき}を",
+              "value": "守{まも}る・延{の}ばす・早{はや}める"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "取引先{とりひきさき}に見積{みつ}もりを依頼{いらい}した。",
+              "translation": "Đã nhờ đối tác gửi báo giá.",
+              "target": "見積{みつ}もり"
+            },
+            {
+              "text": "今月{こんげつ}は大口{おおぐち}の注文{ちゅうもん}を受注{じゅちゅう}した。",
+              "translation": "Tháng này đã nhận được một đơn lớn.",
+              "target": "受注{じゅちゅう}"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Bẫy hay gặp",
+          "items": [
+            "Đáp án có chữ Hán giống nhau (見積もり, 見送り, 見通し, 見合わせ) để thử việc đọc lướt.",
+            "Từ trang trọng và từ thường cùng nghĩa: trong văn bản công việc chọn từ trang trọng."
+          ]
+        }
+      ],
+      "words": [
+        "b:事業:じぎょう",
+        "b:拠点:きょてん",
+        "b:法人:ほうじん",
+        "b:業界:ぎょうかい",
+        "b:業種:ぎょうしゅ",
+        "b:外注:がいちゅう",
+        "b:委託:いたく",
+        "b:大手:おおて",
+        "b:中小企業:ちゅうしょうきぎょう",
+        "b:外資系:がいしけい",
+        "b:上場:じょうじょう",
+        "b:取引:とりひき",
+        "b:交渉:こうしょう",
+        "b:案件:あんけん",
+        "b:新規:しんき",
+        "b:既存:きそん",
+        "b:発注:はっちゅう",
+        "b:受注:じゅちゅう",
+        "b:納品:のうひん",
+        "b:納期:のうき",
+        "b:在庫:ざいこ",
+        "b:出荷:しゅっか",
+        "b:入荷:にゅうか",
+        "b:仕入れ:しいれ",
+        "b:経費:けいひ",
+        "b:予算:よさん",
+        "b:原価:げんか",
+        "b:単価:たんか",
+        "b:振込:ふりこみ",
+        "b:入金:にゅうきん",
+        "b:見積もり:みつもり",
+        "b:締結:ていけつ",
+        "b:解約:かいやく",
+        "b:手数料:てすうりょう",
+        "b:口座:こうざ",
+        "b:未払い:みはらい",
+        "b:前払い:まえばらい",
+        "b:数量:すうりょう",
+        "b:仕様:しよう",
+        "b:試作品:しさくひん",
+        "b:欠品:けっぴん",
+        "b:品質:ひんしつ",
+        "b:不良品:ふりょうひん",
+        "b:検品:けんぴん",
+        "b:物流:ぶつりゅう",
+        "b:配送:はいそう",
+        "b:発送:はっそう",
+        "b:流通:りゅうつう",
+        "b:戦略:せんりゃく",
+        "b:施策:しさく",
+        "b:導入:どうにゅう",
+        "b:運用:うんよう",
+        "b:改善:かいぜん",
+        "b:効率:こうりつ",
+        "b:生産性:せいさんせい",
+        "b:開催:かいさい",
+        "b:実施:じっし",
+        "b:発足:ほっそく",
+        "b:特許:とっきょ",
+        "b:引き上げる:ひきあげる",
+        "b:引き下げる:ひきさげる"
+      ]
+    },
+    {
+      "id": "bjt-dokkai",
+      "topicId": "bt:topic:dokkai",
+      "title": "Đọc email, thông báo và số liệu",
+      "english": "読解{どっかい}",
+      "summary": "Bài đọc là văn bản công sở thật: email, thông báo nội bộ, báo cáo số liệu. Điểm nằm ở mục đích người viết, việc người đọc phải làm, hạn chót và điều kiện ngoại lệ.",
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Thứ tự đọc",
+          "items": [
+            "Đọc câu hỏi trước để biết cần tìm gì.",
+            "Xem tiêu đề, người gửi, người nhận: trong hay ngoài công ty.",
+            "Mục đích thường nằm ngay sau lời chào, ở cụm 〜ていただけないでしょうか hoặc 〜することになりました.",
+            "Soát ngày, giờ, số tiền và các chữ ただし, なお, 以外."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Cụm báo hiệu",
+          "rows": [
+            {
+              "label": "ただし",
+              "value": "tuy nhiên: điều kiện hoặc ngoại lệ"
+            },
+            {
+              "label": "なお",
+              "value": "ngoài ra: thông tin bổ sung"
+            },
+            {
+              "label": "つきましては",
+              "value": "vì vậy: sắp nói việc cần làm"
+            },
+            {
+              "label": "〜まで / 〜までに",
+              "value": "kéo dài đến / hạn phải xong trước"
+            },
+            {
+              "label": "以降{いこう} / 以前{いぜん}",
+              "value": "từ mốc đó trở đi / từ mốc đó trở về trước (tính cả mốc)"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Đọc số liệu",
+          "rows": [
+            {
+              "label": "増収増益{ぞうしゅうぞうえき}",
+              "value": "doanh thu và lợi nhuận cùng tăng"
+            },
+            {
+              "label": "増収減益{ぞうしゅうげんえき}",
+              "value": "doanh thu tăng nhưng lợi nhuận giảm"
+            },
+            {
+              "label": "横{よこ}ばい",
+              "value": "gần như không đổi"
+            },
+            {
+              "label": "前年比{ぜんねんひ}",
+              "value": "so với năm trước"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "つきましては、金曜日{きんようび}までにご返信{へんしん}ください。",
+              "translation": "Vì vậy, xin phản hồi trước thứ Sáu.",
+              "target": "つきましては"
+            },
+            {
+              "text": "ただし、土日{どにち}は利用{りよう}できません。",
+              "translation": "Tuy nhiên, thứ Bảy và Chủ nhật không dùng được.",
+              "target": "ただし"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Lựa chọn sai thường gặp",
+          "items": [
+            "Đúng thông tin trong bài nhưng không trả lời câu hỏi.",
+            "Bỏ sót ngoại lệ ở câu ただし cuối văn bản.",
+            "Nhầm việc người viết sẽ làm với việc người đọc phải làm."
+          ]
+        }
+      ],
+      "words": [
+        "b:決算:けっさん",
+        "b:業績:ぎょうせき",
+        "b:収益:しゅうえき",
+        "b:赤字:あかじ",
+        "b:黒字:くろじ",
+        "b:市場:しじょう",
+        "b:競合:きょうごう",
+        "b:前年比:ぜんねんひ",
+        "b:前月:ぜんげつ",
+        "b:増収:ぞうしゅう",
+        "b:増益:ぞうえき",
+        "b:減益:げんえき",
+        "b:推移:すいい",
+        "b:横ばい:よこばい",
+        "b:下落:げらく",
+        "b:急増:きゅうぞう",
+        "b:低迷:ていめい",
+        "b:好調:こうちょう",
+        "b:不振:ふしん",
+        "b:堅調:けんちょう",
+        "b:割合:わりあい",
+        "b:上半期:かみはんき",
+        "b:下半期:しもはんき",
+        "b:四半期:しはんき",
+        "b:期末:きまつ",
+        "b:今期:こんき",
+        "b:来期:らいき",
+        "b:達成:たっせい",
+        "b:見通し:みとおし",
+        "b:伸び悩む:のびなやむ",
+        "b:頭打ち:あたまうち",
+        "b:微増:びぞう",
+        "b:微減:びげん",
+        "b:半減:はんげん",
+        "b:倍増:ばいぞう",
+        "b:大幅:おおはば",
+        "b:需要:じゅよう",
+        "b:供給:きょうきゅう",
+        "b:指標:しひょう",
+        "b:試算:しさん",
+        "b:概算:がいさん",
+        "b:総額:そうがく",
+        "b:差額:さがく",
+        "b:採算:さいさん",
+        "b:景気:けいき",
+        "b:円安:えんやす",
+        "b:円高:えんだか",
+        "b:予測:よそく",
+        "b:収支:しゅうし",
+        "b:損失:そんしつ",
+        "b:売上高:うりあげだか",
+        "b:倒産:とうさん",
+        "b:統合:とうごう",
+        "b:合併:がっぺい",
+        "b:買収:ばいしゅう",
+        "b:提携:ていけい",
+        "b:撤退:てったい",
+        "b:進出:しんしゅつ",
+        "b:拡大:かくだい",
+        "b:削減:さくげん",
+        "b:株主:かぶぬし",
+        "b:株価:かぶか",
+        "b:配当:はいとう",
+        "b:資本:しほん",
+        "b:資金:しきん",
+        "b:資金繰り:しきんぐり",
+        "b:投資:とうし",
+        "b:融資:ゆうし",
+        "b:通達:つうたつ",
+        "b:掲示:けいじ",
+        "b:回覧:かいらん",
+        "b:概要:がいよう",
+        "b:趣旨:しゅし",
+        "b:前提:ぜんてい",
+        "b:仕組み:しくみ",
+        "b:動向:どうこう",
+        "b:上回る:うわまわる",
+        "b:下回る:したまわる",
+        "b:見込む:みこむ",
+        "b:踏まえる:ふまえる",
+        "b:鑑みる:かんがみる",
+        "b:伴う:ともなう",
+        "b:至る:いたる",
+        "b:及ぶ:およぶ",
+        "b:基づく:もとづく",
+        "b:準じる:じゅんじる"
+      ]
+    },
+    {
+      "id": "bjt-choukai",
+      "topicId": "bt:topic:choukai",
+      "title": "Nghe hội thoại công sở",
+      "english": "聴解{ちょうかい}",
+      "summary": "Hội thoại thường đổi ý giữa chừng: giờ họp dời, việc được giao lại, đề nghị bị từ chối khéo. Đáp án nằm ở quyết định cuối cùng, không phải điều nói đầu tiên.",
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Khi nghe",
+          "items": [
+            "Nghe xem ai là người phải làm: người nói hay người nghe.",
+            "Theo dõi thay đổi: やっぱり, それより, いや, その前に.",
+            "Câu hỏi まず何をしますか: chọn việc làm ĐẦU TIÊN, không phải việc quan trọng nhất.",
+            "Chú ý đuôi câu: nhờ, đề xuất hay từ chối."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Nói giảm trong công sở",
+          "rows": [
+            {
+              "label": "ちょっと難{むずか}しいですね",
+              "value": "từ chối"
+            },
+            {
+              "label": "検討{けんとう}させてください",
+              "value": "chưa đồng ý, nhiều khả năng khó"
+            },
+            {
+              "label": "〜てもらえる？",
+              "value": "cấp trên đang giao việc"
+            },
+            {
+              "label": "その前{まえ}に〜",
+              "value": "đổi thứ tự: việc này làm trước"
+            },
+            {
+              "label": "念{ねん}のため",
+              "value": "làm thêm để cho chắc"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "資料{しりょう}の前{まえ}に、先方{せんぽう}に電話{でんわ}してもらえる？",
+              "translation": "Trước khi làm tài liệu, gọi cho đối tác giúp tôi nhé?",
+              "target": "前{まえ}に"
+            },
+            {
+              "text": "その日{ひ}はちょっと難{むずか}しいですね。",
+              "translation": "Hôm đó thì hơi khó ạ.",
+              "target": "難{むずか}しい"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Bẫy hay gặp",
+          "items": [
+            "Đáp án nhắc đúng từ nghe được nhưng việc đó đã bị hủy hoặc đã làm xong.",
+            "Nhầm giờ cũ và giờ mới sau khi đổi lịch."
+          ]
+        }
+      ],
+      "words": [
+        "b:業務:ぎょうむ",
+        "b:職務:しょくむ",
+        "b:役割:やくわり",
+        "b:勤務:きんむ",
+        "b:定時:ていじ",
+        "b:在宅勤務:ざいたくきんむ",
+        "b:残業:ざんぎょう",
+        "b:早退:そうたい",
+        "b:欠勤:けっきん",
+        "b:有給休暇:ゆうきゅうきゅうか",
+        "b:代休:だいきゅう",
+        "b:産休:さんきゅう",
+        "b:振替休日:ふりかえきゅうじつ",
+        "b:休憩:きゅうけい",
+        "b:私用:しよう",
+        "b:異動:いどう",
+        "b:転勤:てんきん",
+        "b:単身赴任:たんしんふにん",
+        "b:出向:しゅっこう",
+        "b:配属:はいぞく",
+        "b:休職:きゅうしょく",
+        "b:復職:ふくしょく",
+        "b:退職:たいしょく",
+        "b:転職:てんしょく",
+        "b:離職:りしょく",
+        "b:職場:しょくば",
+        "b:職種:しょくしゅ",
+        "b:交通費:こうつうひ",
+        "b:精算:せいさん",
+        "b:立て替え:たてかえ",
+        "b:備品:びひん",
+        "b:消耗品:しょうもうひん",
+        "b:押印:おういん",
+        "b:署名:しょめい",
+        "b:原案:げんあん",
+        "b:原本:げんぽん",
+        "b:写し:うつし",
+        "b:発行:はっこう",
+        "b:改定:かいてい",
+        "b:更新:こうしん",
+        "b:届け出:とどけで",
+        "b:守秘義務:しゅひぎむ",
+        "b:機密:きみつ",
+        "b:漏洩:ろうえい",
+        "b:紛失:ふんしつ",
+        "b:不祥事:ふしょうじ",
+        "b:求人:きゅうじん",
+        "b:応募:おうぼ",
+        "b:選考:せんこう",
+        "b:採用:さいよう",
+        "b:内定:ないてい",
+        "b:新卒:しんそつ",
+        "b:中途採用:ちゅうとさいよう",
+        "b:履歴書:りれきしょ",
+        "b:志望:しぼう",
+        "b:人材:じんざい",
+        "b:即戦力:そくせんりょく",
+        "b:適性:てきせい",
+        "b:人手不足:ひとでぶそく",
+        "b:派遣:はけん",
+        "b:正社員:せいしゃいん",
+        "b:従業員:じゅうぎょういん",
+        "b:雇用:こよう",
+        "b:待遇:たいぐう",
+        "b:福利厚生:ふくりこうせい",
+        "b:賞与:しょうよ",
+        "b:手当:てあて",
+        "b:基本給:きほんきゅう",
+        "b:年収:ねんしゅう",
+        "b:昇給:しょうきゅう",
+        "b:昇格:しょうかく",
+        "b:査定:さてい",
+        "b:勤続:きんぞく"
       ]
     }
-  ]
+  ],
+  "questions": {
+    "bq:sonkeigo-07": "bjt-sonkeigo-form",
+    "bq:sonkeigo-08": "bjt-sonkeigo-form",
+    "bq:sonkeigo-11": "bjt-sonkeigo-form",
+    "bq:sonkeigo-12": "bjt-sonkeigo-form",
+    "bq:sonkeigo-13": "bjt-sonkeigo-form",
+    "bq:sonkeigo-14": "bjt-sonkeigo-form",
+    "bq:sonkeigo-01": "bjt-sonkeigo-special",
+    "bq:sonkeigo-02": "bjt-sonkeigo-special",
+    "bq:sonkeigo-03": "bjt-sonkeigo-special",
+    "bq:sonkeigo-04": "bjt-sonkeigo-special",
+    "bq:sonkeigo-05": "bjt-sonkeigo-special",
+    "bq:sonkeigo-06": "bjt-sonkeigo-special",
+    "bq:sonkeigo-09": "bjt-sonkeigo-special",
+    "bq:sonkeigo-10": "bjt-sonkeigo-special",
+    "bq:sonkeigo-15": "bjt-sonkeigo-special",
+    "bq:sonkeigo-16": "bjt-sonkeigo-special",
+    "bq:kenjougo-04": "bjt-kenjougo-form",
+    "bq:kenjougo-05": "bjt-kenjougo-form",
+    "bq:kenjougo-07": "bjt-kenjougo-form",
+    "bq:kenjougo-10": "bjt-kenjougo-form",
+    "bq:kenjougo-01": "bjt-kenjougo-special",
+    "bq:kenjougo-02": "bjt-kenjougo-special",
+    "bq:kenjougo-03": "bjt-kenjougo-special",
+    "bq:kenjougo-06": "bjt-kenjougo-special",
+    "bq:kenjougo-08": "bjt-kenjougo-special",
+    "bq:kenjougo-09": "bjt-kenjougo-special",
+    "bq:kenjougo-11": "bjt-kenjougo-special",
+    "bq:kenjougo-12": "bjt-kenjougo-special",
+    "bq:kenjougo-13": "bjt-kenjougo-special",
+    "bq:kenjougo-14": "bjt-kenjougo-special",
+    "bq:kenjougo-15": "bjt-kenjougo-special",
+    "bq:kenjougo-16": "bjt-kenjougo-special",
+    "bq:nijuu-01": "bjt-nijuu",
+    "bq:nijuu-02": "bjt-nijuu",
+    "bq:nijuu-03": "bjt-nijuu",
+    "bq:nijuu-04": "bjt-nijuu",
+    "bq:nijuu-05": "bjt-nijuu",
+    "bq:nijuu-06": "bjt-nijuu",
+    "bq:nijuu-07": "bjt-nijuu",
+    "bq:nijuu-08": "bjt-nijuu",
+    "bq:nijuu-09": "bjt-nijuu",
+    "bq:nijuu-10": "bjt-nijuu",
+    "bq:nijuu-15": "bjt-nijuu",
+    "bq:nijuu-11": "bjt-baito",
+    "bq:nijuu-12": "bjt-baito",
+    "bq:nijuu-13": "bjt-baito",
+    "bq:nijuu-14": "bjt-baito",
+    "bq:meeru-01": "bjt-meeru",
+    "bq:meeru-02": "bjt-meeru",
+    "bq:meeru-03": "bjt-meeru",
+    "bq:meeru-04": "bjt-meeru",
+    "bq:meeru-05": "bjt-meeru",
+    "bq:meeru-06": "bjt-meeru",
+    "bq:meeru-07": "bjt-meeru",
+    "bq:meeru-08": "bjt-meeru",
+    "bq:meeru-11": "bjt-meeru",
+    "bq:meeru-12": "bjt-meeru",
+    "bq:meeru-15": "bjt-meeru",
+    "bq:meeru-16": "bjt-meeru",
+    "bq:meeru-09": "bjt-tegami",
+    "bq:meeru-10": "bjt-tegami",
+    "bq:meeru-13": "bjt-tegami",
+    "bq:meeru-14": "bjt-tegami",
+    "bq:teineigo-01": "bjt-teineigo",
+    "bq:teineigo-02": "bjt-teineigo",
+    "bq:teineigo-03": "bjt-teineigo",
+    "bq:teineigo-04": "bjt-teineigo",
+    "bq:teineigo-05": "bjt-teineigo",
+    "bq:teineigo-06": "bjt-teineigo",
+    "bq:teineigo-07": "bjt-teineigo",
+    "bq:teineigo-08": "bjt-teineigo",
+    "bq:teineigo-09": "bjt-teineigo",
+    "bq:teineigo-10": "bjt-teineigo",
+    "bq:teineigo-11": "bjt-teineigo",
+    "bq:teineigo-12": "bjt-teineigo",
+    "bq:teineigo-13": "bjt-teineigo",
+    "bq:teineigo-14": "bjt-teineigo",
+    "bq:teineigo-15": "bjt-teineigo",
+    "bq:uchisoto-01": "bjt-uchisoto",
+    "bq:uchisoto-02": "bjt-uchisoto",
+    "bq:uchisoto-03": "bjt-uchisoto",
+    "bq:uchisoto-04": "bjt-uchisoto",
+    "bq:uchisoto-05": "bjt-uchisoto",
+    "bq:uchisoto-06": "bjt-uchisoto",
+    "bq:uchisoto-07": "bjt-uchisoto",
+    "bq:uchisoto-08": "bjt-uchisoto",
+    "bq:uchisoto-09": "bjt-uchisoto",
+    "bq:uchisoto-10": "bjt-uchisoto",
+    "bq:uchisoto-11": "bjt-uchisoto",
+    "bq:uchisoto-12": "bjt-uchisoto",
+    "bq:uchisoto-13": "bjt-uchisoto",
+    "bq:uchisoto-14": "bjt-uchisoto",
+    "bq:denwa-01": "bjt-denwa",
+    "bq:denwa-02": "bjt-denwa",
+    "bq:denwa-03": "bjt-denwa",
+    "bq:denwa-04": "bjt-denwa",
+    "bq:denwa-05": "bjt-denwa",
+    "bq:denwa-06": "bjt-denwa",
+    "bq:denwa-07": "bjt-denwa",
+    "bq:denwa-08": "bjt-denwa",
+    "bq:denwa-09": "bjt-denwa",
+    "bq:denwa-10": "bjt-denwa",
+    "bq:denwa-11": "bjt-denwa",
+    "bq:denwa-12": "bjt-denwa",
+    "bq:denwa-13": "bjt-denwa",
+    "bq:denwa-14": "bjt-denwa",
+    "bq:denwa-15": "bjt-denwa",
+    "bq:houmon-01": "bjt-houmon",
+    "bq:houmon-02": "bjt-houmon",
+    "bq:houmon-03": "bjt-houmon",
+    "bq:houmon-04": "bjt-houmon",
+    "bq:houmon-05": "bjt-houmon",
+    "bq:houmon-06": "bjt-houmon",
+    "bq:houmon-07": "bjt-houmon",
+    "bq:houmon-08": "bjt-houmon",
+    "bq:houmon-09": "bjt-houmon",
+    "bq:houmon-10": "bjt-houmon",
+    "bq:houmon-11": "bjt-houmon",
+    "bq:houmon-12": "bjt-houmon",
+    "bq:houmon-13": "bjt-houmon",
+    "bq:houmon-14": "bjt-houmon",
+    "bq:irai-01": "bjt-cushion",
+    "bq:irai-02": "bjt-cushion",
+    "bq:irai-03": "bjt-cushion",
+    "bq:irai-04": "bjt-cushion",
+    "bq:irai-05": "bjt-cushion",
+    "bq:irai-06": "bjt-cushion",
+    "bq:irai-07": "bjt-cushion",
+    "bq:irai-08": "bjt-cushion",
+    "bq:irai-09": "bjt-cushion",
+    "bq:irai-10": "bjt-cushion",
+    "bq:irai-11": "bjt-cushion",
+    "bq:irai-12": "bjt-cushion",
+    "bq:irai-13": "bjt-cushion",
+    "bq:hourensou-01": "bjt-hourensou",
+    "bq:hourensou-02": "bjt-hourensou",
+    "bq:hourensou-03": "bjt-hourensou",
+    "bq:hourensou-04": "bjt-hourensou",
+    "bq:hourensou-05": "bjt-hourensou",
+    "bq:hourensou-06": "bjt-hourensou",
+    "bq:hourensou-07": "bjt-hourensou",
+    "bq:hourensou-08": "bjt-hourensou",
+    "bq:hourensou-09": "bjt-hourensou",
+    "bq:hourensou-10": "bjt-hourensou",
+    "bq:hourensou-11": "bjt-hourensou",
+    "bq:hourensou-12": "bjt-hourensou",
+    "bq:manaa-01": "bjt-seki",
+    "bq:manaa-02": "bjt-seki",
+    "bq:manaa-03": "bjt-seki",
+    "bq:manaa-04": "bjt-seki",
+    "bq:manaa-05": "bjt-seki",
+    "bq:manaa-06": "bjt-seki",
+    "bq:manaa-07": "bjt-seki",
+    "bq:manaa-08": "bjt-seki",
+    "bq:goi-01": "bjt-goi",
+    "bq:goi-02": "bjt-goi",
+    "bq:goi-03": "bjt-goi",
+    "bq:goi-04": "bjt-goi",
+    "bq:goi-05": "bjt-goi",
+    "bq:goi-06": "bjt-goi",
+    "bq:goi-07": "bjt-goi",
+    "bq:goi-08": "bjt-goi",
+    "bq:goi-09": "bjt-goi",
+    "bq:goi-10": "bjt-goi",
+    "bq:goi-11": "bjt-goi",
+    "bq:goi-12": "bjt-goi",
+    "bq:goi-13": "bjt-goi",
+    "bq:goi-14": "bjt-goi",
+    "bq:goi-15": "bjt-goi",
+    "bq:goi-16": "bjt-goi",
+    "bq:dokkai-01": "bjt-dokkai",
+    "bq:dokkai-02": "bjt-dokkai",
+    "bq:dokkai-03": "bjt-dokkai",
+    "bq:dokkai-04": "bjt-dokkai",
+    "bq:dokkai-05": "bjt-dokkai",
+    "bq:dokkai-06": "bjt-dokkai",
+    "bq:dokkai-07": "bjt-dokkai",
+    "bq:dokkai-08": "bjt-dokkai",
+    "bq:dokkai-09": "bjt-dokkai",
+    "bq:dokkai-10": "bjt-dokkai",
+    "bq:dokkai-11": "bjt-dokkai",
+    "bq:dokkai-12": "bjt-dokkai",
+    "bq:dokkai-13": "bjt-dokkai",
+    "bq:choukai-01": "bjt-choukai",
+    "bq:choukai-02": "bjt-choukai",
+    "bq:choukai-03": "bjt-choukai",
+    "bq:choukai-04": "bjt-choukai",
+    "bq:choukai-05": "bjt-choukai",
+    "bq:choukai-06": "bjt-choukai",
+    "bq:choukai-07": "bjt-choukai",
+    "bq:choukai-08": "bjt-choukai",
+    "bq:choukai-09": "bjt-choukai",
+    "bq:choukai-10": "bjt-choukai",
+    "bq:choukai-11": "bjt-choukai",
+    "bq:choukai-12": "bjt-choukai",
+    "bq:choukai-13": "bjt-choukai",
+    "bq:choukai-14": "bjt-choukai",
+    "bq:choukai-15": "bjt-choukai",
+    "bq:choukai-16": "bjt-choukai",
+    "bq:choukai-17": "bjt-choukai",
+    "bq:choukai-18": "bjt-choukai",
+    "bb:sonkeigo-form-01": "bjt-sonkeigo-form",
+    "bb:sonkeigo-form-02": "bjt-sonkeigo-form",
+    "bb:sonkeigo-form-03": "bjt-sonkeigo-form",
+    "bb:sonkeigo-form-04": "bjt-sonkeigo-form",
+    "bb:sonkeigo-form-05": "bjt-sonkeigo-form",
+    "bb:sonkeigo-form-06": "bjt-sonkeigo-form",
+    "bb:sonkeigo-special-01": "bjt-sonkeigo-special",
+    "bb:sonkeigo-special-02": "bjt-sonkeigo-special",
+    "bb:sonkeigo-special-03": "bjt-sonkeigo-special",
+    "bb:sonkeigo-special-04": "bjt-sonkeigo-special",
+    "bb:sonkeigo-special-05": "bjt-sonkeigo-special",
+    "bb:sonkeigo-special-06": "bjt-sonkeigo-special",
+    "bb:kenjougo-form-01": "bjt-kenjougo-form",
+    "bb:kenjougo-form-02": "bjt-kenjougo-form",
+    "bb:kenjougo-form-03": "bjt-kenjougo-form",
+    "bb:kenjougo-form-04": "bjt-kenjougo-form",
+    "bb:kenjougo-form-05": "bjt-kenjougo-form",
+    "bb:kenjougo-form-06": "bjt-kenjougo-form",
+    "bb:kenjougo-special-01": "bjt-kenjougo-special",
+    "bb:kenjougo-special-02": "bjt-kenjougo-special",
+    "bb:kenjougo-special-03": "bjt-kenjougo-special",
+    "bb:kenjougo-special-04": "bjt-kenjougo-special",
+    "bb:kenjougo-special-05": "bjt-kenjougo-special",
+    "bb:kenjougo-special-06": "bjt-kenjougo-special",
+    "bb:teineigo-01": "bjt-teineigo",
+    "bb:teineigo-02": "bjt-teineigo",
+    "bb:teineigo-03": "bjt-teineigo",
+    "bb:teineigo-04": "bjt-teineigo",
+    "bb:teineigo-05": "bjt-teineigo",
+    "bb:teineigo-06": "bjt-teineigo",
+    "bb:nijuu-01": "bjt-nijuu",
+    "bb:nijuu-02": "bjt-nijuu",
+    "bb:nijuu-03": "bjt-nijuu",
+    "bb:nijuu-04": "bjt-nijuu",
+    "bb:nijuu-05": "bjt-nijuu",
+    "bb:nijuu-06": "bjt-nijuu",
+    "bb:baito-01": "bjt-baito",
+    "bb:baito-02": "bjt-baito",
+    "bb:baito-03": "bjt-baito",
+    "bb:baito-04": "bjt-baito",
+    "bb:baito-05": "bjt-baito",
+    "bb:baito-06": "bjt-baito",
+    "bb:uchisoto-01": "bjt-uchisoto",
+    "bb:uchisoto-02": "bjt-uchisoto",
+    "bb:uchisoto-03": "bjt-uchisoto",
+    "bb:uchisoto-04": "bjt-uchisoto",
+    "bb:uchisoto-05": "bjt-uchisoto",
+    "bb:uchisoto-06": "bjt-uchisoto",
+    "bb:denwa-01": "bjt-denwa",
+    "bb:denwa-02": "bjt-denwa",
+    "bb:denwa-03": "bjt-denwa",
+    "bb:denwa-04": "bjt-denwa",
+    "bb:denwa-05": "bjt-denwa",
+    "bb:denwa-06": "bjt-denwa",
+    "bb:houmon-01": "bjt-houmon",
+    "bb:houmon-02": "bjt-houmon",
+    "bb:houmon-03": "bjt-houmon",
+    "bb:houmon-04": "bjt-houmon",
+    "bb:houmon-05": "bjt-houmon",
+    "bb:houmon-06": "bjt-houmon",
+    "bb:cushion-01": "bjt-cushion",
+    "bb:cushion-02": "bjt-cushion",
+    "bb:cushion-03": "bjt-cushion",
+    "bb:cushion-04": "bjt-cushion",
+    "bb:cushion-05": "bjt-cushion",
+    "bb:cushion-06": "bjt-cushion",
+    "bb:meeru-01": "bjt-meeru",
+    "bb:meeru-02": "bjt-meeru",
+    "bb:meeru-03": "bjt-meeru",
+    "bb:meeru-04": "bjt-meeru",
+    "bb:meeru-05": "bjt-meeru",
+    "bb:meeru-06": "bjt-meeru",
+    "bb:tegami-01": "bjt-tegami",
+    "bb:tegami-02": "bjt-tegami",
+    "bb:tegami-03": "bjt-tegami",
+    "bb:tegami-04": "bjt-tegami",
+    "bb:tegami-05": "bjt-tegami",
+    "bb:tegami-06": "bjt-tegami",
+    "bb:hourensou-01": "bjt-hourensou",
+    "bb:hourensou-02": "bjt-hourensou",
+    "bb:hourensou-03": "bjt-hourensou",
+    "bb:hourensou-04": "bjt-hourensou",
+    "bb:hourensou-05": "bjt-hourensou",
+    "bb:hourensou-06": "bjt-hourensou",
+    "bb:seki-01": "bjt-seki",
+    "bb:seki-02": "bjt-seki",
+    "bb:seki-03": "bjt-seki",
+    "bb:seki-04": "bjt-seki",
+    "bb:seki-05": "bjt-seki",
+    "bb:seki-06": "bjt-seki",
+    "bb:goi-01": "bjt-goi",
+    "bb:goi-02": "bjt-goi",
+    "bb:goi-03": "bjt-goi",
+    "bb:goi-04": "bjt-goi",
+    "bb:goi-05": "bjt-goi",
+    "bb:goi-06": "bjt-goi",
+    "bb:dokkai-01": "bjt-dokkai",
+    "bb:dokkai-02": "bjt-dokkai",
+    "bb:dokkai-03": "bjt-dokkai",
+    "bb:dokkai-04": "bjt-dokkai",
+    "bb:dokkai-05": "bjt-dokkai",
+    "bb:dokkai-06": "bjt-dokkai",
+    "bb:choukai-01": "bjt-choukai",
+    "bb:choukai-02": "bjt-choukai",
+    "bb:choukai-03": "bjt-choukai",
+    "bb:choukai-04": "bjt-choukai",
+    "bb:choukai-05": "bjt-choukai",
+    "bb:choukai-06": "bjt-choukai"
+  }
 }

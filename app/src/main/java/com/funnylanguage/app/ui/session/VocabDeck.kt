@@ -13,6 +13,9 @@ interface VocabDeck {
     suspend fun replacement(inSession: Collection<String>): String?
     suspend fun challengeWords(): List<String>
 
+    /** Độ quen của các từ đã gặp; xem [StudyRepository.familiarity]. */
+    suspend fun familiarity(): Map<String, Int>
+
     /** Hôm nay đã thật sự trả lời câu nào chưa; dùng để quyết định phiên rỗng có tính là hoàn thành. */
     suspend fun answeredToday(): Boolean
 
@@ -29,6 +32,7 @@ class AreaDeck(
     override suspend fun plan(extra: Boolean) = study.plan(area, extra)
     override suspend fun replacement(inSession: Collection<String>) = study.replacement(area, inSession)
     override suspend fun challengeWords() = study.challengeWords(area)
+    override suspend fun familiarity() = study.familiarity(area)
     override suspend fun answeredToday() = study.answeredToday(area)
     override suspend fun complete() = onComplete()
 }
@@ -39,6 +43,7 @@ class TopicDeck(private val custom: CustomRepository, private val topicId: Strin
     override suspend fun plan(extra: Boolean) = custom.vocabPlan(topicId, extra)
     override suspend fun replacement(inSession: Collection<String>) = custom.replacement(topicId, inSession)
     override suspend fun challengeWords() = custom.challengeWords(topicId)
+    override suspend fun familiarity() = custom.familiarity()
     override suspend fun answeredToday() = false
     override suspend fun complete() = Unit
 }

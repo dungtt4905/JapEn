@@ -111,7 +111,7 @@ fun AreaScreen(
     val scope = rememberCoroutineScope()
     val guide = if (QuestionBank.of(area) != null) rememberGrammarGuide(container, area) else null
     var guideLesson by rememberSaveable { mutableStateOf<String?>(null) }
-    // Lịch đọc sổ tay chỉ có ở khu Logistics.
+    // Lịch đọc sổ tay chỉ có ở khu học theo sổ tay (BJT, Logistics, tiếng Trung).
     val plan = area.guided
     val guideRead by container.settings.guideRead(area).collectAsState(emptyMap())
     val today = LocalDate.now(container.clock).toEpochDay()
@@ -236,6 +236,7 @@ fun AreaScreen(
     if (open != null && guide != null) {
         GrammarGuideSheet(
             guide, open, container.speaker, area, settings.showFurigana,
+            words = rememberLessonWords(container, area),
             read = guideRead.keys,
             onRead = if (plan) markRead else null,
             onQuiz = { guideLesson = null; onLessonQuiz(it) },
@@ -290,6 +291,8 @@ private fun GuidePlanCard(
             else -> Muted(
                 if (area == Area.ZH) {
                     "Học bài trước (bấm vào chữ Hán để nghe), rồi làm từ vựng và câu luyện. Học xong, bấm nút ở cuối bài để làm quiz."
+                } else if (area == Area.BJT) {
+                    "Đọc bài trước, rồi bấm nút ở cuối bài để làm quiz. Đọc xong bài nào thì từ và câu luyện của bài đó mới mở."
                 } else {
                     "Đọc bài trước rồi làm thuật ngữ và câu luyện. Đọc xong, bấm nút ở cuối bài để làm quiz."
                 },
@@ -404,7 +407,7 @@ private fun GameRow(title: String, description: String, note: String?, onPlay: (
 private fun VocabCard(area: Area, overview: AreaOverview, onVocab: (extra: Boolean) -> Unit) {
     val accent = area.accent
     val nothing = overview.dueNow == 0 && overview.newToday == 0
-    val more = overview.notStarted > 0 || overview.dueNow > 0
+    val more = overview.notStarted > overview.locked || overview.dueNow > 0
     AppCard(color = accent.soft) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Sprig()
@@ -426,7 +429,9 @@ private fun VocabCard(area: Area, overview: AreaOverview, onVocab: (extra: Boole
             ) { Text("Học thêm", color = accent.onSoft) }
         } else {
             Text(
-                if (nothing) "Không còn từ mới hay mục đến hạn cho hôm nay."
+                if (nothing && overview.locked > 0 && overview.notStarted == overview.locked) {
+                    "Chưa có từ mới để học: đọc bài tiếp theo trong sổ tay để mở thêm từ."
+                } else if (nothing) "Không còn từ mới hay mục đến hạn cho hôm nay."
                 else "${overview.newToday} từ mới · ${minOf(overview.dueNow, overview.quota.reviewLimit)} mục ôn",
                 style = MaterialTheme.typography.bodyLarge,
                 color = accent.onSoft,

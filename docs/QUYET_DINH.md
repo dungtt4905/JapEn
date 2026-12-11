@@ -187,8 +187,19 @@ Bổ sung cho `spec.md`. Chỗ nào khác đặc tả thì theo file này.
   nhưng không tính vào thói quen. Chi tiết ở `docs/KE_HOACH_LOGISTICS.md`.
 - Quiz cuối bài Sổ tay Logistics (ngày 05/12/2026): 3 câu mỗi bài, tiền tố `lb:` với lịch ôn riêng như từ vựng,
   không tính vào chỉ tiêu câu luyện và thói quen. Chi tiết ở `docs/KE_HOACH_LOGISTICS.md`.
+  Bản nội dung 45 (ngày 11/12/2026): người dùng thấy quiz ít và dễ, tăng lên 6 câu mỗi bài và làm câu khó hơn.
 - Câu luyện Logistics mở theo bài đọc (ngày 05/12/2026): câu mới chỉ lấy từ bài đã đánh dấu đọc, câu đã làm vẫn ôn
   theo lịch. Bộ TOEIC và BJT không đổi.
+- Khu BJT học theo sổ tay (ngày 11/12/2026, bản nội dung 46; thay câu "BJT không đổi" ở trên): bài → flashcard → quiz.
+  Từ mới chỉ lấy từ bài đã đọc (bài đọc gần nhất đứng trước), câu luyện chỉ mở theo bài đã đọc, mỗi bài có 6 câu quiz
+  cuối bài (tiền tố `bb:`). Thêm 3 bài cho Từ vựng trong câu, Đọc hiểu, Nghe hiểu (tổng 18 bài). Từ và câu đã học vẫn
+  ôn theo lịch. Bài của từng từ ghi ở `content-src/bjt/lesson-words.txt`, quiz ở `content-src/bjt/review-001.txt`, bài
+  của câu luyện ở mục `questions` trong `content-src/bjt/guide.json` (chủ điểm chỉ có một bài thì build tự gắn).
+- Chống đoán đáp án (ngày 11/12/2026, bản nội dung 47): người dùng đoán được đáp án dù chưa hiểu.
+  Trả lời đúng có nút "Mình đoán thôi": câu đó tính như sai và được hỏi lại. Đáp án nhiễu của quiz từ vựng lấy từ
+  các từ đã gặp trước (tuần này, rồi cũ hơn), để đáp án đúng không phải từ duy nhất trông quen. Ngữ pháp và câu
+  luyện có đáp án viết sẵn nên không tự đổi (dễ thành hai đáp án đúng). Đáp án sai của quiz cuối bài viết theo
+  nguyên tắc chỉ lệch một chi tiết; build cảnh báo khi đáp án đúng hay dài nhất hoặc từ tuyệt đối dồn vào đáp án sai.
 - Chọn chủ đề học (ngày 05/12/2026): lần mở app đầu tiên hỏi muốn học khu nào (ít nhất một); người đang dùng được hỏi
   một lần, khu đã từng học được chọn sẵn. Khu không chọn bị ẩn khỏi màn chính, không tính vào thói quen, chuỗi ngày,
   cột mốc, lời nhắc và nhắc cuối ngày; tiến độ vẫn giữ. Thêm/bớt trong Cài đặt → "Chủ đề đang học". Lịch thói quen

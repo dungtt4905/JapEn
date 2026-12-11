@@ -63,6 +63,7 @@ import androidx.compose.ui.unit.dp
 import com.funnylanguage.app.AppContainer
 import com.funnylanguage.app.data.settings.Settings
 import com.funnylanguage.app.domain.Area
+import com.funnylanguage.app.domain.readingLabel
 import com.funnylanguage.app.domain.ChunkedSentence
 import com.funnylanguage.app.domain.Cue
 import com.funnylanguage.app.domain.ScrambleRules
@@ -156,7 +157,7 @@ private fun ScrambleScreen(container: AppContainer, area: Area, game: ScrambleGa
                     },
                     actions = {
                         if (area.ruby) {
-                            FuriganaToggle(settings.showFurigana) { scope.launch { container.settings.setShowFurigana(it) } }
+                            FuriganaToggle(settings.showFurigana, area.readingLabel) { scope.launch { container.settings.setShowFurigana(it) } }
                         }
                         Spacer(Modifier.width(8.dp))
                     },

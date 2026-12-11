@@ -83,6 +83,10 @@ interface ContentDao {
     @Query("SELECT * FROM toeic_question WHERE retired = 0 AND id LIKE 'bq:%' ORDER BY sortOrder")
     suspend fun bjtQuestions(): List<ToeicQuestionEntity>
 
+    /** Câu quiz cuối bài của Sổ tay kính ngữ. */
+    @Query("SELECT * FROM toeic_question WHERE retired = 0 AND id LIKE 'bb:%' ORDER BY sortOrder")
+    suspend fun bjtReviewQuestions(): List<ToeicQuestionEntity>
+
     @Query("SELECT COUNT(*) FROM ja_word WHERE retired = 0 AND id LIKE 'j:%'") suspend fun jaWordCount(): Int
     @Query("SELECT COUNT(*) FROM en_word WHERE retired = 0 AND id LIKE 'e:%'") suspend fun enWordCount(): Int
     @Query("SELECT COUNT(*) FROM grammar_pattern WHERE retired = 0") suspend fun patternCount(): Int

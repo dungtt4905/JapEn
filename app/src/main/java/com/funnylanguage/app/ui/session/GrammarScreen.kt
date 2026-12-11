@@ -36,12 +36,14 @@ import com.funnylanguage.app.domain.GuideQuiz
 import com.funnylanguage.app.domain.CopyText
 import com.funnylanguage.app.domain.Furigana
 import com.funnylanguage.app.domain.SpeechLanguage
+import com.funnylanguage.app.domain.readingLabel
 import com.funnylanguage.app.platform.Speaker
 import com.funnylanguage.app.ui.AppCard
 import com.funnylanguage.app.ui.FuriganaToggle
 import com.funnylanguage.app.ui.GrammarGuideSheet
 import com.funnylanguage.app.ui.GuideLink
 import com.funnylanguage.app.ui.rememberGrammarGuide
+import com.funnylanguage.app.ui.rememberLessonWords
 import com.funnylanguage.app.ui.LoadingBird
 import com.funnylanguage.app.ui.RubyText
 import com.funnylanguage.app.ui.StarButton
@@ -87,15 +89,20 @@ fun GrammarRoute(
     StudyingEffect(container, active = state !is GrammarScreenState.Summary)
     SessionScaffold(
         step = step,
-        finished = state is GrammarScreenState.Summary,
+        finished = model.finished,
         onClose = onClose,
+        onBack = model::back.takeIf { model.canGoBack },
         scene = area.scene,
         topEnd = {
             if (area.ruby) {
-                FuriganaToggle(furigana) { scope.launch { container.settings.setShowFurigana(it) } }
+                FuriganaToggle(furigana, area.readingLabel) { scope.launch { container.settings.setShowFurigana(it) } }
             }
         },
         bottom = when {
+            model.reviewing -> {
+                { Primary("Tiếp theo", model::forward) }
+            }
+
             state is GrammarScreenState.Lesson -> {
                 { Primary("Tiếp theo", model::nextLesson) }
             }
@@ -142,10 +149,12 @@ fun GrammarRoute(
                     null
                 }
                 // Câu nghe hiểu: tự đọc hội thoại khi câu hiện ra.
-                LaunchedEffect(question.itemId, state.position) { listen?.invoke(false) }
+                LaunchedEffect(question.itemId, state.position) { if (!model.reviewing) listen?.invoke(false) }
                 QuestionBody(question, state.selected, furigana, onListen = listen, onChoose = model::choose)
                 val selected = state.selected
-                if (selected != null) Verdict(selected == state.question.answerIndex)
+                if (selected != null) {
+                    Verdict(selected == state.question.answerIndex, state.guessed, model::guess.takeUnless { model.reviewing })
+                }
                 UnstarPrompt(state.pattern?.id ?: state.question.itemId, container.progress)
                 CopyButton { copy(CopyText.build(state.question, state.selected)) }
                 if (selected != null) {
@@ -188,7 +197,7 @@ fun GrammarRoute(
     }
     val open = guideLesson
     if (open != null && guide != null) {
-        GrammarGuideSheet(guide, open, container.speaker, area, furigana) { guideLesson = null }
+        GrammarGuideSheet(guide, open, container.speaker, area, furigana, words = rememberLessonWords(container, area)) { guideLesson = null }
     }
 }
 

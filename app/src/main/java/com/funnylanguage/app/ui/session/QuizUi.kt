@@ -15,6 +15,7 @@ import com.funnylanguage.app.ui.LocalTextPicker
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -28,6 +29,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -85,6 +87,8 @@ fun SessionScaffold(
     finished: Boolean,
     onClose: () -> Unit,
     scene: Scene,
+    /** Lùi lại thẻ hoặc câu trước để xem; null khi chưa có gì phía trước. */
+    onBack: (() -> Unit)? = null,
     topEnd: @Composable () -> Unit,
     bottom: (@Composable () -> Unit)? = null,
     /** Nút của mục đang học, đứng bên trái thanh đáy; tham số đúng khi thanh không còn nút nào khác. */
@@ -116,13 +120,22 @@ fun SessionScaffold(
         contentColor = MaterialTheme.colorScheme.onBackground,
         snackbarHost = { SnackbarHost(snackbar) },
         bottomBar = {
-            if (bottom != null || star != null) {
+            if (bottom != null || star != null || onBack != null) {
                 Surface(color = MaterialTheme.colorScheme.surfaceContainer) {
                     Row(
                         Modifier.fillMaxWidth().navigationBarsPadding().padding(horizontal = 16.dp, vertical = 12.dp),
-                        horizontalArrangement = Arrangement.spacedBy(12.dp),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
+                        onBack?.let { back ->
+                            OutlinedButton(
+                                back,
+                                // Hẹp để hàng nút đáy còn chỗ cho chữ nằm một dòng.
+                                Modifier.width(52.dp).heightIn(min = 54.dp),
+                                shape = MaterialTheme.shapes.medium,
+                                contentPadding = PaddingValues(0.dp),
+                            ) { Icon(AppIcons.Back, "Lùi lại thẻ trước", Modifier.size(24.dp)) }
+                        }
                         // Đổi bước thì nút sao theo mục mới.
                         star?.let { it(bottom == null) }
                         if (bottom != null) Box(Modifier.weight(1f)) { bottom() }
@@ -229,8 +242,9 @@ fun CopyButton(onClick: () -> Unit) {
     }
 }
 
+/** Đúng hay sai. Trả lời đúng mà [onGuess] khác null thì có nút nhận là mình đoán. */
 @Composable
-fun Verdict(correct: Boolean) {
+fun Verdict(correct: Boolean, guessed: Boolean = false, onGuess: (() -> Unit)? = null) {
     val success = LocalExtraColors.current.success
     val colors = MaterialTheme.colorScheme
     Surface(
@@ -239,16 +253,30 @@ fun Verdict(correct: Boolean) {
         color = if (correct) success.soft else colors.errorContainer,
         contentColor = if (correct) success.onSoft else colors.onErrorContainer,
     ) {
-        Row(
-            Modifier.padding(horizontal = 16.dp, vertical = 4.dp),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            Text(
-                if (correct) "✓ Đúng" else "✗ Sai",
-                Modifier.weight(1f),
-                style = MaterialTheme.typography.titleLarge,
-            )
-            AnswerBird(correct)
+        Column(Modifier.padding(horizontal = 16.dp, vertical = 4.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(
+                    if (correct) "✓ Đúng" else "✗ Sai",
+                    Modifier.weight(1f),
+                    style = MaterialTheme.typography.titleLarge,
+                )
+                AnswerBird(correct)
+            }
+            if (correct && guessed) {
+                Text(
+                    "Tính là chưa thuộc, câu này sẽ quay lại sớm.",
+                    Modifier.padding(bottom = 8.dp),
+                    style = MaterialTheme.typography.bodyMedium,
+                )
+            } else if (correct && onGuess != null) {
+                OutlinedButton(
+                    onGuess,
+                    Modifier.fillMaxWidth().padding(bottom = 6.dp).heightIn(min = 44.dp),
+                    shape = MaterialTheme.shapes.medium,
+                    colors = ButtonDefaults.outlinedButtonColors(contentColor = success.onSoft),
+                    border = BorderStroke(1.dp, success.strong),
+                ) { Text("Mình đoán thôi") }
+            }
         }
     }
 }

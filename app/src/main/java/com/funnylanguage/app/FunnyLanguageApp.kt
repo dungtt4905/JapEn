@@ -52,7 +52,7 @@ class AppContainer(private val context: Context) {
     val database by lazy { AppDatabase.open(context) }
     val settings by lazy { SettingsRepository(context.settingsStore) }
     val progress by lazy { ProgressRepository(database, LocalClock) }
-    val study by lazy { StudyRepository(database, progress, settings, LocalClock) }
+    val study by lazy { StudyRepository(database, progress, settings, LocalClock, guide) }
     val habits by lazy { HabitRepository(database, LocalClock) { settings.settings.first().areas } }
     val scramble by lazy { ScrambleRepository(database, settings) }
     val gameWords by lazy { GameWords(database, study, settings, LocalClock) }

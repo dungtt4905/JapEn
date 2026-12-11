@@ -129,4 +129,12 @@ class GrammarSession(private val plan: GrammarPlan, private val retryQuestion: (
         taskIndex++
         return task
     }
+
+    /** Câu vừa trả lời đúng được người học nhận là đoán: tính như sai và hỏi lại một lượt. */
+    fun guessed(task: GrammarTask) {
+        if (task.context == AnswerContext.RETRY) return
+        correctCount--
+        wrongCount++
+        wrong.putIfAbsent(task.itemId, task)
+    }
 }

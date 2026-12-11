@@ -89,6 +89,9 @@ interface ProgressDao {
 
     @Insert suspend fun log(entry: ReviewLogEntity)
 
+    @Query("UPDATE review_log SET correct = 0 WHERE id = (SELECT MAX(id) FROM review_log WHERE itemId = :itemId)")
+    suspend fun markLastAnswerWrong(itemId: String)
+
     @Query("SELECT * FROM review_log WHERE itemId = :itemId ORDER BY id")
     suspend fun logsFor(itemId: String): List<ReviewLogEntity>
 }

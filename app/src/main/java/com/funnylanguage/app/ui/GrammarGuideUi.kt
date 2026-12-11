@@ -1,5 +1,6 @@
 package com.funnylanguage.app.ui
 
+import com.funnylanguage.app.domain.Word
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.material3.LocalTextStyle
 import androidx.compose.material3.LocalContentColor
@@ -112,6 +113,35 @@ private fun GuideText(
     }
 }
 
+/** Từ vựng để hiện trong bài; chỉ sổ tay BJT gắn từ vào bài. */
+@Composable
+fun rememberLessonWords(container: AppContainer, area: Area): List<Word> {
+    val words by produceState(emptyList<Word>(), area) { if (area == Area.BJT) value = container.study.words(area) }
+    return words
+}
+
+/** Danh sách từ của bài: chính là các thẻ flashcard mở ra khi đọc xong bài. */
+@Composable
+private fun LessonWords(lesson: GuideLesson, words: List<Word>) {
+    val byId = remember(words) { words.associateBy { it.id } }
+    val own = lesson.words.mapNotNull(byId::get)
+    if (own.isEmpty()) return
+    Text("Từ vựng của bài (${own.size})", style = MaterialTheme.typography.titleMedium)
+    Text(
+        "Đọc xong bài, các từ này vào flashcard.",
+        style = MaterialTheme.typography.bodyMedium,
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+    )
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        own.forEach { word ->
+            Column {
+                GuideText(word.ruby, style = MaterialTheme.typography.titleSmall)
+                Text(word.meaningVi, style = MaterialTheme.typography.bodyMedium)
+            }
+        }
+    }
+}
+
 /** Nút mở bài giải thích của một chủ điểm. */
 @Composable
 fun GuideLink(topic: String, lesson: GuideLesson, area: Area = Area.EN, onClick: () -> Unit) {
@@ -153,6 +183,8 @@ fun GrammarGuideSheet(
     onRead: ((lessonId: String, read: Boolean) -> Unit)? = null,
     /** Mở quiz cuối bài; chỉ dùng khi có [onRead]. */
     onQuiz: ((lessonId: String) -> Unit)? = null,
+    /** Từ vựng của bài (khu BJT), hiện sau nội dung bài. */
+    words: List<Word> = emptyList(),
     onDismiss: () -> Unit,
 ) {
     var lessonId by rememberSaveable(startLesson) { mutableStateOf(startLesson) }
@@ -207,7 +239,10 @@ fun GrammarGuideSheet(
                             speech = area.speech,
                             area = area,
                         )
-                        CompositionLocalProvider(LocalGuideStyle provides style) { LessonContent(lesson, speaker) }
+                        CompositionLocalProvider(LocalGuideStyle provides style) {
+                            LessonContent(lesson, speaker)
+                            LessonWords(lesson, words)
+                        }
                         if (onRead != null) {
                             LessonActions(
                                 done = lessonId in read,

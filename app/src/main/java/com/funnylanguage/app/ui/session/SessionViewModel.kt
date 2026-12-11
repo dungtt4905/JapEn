@@ -5,6 +5,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.funnylanguage.app.data.db.ItemProgressEntity
 import com.funnylanguage.app.data.progress.ProgressRepository
 import com.funnylanguage.app.data.study.StudyRepository
 import com.funnylanguage.app.domain.AnswerContext
@@ -14,6 +15,7 @@ import com.funnylanguage.app.domain.Question
 import com.funnylanguage.app.domain.QuestionKind
 import com.funnylanguage.app.domain.QuizGenerator
 import com.funnylanguage.app.domain.SessionStep
+import com.funnylanguage.app.domain.SessionTask
 import com.funnylanguage.app.domain.TaskMode
 import com.funnylanguage.app.domain.VocabSession
 import com.funnylanguage.app.domain.Word
@@ -37,6 +39,8 @@ sealed interface SessionScreenState {
         val total: Int,
         val context: AnswerContext,
         val combo: Combo?,
+        /** Đã bấm "Mình đoán thôi". */
+        val guessed: Boolean = false,
     ) : SessionScreenState
 
     data class Summary(
@@ -65,8 +69,27 @@ class SessionViewModel(
         onComplete: suspend () -> Unit = { study.completeVocabSession(area) },
     ) : this(AreaDeck(study, area, onComplete), study, progress, extra, random)
 
-    var state by mutableStateOf<SessionScreenState>(SessionScreenState.Loading)
-        private set
+    /** Bước hiện tại của phiên; [state] có thể đang là một bước cũ được lùi lại xem. */
+    private var live by mutableStateOf<SessionScreenState>(SessionScreenState.Loading)
+    private val trail = Trail<SessionScreenState>()
+
+    val state: SessionScreenState get() = trail.viewing ?: live
+
+    /** Đang xem lại một thẻ hoặc câu đã qua. */
+    val reviewing: Boolean get() = trail.viewing != null
+    val canGoBack: Boolean get() = trail.canGoBack
+    val finished: Boolean get() = live is SessionScreenState.Summary
+
+    fun back() = trail.back()
+
+    fun forward() = trail.forward()
+
+    /** Sang bước mới, cất bước vừa học vào lịch sử. */
+    private fun move(next: SessionScreenState) {
+        val old = live
+        if (old !is SessionScreenState.Loading && old !is SessionScreenState.Summary) trail.add(old)
+        live = next
+    }
 
     /** Có từ nào đọc thành tiếng được không. */
     var canSpeak by mutableStateOf(false)
@@ -77,6 +100,14 @@ class SessionViewModel(
         private set
 
     private lateinit var words: Map<String, Word>
+
+    /** Độ quen của các từ đã gặp, để đáp án nhiễu không phải toàn từ lạ. */
+    private val familiar = HashMap<String, Int>()
+
+    /** Câu vừa trả lời, đủ để tính lại nếu người học nhận là đoán. */
+    private var answered: Answered? = null
+
+    private class Answered(val task: SessionTask?, val before: ItemProgressEntity?, val combo: Combo)
     private lateinit var session: VocabSession
     private val usedKinds = mutableMapOf<QuestionKind, Int>()
     private var nothingToStudy = false
@@ -94,6 +125,8 @@ class SessionViewModel(
             loadWords()
             val plan = deck.plan(extra)
             session = VocabSession(plan.newIds, plan.reviewIds, random)
+            familiar.putAll(deck.familiarity())
+            (plan.newIds + plan.reviewIds).forEach { familiar[it] = 0 }
             nothingToStudy = plan.newIds.isEmpty() && plan.reviewIds.isEmpty()
             showCurrent()
         }
@@ -120,7 +153,7 @@ class SessionViewModel(
     }
 
     private suspend fun showCurrent() {
-        state = when (val step = session.current()) {
+        val next = when (val step = session.current()) {
             is SessionStep.Preview ->
                 SessionScreenState.Preview(words.getValue(step.itemId), step.position, step.total, false)
 
@@ -138,10 +171,11 @@ class SessionViewModel(
 
             SessionStep.Done -> finishSession()
         }
+        move(next)
     }
 
     private fun newQuestion(word: Word): Question? =
-        QuizGenerator.generate(word, words.values.toList(), random, usedKinds)?.also {
+        QuizGenerator.generate(word, words.values.toList(), random, usedKinds, familiar)?.also {
             usedKinds.merge(it.kind, 1, Int::plus)
         }
 
@@ -157,16 +191,23 @@ class SessionViewModel(
         if (challengeResult == null) challenge.size else 0, challengeResult, nothingToStudy,
     )
 
-    fun reveal() {
-        state = when (val s = state) {
-            is SessionScreenState.Preview -> s.copy(revealed = true)
-            is SessionScreenState.Recall -> s.copy(revealed = true)
-            else -> s
+    /** Lật thẻ qua lại giữa mặt trước và mặt sau. */
+    fun flip() {
+        val turned = when (val s = state) {
+            is SessionScreenState.Preview -> s.copy(revealed = !s.revealed)
+            is SessionScreenState.Recall -> s.copy(revealed = !s.revealed)
+            else -> return
         }
+        if (reviewing) trail.amend(turned) else live = turned
+    }
+
+    fun reveal() {
+        val s = state
+        if (s is SessionScreenState.Preview && !s.revealed || s is SessionScreenState.Recall && !s.revealed) flip()
     }
 
     fun nextPreview() {
-        if (state !is SessionScreenState.Preview) return
+        if (reviewing || live !is SessionScreenState.Preview) return
         run {
             session.nextPreview()
             showCurrent()
@@ -174,17 +215,22 @@ class SessionViewModel(
     }
 
     fun markKnown() {
-        val s = state as? SessionScreenState.Preview ?: return
+        if (reviewing) return
+        val s = live as? SessionScreenState.Preview ?: return
         run {
             progress.markKnown(s.word.id)
-            session.replaceKnown(deck.replacement(session.newItemIds))
+            val replacement = deck.replacement(session.newItemIds)
+            replacement?.let { familiar[it] = 0 }
+            familiar[s.word.id] = 0
+            session.replaceKnown(replacement)
             showCurrent()
         }
     }
 
     /** Tự chấm flashcard ôn. */
     fun rate(remembered: Boolean) {
-        val s = state as? SessionScreenState.Recall ?: return
+        if (reviewing) return
+        val s = live as? SessionScreenState.Recall ?: return
         if (!s.revealed) return
         run {
             val task = session.answer(remembered)
@@ -194,20 +240,40 @@ class SessionViewModel(
     }
 
     fun choose(index: Int) {
-        val s = state as? SessionScreenState.Quiz ?: return
+        if (reviewing) return
+        val s = live as? SessionScreenState.Quiz ?: return
         if (s.selected != null) return
         run {
             val correct = index == s.question.answerIndex
             val inChallenge = s.context == AnswerContext.CHALLENGE
-            if (inChallenge) combo = combo.answer(correct) else session.answer(correct)
-            progress.recordAnswer(s.word.id, correct, s.context)
-            state = s.copy(selected = index, combo = combo.takeIf { inChallenge })
+            val comboBefore = combo
+            var task: SessionTask? = null
+            if (inChallenge) combo = combo.answer(correct) else task = session.answer(correct)
+            val before = progress.recordAnswer(s.word.id, correct, s.context)
+            answered = Answered(task, before, comboBefore)
+            live = s.copy(selected = index, combo = combo.takeIf { inChallenge })
+        }
+    }
+
+    /** "Mình đoán thôi" sau khi trả lời đúng. */
+    fun guess() {
+        if (reviewing) return
+        val s = live as? SessionScreenState.Quiz ?: return
+        val last = answered ?: return
+        if (s.selected != s.question.answerIndex || s.guessed) return
+        run {
+            val inChallenge = s.context == AnswerContext.CHALLENGE
+            last.task?.let(session::guessed)
+            if (inChallenge) combo = last.combo.answer(false)
+            progress.recordGuess(s.word.id, last.before)
+            live = s.copy(guessed = true, combo = combo.takeIf { inChallenge })
         }
     }
 
     /** Sang câu kế sau khi đã xem chi tiết. */
     fun next() {
-        val s = state as? SessionScreenState.Quiz ?: return
+        if (reviewing) return
+        val s = live as? SessionScreenState.Quiz ?: return
         if (s.selected == null) return
         run {
             if (s.context == AnswerContext.CHALLENGE) showChallenge() else showCurrent()
@@ -229,15 +295,17 @@ class SessionViewModel(
             val word = words.getValue(challenge[challengeIndex])
             val question = newQuestion(word)
             if (question != null) {
-                state = SessionScreenState.Quiz(
-                    word, question, null, challengeIndex + 1, challenge.size, AnswerContext.CHALLENGE, combo,
+                move(
+                    SessionScreenState.Quiz(
+                        word, question, null, challengeIndex + 1, challenge.size, AnswerContext.CHALLENGE, combo,
+                    )
                 )
                 return
             }
             challengeIndex++
         }
         challengeResult = combo
-        state = summary()
+        move(summary())
     }
 
     fun editMeaning(word: Word, meaningVi: String, meaningEn: String) {
@@ -245,12 +313,16 @@ class SessionViewModel(
             study.editMeaning(word.id, meaningVi, meaningEn)
             loadWords()
             val updated = words.getValue(word.id)
-            state = when (val s = state) {
-                is SessionScreenState.Preview -> s.copy(word = updated)
-                is SessionScreenState.Recall -> s.copy(word = updated)
-                is SessionScreenState.Quiz -> s.copy(word = updated)
-                else -> s
+            val refresh = { s: SessionScreenState ->
+                when {
+                    s is SessionScreenState.Preview && s.word.id == word.id -> s.copy(word = updated)
+                    s is SessionScreenState.Recall && s.word.id == word.id -> s.copy(word = updated)
+                    s is SessionScreenState.Quiz && s.word.id == word.id -> s.copy(word = updated)
+                    else -> s
+                }
             }
+            trail.updateAll(refresh)
+            live = refresh(live)
         }
     }
 }

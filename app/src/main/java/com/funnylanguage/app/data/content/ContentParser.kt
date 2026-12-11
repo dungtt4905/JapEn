@@ -90,11 +90,12 @@ class ContentParser(private val source: ContentSource) {
         val topicIds = topics.mapTo(HashSet()) { it.id }
         toeic.forEach {
             oneOf(
-                it.id, ContentType.TOEIC_QUESTION, ContentType.BJT_QUESTION, ContentType.LOGI_QUESTION,
+                it.id, ContentType.TOEIC_QUESTION, ContentType.BJT_QUESTION, ContentType.BJT_REVIEW, ContentType.LOGI_QUESTION,
                 ContentType.LOGI_REVIEW, ContentType.ZH_QUESTION, ContentType.ZH_REVIEW,
             )
             require(TOPIC_PREFIXES.none(it.id::startsWith)) { "${it.id}: câu hỏi dùng tiền tố của chủ điểm" }
-            require(it.id.startsWith("bq:") == it.topicId.startsWith(BJT_TOPIC_PREFIX)) { "${it.id}: câu và chủ điểm khác khu" }
+            val bjt = it.id.startsWith("bq:") || it.id.startsWith(ContentType.BJT_REVIEW.prefix)
+            require(bjt == it.topicId.startsWith(BJT_TOPIC_PREFIX)) { "${it.id}: câu và chủ điểm khác khu" }
             val logi = it.id.startsWith("lq:") || it.id.startsWith(ContentType.LOGI_REVIEW.prefix)
             require(logi == it.topicId.startsWith(LOGI_TOPIC_PREFIX)) { "${it.id}: câu và chủ điểm khác khu" }
             val zh = it.id.startsWith(ContentType.ZH_QUESTION.prefix) || it.id.startsWith(ContentType.ZH_REVIEW.prefix)

@@ -10,6 +10,9 @@ import androidx.compose.material3.LocalTextStyle
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.compositionLocalOf
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
@@ -33,6 +36,9 @@ import com.funnylanguage.app.domain.Furigana
 
 /** Mở hộp sao chép cho một đoạn chữ; null ở màn hình không hỗ trợ nhấn giữ. */
 val LocalTextPicker = staticCompositionLocalOf<((String) -> Unit)?> { null }
+
+/** Thẻ lật được: chữ Hán tự bắt nhấn giữ nên cũng phải chuyển cú chạm cho thẻ. */
+val LocalCardTap = compositionLocalOf<(() -> Unit)?> { null }
 
 /**
  * Ngôn ngữ để chọn phông cho chữ Hán: tiếng Nhật mặc định, cảnh của khu tiếng Trung đặt zh-CN để chữ giản thể
@@ -104,8 +110,9 @@ fun RubyText(
 
     // Chữ ghép từ nhiều khối nhỏ nên bôi đen sẽ lẫn furigana; thay vào đó nhấn giữ để mở cả câu mà chép.
     val pick = LocalTextPicker.current
+    val tap by rememberUpdatedState(LocalCardTap.current)
     val picking = if (pick == null) Modifier else Modifier.pointerInput(plain) {
-        detectTapGestures(onLongPress = { pick(plain) })
+        detectTapGestures(onTap = { tap?.invoke() }, onLongPress = { pick(plain) })
     }
 
     DisableSelection {

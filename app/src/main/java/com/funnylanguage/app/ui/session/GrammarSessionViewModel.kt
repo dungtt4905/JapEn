@@ -6,6 +6,7 @@ import androidx.compose.runtime.setValue
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.funnylanguage.app.data.db.GrammarPatternEntity
+import com.funnylanguage.app.data.db.ItemProgressEntity
 import com.funnylanguage.app.data.db.ToeicQuestionEntity
 import com.funnylanguage.app.data.progress.ProgressRepository
 import com.funnylanguage.app.data.study.GrammarRepository
@@ -42,6 +43,8 @@ sealed interface GrammarScreenState {
         val pattern: GrammarPatternEntity? = null,
         val toeic: ToeicQuestionEntity? = null,
         val topicName: String? = null,
+        /** Đã bấm "Mình đoán thôi". */
+        val guessed: Boolean = false,
     ) : GrammarScreenState
 
     data class Summary(val correct: Int, val wrong: Int, val nothingToStudy: Boolean) : GrammarScreenState
@@ -61,14 +64,29 @@ class GrammarSessionViewModel(
     /** Câu quiz của một bài, theo mã bài. */
     private val lessonQuestions: suspend (String) -> List<String> = { emptyList() },
 ) : ViewModel() {
-    var state by mutableStateOf<GrammarScreenState>(GrammarScreenState.Loading)
-        private set
+    /** Bước hiện tại của buổi; [state] có thể đang là một bước cũ được lùi lại xem. */
+    private var live by mutableStateOf<GrammarScreenState>(GrammarScreenState.Loading)
+    private val trail = Trail<GrammarScreenState>()
+
+    val state: GrammarScreenState get() = trail.viewing ?: live
+
+    /** Đang xem lại một mẫu hoặc câu đã qua. */
+    val reviewing: Boolean get() = trail.viewing != null
+    val canGoBack: Boolean get() = trail.canGoBack
+    val finished: Boolean get() = live is GrammarScreenState.Summary
+
+    fun back() = trail.back()
+
+    fun forward() = trail.forward()
 
     private var n2: N2Content? = null
     private var toeic: ToeicContent? = null
     private val bank = QuestionBank.of(area) ?: QuestionBank.TOEIC
     private var meanings = emptyMap<String, String>()
     private lateinit var session: GrammarSession
+
+    /** Câu vừa trả lời, đủ để tính lại nếu người học nhận là đoán. */
+    private var answered: Pair<GrammarTask, ItemProgressEntity?>? = null
     private var empty = false
     private var planned = emptySet<String>()
     private var busy = false
@@ -119,11 +137,14 @@ class GrammarSessionViewModel(
     }
 
     private suspend fun showCurrent() {
-        state = when (val step = session.current()) {
+        val next = when (val step = session.current()) {
             is GrammarStep.Lesson -> GrammarScreenState.Lesson(pattern(step.itemId), step.position, step.total)
             is GrammarStep.Ask -> ask(step)
             GrammarStep.Done -> finish()
         }
+        val old = live
+        if (old !is GrammarScreenState.Loading && old !is GrammarScreenState.Summary) trail.add(old)
+        live = next
     }
 
     private fun ask(step: GrammarStep.Ask): GrammarScreenState.Ask {
@@ -169,7 +190,7 @@ class GrammarSessionViewModel(
     }
 
     fun nextLesson() {
-        if (state !is GrammarScreenState.Lesson) return
+        if (reviewing || live !is GrammarScreenState.Lesson) return
         launch {
             session.nextLesson()
             showCurrent()
@@ -177,18 +198,33 @@ class GrammarSessionViewModel(
     }
 
     fun choose(index: Int) {
-        val s = state as? GrammarScreenState.Ask ?: return
+        if (reviewing) return
+        val s = live as? GrammarScreenState.Ask ?: return
         if (s.selected != null) return
         launch {
             val correct = index == s.question.answerIndex
             val task = session.answer(correct)
-            progress.recordAnswer(task.itemId, correct, task.context)
-            state = s.copy(selected = index)
+            answered = task to progress.recordAnswer(task.itemId, correct, task.context)
+            live = s.copy(selected = index)
+        }
+    }
+
+    /** "Mình đoán thôi" sau khi trả lời đúng. */
+    fun guess() {
+        if (reviewing) return
+        val s = live as? GrammarScreenState.Ask ?: return
+        val (task, before) = answered ?: return
+        if (s.selected != s.question.answerIndex || s.guessed) return
+        launch {
+            session.guessed(task)
+            progress.recordGuess(task.itemId, before)
+            live = s.copy(guessed = true)
         }
     }
 
     fun next() {
-        val s = state as? GrammarScreenState.Ask ?: return
+        if (reviewing) return
+        val s = live as? GrammarScreenState.Ask ?: return
         if (s.selected == null) return
         launch { showCurrent() }
     }
@@ -199,11 +235,15 @@ class GrammarSessionViewModel(
             meanings = study.patternMeanings()
             n2 = grammar.n2Content()
             val updated = pattern(pattern.id)
-            state = when (val s = state) {
-                is GrammarScreenState.Lesson -> s.copy(pattern = updated)
-                is GrammarScreenState.Ask -> s.copy(pattern = updated)
-                else -> s
+            val refresh = { s: GrammarScreenState ->
+                when {
+                    s is GrammarScreenState.Lesson && s.pattern.id == updated.id -> s.copy(pattern = updated)
+                    s is GrammarScreenState.Ask && s.pattern?.id == updated.id -> s.copy(pattern = updated)
+                    else -> s
+                }
             }
+            trail.updateAll(refresh)
+            live = refresh(live)
         }
     }
 }

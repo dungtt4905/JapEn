@@ -41,7 +41,24 @@ class GrammarGuideTest {
             assertTrue(g.topicId, g.topicId in topics)
             assertTrue(g.topicId, g.lessons.isNotEmpty())
         }
+        assertEquals("Mọi chủ điểm BJT đều có bài", topics, bjt.groups.map { it.topicId }.toSet())
         assertNotNull(bjt.lessonFor("bt:topic:sonkeigo", "bq:sonkeigo-01"))
+        // Câu luyện nào cũng gắn với một bài cùng chủ điểm, nên đọc đủ bài thì mở đủ câu.
+        val questions = bundle.toeicQuestions.associateBy { it.id }
+        val mapped = bjt.mappedQuestions()
+        questions.values.filter { it.topicId.startsWith("bt:") }.forEach { q ->
+            assertEquals(q.id, q.topicId, bjt.lesson(mapped.getValue(q.id))!!.topicId)
+        }
+        // Bài nào cũng có quiz cuối bài và có từ vựng; mỗi từ BJT thuộc đúng một bài.
+        bjt.order.forEach { lesson ->
+            val quiz = bjt.quizFor(lesson)
+            assertTrue(lesson, quiz.size >= 2)
+            quiz.forEach { assertTrue(it, it.startsWith("bb:") && it in questions) }
+            assertTrue(lesson, bjt.lesson(lesson)!!.words.isNotEmpty())
+        }
+        val assigned = bjt.order.flatMap { bjt.lesson(it)!!.words }
+        assertEquals("Từ nằm ở hai bài", assigned.size, assigned.toSet().size)
+        assertEquals(bundle.jaWords.map { it.id }.filter { it.startsWith("b:") }.toSet(), assigned.toSet())
     }
 
     @Test

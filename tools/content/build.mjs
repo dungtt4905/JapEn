@@ -199,21 +199,90 @@ for (const file of bjtFiles) {
   }
 }
 
-// Sổ tay kính ngữ: chép nguyên file, kiểm tra chủ điểm, mã bài và furigana.
+// Sổ tay kính ngữ: kiểm tra chủ điểm, mã bài và furigana, rồi gắn câu luyện, quiz cuối bài và từ vựng vào bài.
 let bjtGuide = "";
 try {
-  bjtGuide = read("content-src/bjt/guide.json");
-  const guide = JSON.parse(bjtGuide);
-  const lessonIds = new Set(guide.lessons.map((l) => l.id));
-  if (lessonIds.size !== guide.lessons.length) errors.push("Sổ tay BJT: trùng mã bài");
+  const guide = JSON.parse(read("content-src/bjt/guide.json"));
+  const lessons = new Map(guide.lessons.map((l) => [l.id, l]));
+  if (lessons.size !== guide.lessons.length) errors.push("Sổ tay BJT: trùng mã bài");
   for (const g of guide.groups) {
     if (!bjtTopics.some((t) => t.id === g.topicId)) errors.push(`Sổ tay BJT: không có chủ điểm ${g.topicId}`);
-    for (const id of g.lessons) if (!lessonIds.has(id)) errors.push(`Sổ tay BJT: không có bài ${id}`);
+    for (const id of g.lessons) if (!lessons.has(id)) errors.push(`Sổ tay BJT: không có bài ${id}`);
   }
   for (const l of guide.lessons) {
     const texts = JSON.stringify(l).match(/"(?:[^"\\]|\\.)*"/g) ?? [];
     for (const t of texts) if (/[{}]/.test(t.replace(/([㐀-鿿々]+)\{([^{}]*)\}/g, " "))) errors.push(`Sổ tay BJT ${l.id}: dấu { } sai cú pháp: ${t}`);
   }
+
+  // Câu luyện chỉ mở khi đã đọc bài: chủ điểm một bài thì tự gắn, nhiều bài thì ghi trong mục "questions".
+  guide.questions ??= {};
+  for (const [q, lesson] of Object.entries(guide.questions)) {
+    if (!bjtQuestions.some((x) => x.id === q)) errors.push(`Sổ tay BJT: không có câu ${q}`);
+    if (!lessons.has(lesson)) errors.push(`Sổ tay BJT: không có bài ${lesson}`);
+  }
+  for (const q of bjtQuestions) {
+    const group = guide.groups.find((g) => g.topicId === q.topicId);
+    if (!guide.questions[q.id] && group?.lessons.length === 1) guide.questions[q.id] = group.lessons[0];
+    if (!guide.questions[q.id]) errors.push(`${q.id}: chưa gắn với bài nào trong sổ tay`);
+  }
+
+  // Quiz cuối bài: content-src/bjt/review-NNN.txt.
+  const quizzed = new Set();
+  for (const file of readdirSync("content-src/bjt").filter((f) => /^review-\d+\.txt$/.test(f)).sort()) {
+    let parsed = [];
+    try {
+      parsed = parseBjtText(read(`content-src/bjt/${file}`));
+    } catch (e) {
+      errors.push(`bjt/${file}: ${e.message}`);
+    }
+    for (const part of parsed) {
+      const lesson = lessons.get(part.key);
+      if (!lesson) {
+        errors.push(`bjt/${file}: không có bài ${part.key}`);
+        continue;
+      }
+      if (quizzed.has(lesson.id)) errors.push(`bjt/${file}: bài ${lesson.id} có hai phần quiz`);
+      quizzed.add(lesson.id);
+      if (part.questions.length < 2) errors.push(`${lesson.id}: quiz cần ít nhất 2 câu`);
+      for (const { key, ...rest } of part.questions) {
+        const q = { id: `bb:${key.replace(/^bjt-/, "")}`, topicId: lesson.topicId, ...rest, answerIndex: 0 };
+        if (!/^bb:[a-z0-9-]+$/.test(q.id)) errors.push(`ID không hợp lệ: ${q.id}`);
+        if (bjtQuestions.some((o) => o.id === q.id)) errors.push(`${q.id}: trùng ID`);
+        checkBjtQuestion(q).forEach((e) => errors.push(e));
+        const text = `${q.context ?? ""}|${q.prompt}|${q.options[0]}`;
+        if (bjtPrompts.has(text)) errors.push(`${q.id}: trùng câu hỏi`);
+        bjtPrompts.add(text);
+        bjtQuestions.push(q);
+        guide.questions[q.id] = lesson.id;
+      }
+    }
+  }
+  for (const l of guide.lessons) if (!quizzed.has(l.id)) warnings.push(`Sổ tay BJT: bài ${l.id} chưa có quiz`);
+
+  // Từ vựng của bài (flashcard đi theo bài đã đọc): mỗi dòng "mã bài|từ từ từ", mỗi từ đúng một bài.
+  const wordIds = new Map(bjtWords.map((w) => [w.word, w.id]));
+  const assigned = new Set();
+  for (const line of read("content-src/bjt/lesson-words.txt").split(/\r?\n/)) {
+    if (!line.trim() || line.startsWith("#")) continue;
+    const [lessonId, list = ""] = line.split("|").map((x) => x.trim());
+    const lesson = lessons.get(lessonId);
+    if (!lesson) {
+      errors.push(`Từ theo bài BJT: không có bài ${lessonId}`);
+      continue;
+    }
+    for (const word of list.split(/\s+/).filter(Boolean)) {
+      const id = wordIds.get(word);
+      if (!id) errors.push(`Từ theo bài BJT: không có từ ${word}`);
+      else if (assigned.has(id)) errors.push(`Từ theo bài BJT: ${word} nằm ở hai bài`);
+      else {
+        assigned.add(id);
+        (lesson.words ??= []).push(id);
+      }
+    }
+  }
+  const missing = bjtWords.filter((w) => !assigned.has(w.id));
+  if (missing.length) errors.push(`Từ theo bài BJT: ${missing.length} từ chưa thuộc bài nào: ${missing.map((w) => w.word).join(" ")}`);
+  bjtGuide = JSON.stringify(guide, null, 2);
 } catch (e) {
   errors.push(`Sổ tay BJT: ${e.message}`);
 }
@@ -378,6 +447,25 @@ console.log(`Từ N1: ${n1Words.length} · Mẫu N1: ${n1Patterns.length}`);
 console.log(`Từ BJT: ${bjtWords.length} · Chủ điểm BJT: ${bjtTopics.length} · Câu BJT: ${bjtQuestions.length} (nghe ${bjtQuestions.filter((q) => q.listening).length})`);
 console.log(`Thuật ngữ Logistics: ${logiWords.length} · Chủ điểm: ${logiTopics.length} · Câu: ${logiQuestions.length}`);
 console.log(`Từ HSK1: ${zh.words.length} · Chủ điểm: ${zh.topics.length} · Câu: ${zh.questions.length} (nghe ${zh.questions.filter((q) => q.listening).length})`);
+// Quiz cuối bài: hai dấu hiệu giúp đoán đáp án mà không cần hiểu, đo trên cả bộ.
+for (const [name, quiz] of [
+  ["Quiz BJT", bjtQuestions.filter((q) => q.id.startsWith("bb:"))],
+  ["Quiz Logistics", logiQuestions.filter((q) => q.id.startsWith("lb:"))],
+]) {
+  if (!quiz.length) continue;
+  const bare = (o) => o.replace(/{[^{}]*}/g, "");
+  const absolute = /(^|s)(chỉ|luôn|không cần|mọi|tất cả|không bao giờ|bất kỳ|hoàn toàn|chắc chắn)(s|$)/i;
+  const longest = quiz.filter((q) => q.options.slice(1).every((o) => bare(q.options[0]).length > bare(o).length)).length;
+  const right = quiz.filter((q) => absolute.test(q.options[0])).length / quiz.length;
+  const wrong = quiz.flatMap((q) => q.options.slice(1));
+  const wrongShare = wrong.filter((o) => absolute.test(o)).length / wrong.length;
+  const pct = (x) => Math.round(100 * x);
+  if (longest / quiz.length > 0.3) warnings.push(`${name}: đáp án đúng là câu dài nhất ở ${pct(longest / quiz.length)}% số câu`);
+  if (wrongShare > 0.05 && wrongShare > 2 * right) {
+    warnings.push(`${name}: từ tuyệt đối có ở ${pct(wrongShare)}% đáp án sai nhưng ${pct(right)}% đáp án đúng`);
+  }
+}
+
 console.log(`Lỗi: ${errors.length} · Cảnh báo: ${warnings.length}`);
 [...errors.map((e) => `LỖI ${e}`), ...warnings.map((w) => `CẢNH BÁO ${w}`)].forEach((m) => console.log(m));
 if (errors.length) process.exit(1);

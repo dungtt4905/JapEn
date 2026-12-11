@@ -102,10 +102,14 @@ class SkillsAndHabitsTest {
     private lateinit var skills: SkillRepository
     private lateinit var grammar: GrammarRepository
 
+    private val guides by lazy {
+        GrammarGuideRepository { path -> context.assets.open("content/$path").bufferedReader().use { it.readText() } }
+    }
+
     private fun connect() {
         db = AppDatabase.open(context)
         progress = ProgressRepository(db, clock)
-        study = StudyRepository(db, progress, settings, clock)
+        study = StudyRepository(db, progress, settings, clock, guides)
         habits = HabitRepository(db, clock)
         skills = SkillRepository(db, habits, alarm, { skill, minutes -> notices += skill to minutes }, clock)
         grammar = GrammarRepository(db, progress, settings, habits, study, clock)
@@ -297,6 +301,32 @@ class SkillsAndHabitsTest {
         grammar.completeVocab(Area.EN)
         grammar.completeToeic()
         assertTrue(Habit.TOEIC in habits.overview().doneToday)
+    }
+
+    @Test
+    fun businessFlashcardsAndQuestionsFollowTheLessonsRead() = runBlocking<Unit> {
+        val guide = guides.guide(Area.BJT)!!
+        val guided = GrammarRepository(db, progress, settings, habits, study, clock, guides)
+        val total = study.words(Area.BJT).size
+        // Chưa đọc bài nào: không có từ mới, không có câu luyện.
+        assertTrue(study.plan(Area.BJT, false).newIds.isEmpty())
+        assertEquals(total, study.overview(Area.BJT).locked)
+        assertEquals(0, study.overview(Area.BJT).newToday)
+        assertTrue(guided.toeicPlan(false, QuestionBank.BJT).isEmpty)
+
+        settings.markGuideRead(Area.BJT, "bjt-denwa", day1.toEpochDay())
+        val denwa = guide.lesson("bjt-denwa")!!.words
+        val fresh = study.plan(Area.BJT, false).newIds
+        assertTrue(fresh.isNotEmpty())
+        assertEquals(denwa.take(fresh.size), fresh)
+        assertEquals(total - denwa.size, study.overview(Area.BJT).locked)
+        val tasks = guided.toeicPlan(false, QuestionBank.BJT).tasks
+        assertTrue(tasks.isNotEmpty() && tasks.all { it.itemId.startsWith("bq:denwa-") })
+
+        // Bài đọc sau đứng trước trong hàng từ mới.
+        settings.markGuideRead(Area.BJT, "bjt-seki", day1.plusDays(1).toEpochDay())
+        clock.at(day1.plusDays(1))
+        assertEquals(guide.lesson("bjt-seki")!!.words.first(), study.plan(Area.BJT, false).newIds.first())
     }
 
     @Test

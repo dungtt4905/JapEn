@@ -10,7 +10,10 @@
     { "topicId": "bt:topic:irai", "title": "Nhờ vả, từ chối, xin lỗi", "lessons": ["bjt-cushion"] },
     { "topicId": "bt:topic:meeru", "title": "Email và thư", "lessons": ["bjt-meeru", "bjt-tegami"] },
     { "topicId": "bt:topic:hourensou", "title": "Báo cáo, liên lạc, trao đổi", "lessons": ["bjt-hourensou"] },
-    { "topicId": "bt:topic:manaa", "title": "Phép tắc công sở", "lessons": ["bjt-seki"] }
+    { "topicId": "bt:topic:manaa", "title": "Phép tắc công sở", "lessons": ["bjt-seki"] },
+    { "topicId": "bt:topic:goi", "title": "Từ vựng trong câu", "lessons": ["bjt-goi"] },
+    { "topicId": "bt:topic:dokkai", "title": "Đọc hiểu văn bản", "lessons": ["bjt-dokkai"] },
+    { "topicId": "bt:topic:choukai", "title": "Nghe hiểu hội thoại", "lessons": ["bjt-choukai"] }
   ],
   "lessons": [
     {
@@ -348,6 +351,169 @@
           "Về trước đồng nghiệp: お先に失礼いたします."
         ]}
       ]
+    },
+    {
+      "id": "bjt-goi", "topicId": "bt:topic:goi",
+      "title": "Chọn từ trong câu thương mại", "english": "語彙{ごい}問題{もんだい}",
+      "summary": "Câu từ vựng cho một câu có chỗ trống và bốn từ gần giống nhau. Đừng chọn theo nghĩa tiếng Việt chung chung: nhìn từ đứng trước, đứng sau và xem ai làm việc gì.",
+      "blocks": [
+        { "type": "list", "title": "Cách làm", "items": [
+          "Đọc cả câu, xác định ai làm: bên mua hay bên bán, mình hay đối phương.",
+          "Nhìn động từ đi kèm danh từ ở chỗ trống: mỗi danh từ thương mại thường đi với một vài động từ quen.",
+          "Loại từ đúng nghĩa nhưng sai chiều, ví dụ nhận đơn và đặt đơn.",
+          "Với từ cùng chữ Hán, phân biệt bằng chữ còn lại."
+        ]},
+        { "type": "formula", "title": "Cặp từ hay nhầm", "rows": [
+          { "label": "発注{はっちゅう} / 受注{じゅちゅう}", "value": "đặt hàng (bên mua) / nhận đơn (bên bán)" },
+          { "label": "出荷{しゅっか} / 入荷{にゅうか}", "value": "xuất hàng đi / hàng về" },
+          { "label": "請求書{せいきゅうしょ} / 領収書{りょうしゅうしょ}", "value": "đòi tiền (chưa trả) / xác nhận đã nhận tiền" },
+          { "label": "見積{みつ}もり / 見送{みおく}り", "value": "báo giá, ước tính / gác lại, không làm; tiễn" },
+          { "label": "延期{えんき} / 前倒{まえだお}し", "value": "lùi lịch / đẩy lịch sớm lên" },
+          { "label": "承認{しょうにん} / 承知{しょうち}", "value": "cấp trên phê duyệt / mình đã hiểu, nhận lời" }
+        ]},
+        { "type": "formula", "title": "Cụm đi liền", "rows": [
+          { "label": "契約{けいやく}を", "value": "締結{ていけつ}する・更新{こうしん}する・解約{かいやく}する" },
+          { "label": "対策{たいさく}を", "value": "講{こう}じる" },
+          { "label": "目標{もくひょう}を", "value": "達成{たっせい}する・上回{うわまわ}る・下回{したまわ}る" },
+          { "label": "納期{のうき}を", "value": "守{まも}る・延{の}ばす・早{はや}める" }
+        ]},
+        { "type": "examples", "items": [
+          { "text": "取引先{とりひきさき}に見積{みつ}もりを依頼{いらい}した。", "translation": "Đã nhờ đối tác gửi báo giá.", "target": "見積{みつ}もり" },
+          { "text": "今月{こんげつ}は大口{おおぐち}の注文{ちゅうもん}を受注{じゅちゅう}した。", "translation": "Tháng này đã nhận được một đơn lớn.", "target": "受注{じゅちゅう}" }
+        ]},
+        { "type": "tip", "title": "Bẫy hay gặp", "items": [
+          "Đáp án có chữ Hán giống nhau (見積もり, 見送り, 見通し, 見合わせ) để thử việc đọc lướt.",
+          "Từ trang trọng và từ thường cùng nghĩa: trong văn bản công việc chọn từ trang trọng."
+        ]}
+      ]
+    },
+    {
+      "id": "bjt-dokkai", "topicId": "bt:topic:dokkai",
+      "title": "Đọc email, thông báo và số liệu", "english": "読解{どっかい}",
+      "summary": "Bài đọc là văn bản công sở thật: email, thông báo nội bộ, báo cáo số liệu. Điểm nằm ở mục đích người viết, việc người đọc phải làm, hạn chót và điều kiện ngoại lệ.",
+      "blocks": [
+        { "type": "list", "title": "Thứ tự đọc", "items": [
+          "Đọc câu hỏi trước để biết cần tìm gì.",
+          "Xem tiêu đề, người gửi, người nhận: trong hay ngoài công ty.",
+          "Mục đích thường nằm ngay sau lời chào, ở cụm 〜ていただけないでしょうか hoặc 〜することになりました.",
+          "Soát ngày, giờ, số tiền và các chữ ただし, なお, 以外."
+        ]},
+        { "type": "formula", "title": "Cụm báo hiệu", "rows": [
+          { "label": "ただし", "value": "tuy nhiên: điều kiện hoặc ngoại lệ" },
+          { "label": "なお", "value": "ngoài ra: thông tin bổ sung" },
+          { "label": "つきましては", "value": "vì vậy: sắp nói việc cần làm" },
+          { "label": "〜まで / 〜までに", "value": "kéo dài đến / hạn phải xong trước" },
+          { "label": "以降{いこう} / 以前{いぜん}", "value": "từ mốc đó trở đi / từ mốc đó trở về trước (tính cả mốc)" }
+        ]},
+        { "type": "formula", "title": "Đọc số liệu", "rows": [
+          { "label": "増収増益{ぞうしゅうぞうえき}", "value": "doanh thu và lợi nhuận cùng tăng" },
+          { "label": "増収減益{ぞうしゅうげんえき}", "value": "doanh thu tăng nhưng lợi nhuận giảm" },
+          { "label": "横{よこ}ばい", "value": "gần như không đổi" },
+          { "label": "前年比{ぜんねんひ}", "value": "so với năm trước" }
+        ]},
+        { "type": "examples", "items": [
+          { "text": "つきましては、金曜日{きんようび}までにご返信{へんしん}ください。", "translation": "Vì vậy, xin phản hồi trước thứ Sáu.", "target": "つきましては" },
+          { "text": "ただし、土日{どにち}は利用{りよう}できません。", "translation": "Tuy nhiên, thứ Bảy và Chủ nhật không dùng được.", "target": "ただし" }
+        ]},
+        { "type": "tip", "title": "Lựa chọn sai thường gặp", "items": [
+          "Đúng thông tin trong bài nhưng không trả lời câu hỏi.",
+          "Bỏ sót ngoại lệ ở câu ただし cuối văn bản.",
+          "Nhầm việc người viết sẽ làm với việc người đọc phải làm."
+        ]}
+      ]
+    },
+    {
+      "id": "bjt-choukai", "topicId": "bt:topic:choukai",
+      "title": "Nghe hội thoại công sở", "english": "聴解{ちょうかい}",
+      "summary": "Hội thoại thường đổi ý giữa chừng: giờ họp dời, việc được giao lại, đề nghị bị từ chối khéo. Đáp án nằm ở quyết định cuối cùng, không phải điều nói đầu tiên.",
+      "blocks": [
+        { "type": "list", "title": "Khi nghe", "items": [
+          "Nghe xem ai là người phải làm: người nói hay người nghe.",
+          "Theo dõi thay đổi: やっぱり, それより, いや, その前に.",
+          "Câu hỏi まず何をしますか: chọn việc làm ĐẦU TIÊN, không phải việc quan trọng nhất.",
+          "Chú ý đuôi câu: nhờ, đề xuất hay từ chối."
+        ]},
+        { "type": "formula", "title": "Nói giảm trong công sở", "rows": [
+          { "label": "ちょっと難{むずか}しいですね", "value": "từ chối" },
+          { "label": "検討{けんとう}させてください", "value": "chưa đồng ý, nhiều khả năng khó" },
+          { "label": "〜てもらえる？", "value": "cấp trên đang giao việc" },
+          { "label": "その前{まえ}に〜", "value": "đổi thứ tự: việc này làm trước" },
+          { "label": "念{ねん}のため", "value": "làm thêm để cho chắc" }
+        ]},
+        { "type": "examples", "items": [
+          { "text": "資料{しりょう}の前{まえ}に、先方{せんぽう}に電話{でんわ}してもらえる？", "translation": "Trước khi làm tài liệu, gọi cho đối tác giúp tôi nhé?", "target": "前{まえ}に" },
+          { "text": "その日{ひ}はちょっと難{むずか}しいですね。", "translation": "Hôm đó thì hơi khó ạ.", "target": "難{むずか}しい" }
+        ]},
+        { "type": "tip", "title": "Bẫy hay gặp", "items": [
+          "Đáp án nhắc đúng từ nghe được nhưng việc đó đã bị hủy hoặc đã làm xong.",
+          "Nhầm giờ cũ và giờ mới sau khi đổi lịch."
+        ]}
+      ]
     }
-  ]
+  ],
+  "questions": {
+    "bq:sonkeigo-07": "bjt-sonkeigo-form",
+    "bq:sonkeigo-08": "bjt-sonkeigo-form",
+    "bq:sonkeigo-11": "bjt-sonkeigo-form",
+    "bq:sonkeigo-12": "bjt-sonkeigo-form",
+    "bq:sonkeigo-13": "bjt-sonkeigo-form",
+    "bq:sonkeigo-14": "bjt-sonkeigo-form",
+    "bq:sonkeigo-01": "bjt-sonkeigo-special",
+    "bq:sonkeigo-02": "bjt-sonkeigo-special",
+    "bq:sonkeigo-03": "bjt-sonkeigo-special",
+    "bq:sonkeigo-04": "bjt-sonkeigo-special",
+    "bq:sonkeigo-05": "bjt-sonkeigo-special",
+    "bq:sonkeigo-06": "bjt-sonkeigo-special",
+    "bq:sonkeigo-09": "bjt-sonkeigo-special",
+    "bq:sonkeigo-10": "bjt-sonkeigo-special",
+    "bq:sonkeigo-15": "bjt-sonkeigo-special",
+    "bq:sonkeigo-16": "bjt-sonkeigo-special",
+    "bq:kenjougo-04": "bjt-kenjougo-form",
+    "bq:kenjougo-05": "bjt-kenjougo-form",
+    "bq:kenjougo-07": "bjt-kenjougo-form",
+    "bq:kenjougo-10": "bjt-kenjougo-form",
+    "bq:kenjougo-01": "bjt-kenjougo-special",
+    "bq:kenjougo-02": "bjt-kenjougo-special",
+    "bq:kenjougo-03": "bjt-kenjougo-special",
+    "bq:kenjougo-06": "bjt-kenjougo-special",
+    "bq:kenjougo-08": "bjt-kenjougo-special",
+    "bq:kenjougo-09": "bjt-kenjougo-special",
+    "bq:kenjougo-11": "bjt-kenjougo-special",
+    "bq:kenjougo-12": "bjt-kenjougo-special",
+    "bq:kenjougo-13": "bjt-kenjougo-special",
+    "bq:kenjougo-14": "bjt-kenjougo-special",
+    "bq:kenjougo-15": "bjt-kenjougo-special",
+    "bq:kenjougo-16": "bjt-kenjougo-special",
+    "bq:nijuu-01": "bjt-nijuu",
+    "bq:nijuu-02": "bjt-nijuu",
+    "bq:nijuu-03": "bjt-nijuu",
+    "bq:nijuu-04": "bjt-nijuu",
+    "bq:nijuu-05": "bjt-nijuu",
+    "bq:nijuu-06": "bjt-nijuu",
+    "bq:nijuu-07": "bjt-nijuu",
+    "bq:nijuu-08": "bjt-nijuu",
+    "bq:nijuu-09": "bjt-nijuu",
+    "bq:nijuu-10": "bjt-nijuu",
+    "bq:nijuu-15": "bjt-nijuu",
+    "bq:nijuu-11": "bjt-baito",
+    "bq:nijuu-12": "bjt-baito",
+    "bq:nijuu-13": "bjt-baito",
+    "bq:nijuu-14": "bjt-baito",
+    "bq:meeru-01": "bjt-meeru",
+    "bq:meeru-02": "bjt-meeru",
+    "bq:meeru-03": "bjt-meeru",
+    "bq:meeru-04": "bjt-meeru",
+    "bq:meeru-05": "bjt-meeru",
+    "bq:meeru-06": "bjt-meeru",
+    "bq:meeru-07": "bjt-meeru",
+    "bq:meeru-08": "bjt-meeru",
+    "bq:meeru-11": "bjt-meeru",
+    "bq:meeru-12": "bjt-meeru",
+    "bq:meeru-15": "bjt-meeru",
+    "bq:meeru-16": "bjt-meeru",
+    "bq:meeru-09": "bjt-tegami",
+    "bq:meeru-10": "bjt-tegami",
+    "bq:meeru-13": "bjt-tegami",
+    "bq:meeru-14": "bjt-tegami"
+  }
 }
